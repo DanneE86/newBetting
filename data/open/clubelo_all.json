@@ -1,124 +1,104 @@
 {
  "countries": {
   "SWE": {
-   "fetchedAt": "2026-10-24T14:34:33.340Z",
+   "fetchedAt": "2026-11-27T20:50:45.955Z",
    "clubs": [
     {
-     "name": "Djurgarden",
-     "elo": 1614.6,
-     "level": 1,
-     "eloClubelo": 1623.2
+     "name": "Hammarby",
+     "elo": 1644.9,
+     "level": 1
     },
     {
-     "name": "Hammarby",
-     "elo": 1635.4,
-     "level": 1,
-     "eloClubelo": 1618.6
+     "name": "Djurgarden",
+     "elo": 1602.1,
+     "level": 1
     },
     {
      "name": "Sirius",
-     "elo": 1555.8,
-     "level": 1,
-     "eloClubelo": 1574.1
-    },
-    {
-     "name": "Elfsborg",
-     "elo": 1561.3,
-     "level": 1,
-     "eloClubelo": 1561
+     "elo": 1567.4,
+     "level": 1
     },
     {
      "name": "Malmö",
-     "elo": 1560.9,
-     "level": 1,
-     "eloClubelo": 1552.8
+     "elo": 1553.4,
+     "level": 1
+    },
+    {
+     "name": "Elfsborg",
+     "elo": 1551.3,
+     "level": 1
     },
     {
      "name": "Häcken",
-     "elo": 1550.2,
-     "level": 1,
-     "eloClubelo": 1544.2
+     "elo": 1550.8,
+     "level": 1
     },
     {
      "name": "GAIS",
-     "elo": 1539.1,
-     "level": 1,
-     "eloClubelo": 1535.1
+     "elo": 1547.8,
+     "level": 1
     },
     {
      "name": "AIK",
-     "elo": 1535.4,
-     "level": 1,
-     "eloClubelo": 1525.2
+     "elo": 1521.1,
+     "level": 1
     },
     {
      "name": "Mjällby",
-     "elo": 1514.7,
-     "level": 1,
-     "eloClubelo": 1517.6
+     "elo": 1512.7,
+     "level": 1
     },
     {
      "name": "Göteborg",
-     "elo": 1509.8,
-     "level": 1,
-     "eloClubelo": 1505.9
+     "elo": 1499.1,
+     "level": 1
     },
     {
      "name": "Västerås",
-     "elo": 1502.1,
-     "level": 1,
-     "eloClubelo": 1491.1
-    },
-    {
-     "name": "Brommapojkarna",
-     "elo": 1461.5,
-     "level": 1,
-     "eloClubelo": 1445
+     "elo": 1492.6,
+     "level": 1
     },
     {
      "name": "Norrköping",
-     "elo": 1441.9,
-     "level": 2,
-     "eloClubelo": 1441.9
+     "elo": 1450.9,
+     "level": 2
+    },
+    {
+     "name": "Brommapojkarna",
+     "elo": 1445.8,
+     "level": 1
     },
     {
      "name": "Kalmar",
-     "elo": 1406,
-     "level": 1,
-     "eloClubelo": 1426.7
+     "elo": 1413.9,
+     "level": 1
     },
     {
      "name": "Öster",
      "elo": 1413.6,
-     "level": 2,
-     "eloClubelo": 1413.6
-    },
-    {
-     "name": "Degerfors",
-     "elo": 1380.5,
-     "level": 1,
-     "eloClubelo": 1399.1
+     "level": 2
     },
     {
      "name": "Örgryte",
-     "elo": 1392.9,
-     "level": 1,
-     "eloClubelo": 1392.5
+     "elo": 1396.7,
+     "level": 1
     },
     {
      "name": "Halmstad",
-     "elo": 1373.4,
-     "level": 1,
-     "eloClubelo": 1381.5
+     "elo": 1395.7,
+     "level": 1
+    },
+    {
+     "name": "Degerfors",
+     "elo": 1382.7,
+     "level": 1
     },
     {
      "name": "Värnamo",
-     "elo": 1350.9,
-     "level": 2,
-     "eloClubelo": 1350.9
+     "elo": 1340.7,
+     "level": 2
     }
-   ],
-   "beraknadAt": "2026-11-02T18:45:33.384Z"
+   ]
   },
   "ESP": {
    "fetchedAt": "2026-11-04T05:49:07.043Z",
@@ -251,100 +231,84 @@
    ]
   },
   "DEN": {
-   "fetchedAt": "2026-10-21T16:46:16.333Z",
+   "fetchedAt": "2026-11-27T20:50:45.903Z",
    "clubs": [
     {
      "name": "Midtjylland",
-     "elo": 1721,
-     "level": 1,
-     "eloClubelo": 1719.4
+     "elo": 1706.9,
+     "level": 1
     },
     {
      "name": "FC Kobenhavn",
-     "elo": 1695,
-     "level": 1,
-     "eloClubelo": 1695
+     "elo": 1670.9,
+     "level": 1
     },
     {
      "name": "Nordsjaelland",
-     "elo": 1633.8,
-     "level": 1,
-     "eloClubelo": 1636.1
+     "elo": 1644.2,
+     "level": 1
     },
     {
      "name": "Aarhus",
-     "elo": 1610.7,
-     "level": 1,
-     "eloClubelo": 1604.5
+     "elo": 1612.1,
+     "level": 1
     },
     {
      "name": "Viborg",
-     "elo": 1579.8,
-     "level": 1,
-     "eloClubelo": 1586
+     "elo": 1583.9,
+     "level": 1
     },
     {
      "name": "Brondby",
-     "elo": 1586.2,
-     "level": 1,
-     "eloClubelo": 1575.5
-    },
-    {
-     "name": "Odense",
-     "elo": 1504.9,
-     "level": 1,
-     "eloClubelo": 1507.7
-    },
-    {
-     "name": "Silkeborg",
-     "elo": 1504.5,
-     "level": 1,
-     "eloClubelo": 1502.2
-    },
-    {
-     "name": "Randers",
-     "elo": 1491.3,
-     "level": 1,
-     "eloClubelo": 1502
-    },
-    {
-     "name": "SonderjyskE",
-     "elo": 1474.1,
-     "level": 1,
-     "eloClubelo": 1491.6
-    },
-    {
-     "name": "FC Fredericia",
-     "elo": 1478.1,
-     "level": 2,
-     "eloClubelo": 1478.1
-    },
-    {
-     "name": "Vejle",
-     "elo": 1447.8,
-     "level": 2,
-     "eloClubelo": 1447.8
-    },
-    {
-     "name": "Lyngby",
-     "elo": 1427.3,
-     "level": 1,
-     "eloClubelo": 1428.9
+     "elo": 1575.2,
+     "level": 1
     },
     {
      "name": "Horsens",
-     "elo": 1432.1,
-     "level": 1,
-     "eloClubelo": 1414.6
+     "elo": 1525.1,
+     "level": 1
+    },
+    {
+     "name": "Odense",
+     "elo": 1515.7,
+     "level": 1
+    },
+    {
+     "name": "Silkeborg",
+     "elo": 1489,
+     "level": 1
+    },
+    {
+     "name": "Randers",
+     "elo": 1478.8,
+     "level": 1
+    },
+    {
+     "name": "SonderjyskE",
+     "elo": 1478.2,
+     "level": 1
+    },
+    {
+     "name": "FC Fredericia",
+     "elo": 1450,
+     "level": 2
+    },
+    {
+     "name": "Vejle",
+     "elo": 1446.8,
+     "level": 2
+    },
+    {
+     "name": "Lyngby",
+     "elo": 1422.3,
+     "level": 1
     },
     {
      "name": "Aalborg",
-     "elo": 1402.2,
-     "level": 2,
-     "eloClubelo": 1402.2
+     "elo": 1399.4,
+     "level": 2
     }
-   ],
-   "beraknadAt": "2026-11-02T18:45:33.384Z"
+   ]
   },
   "ENG": {
    "fetchedAt": "2026-11-04T05:49:06.580Z",

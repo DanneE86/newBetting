@@ -4,16 +4,16 @@ En fil per liga. Den automatiska delen visar hur tipsen gått och vad som blivit
 
 <!-- AUTO:START (skrivs om av scripts/tips-felanalys.mjs, ändra inte här) -->
 
-Uppdaterad 2026-11-04. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/EK.csv`.
+Uppdaterad 2026-11-27. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/EK.csv`.
 
 ### Tipsens träff (1X2, samma motor som live)
 
 | Säsong | Matcher | Träff | Väntat (tipsens procent) | Skillnad (z) | Alltid hemma | Missar: kryss / skräll | Styrs av |
 |---|---|---|---|---|---|---|---|
 | 2025/26 | 306 | 42,8 % | 46,0 % | −3,2 pe (−1,1) | 45,1 % | 85 / 90 | modell (inga odds) |
-| 2026/27 | 115 | 51,3 % | 43,7 % | +7,6 pe (1,7) | 48,7 % | 26 / 30 | modell (inga odds) |
+| 2026/27 | 133 | 51,9 % | 43,9 % | +8,0 pe (1,9) | 49,6 % | 29 / 35 | modell (inga odds) |
 
-Bedömning 2026/27: inom slumpen (z 1,7). Tipsen slår att alltid tippa hemma.
+Bedömning 2026/27: inom slumpen (z 1,9). Tipsen slår att alltid tippa hemma.
 
 ### Oddsfavoriten och kryssen per säsong
 
@@ -23,16 +23,16 @@ Bedömning 2026/27: inom slumpen (z 1,7). Tipsen slår att alltid tippa hemma.
 | 2023/24 | 306 | 42,8 % | 49,1 % | −2,2 | 30,4 % | 26,8 % | 1,4 |
 | 2024/25 | 306 | 48,4 % | 48,4 % | −0,0 | 25,2 % | 26,6 % | −0,6 |
 | 2025/26 | 306 | 42,5 % | 46,8 % | −1,5 | 27,8 % | 26,6 % | 0,5 |
-| 2026/27 | 115 | 52,2 % | 45,7 % | 1,4 | 22,6 % | 26,4 % | −0,9 |
+| 2026/27 | 133 | 51,9 % | 45,9 % | 1,4 | 21,8 % | 26,3 % | −1,2 |
 
 ### 2026/27: vad gick fel
 
-- Kryss: 26 av 115 (22,6 %) mot väntat 30,4 (z −0,9).
-- Hemmafavoriter vann 49 av 89 (väntat 41,9), bortafavoriter 11 av 26 (väntat 10,7), favoriter ≥ 60 % 6 av 9 (väntat 5,7).
-- Lag sämst mot oddsen (poäng mot förväntat): Rakow −9,5 (13 m), Wieczysta Krakow −9,1 (13 m), Widzew Lodz −8,0 (13 m), Cracovia −5,9 (13 m).
-- Lag bäst mot oddsen: Lech Poznan +8,6 (12 m), Gornik Zabrze +7,8 (13 m), Pogon Szczecin +6,5 (12 m), Zaglebie +6,4 (13 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
-- Grundmodellen och oddsen var oense i 17 matcher: grundmodellen rätt 10, oddsen rätt 5.
-- Dixon-Coles och oddsen var oense i 15 matcher: DC rätt 3.
+- Kryss: 29 av 133 (21,8 %) mot väntat 34,9 (z −1,2).
+- Hemmafavoriter vann 56 av 101 (väntat 47,8), bortafavoriter 13 av 32 (väntat 13,3), favoriter ≥ 60 % 6 av 10 (väntat 6,3).
+- Lag sämst mot oddsen (poäng mot förväntat): Wieczysta Krakow −8,2 (15 m), Widzew Lodz −7,6 (15 m), Rakow −6,1 (15 m), Cracovia −5,2 (15 m).
+- Lag bäst mot oddsen: Zaglebie +9,0 (15 m), Lech Poznan +9,0 (14 m), Gornik Zabrze +6,8 (15 m), Piast Gliwice +6,0 (15 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
+- Grundmodellen och oddsen var oense i 19 matcher: grundmodellen rätt 10, oddsen rätt 6.
+- Dixon-Coles och oddsen var oense i 18 matcher: DC rätt 5.
 
 ### Vad systemet kan missa: situationer mot öppningsoddsen
 
@@ -40,9 +40,9 @@ Favoritens vinst och kryss mot oddsens förväntan. Träning = före 2023/24, ko
 
 | Situation | n tr / ko | Favorit tr (z) | Favorit ko (z) | Kryss tr (z) | Kryss ko (z) | Bedömning |
 |---|---|---|---|---|---|---|
-| Jämn match (favorit < 45 %) | 1542 / 481 | −0,3 pe (−0,2) | −3,8 pe (−1,7) | +0,1 pe (0,1) | −1,0 pe (−0,5) | ingen säker effekt |
+| Jämn match (favorit < 45 %) | 1542 / 489 | −0,3 pe (−0,2) | −3,4 pe (−1,5) | +0,1 pe (0,1) | −1,2 pe (−0,6) | ingen säker effekt |
 | Omgång 1–5 | 460 / 191 | −1,6 pe (−0,7) | +1,6 pe (0,5) | +0,5 pe (0,2) | +0,1 pe (0,0) | ingen säker effekt |
-| Bortafavorit | 864 / 277 | −1,9 pe (−1,2) | −10,4 pe (−3,5) | +0,1 pe (0,0) | +6,0 pe (2,3) | ingen säker effekt |
+| Bortafavorit | 864 / 283 | −1,9 pe (−1,2) | −10,4 pe (−3,5) | +0,1 pe (0,0) | +5,7 pe (2,2) | ingen säker effekt |
 
 Oddsrörelser mot favoriten är redan inräknade när tipset bygger på de senaste oddsen (motorn läser om oddsen vid varje körning). Storfavoriters underskattning ändrar inte vilket tecken som tippas.
 

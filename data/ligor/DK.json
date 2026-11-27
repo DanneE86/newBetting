@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-04T05:49:32.008Z",
+ "updatedAt": "2026-11-27T20:51:08.390Z",
  "league": "DK",
  "fotmobId": 46,
  "name": "Superligaen",
@@ -11,13 +11,13 @@
    "fotmobName": "FC Midtjylland",
    "fotmobId": 8113,
    "group": null,
-   "played": 13,
-   "won": 9,
-   "drawn": 4,
+   "played": 15,
+   "won": 10,
+   "drawn": 5,
    "lost": 0,
-   "goals": "27-15",
-   "gd": 12,
-   "pts": 31
+   "goals": "31-17",
+   "gd": 14,
+   "pts": 35
   },
   {
    "rank": 2,
@@ -25,13 +25,13 @@
    "fotmobName": "FC København",
    "fotmobId": 8391,
    "group": null,
-   "played": 13,
-   "won": 9,
+   "played": 15,
+   "won": 10,
    "drawn": 2,
-   "lost": 2,
-   "goals": "28-12",
-   "gd": 16,
-   "pts": 29
+   "lost": 3,
+   "goals": "29-17",
+   "gd": 12,
+   "pts": 32
   },
   {
    "rank": 3,
@@ -39,41 +39,41 @@
    "fotmobName": "Viborg",
    "fotmobId": 9939,
    "group": null,
-   "played": 13,
-   "won": 7,
-   "drawn": 2,
+   "played": 15,
+   "won": 8,
+   "drawn": 3,
    "lost": 4,
-   "goals": "20-12",
-   "gd": 8,
-   "pts": 23
+   "goals": "22-13",
+   "gd": 9,
+   "pts": 27
   },
   {
    "rank": 4,
-   "team": "Brondby",
-   "fotmobName": "Brøndby IF",
-   "fotmobId": 8595,
-   "group": null,
-   "played": 13,
-   "won": 7,
-   "drawn": 1,
-   "lost": 5,
-   "goals": "23-20",
-   "gd": 3,
-   "pts": 22
-  },
-  {
-   "rank": 5,
    "team": "Nordsjaelland",
    "fotmobName": "Nordsjælland",
    "fotmobId": 10202,
    "group": null,
-   "played": 13,
-   "won": 5,
+   "played": 15,
+   "won": 7,
    "drawn": 5,
    "lost": 3,
-   "goals": "20-17",
-   "gd": 3,
-   "pts": 20
+   "goals": "31-18",
+   "gd": 13,
+   "pts": 26
+  },
+  {
+   "rank": 5,
+   "team": "Brondby",
+   "fotmobName": "Brøndby IF",
+   "fotmobId": 8595,
+   "group": null,
+   "played": 16,
+   "won": 7,
+   "drawn": 2,
+   "lost": 7,
+   "goals": "24-24",
+   "gd": 0,
+   "pts": 23
   },
   {
    "rank": 6,
@@ -81,13 +81,13 @@
    "fotmobName": "OB",
    "fotmobId": 8414,
    "group": null,
-   "played": 13,
-   "won": 4,
+   "played": 15,
+   "won": 5,
    "drawn": 5,
-   "lost": 4,
-   "goals": "15-17",
+   "lost": 5,
+   "goals": "18-20",
    "gd": -2,
-   "pts": 17
+   "pts": 20
   },
   {
    "rank": 7,
@@ -95,13 +95,13 @@
    "fotmobName": "AC Horsens",
    "fotmobId": 9814,
    "group": null,
-   "played": 13,
-   "won": 4,
+   "played": 15,
+   "won": 5,
    "drawn": 4,
-   "lost": 5,
-   "goals": "23-21",
+   "lost": 6,
+   "goals": "26-24",
    "gd": 2,
-   "pts": 16
+   "pts": 19
   },
   {
    "rank": 8,
@@ -109,13 +109,13 @@
    "fotmobName": "AGF",
    "fotmobId": 8071,
    "group": null,
-   "played": 13,
-   "won": 2,
+   "played": 15,
+   "won": 4,
    "drawn": 6,
    "lost": 5,
-   "goals": "17-21",
-   "gd": -4,
-   "pts": 12
+   "goals": "21-22",
+   "gd": -1,
+   "pts": 18
   },
   {
    "rank": 9,
@@ -123,13 +123,13 @@
    "fotmobName": "Silkeborg",
    "fotmobId": 8415,
    "group": null,
-   "played": 13,
-   "won": 2,
+   "played": 15,
+   "won": 3,
    "drawn": 6,
-   "lost": 5,
-   "goals": "17-24",
-   "gd": -7,
-   "pts": 12
+   "lost": 6,
+   "goals": "19-27",
+   "gd": -8,
+   "pts": 15
   },
   {
    "rank": 10,
@@ -137,13 +137,13 @@
    "fotmobName": "Randers FC",
    "fotmobId": 8410,
    "group": null,
-   "played": 13,
+   "played": 15,
    "won": 3,
-   "drawn": 2,
-   "lost": 8,
-   "goals": "13-21",
-   "gd": -8,
-   "pts": 11
+   "drawn": 3,
+   "lost": 9,
+   "goals": "14-27",
+   "gd": -13,
+   "pts": 12
   },
   {
    "rank": 11,
@@ -151,12 +151,12 @@
    "fotmobName": "Lyngby",
    "fotmobId": 9907,
    "group": null,
-   "played": 13,
+   "played": 15,
    "won": 2,
    "drawn": 5,
-   "lost": 6,
-   "goals": "19-28",
-   "gd": -9,
+   "lost": 8,
+   "goals": "20-31",
+   "gd": -11,
    "pts": 11
   },
   {
@@ -165,13 +165,13 @@
    "fotmobName": "Sønderjyske",
    "fotmobId": 8487,
    "group": null,
-   "played": 13,
+   "played": 16,
    "won": 2,
-   "drawn": 2,
-   "lost": 9,
-   "goals": "17-31",
-   "gd": -14,
-   "pts": 8
+   "drawn": 4,
+   "lost": 10,
+   "goals": "21-36",
+   "gd": -15,
+   "pts": 10
   }
  ],
  "tableHistory": {
@@ -1463,6 +1463,92 @@
     13,
     8,
     -14
+   ]
+  ],
+  "2026-11-27": [
+   [
+    "Midtjylland",
+    1,
+    15,
+    35,
+    14
+   ],
+   [
+    "FC Copenhagen",
+    2,
+    15,
+    32,
+    12
+   ],
+   [
+    "Viborg",
+    3,
+    15,
+    27,
+    9
+   ],
+   [
+    "Nordsjaelland",
+    4,
+    15,
+    26,
+    13
+   ],
+   [
+    "Brondby",
+    5,
+    16,
+    23,
+    0
+   ],
+   [
+    "Odense",
+    6,
+    15,
+    20,
+    -2
+   ],
+   [
+    "Horsens",
+    7,
+    15,
+    19,
+    2
+   ],
+   [
+    "Aarhus",
+    8,
+    15,
+    18,
+    -1
+   ],
+   [
+    "Silkeborg",
+    9,
+    15,
+    15,
+    -8
+   ],
+   [
+    "Randers FC",
+    10,
+    15,
+    12,
+    -13
+   ],
+   [
+    "Lyngby",
+    11,
+    15,
+    11,
+    -11
+   ],
+   [
+    "Sonderjyske",
+    12,
+    16,
+    10,
+    -15
    ]
   ]
  }

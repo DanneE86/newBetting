@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-04T05:49:32.008Z",
+ "updatedAt": "2026-11-27T20:51:08.390Z",
  "league": "AS",
  "fotmobId": 67,
  "name": "Allsvenskan",
@@ -7,31 +7,31 @@
  "table": [
   {
    "rank": 1,
-   "team": "Sirius",
-   "fotmobName": "Sirius",
-   "fotmobId": 6694,
-   "group": null,
-   "played": 27,
-   "won": 18,
-   "drawn": 4,
-   "lost": 5,
-   "goals": "58-34",
-   "gd": 24,
-   "pts": 58
-  },
-  {
-   "rank": 2,
    "team": "Hammarby",
    "fotmobName": "Hammarby",
    "fotmobId": 8248,
    "group": null,
-   "played": 27,
-   "won": 17,
+   "played": 29,
+   "won": 19,
    "drawn": 4,
    "lost": 6,
-   "goals": "56-22",
-   "gd": 34,
-   "pts": 55
+   "goals": "63-24",
+   "gd": 39,
+   "pts": 61
+  },
+  {
+   "rank": 2,
+   "team": "Sirius",
+   "fotmobName": "Sirius",
+   "fotmobId": 6694,
+   "group": null,
+   "played": 29,
+   "won": 19,
+   "drawn": 4,
+   "lost": 6,
+   "goals": "59-35",
+   "gd": 24,
+   "pts": 61
   },
   {
    "rank": 3,
@@ -39,12 +39,12 @@
    "fotmobName": "Djurgården",
    "fotmobId": 9802,
    "group": null,
-   "played": 27,
+   "played": 29,
    "won": 16,
    "drawn": 4,
-   "lost": 7,
-   "goals": "55-25",
-   "gd": 30,
+   "lost": 9,
+   "goals": "56-28",
+   "gd": 28,
    "pts": 52
   },
   {
@@ -53,13 +53,13 @@
    "fotmobName": "Häcken",
    "fotmobId": 8428,
    "group": null,
-   "played": 27,
-   "won": 13,
+   "played": 29,
+   "won": 14,
    "drawn": 10,
-   "lost": 4,
-   "goals": "48-30",
+   "lost": 5,
+   "goals": "52-34",
    "gd": 18,
-   "pts": 49
+   "pts": 52
   },
   {
    "rank": 5,
@@ -67,12 +67,12 @@
    "fotmobName": "Elfsborg",
    "fotmobId": 8014,
    "group": null,
-   "played": 27,
+   "played": 29,
    "won": 12,
    "drawn": 10,
-   "lost": 5,
-   "goals": "41-27",
-   "gd": 14,
+   "lost": 7,
+   "goals": "43-33",
+   "gd": 10,
    "pts": 46
   },
   {
@@ -81,69 +81,69 @@
    "fotmobName": "Västerås SK",
    "fotmobId": 6194,
    "group": null,
-   "played": 27,
+   "played": 29,
    "won": 13,
-   "drawn": 5,
-   "lost": 9,
-   "goals": "40-38",
-   "gd": 2,
-   "pts": 44
+   "drawn": 6,
+   "lost": 10,
+   "goals": "41-41",
+   "gd": 0,
+   "pts": 45
   },
   {
    "rank": 7,
-   "team": "Malmo FF",
-   "fotmobName": "Malmö FF",
-   "fotmobId": 10237,
-   "group": null,
-   "played": 27,
-   "won": 12,
-   "drawn": 4,
-   "lost": 11,
-   "goals": "42-36",
-   "gd": 6,
-   "pts": 40
-  },
-  {
-   "rank": 8,
-   "team": "AIK",
-   "fotmobName": "AIK",
-   "fotmobId": 8349,
-   "group": null,
-   "played": 27,
-   "won": 10,
-   "drawn": 8,
-   "lost": 9,
-   "goals": "43-47",
-   "gd": -4,
-   "pts": 38
-  },
-  {
-   "rank": 9,
-   "team": "Goteborg",
-   "fotmobName": "IFK Göteborg",
-   "fotmobId": 9893,
-   "group": null,
-   "played": 27,
-   "won": 10,
-   "drawn": 8,
-   "lost": 9,
-   "goals": "36-46",
-   "gd": -10,
-   "pts": 38
-  },
-  {
-   "rank": 10,
    "team": "GAIS",
    "fotmobName": "GAIS",
    "fotmobId": 8297,
    "group": null,
-   "played": 27,
-   "won": 10,
+   "played": 29,
+   "won": 12,
    "drawn": 7,
    "lost": 10,
-   "goals": "34-27",
-   "gd": 7,
-   "pts": 37
+   "goals": "39-29",
+   "gd": 10,
+   "pts": 43
+  },
+  {
+   "rank": 8,
+   "team": "Malmo FF",
+   "fotmobName": "Malmö FF",
+   "fotmobId": 10237,
+   "group": null,
+   "played": 29,
+   "won": 12,
+   "drawn": 6,
+   "lost": 11,
+   "goals": "43-37",
+   "gd": 6,
+   "pts": 42
+  },
+  {
+   "rank": 9,
+   "team": "AIK",
+   "fotmobName": "AIK",
+   "fotmobId": 8349,
+   "group": null,
+   "played": 29,
+   "won": 11,
+   "drawn": 9,
+   "lost": 9,
+   "goals": "46-49",
+   "gd": -3,
+   "pts": 42
+  },
+  {
+   "rank": 10,
+   "team": "Goteborg",
+   "fotmobName": "IFK Göteborg",
+   "fotmobId": 9893,
+   "group": null,
+   "played": 29,
+   "won": 10,
+   "drawn": 9,
+   "lost": 10,
+   "goals": "37-49",
+   "gd": -12,
+   "pts": 39
   },
   {
    "rank": 11,
@@ -151,13 +151,13 @@
    "fotmobName": "Brommapojkarna",
    "fotmobId": 8501,
    "group": null,
-   "played": 27,
+   "played": 29,
    "won": 9,
-   "drawn": 7,
-   "lost": 11,
-   "goals": "39-44",
-   "gd": -5,
-   "pts": 34
+   "drawn": 8,
+   "lost": 12,
+   "goals": "39-47",
+   "gd": -8,
+   "pts": 35
   },
   {
    "rank": 12,
@@ -165,13 +165,13 @@
    "fotmobName": "Mjällby",
    "fotmobId": 8127,
    "group": null,
-   "played": 27,
+   "played": 29,
    "won": 6,
-   "drawn": 9,
+   "drawn": 11,
    "lost": 12,
-   "goals": "30-43",
+   "goals": "31-44",
    "gd": -13,
-   "pts": 27
+   "pts": 29
   },
   {
    "rank": 13,
@@ -179,55 +179,55 @@
    "fotmobName": "Kalmar FF",
    "fotmobId": 9892,
    "group": null,
-   "played": 27,
-   "won": 6,
+   "played": 29,
+   "won": 7,
    "drawn": 5,
-   "lost": 16,
-   "goals": "23-42",
+   "lost": 17,
+   "goals": "26-45",
    "gd": -19,
-   "pts": 23
+   "pts": 26
   },
   {
    "rank": 14,
-   "team": "Degerfors",
-   "fotmobName": "Degerfors",
-   "fotmobId": 6544,
-   "group": null,
-   "played": 27,
-   "won": 5,
-   "drawn": 5,
-   "lost": 17,
-   "goals": "22-46",
-   "gd": -24,
-   "pts": 20
-  },
-  {
-   "rank": 15,
    "team": "Orgryte",
    "fotmobName": "Örgryte",
    "fotmobId": 10002,
    "group": null,
-   "played": 27,
-   "won": 4,
-   "drawn": 7,
+   "played": 29,
+   "won": 5,
+   "drawn": 8,
    "lost": 16,
-   "goals": "33-60",
-   "gd": -27,
-   "pts": 19
+   "goals": "36-62",
+   "gd": -26,
+   "pts": 23
   },
   {
-   "rank": 16,
+   "rank": 15,
    "team": "Halmstad",
    "fotmobName": "Halmstads BK",
    "fotmobId": 8310,
    "group": null,
-   "played": 27,
-   "won": 4,
+   "played": 29,
+   "won": 6,
    "drawn": 5,
    "lost": 18,
-   "goals": "18-51",
-   "gd": -33,
-   "pts": 17
+   "goals": "23-52",
+   "gd": -29,
+   "pts": 23
+  },
+  {
+   "rank": 16,
+   "team": "Degerfors",
+   "fotmobName": "Degerfors",
+   "fotmobId": 6544,
+   "group": null,
+   "played": 29,
+   "won": 5,
+   "drawn": 6,
+   "lost": 18,
+   "goals": "23-48",
+   "gd": -25,
+   "pts": 21
   }
  ],
  "tableHistory": {
@@ -2053,6 +2053,120 @@
     27,
     17,
     -33
+   ]
+  ],
+  "2026-11-27": [
+   [
+    "Hammarby",
+    1,
+    29,
+    61,
+    39
+   ],
+   [
+    "Sirius",
+    2,
+    29,
+    61,
+    24
+   ],
+   [
+    "Djurgarden",
+    3,
+    29,
+    52,
+    28
+   ],
+   [
+    "Hacken",
+    4,
+    29,
+    52,
+    18
+   ],
+   [
+    "Elfsborg",
+    5,
+    29,
+    46,
+    10
+   ],
+   [
+    "Vasteras SK",
+    6,
+    29,
+    45,
+    0
+   ],
+   [
+    "GAIS",
+    7,
+    29,
+    43,
+    10
+   ],
+   [
+    "Malmo FF",
+    8,
+    29,
+    42,
+    6
+   ],
+   [
+    "AIK",
+    9,
+    29,
+    42,
+    -3
+   ],
+   [
+    "Goteborg",
+    10,
+    29,
+    39,
+    -12
+   ],
+   [
+    "Brommapojkarna",
+    11,
+    29,
+    35,
+    -8
+   ],
+   [
+    "Mjallby",
+    12,
+    29,
+    29,
+    -13
+   ],
+   [
+    "Kalmar",
+    13,
+    29,
+    26,
+    -19
+   ],
+   [
+    "Orgryte",
+    14,
+    29,
+    23,
+    -26
+   ],
+   [
+    "Halmstad",
+    15,
+    29,
+    23,
+    -29
+   ],
+   [
+    "Degerfors",
+    16,
+    29,
+    21,
+    -25
    ]
   ]
  }

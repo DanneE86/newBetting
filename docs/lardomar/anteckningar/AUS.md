@@ -4,28 +4,29 @@ En fil per liga. Den automatiska delen visar hur tipsen gått och vad som blivit
 
 <!-- AUTO:START (skrivs om av scripts/tips-felanalys.mjs, ändra inte här) -->
 
-Uppdaterad 2026-11-04. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/AUS.csv`.
+Uppdaterad 2026-11-27. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/AUS.csv`.
 
 ### Tipsens träff (1X2, samma motor som live)
 
 | Säsong | Matcher | Träff | Väntat (tipsens procent) | Skillnad (z) | Alltid hemma | Missar: kryss / skräll | Styrs av |
 |---|---|---|---|---|---|---|---|
 | 2025/26 | 110 | 37,3 % | 46,3 % | −9,1 pe (−1,9) | 32,7 % | 35 / 34 | modell (inga odds) |
-| 2026/27 | 17 | 47,1 % | 46,5 % | +0,6 pe (0,1) | 52,9 % | 7 / 2 | modell (inga odds) |
+| 2026/27 | 29 | 44,8 % | 46,3 % | −1,5 pe (−0,2) | 48,3 % | 12 / 4 | modell (inga odds) |
 
-Bedömning 2026/27: inom slumpen (z 0,1). Tipsen träffar sämre än att alltid tippa hemma – granska.
+Bedömning 2026/27: inom slumpen (z −0,2). Tipsen träffar sämre än att alltid tippa hemma – granska.
 
 ### Oddsfavoriten och kryssen per säsong
 
 | Säsong | Matcher | Favoriten vann | Oddsens förväntan | z | Kryss | Kryss väntat | z |
 |---|---|---|---|---|---|---|---|
-| 2026/27 | 6 | 16,7 % | 45,9 % | −1,5 | 50,0 % | 25,1 % | 1,4 |
+| 2026/27 | 12 | 33,3 % | 45,2 % | −0,8 | 41,7 % | 25,2 % | 1,3 |
 
 ### 2026/27: vad gick fel
 
-- Kryss: 3 av 6 (50,0 %) mot väntat 1,5 (z 1,4).
-- Hemmafavoriter vann 1 av 4 (väntat 2,0), bortafavoriter 0 av 2 (väntat 0,8), favoriter ≥ 60 % 0 av 1 (väntat 0,7).
-- Dixon-Coles och oddsen var oense i 2 matcher: DC rätt 2.
+- Kryss: 5 av 12 (41,7 %) mot väntat 3,0 (z 1,3).
+- Hemmafavoriter vann 4 av 9 (väntat 4,3), bortafavoriter 0 av 3 (väntat 1,2), favoriter ≥ 60 % 1 av 2 (väntat 1,3).
+- Grundmodellen och oddsen var oense i 3 matcher: grundmodellen rätt 0, oddsen rätt 0.
+- Dixon-Coles och oddsen var oense i 6 matcher: DC rätt 3.
 
 Mer om ligan (signaler, kalibrering, Stryktipset): [ligor/AUS.md](../ligor/AUS.md).
 

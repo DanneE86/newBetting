@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-04T05:49:32.008Z",
+ "updatedAt": "2026-11-27T20:51:08.390Z",
  "league": "HR",
  "fotmobId": 252,
  "source": "FotMob",
@@ -42,11 +42,11 @@
      "country": "Croatia",
      "height": null,
      "value": 1134297,
-     "rating": 6.83,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -71,7 +71,7 @@
     },
     {
      "id": 1743976,
-     "name": "Davyd Fesiuk",
+     "name": "Davyd Fesyuk",
      "role": "keepers",
      "position": "Keeper",
      "number": 99,
@@ -99,7 +99,7 @@
      "country": "Croatia",
      "height": null,
      "value": 337323,
-     "rating": 6.44,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -118,11 +118,11 @@
      "country": "Belgium",
      "height": 187,
      "value": 404942,
-     "rating": 6.92,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -137,11 +137,11 @@
      "country": "Bosnia and Herzegovina",
      "height": 191,
      "value": 829178,
-     "rating": 7.12,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -156,11 +156,11 @@
      "country": "Kosovo",
      "height": null,
      "value": 314111,
-     "rating": 6.68,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -175,16 +175,13 @@
      "country": "Austria",
      "height": 183,
      "value": 1122859,
-     "rating": 7.15,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "31",
-      "expectedReturn": "About 1-2 weeks"
-     }
+     "injury": null
     },
     {
      "id": 460004,
@@ -197,9 +194,9 @@
      "country": "Croatia",
      "height": 179,
      "value": 302963,
-     "rating": 6.9,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -209,18 +206,18 @@
      "id": 1438316,
      "name": "Mathieu Acapandié",
      "role": "defenders",
-     "position": "RB",
+     "position": "RB,RM",
      "number": 22,
      "age": 21,
      "born": "2004-12-14",
      "country": "Madagascar",
      "height": 182,
      "value": 565895,
-     "rating": 6.92,
-     "goals": 1,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -235,9 +232,9 @@
      "country": "Croatia",
      "height": null,
      "value": 2181119,
-     "rating": 7.26,
-     "goals": 1,
-     "assists": 2,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -273,11 +270,11 @@
      "country": "Croatia",
      "height": null,
      "value": 1089079,
-     "rating": 6.77,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -287,21 +284,18 @@
      "role": "midfielders",
      "position": "CDM",
      "number": 4,
-     "age": 23,
+     "age": 24,
      "born": "2002-11-16",
      "country": "Albania",
      "height": 180,
      "value": 1351329,
-     "rating": 7,
+     "rating": null,
      "goals": 0,
-     "assists": 2,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 4,
+     "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "121",
-      "expectedReturn": "A few weeks"
-     }
+     "injury": null
     },
     {
      "id": 1388749,
@@ -314,11 +308,11 @@
      "country": "France",
      "height": 172,
      "value": 1397468,
-     "rating": 7.66,
-     "goals": 2,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -333,16 +327,13 @@
      "country": "Spain",
      "height": 172,
      "value": 572952,
-     "rating": 7.26,
-     "goals": 1,
-     "assists": 3,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "92",
-      "expectedReturn": "About a week"
-     }
+     "injury": null
     },
     {
      "id": 424129,
@@ -355,7 +346,7 @@
      "country": "Belgium",
      "height": 188,
      "value": 1043192,
-     "rating": 8,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -365,7 +356,7 @@
     },
     {
      "id": 1657862,
-     "name": "Etnik Brruti",
+     "name": "Ethnik Brruti",
      "role": "midfielders",
      "position": "CAM",
      "number": 19,
@@ -374,8 +365,8 @@
      "country": "Albania",
      "height": 182,
      "value": 502527,
-     "rating": 7.62,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -393,7 +384,7 @@
      "country": "Spain",
      "height": 185,
      "value": 609323,
-     "rating": 7.21,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -431,13 +422,16 @@
      "country": "Croatia",
      "height": 182,
      "value": 1154102,
-     "rating": 6.59,
-     "goals": 3,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "45",
+      "expectedReturn": "About 1-2 weeks"
+     }
     },
     {
      "id": 921593,
@@ -450,11 +444,11 @@
      "country": "Croatia",
      "height": 178,
      "value": 3810301,
-     "rating": 7.04,
-     "goals": 5,
-     "assists": 1,
-     "penalties": 1,
-     "yellow": 2,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -469,11 +463,11 @@
      "country": "Croatia",
      "height": null,
      "value": 647254,
-     "rating": 6.8,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -488,11 +482,11 @@
      "country": "Croatia",
      "height": 183,
      "value": 2071695,
-     "rating": 7.06,
-     "goals": 2,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -507,11 +501,11 @@
      "country": "Gambia",
      "height": 173,
      "value": 350440,
-     "rating": 7.21,
-     "goals": 3,
-     "assists": 2,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -526,9 +520,9 @@
      "country": "Ukraine",
      "height": null,
      "value": 1534949,
-     "rating": 6.92,
-     "goals": 1,
-     "assists": 3,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -567,16 +561,16 @@
      "country": "Spain",
      "height": 184,
      "value": 566748,
-     "rating": 6.85,
-     "goals": 2,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Gonzalo García",
@@ -587,147 +581,147 @@
     "202511": {
      "name": "Dante Stipica",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "206242": {
      "name": "Marko Livaja",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "424129": {
      "name": "Leander Dendoncker",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "460004": {
      "name": "Dario Melnjak",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "566822": {
      "name": "Ivica Ivušić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "764741": {
      "name": "Dario Marešić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "797797": {
      "name": "Dennis Hadžikadunić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "921593": {
      "name": "Michele Šego",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1020776": {
      "name": "Alec Van Hoorenbeeck",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1080763": {
      "name": "Abdoulie Sanyang",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1120854": {
      "name": "Dali",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1130562": {
      "name": "Adrion Pajaziti",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1202029": {
      "name": "Alberto del Moral",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1282015": {
      "name": "Carlos Martín",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1388749": {
      "name": "Khalil Fayad",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1417103": {
      "name": "Roko Brajković",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1438316": {
      "name": "Mathieu Acapandié",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1466684": {
      "name": "Šimun Hrgović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1510855": {
      "name": "Toni Silić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1510950": {
      "name": "Marin Šotiček",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1644097": {
      "name": "Luka Hodak",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1657862": {
-     "name": "Etnik Brruti",
+     "name": "Ethnik Brruti",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1667424": {
      "name": "Marino Skelin",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1699550": {
      "name": "Andjelo Šutalo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1743976": {
-     "name": "Davyd Fesiuk",
+     "name": "Davyd Fesyuk",
      "firstSeen": "2026-11-04",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1768687": {
      "name": "Ron Raçi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1876648": {
      "name": "Roko Gabrić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1950758": {
      "name": "Adam Huram",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1995691": {
      "name": "Illia Kutia",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []
@@ -735,11 +729,11 @@
   "Dinamo Zagreb": {
    "fotmobName": "Dinamo Zagreb",
    "fotmobId": 10156,
-   "coach": "Mario Kovačević",
+   "coach": "Jerko Leko",
    "players": [
     {
      "id": 252537,
-     "name": "Danijel Zagorac",
+     "name": "Daniel Zagorac",
      "role": "keepers",
      "position": "GK",
      "number": 1,
@@ -767,7 +761,7 @@
      "country": "Croatia",
      "height": 190,
      "value": 4446377,
-     "rating": 6.53,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -786,7 +780,7 @@
      "country": "Croatia",
      "height": 195,
      "value": 224214,
-     "rating": 6.42,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -800,12 +794,12 @@
      "role": "keepers",
      "position": "GK",
      "number": 44,
-     "age": 31,
+     "age": 32,
      "born": "1994-11-13",
      "country": "Croatia",
      "height": 197,
      "value": 111390,
-     "rating": 7.79,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -824,7 +818,7 @@
      "country": "Croatia",
      "height": 182,
      "value": 735612,
-     "rating": 7.3,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -843,16 +837,13 @@
      "country": "Bosnia and Herzegovina",
      "height": 201,
      "value": 1660223,
-     "rating": 7.39,
+     "rating": null,
      "goals": 0,
-     "assists": 2,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "52",
-      "expectedReturn": "About 1-2 weeks"
-     }
+     "injury": null
     },
     {
      "id": 1262125,
@@ -865,9 +856,9 @@
      "country": "Philippines",
      "height": 185,
      "value": 196156,
-     "rating": 7.22,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -884,8 +875,8 @@
      "country": "Croatia",
      "height": 182,
      "value": 2676297,
-     "rating": 7.68,
-     "goals": 3,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -903,11 +894,11 @@
      "country": "Sweden",
      "height": 178,
      "value": 3699278,
-     "rating": 6.96,
+     "rating": null,
      "goals": 0,
-     "assists": 2,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -917,16 +908,16 @@
      "role": "defenders",
      "position": "RB",
      "number": 25,
-     "age": 23,
+     "age": 24,
      "born": "2002-11-17",
      "country": "Croatia",
      "height": null,
      "value": 1953011,
-     "rating": 6.92,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -936,21 +927,18 @@
      "role": "defenders",
      "position": "CB",
      "number": 26,
-     "age": 29,
+     "age": 30,
      "born": "1996-11-12",
      "country": "Scotland",
      "height": 189,
      "value": 2179461,
-     "rating": 6.58,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "A few weeks"
-     }
+     "injury": null
     },
     {
      "id": 1606160,
@@ -982,11 +970,11 @@
      "country": "Spain",
      "height": 188,
      "value": 14681308,
-     "rating": 6.91,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1001,11 +989,11 @@
      "country": "Russia",
      "height": 187,
      "value": 1024355,
-     "rating": 6.93,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1020,11 +1008,11 @@
      "country": "Slovenia",
      "height": 180,
      "value": 545920,
-     "rating": 6.92,
-     "goals": 2,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1039,11 +1027,11 @@
      "country": "Croatia",
      "height": null,
      "value": 6972121,
-     "rating": 7.45,
-     "goals": 2,
-     "assists": 2,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1053,12 +1041,12 @@
      "role": "midfielders",
      "position": "CAM,LW",
      "number": 17,
-     "age": 27,
+     "age": 28,
      "born": "1998-11-26",
      "country": "Croatia",
      "height": 175,
      "value": 1863169,
-     "rating": 6.57,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1077,13 +1065,16 @@
      "country": "Croatia",
      "height": 177,
      "value": 315052,
-     "rating": 7.21,
-     "goals": 1,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "6",
+      "expectedReturn": "Unknown"
+     }
     },
     {
      "id": 344093,
@@ -1096,12 +1087,12 @@
      "country": "Croatia",
      "height": 178,
      "value": 807548,
-     "rating": 7.45,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
-     "red": 1,
+     "yellow": 0,
+     "red": 0,
      "injury": null
     },
     {
@@ -1115,11 +1106,11 @@
      "country": "Croatia",
      "height": null,
      "value": 1351329,
-     "rating": 7.04,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1134,20 +1125,17 @@
      "country": "Spain",
      "height": 175,
      "value": 1192641,
-     "rating": 6.91,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "Doubtful"
-     }
+     "injury": null
     },
     {
      "id": 1186606,
-     "name": "Dion Beljo",
+     "name": "Dion Drena Beljo",
      "role": "attackers",
      "position": "ST",
      "number": 9,
@@ -1156,11 +1144,11 @@
      "country": "Croatia",
      "height": 195,
      "value": 14621587,
-     "rating": 8.42,
-     "goals": 12,
-     "assists": 5,
-     "penalties": 2,
-     "yellow": 2,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1175,8 +1163,8 @@
      "country": "Albania",
      "height": 185,
      "value": 1880624,
-     "rating": 6.73,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -1194,10 +1182,10 @@
      "country": "Bosnia and Herzegovina",
      "height": 187,
      "value": 402288,
-     "rating": 6.62,
-     "goals": 2,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
-     "penalties": 1,
+     "penalties": 0,
      "yellow": 0,
      "red": 0,
      "injury": null
@@ -1232,7 +1220,7 @@
      "country": "Croatia",
      "height": null,
      "value": 1414507,
-     "rating": 6.8,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1251,12 +1239,12 @@
      "country": "Spain",
      "height": 177,
      "value": 837505,
-     "rating": 6.13,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
-     "red": 1,
+     "red": 0,
      "injury": null
     },
     {
@@ -1270,197 +1258,2455 @@
      "country": "Croatia",
      "height": null,
      "value": 1096817,
-     "rating": 6.59,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "96",
-      "expectedReturn": "About a week"
-     }
+     "injury": null
     },
     {
      "id": 184595,
      "name": "Mislav Oršić",
      "role": "attackers",
-     "position": "LW,CAM,RW,LWB",
+     "position": "LW,CAM,LWB",
      "number": 99,
      "age": 33,
      "born": "1992-12-29",
      "country": "Croatia",
      "height": 179,
      "value": 165827,
-     "rating": 6.76,
+     "rating": null,
      "goals": 0,
-     "assists": 2,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Mario Kovačević",
      "firstSeen": "2026-09-28"
+    },
+    {
+     "name": "Jerko Leko",
+     "firstSeen": "2026-11-27"
     }
    ],
    "history": {
     "184595": {
      "name": "Mislav Oršić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "252537": {
-     "name": "Danijel Zagorac",
+     "name": "Daniel Zagorac",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "344093": {
      "name": "Josip Mišić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "396949": {
      "name": "Miha Zajc",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "402897": {
      "name": "Ivan Filipović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "551805": {
      "name": "Scott McKenna",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "554930": {
      "name": "Smail Prevljak",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "598141": {
      "name": "Robert Mudražija",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "653982": {
      "name": "Stjepan Radeljić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "688297": {
      "name": "Luka Ivanušec",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "725462": {
      "name": "Ivan Nevistić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "857618": {
      "name": "Arbër Hoxha",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "861642": {
      "name": "Bruno Goda",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "873557": {
      "name": "Dominik Kotarski",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1186606": {
-     "name": "Dion Beljo",
+     "name": "Dion Drena Beljo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1190350": {
      "name": "Niko Galešić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1195743": {
      "name": "Kirill Kravtsov",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1254292": {
      "name": "Lukas Kačavenda",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1262125": {
      "name": "Paul Tabinas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1302796": {
      "name": "Mateo Lisica",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1358149": {
      "name": "Luka Stojković",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1367049": {
      "name": "Dani Rodríguez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1402931": {
      "name": "Fran Topić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1494521": {
      "name": "Moris Valinčić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1526557": {
      "name": "Iker Almena",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1606160": {
      "name": "Noa Mikić",
      "firstSeen": "2026-10-22",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1628516": {
      "name": "Matteo Pérez Vinlöf",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1665435": {
      "name": "Sergi Domínguez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1791802": {
      "name": "Aleks Stojaković",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []
   },
+  "Istra 1961": {
+   "fotmobName": "NK Istra 1961",
+   "fotmobId": 6038,
+   "coach": "Javi Cabello",
+   "players": [
+    {
+     "id": 1607176,
+     "name": "Franko Kolić",
+     "role": "keepers",
+     "position": "GK",
+     "number": 1,
+     "age": 23,
+     "born": "2003-02-07",
+     "country": "Croatia",
+     "height": null,
+     "value": 308471,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1842701,
+     "name": "Roko Banovac",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": 12,
+     "age": 17,
+     "born": "2009-05-01",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2472444,
+     "name": "Ivan Vasiljevic",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": 35,
+     "age": 17,
+     "born": "2009-07-10",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1510872,
+     "name": "Jan Paus-Kunšt",
+     "role": "keepers",
+     "position": "GK",
+     "number": 40,
+     "age": 25,
+     "born": "2001-08-17",
+     "country": "Croatia",
+     "height": null,
+     "value": 223887,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1520102,
+     "name": "Mohamed Nasraoui",
+     "role": "defenders",
+     "position": "CB,RB",
+     "number": 3,
+     "age": 24,
+     "born": "2002-08-18",
+     "country": "Tunisia",
+     "height": null,
+     "value": 584124,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1690077,
+     "name": "Niko Šepić",
+     "role": "defenders",
+     "position": "LB",
+     "number": 13,
+     "age": 20,
+     "born": "2006-02-06",
+     "country": "Croatia",
+     "height": null,
+     "value": 677574,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1269849,
+     "name": "Samuli Miettinen",
+     "role": "defenders",
+     "position": "CB",
+     "number": 16,
+     "age": 22,
+     "born": "2004-06-16",
+     "country": "Finland",
+     "height": 188,
+     "value": 463038,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1639143,
+     "name": "Raul Kumar",
+     "role": "defenders",
+     "position": "CB",
+     "number": 38,
+     "age": 18,
+     "born": "2008-02-06",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1480691,
+     "name": "Rene Hrvatin",
+     "role": "defenders",
+     "position": "RB,RM",
+     "number": 44,
+     "age": 19,
+     "born": "2006-12-08",
+     "country": "Slovenia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2385368,
+     "name": "Roko Jenjić",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 50,
+     "age": 17,
+     "born": "2008-12-18",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1909304,
+     "name": "Mutari Momoh",
+     "role": "defenders",
+     "position": "CB",
+     "number": 66,
+     "age": 18,
+     "born": "2008-01-16",
+     "country": "Nigeria",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 782400,
+     "name": "Advan Kadušić",
+     "role": "defenders",
+     "position": "RB",
+     "number": 97,
+     "age": 29,
+     "born": "1997-10-14",
+     "country": "Bosnia and Herzegovina",
+     "height": 178,
+     "value": 334913,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "74",
+      "expectedReturn": "About 1-2 weeks"
+     }
+    },
+    {
+     "id": 2434553,
+     "name": "Josip Sikirica",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": null,
+     "age": 18,
+     "born": "2008-09-12",
+     "country": "Croatia",
+     "height": 190,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1667664,
+     "name": "Demirel Hodzic",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 5,
+     "age": 21,
+     "born": "2005-03-08",
+     "country": "Kosovo",
+     "height": null,
+     "value": 339773,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1510864,
+     "name": "Antonio Maurić",
+     "role": "midfielders",
+     "position": "CDM,CAM,CM",
+     "number": 8,
+     "age": 23,
+     "born": "2003-11-04",
+     "country": "Croatia",
+     "height": null,
+     "value": 470298,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "76",
+      "expectedReturn": "Out for season"
+     }
+    },
+    {
+     "id": 1607310,
+     "name": "Dukan Ahmeti",
+     "role": "midfielders",
+     "position": "CAM",
+     "number": 20,
+     "age": 19,
+     "born": "2007-10-26",
+     "country": "Croatia",
+     "height": null,
+     "value": 1334632,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1682066,
+     "name": "Stipe Ukich",
+     "role": "midfielders",
+     "position": "RW",
+     "number": 23,
+     "age": 19,
+     "born": "2007-01-03",
+     "country": "New Zealand",
+     "height": 184,
+     "value": 409705,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1635822,
+     "name": "Gustavo Albarracín",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 25,
+     "age": 20,
+     "born": "2006-04-28",
+     "country": "Argentina",
+     "height": 178,
+     "value": 432821,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2119510,
+     "name": "Matija Kablar",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 34,
+     "age": 18,
+     "born": "2008-08-31",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1424882,
+     "name": "Daouda Doumbia",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 88,
+     "age": 24,
+     "born": "2002-01-01",
+     "country": "Mali",
+     "height": 188,
+     "value": 308069,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "42",
+      "expectedReturn": "Out for season"
+     }
+    },
+    {
+     "id": 1388360,
+     "name": "Vinko Rozić",
+     "role": "attackers",
+     "position": "LW,CAM",
+     "number": 7,
+     "age": 23,
+     "born": "2003-08-01",
+     "country": "Bosnia and Herzegovina",
+     "height": null,
+     "value": 477855,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "130",
+      "expectedReturn": "About a week"
+     }
+    },
+    {
+     "id": 1459741,
+     "name": "Isaac",
+     "role": "attackers",
+     "position": "ST",
+     "number": 9,
+     "age": 22,
+     "born": "2004-03-26",
+     "country": "Brazil",
+     "height": 185,
+     "value": 844010,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "130",
+      "expectedReturn": "Back in training"
+     }
+    },
+    {
+     "id": 1302394,
+     "name": "Silvio Goričan",
+     "role": "attackers",
+     "position": "LW",
+     "number": 11,
+     "age": 26,
+     "born": "2000-02-27",
+     "country": "Croatia",
+     "height": null,
+     "value": 277832,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 952676,
+     "name": "Emil Frederiksen",
+     "role": "attackers",
+     "position": "RW,LW,RWB",
+     "number": 22,
+     "age": 26,
+     "born": "2000-09-05",
+     "country": "Denmark",
+     "height": 175,
+     "value": 1200168,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2357094,
+     "name": "Ivano Svraka",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 24,
+     "age": 18,
+     "born": "2008-03-09",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1794381,
+     "name": "Dominik Celija",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 27,
+     "age": 20,
+     "born": "2006-06-14",
+     "country": "Croatia",
+     "height": null,
+     "value": 328381,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1897525,
+     "name": "Nik Žužić",
+     "role": "attackers",
+     "position": "LW",
+     "number": 30,
+     "age": 17,
+     "born": "2009-06-03",
+     "country": "Croatia",
+     "height": null,
+     "value": 1719431,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2140570,
+     "name": "Toni Brajković",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 39,
+     "age": 18,
+     "born": "2008-08-05",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2472445,
+     "name": "Teo Zikovic",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 70,
+     "age": 18,
+     "born": "2008-02-05",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1492563,
+     "name": "Hamza Jaganjac",
+     "role": "attackers",
+     "position": "ST",
+     "number": 94,
+     "age": 22,
+     "born": "2004-02-27",
+     "country": "Bosnia and Herzegovina",
+     "height": 192,
+     "value": 599738,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    }
+   ],
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "coachHistory": [
+    {
+     "name": "Javier Cabello",
+     "firstSeen": "2026-09-29"
+    },
+    {
+     "name": "Javi Cabello",
+     "firstSeen": "2026-11-27"
+    }
+   ],
+   "history": {
+    "782400": {
+     "name": "Advan Kadušić",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "952676": {
+     "name": "Emil Frederiksen",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1269849": {
+     "name": "Samuli Miettinen",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1302394": {
+     "name": "Silvio Goričan",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1388360": {
+     "name": "Vinko Rozić",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1424882": {
+     "name": "Daouda Doumbia",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1459741": {
+     "name": "Isaac",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1480691": {
+     "name": "Rene Hrvatin",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1492563": {
+     "name": "Hamza Jaganjac",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1510864": {
+     "name": "Antonio Maurić",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1510872": {
+     "name": "Jan Paus-Kunšt",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1520102": {
+     "name": "Mohamed Nasraoui",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1607176": {
+     "name": "Franko Kolić",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1607310": {
+     "name": "Dukan Ahmeti",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1635822": {
+     "name": "Gustavo Albarracín",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1639143": {
+     "name": "Raul Kumar",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1667664": {
+     "name": "Demirel Hodzic",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1682066": {
+     "name": "Stipe Ukich",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1690077": {
+     "name": "Niko Šepić",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1794381": {
+     "name": "Dominik Celija",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1842701": {
+     "name": "Roko Banovac",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1897525": {
+     "name": "Nik Žužić",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1909304": {
+     "name": "Mutari Momoh",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "2119510": {
+     "name": "Matija Kablar",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "2140570": {
+     "name": "Toni Brajković",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "2357094": {
+     "name": "Ivano Svraka",
+     "firstSeen": "2026-10-22",
+     "lastSeen": "2026-11-27"
+    },
+    "2385368": {
+     "name": "Roko Jenjić",
+     "firstSeen": "2026-10-22",
+     "lastSeen": "2026-11-27"
+    },
+    "2434553": {
+     "name": "Josip Sikirica",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-11-27"
+    },
+    "2472444": {
+     "name": "Ivan Vasiljevic",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-11-27"
+    },
+    "2472445": {
+     "name": "Teo Zikovic",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-11-27"
+    }
+   },
+   "left": []
+  },
+  "Varaždin": {
+   "fotmobName": "NK Varaždin",
+   "fotmobId": 10165,
+   "coach": "Nikola Šafarić",
+   "players": [
+    {
+     "id": 700686,
+     "name": "Robby McCrorie",
+     "role": "keepers",
+     "position": "GK",
+     "number": 1,
+     "age": 28,
+     "born": "1998-03-18",
+     "country": "Scotland",
+     "height": 190,
+     "value": 316270,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1709727,
+     "name": "Teo Novak",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": 21,
+     "age": 19,
+     "born": "2007-08-14",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2386269,
+     "name": "Rino Grubisic",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": 31,
+     "age": 18,
+     "born": "2008-11-09",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1511022,
+     "name": "Josip Silić",
+     "role": "keepers",
+     "position": "GK",
+     "number": 33,
+     "age": 26,
+     "born": "1999-12-16",
+     "country": "Croatia",
+     "height": null,
+     "value": 280865,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1510853,
+     "name": "Luka Škaričić",
+     "role": "defenders",
+     "position": "CB,RB",
+     "number": 4,
+     "age": 24,
+     "born": "2002-01-28",
+     "country": "Croatia",
+     "height": null,
+     "value": 507718,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "About a week"
+     }
+    },
+    {
+     "id": 1606869,
+     "name": "Sven Lesjak",
+     "role": "defenders",
+     "position": "CB",
+     "number": 5,
+     "age": 20,
+     "born": "2006-08-23",
+     "country": "Croatia",
+     "height": 190,
+     "value": 435585,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1100692,
+     "name": "Mario Mladenovski",
+     "role": "defenders",
+     "position": "CB",
+     "number": 13,
+     "age": 26,
+     "born": "2000-09-16",
+     "country": "North Macedonia",
+     "height": null,
+     "value": 603517,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "130",
+      "expectedReturn": "Doubtful"
+     }
+    },
+    {
+     "id": 158898,
+     "name": "Roberto Punčec",
+     "role": "defenders",
+     "position": "CB",
+     "number": 14,
+     "age": 35,
+     "born": "1991-10-27",
+     "country": "Croatia",
+     "height": 186,
+     "value": 118831,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "130",
+      "expectedReturn": "Doubtful"
+     }
+    },
+    {
+     "id": 1510875,
+     "name": "Novak Tepšić",
+     "role": "defenders",
+     "position": "CB",
+     "number": 16,
+     "age": 24,
+     "born": "2002-03-16",
+     "country": "Croatia",
+     "height": 185,
+     "value": 360952,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 657661,
+     "name": "Gregor Sikošek",
+     "role": "defenders",
+     "position": "LB,LWB",
+     "number": 20,
+     "age": 32,
+     "born": "1994-02-13",
+     "country": "Slovenia",
+     "height": 176,
+     "value": 214759,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 583584,
+     "name": "Frane Maglica",
+     "role": "defenders",
+     "position": "RB,RWB,RM",
+     "number": 23,
+     "age": 29,
+     "born": "1997-07-02",
+     "country": "Croatia",
+     "height": 190,
+     "value": 619484,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1723873,
+     "name": "Luka Posinković",
+     "role": "defenders",
+     "position": "RB",
+     "number": 30,
+     "age": 23,
+     "born": "2003-07-11",
+     "country": "Croatia",
+     "height": null,
+     "value": 293242,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 754567,
+     "name": "Mateo Barać",
+     "role": "defenders",
+     "position": "CB",
+     "number": 44,
+     "age": 32,
+     "born": "1994-07-20",
+     "country": "Croatia",
+     "height": 190,
+     "value": 93226,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1405535,
+     "name": "Elvir Duraković",
+     "role": "midfielders",
+     "position": "LB,LW,LM",
+     "number": 3,
+     "age": 26,
+     "born": "2000-02-07",
+     "country": "Bosnia and Herzegovina",
+     "height": null,
+     "value": 264045,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 673030,
+     "name": "David Puclin",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 6,
+     "age": 34,
+     "born": "1992-06-17",
+     "country": "Croatia",
+     "height": 175,
+     "value": 111390,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1510865,
+     "name": "Tomislav Duvnjak",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 8,
+     "age": 23,
+     "born": "2003-02-05",
+     "country": "Croatia",
+     "height": null,
+     "value": 674881,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1269521,
+     "name": "Silvio Ilinković",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 15,
+     "age": 24,
+     "born": "2002-10-05",
+     "country": "Bosnia and Herzegovina",
+     "height": null,
+     "value": 284789,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1520597,
+     "name": "Luka Lukanić",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 19,
+     "age": 22,
+     "born": "2004-05-03",
+     "country": "Croatia",
+     "height": null,
+     "value": 294448,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1102511,
+     "name": "Ivan Posavec",
+     "role": "midfielders",
+     "position": "LW",
+     "number": 21,
+     "age": 28,
+     "born": "1998-07-05",
+     "country": "Croatia",
+     "height": null,
+     "value": 193899,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "130",
+      "expectedReturn": "Doubtful"
+     }
+    },
+    {
+     "id": 1532189,
+     "name": "Luka Mamić",
+     "role": "midfielders",
+     "position": "CAM,LW,CM",
+     "number": 22,
+     "age": 24,
+     "born": "2002-08-02",
+     "country": "Croatia",
+     "height": null,
+     "value": 1010125,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 847154,
+     "name": "Mario Marina",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 24,
+     "age": 37,
+     "born": "1989-08-03",
+     "country": "Bosnia and Herzegovina",
+     "height": 184,
+     "value": 127928,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "About 1-2 weeks"
+     }
+    },
+    {
+     "id": 1516457,
+     "name": "Ivan Canjuga",
+     "role": "midfielders",
+     "position": "CDM,CAM,CM",
+     "number": 28,
+     "age": 20,
+     "born": "2005-11-30",
+     "country": "Croatia",
+     "height": null,
+     "value": 582484,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1077687,
+     "name": "Matej Vuk",
+     "role": "attackers",
+     "position": "RW,CAM,LW",
+     "number": 7,
+     "age": 26,
+     "born": "2000-06-10",
+     "country": "Croatia",
+     "height": 182,
+     "value": 421398,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 857675,
+     "name": "Stipe Jurić",
+     "role": "attackers",
+     "position": "ST",
+     "number": 9,
+     "age": 28,
+     "born": "1998-11-19",
+     "country": "Bosnia and Herzegovina",
+     "height": 185,
+     "value": 315169,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1419949,
+     "name": "Aleksa Latković",
+     "role": "attackers",
+     "position": "RW,ST,CAM,LW",
+     "number": 10,
+     "age": 26,
+     "born": "2000-10-30",
+     "country": "Montenegro",
+     "height": null,
+     "value": 1105443,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1233394,
+     "name": "Emmanuel Chimeroucheya Uchegbu",
+     "role": "attackers",
+     "position": "RW",
+     "number": 11,
+     "age": 21,
+     "born": "2005-02-05",
+     "country": "Nigeria",
+     "height": 170,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 655956,
+     "name": "Petar Bočkaj",
+     "role": "attackers",
+     "position": "RW",
+     "number": 12,
+     "age": 30,
+     "born": "1996-07-23",
+     "country": "Croatia",
+     "height": 179,
+     "value": 146610,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1412837,
+     "name": "Valentin Akrap",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 17,
+     "age": 23,
+     "born": "2003-01-13",
+     "country": "Croatia",
+     "height": 202,
+     "value": 218283,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1325353,
+     "name": "Iúri Tavares",
+     "role": "attackers",
+     "position": "LW,ST",
+     "number": 38,
+     "age": 25,
+     "born": "2001-03-08",
+     "country": "Cabo Verde",
+     "height": 191,
+     "value": 1209462,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    }
+   ],
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "coachHistory": [
+    {
+     "name": "Nikola Šafarić",
+     "firstSeen": "2026-09-29"
+    }
+   ],
+   "history": {
+    "158898": {
+     "name": "Roberto Punčec",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "583584": {
+     "name": "Frane Maglica",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "655956": {
+     "name": "Petar Bočkaj",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "657661": {
+     "name": "Gregor Sikošek",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "673030": {
+     "name": "David Puclin",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "700686": {
+     "name": "Robby McCrorie",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "754567": {
+     "name": "Mateo Barać",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "847154": {
+     "name": "Mario Marina",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "857675": {
+     "name": "Stipe Jurić",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1077687": {
+     "name": "Matej Vuk",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1100692": {
+     "name": "Mario Mladenovski",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1102511": {
+     "name": "Ivan Posavec",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1233394": {
+     "name": "Emmanuel Chimeroucheya Uchegbu",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1269521": {
+     "name": "Silvio Ilinković",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1325353": {
+     "name": "Iúri Tavares",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1405535": {
+     "name": "Elvir Duraković",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1412837": {
+     "name": "Valentin Akrap",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1419949": {
+     "name": "Aleksa Latković",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1510853": {
+     "name": "Luka Škaričić",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1510865": {
+     "name": "Tomislav Duvnjak",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1510875": {
+     "name": "Novak Tepšić",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1511022": {
+     "name": "Josip Silić",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1516457": {
+     "name": "Ivan Canjuga",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1520597": {
+     "name": "Luka Lukanić",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1532189": {
+     "name": "Luka Mamić",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1606869": {
+     "name": "Sven Lesjak",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1709727": {
+     "name": "Teo Novak",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1723873": {
+     "name": "Luka Posinković",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-11-27"
+    },
+    "1927472": {
+     "name": "Paizinho",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-10-04"
+    },
+    "2386269": {
+     "name": "Rino Grubisic",
+     "firstSeen": "2026-10-22",
+     "lastSeen": "2026-11-27"
+    }
+   },
+   "left": [
+    {
+     "id": "1927472",
+     "name": "Paizinho",
+     "firstSeen": "2026-09-29",
+     "lastSeen": "2026-10-04"
+    }
+   ]
+  },
+  "Rijeka": {
+   "fotmobName": "Rijeka",
+   "fotmobId": 10162,
+   "coach": "Matjaž Kek",
+   "players": [
+    {
+     "id": 1695841,
+     "name": "Vito Kovač",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": 1,
+     "age": 18,
+     "born": "2008-04-02",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1240398,
+     "name": "Igor Vekić",
+     "role": "keepers",
+     "position": "GK",
+     "number": 13,
+     "age": 28,
+     "born": "1998-05-06",
+     "country": "Slovenia",
+     "height": 192,
+     "value": 313832,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1531103,
+     "name": "Aleksa Todorović",
+     "role": "keepers",
+     "position": "GK",
+     "number": 99,
+     "age": 22,
+     "born": "2004-01-25",
+     "country": "Serbia",
+     "height": null,
+     "value": 305131,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1429682,
+     "name": "Junior Ligue",
+     "role": "defenders",
+     "position": "LB",
+     "number": null,
+     "age": 21,
+     "born": "2005-03-21",
+     "country": "Switzerland",
+     "height": 180,
+     "value": 2222606,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "74",
+      "expectedReturn": "Unknown"
+     }
+    },
+    {
+     "id": 1505885,
+     "name": "Moreno Živković",
+     "role": "defenders",
+     "position": "CB,RB",
+     "number": 3,
+     "age": 22,
+     "born": "2004-05-22",
+     "country": "Croatia",
+     "height": null,
+     "value": 462019,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1996888,
+     "name": "Viktor Vesligaj",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 16,
+     "age": 16,
+     "born": "2009-12-26",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1178132,
+     "name": "Ante Oreč",
+     "role": "defenders",
+     "position": "RB,RWB,RM",
+     "number": 22,
+     "age": 25,
+     "born": "2001-08-29",
+     "country": "Croatia",
+     "height": null,
+     "value": 1432903,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 652962,
+     "name": "Justas Lasickas",
+     "role": "defenders",
+     "position": "LB,RB,RW,LM,LWB,RM,CB",
+     "number": 23,
+     "age": 29,
+     "born": "1997-10-06",
+     "country": "Lithuania",
+     "height": 176,
+     "value": 305401,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2472796,
+     "name": "Vito Adamovic",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 24,
+     "age": 18,
+     "born": "2008-05-12",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1724555,
+     "name": "Téo Barišić",
+     "role": "defenders",
+     "position": "CB,RB",
+     "number": 28,
+     "age": 22,
+     "born": "2004-09-30",
+     "country": "Croatia",
+     "height": 185,
+     "value": 789928,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "130",
+      "expectedReturn": "About 1-2 weeks"
+     }
+    },
+    {
+     "id": 1093756,
+     "name": "Mladen Devetak",
+     "role": "defenders",
+     "position": "LB,CB",
+     "number": 34,
+     "age": 27,
+     "born": "1999-03-12",
+     "country": "Serbia",
+     "height": null,
+     "value": 521549,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 464334,
+     "name": "Ante Majstorović",
+     "role": "defenders",
+     "position": "CB",
+     "number": 45,
+     "age": 33,
+     "born": "1993-11-06",
+     "country": "Croatia",
+     "height": 185,
+     "value": 119729,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 703529,
+     "name": "Anel Husic",
+     "role": "defenders",
+     "position": "CB",
+     "number": 51,
+     "age": 25,
+     "born": "2001-03-01",
+     "country": "Switzerland",
+     "height": 186,
+     "value": 730700,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1428042,
+     "name": "Noel Bodetić",
+     "role": "defenders",
+     "position": "LB",
+     "number": 91,
+     "age": 22,
+     "born": "2004-02-24",
+     "country": "Croatia",
+     "height": null,
+     "value": 272081,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1276864,
+     "name": "Alfonso Barco",
+     "role": "midfielders",
+     "position": "CB,CDM,CM",
+     "number": 5,
+     "age": 24,
+     "born": "2001-12-07",
+     "country": "Peru",
+     "height": 188,
+     "value": 756894,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1645684,
+     "name": "Branko Pavić",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 6,
+     "age": 20,
+     "born": "2006-11-07",
+     "country": "Croatia",
+     "height": null,
+     "value": 1268393,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1281558,
+     "name": "Yusuf Kabadayı",
+     "role": "midfielders",
+     "position": "LM",
+     "number": 7,
+     "age": 22,
+     "born": "2004-02-02",
+     "country": "Germany",
+     "height": 186,
+     "value": 1089639,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1284461,
+     "name": "Ivan Ćubelić",
+     "role": "midfielders",
+     "position": "CDM,CM,CAM",
+     "number": 8,
+     "age": 23,
+     "born": "2003-06-02",
+     "country": "Croatia",
+     "height": null,
+     "value": 443799,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1300358,
+     "name": "Toni Fruk",
+     "role": "midfielders",
+     "position": "CAM,ST,RW",
+     "number": 10,
+     "age": 25,
+     "born": "2001-03-09",
+     "country": "Croatia",
+     "height": 178,
+     "value": 4431148,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2472797,
+     "name": "Petar Klobucar",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 17,
+     "age": 17,
+     "born": "2009-08-11",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 955554,
+     "name": "Tiago Dantas",
+     "role": "midfielders",
+     "position": "CDM,CAM,CM",
+     "number": 26,
+     "age": 25,
+     "born": "2000-12-24",
+     "country": "Portugal",
+     "height": 170,
+     "value": 2488049,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1968794,
+     "name": "Simon Karshe Cletus",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 30,
+     "age": 18,
+     "born": "2008-02-10",
+     "country": "Nigeria",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1270116,
+     "name": "Niko Janković",
+     "role": "attackers",
+     "position": "LW,RW,CAM",
+     "number": 4,
+     "age": 25,
+     "born": "2001-08-25",
+     "country": "Croatia",
+     "height": 186,
+     "value": 2121162,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1073012,
+     "name": "Mohammad Mohebi",
+     "role": "attackers",
+     "position": "LM,ST,LW",
+     "number": 9,
+     "age": 27,
+     "born": "1998-12-20",
+     "country": "Iran",
+     "height": 187,
+     "value": 1664609,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 527683,
+     "name": "Amer Gojak",
+     "role": "attackers",
+     "position": "LW,RW,LM,CAM",
+     "number": 14,
+     "age": 29,
+     "born": "1997-02-13",
+     "country": "Bosnia and Herzegovina",
+     "height": 184,
+     "value": 352201,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "About 1-2 weeks"
+     }
+    },
+    {
+     "id": 1980579,
+     "name": "Goran Grulović",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 15,
+     "age": 17,
+     "born": "2009-11-16",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1427857,
+     "name": "Daniel Adu-Adjei",
+     "role": "attackers",
+     "position": "ST,CM,RW",
+     "number": 18,
+     "age": 21,
+     "born": "2005-06-21",
+     "country": "England",
+     "height": 177,
+     "value": 4879463,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1251988,
+     "name": "Samuel Vignato",
+     "role": "attackers",
+     "position": "LW,RW,RM,CAM",
+     "number": 19,
+     "age": 22,
+     "born": "2004-02-24",
+     "country": "Italy",
+     "height": 172,
+     "value": 1728093,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "130",
+      "expectedReturn": "About a week"
+     }
+    },
+    {
+     "id": 308350,
+     "name": "Jakov Puljić",
+     "role": "attackers",
+     "position": "ST,CAM",
+     "number": 21,
+     "age": 33,
+     "born": "1993-08-04",
+     "country": "Croatia",
+     "height": 187,
+     "value": 243399,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1516401,
+     "name": "Ante Jurič",
+     "role": "attackers",
+     "position": "ST,LW",
+     "number": 77,
+     "age": 24,
+     "born": "2002-11-26",
+     "country": "Croatia",
+     "height": 190,
+     "value": 811984,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    }
+   ],
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "coachHistory": [
+    {
+     "name": "Matjaž Kek",
+     "firstSeen": "2026-09-28"
+    }
+   ],
+   "history": {
+    "308350": {
+     "name": "Jakov Puljić",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "464334": {
+     "name": "Ante Majstorović",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "527683": {
+     "name": "Amer Gojak",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "617841": {
+     "name": "David Nwolokor",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "652962": {
+     "name": "Justas Lasickas",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "703529": {
+     "name": "Anel Husic",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "955554": {
+     "name": "Tiago Dantas",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1073012": {
+     "name": "Mohammad Mohebi",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1093756": {
+     "name": "Mladen Devetak",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1178132": {
+     "name": "Ante Oreč",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1240398": {
+     "name": "Igor Vekić",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1251988": {
+     "name": "Samuel Vignato",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1270116": {
+     "name": "Niko Janković",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1276864": {
+     "name": "Alfonso Barco",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1281558": {
+     "name": "Yusuf Kabadayı",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1284461": {
+     "name": "Ivan Ćubelić",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1300358": {
+     "name": "Toni Fruk",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1427857": {
+     "name": "Daniel Adu-Adjei",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1428042": {
+     "name": "Noel Bodetić",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1429682": {
+     "name": "Junior Ligue",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1505885": {
+     "name": "Moreno Živković",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1516401": {
+     "name": "Ante Jurič",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1531103": {
+     "name": "Aleksa Todorović",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1645684": {
+     "name": "Branko Pavić",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1695841": {
+     "name": "Vito Kovač",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1724555": {
+     "name": "Téo Barišić",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1968794": {
+     "name": "Simon Karshe Cletus",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1980579": {
+     "name": "Goran Grulović",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1996888": {
+     "name": "Viktor Vesligaj",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "2472796": {
+     "name": "Vito Adamovic",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-11-27"
+    },
+    "2472797": {
+     "name": "Petar Klobucar",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-11-27"
+    }
+   },
+   "left": [
+    {
+     "id": "617841",
+     "name": "David Nwolokor",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    }
+   ]
+  },
   "Osijek": {
    "fotmobName": "Osijek",
    "fotmobId": 10157,
-   "coach": "Federico Bessone",
+   "coach": "Fede Bessone",
    "players": [
     {
      "id": 1228054,
@@ -1479,7 +3725,10 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "45",
+      "expectedReturn": "A few weeks"
+     }
     },
     {
      "id": 1720289,
@@ -1530,7 +3779,7 @@
      "country": "Croatia",
      "height": 192,
      "value": 214562,
-     "rating": 6.72,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1549,11 +3798,11 @@
      "country": "Croatia",
      "height": null,
      "value": null,
-     "rating": 7.01,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1568,11 +3817,11 @@
      "country": "Germany",
      "height": 182,
      "value": 119930,
-     "rating": 6.77,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1628,11 +3877,11 @@
      "country": "Netherlands",
      "height": 175,
      "value": 407196,
-     "rating": 7.03,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1647,7 +3896,7 @@
      "country": "Croatia",
      "height": null,
      "value": null,
-     "rating": 6.63,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1666,11 +3915,11 @@
      "country": "Croatia",
      "height": 187,
      "value": 458661,
-     "rating": 6.59,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1685,16 +3934,35 @@
      "country": "Sweden",
      "height": 191,
      "value": 206797,
-     "rating": 6.38,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": {
       "typeId": "15",
       "expectedReturn": "Late December 2026"
      }
+    },
+    {
+     "id": 2476960,
+     "name": "Lukas Ljubojevic",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 43,
+     "age": 19,
+     "born": "2007-01-08",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
     },
     {
      "id": 1995424,
@@ -1707,11 +3975,11 @@
      "country": "Croatia",
      "height": null,
      "value": 521934,
-     "rating": 6.68,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1726,11 +3994,11 @@
      "country": "Croatia",
      "height": null,
      "value": 1090646,
-     "rating": 6.9,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1745,30 +4013,30 @@
      "country": "Bosnia and Herzegovina",
      "height": 186,
      "value": 598358,
-     "rating": 6.37,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
-     "red": 1,
+     "yellow": 0,
+     "red": 0,
      "injury": null
     },
     {
      "id": 1520835,
      "name": "Šimun Mikolčić",
      "role": "midfielders",
-     "position": "CM,CAM,CDM",
+     "position": "CM,CDM,CAM",
      "number": 8,
      "age": 22,
      "born": "2004-01-21",
      "country": "Croatia",
      "height": null,
      "value": 426845,
-     "rating": 6.56,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": {
       "typeId": "87",
@@ -1781,13 +4049,13 @@
      "role": "midfielders",
      "position": "CAM",
      "number": 11,
-     "age": 20,
+     "age": 21,
      "born": "2005-11-19",
      "country": "Croatia",
      "height": 183,
      "value": 339382,
-     "rating": 7.48,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -1798,18 +4066,18 @@
      "id": 1109291,
      "name": "Oleksandr Petrusenko",
      "role": "midfielders",
-     "position": "CDM,CM",
+     "position": "CDM",
      "number": 16,
      "age": 28,
      "born": "1998-03-26",
      "country": "Ukraine",
      "height": 181,
      "value": 345662,
-     "rating": 6.65,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1824,11 +4092,11 @@
      "country": "Croatia",
      "height": null,
      "value": 460644,
-     "rating": 6.81,
-     "goals": 1,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1843,16 +4111,32 @@
      "country": "Croatia",
      "height": null,
      "value": 1015329,
-     "rating": 7.57,
-     "goals": 1,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "120",
-      "expectedReturn": "A few weeks"
-     }
+     "injury": null
+    },
+    {
+     "id": 2434559,
+     "name": "Karlo Tomasevic",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 42,
+     "age": 17,
+     "born": "2009-02-24",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
     },
     {
      "id": 1863744,
@@ -1865,11 +4149,11 @@
      "country": "Croatia",
      "height": null,
      "value": 940093,
-     "rating": 6.67,
-     "goals": 2,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": {
       "typeId": "45",
@@ -1887,7 +4171,26 @@
      "country": "Hungary",
      "height": null,
      "value": 478471,
-     "rating": 6.51,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2434558,
+     "name": "Petar Turić",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": null,
+     "age": 17,
+     "born": "2009-07-12",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1906,8 +4209,8 @@
      "country": "Croatia",
      "height": 181,
      "value": 714957,
-     "rating": 7.04,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -1925,11 +4228,11 @@
      "country": "Spain",
      "height": 180,
      "value": 289926,
-     "rating": 6.43,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1966,16 +4269,32 @@
      "country": "Croatia",
      "height": null,
      "value": 442763,
-     "rating": 7.46,
-     "goals": 1,
-     "assists": 4,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "85",
-      "expectedReturn": "About 1-2 weeks"
-     }
+     "injury": null
+    },
+    {
+     "id": 2476959,
+     "name": "Luka Kolar",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 41,
+     "age": 16,
+     "born": "2010-02-02",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
     },
     {
      "id": 1667431,
@@ -1988,7 +4307,7 @@
      "country": "Croatia",
      "height": null,
      "value": 275544,
-     "rating": 6.25,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2007,13 +4326,16 @@
      "country": "North Macedonia",
      "height": null,
      "value": 610296,
-     "rating": 6.53,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "121",
+      "expectedReturn": "About a week"
+     }
     },
     {
      "id": 1138575,
@@ -2026,11 +4348,11 @@
      "country": "Mexico",
      "height": 188,
      "value": 912731,
-     "rating": 7.05,
-     "goals": 6,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -2045,67 +4367,71 @@
      "country": "Portugal",
      "height": 188,
      "value": null,
-     "rating": 6.58,
-     "goals": 1,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Federico Bessone",
      "firstSeen": "2026-09-28"
+    },
+    {
+     "name": "Fede Bessone",
+     "firstSeen": "2026-11-27"
     }
    ],
    "history": {
     "384440": {
      "name": "Marcel Heister",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "445243": {
      "name": "Marko Malenica",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "905438": {
      "name": "Ivan Dolček",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1042107": {
      "name": "Álex Cantero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1109291": {
      "name": "Oleksandr Petrusenko",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1138575": {
      "name": "Armando León",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1184358": {
      "name": "Jay Kruiver",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1202919": {
      "name": "Luka Jelenić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1228054": {
      "name": "Nikola Curcija",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1258611": {
      "name": "Mateo Mejía",
@@ -2115,107 +4441,127 @@
     "1288158": {
      "name": "Balázs Bakti",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1329499": {
      "name": "Emin Hasić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1445400": {
      "name": "Senad Mustafić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1470053": {
      "name": "Domagoj Bukvić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1520835": {
      "name": "Šimun Mikolčić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1561067": {
      "name": "Vito Čaić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1562342": {
      "name": "Anton Matković",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1589322": {
      "name": "Luka Vrbančić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1597552": {
      "name": "Balelo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1635400": {
      "name": "Jan Hlapčić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1643961": {
      "name": "Ivano Kolarik",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1665130": {
      "name": "Luka Tunjić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1665777": {
      "name": "Niko Farkaš",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1667431": {
      "name": "Ivan Barić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1675490": {
      "name": "Admir Ljatifi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1720289": {
      "name": "Jan Adžić",
      "firstSeen": "2026-10-22",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1863744": {
      "name": "Jona Ježić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1946144": {
      "name": "Luka Posavec",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1995424": {
      "name": "David Kalem",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2189065": {
      "name": "Izak Ježić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2410170": {
      "name": "Mateo Sabo",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
+    },
+    "2434558": {
+     "name": "Petar Turić",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-11-27"
+    },
+    "2434559": {
+     "name": "Karlo Tomasevic",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-11-27"
+    },
+    "2476959": {
+     "name": "Luka Kolar",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-11-27"
+    },
+    "2476960": {
+     "name": "Lukas Ljubojevic",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -2226,2139 +4572,6 @@
      "lastSeen": "2026-09-29"
     }
    ]
-  },
-  "Varaždin": {
-   "fotmobName": "NK Varaždin",
-   "fotmobId": 10165,
-   "coach": "Nikola Šafarić",
-   "players": [
-    {
-     "id": 700686,
-     "name": "Robby McCrorie",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 28,
-     "born": "1998-03-18",
-     "country": "Scotland",
-     "height": 190,
-     "value": 316270,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1709727,
-     "name": "Teo Novak",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 21,
-     "age": 19,
-     "born": "2007-08-14",
-     "country": "Croatia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2386269,
-     "name": "Rino Grubišić",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 31,
-     "age": 17,
-     "born": "2008-11-09",
-     "country": "Croatia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1511022,
-     "name": "Josip Silić",
-     "role": "keepers",
-     "position": "GK",
-     "number": 33,
-     "age": 26,
-     "born": "1999-12-16",
-     "country": "Croatia",
-     "height": null,
-     "value": 280865,
-     "rating": 7.25,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1405535,
-     "name": "Elvir Duraković",
-     "role": "defenders",
-     "position": "LB,LW",
-     "number": 3,
-     "age": 26,
-     "born": "2000-02-07",
-     "country": "Bosnia and Herzegovina",
-     "height": null,
-     "value": 264045,
-     "rating": 6.92,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "74",
-      "expectedReturn": "About 1-2 weeks"
-     }
-    },
-    {
-     "id": 1510853,
-     "name": "Luka Škaričić",
-     "role": "defenders",
-     "position": "CB,RB",
-     "number": 4,
-     "age": 24,
-     "born": "2002-01-28",
-     "country": "Croatia",
-     "height": null,
-     "value": 507718,
-     "rating": 6.38,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1606869,
-     "name": "Sven Lesjak",
-     "role": "defenders",
-     "position": "CB",
-     "number": 5,
-     "age": 20,
-     "born": "2006-08-23",
-     "country": "Croatia",
-     "height": 190,
-     "value": 435585,
-     "rating": 6.67,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1100692,
-     "name": "Mario Mladenovski",
-     "role": "defenders",
-     "position": "CB",
-     "number": 13,
-     "age": 26,
-     "born": "2000-09-16",
-     "country": "North Macedonia",
-     "height": null,
-     "value": 603517,
-     "rating": 7.3,
-     "goals": 2,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "130",
-      "expectedReturn": "Doubtful"
-     }
-    },
-    {
-     "id": 158898,
-     "name": "Roberto Punčec",
-     "role": "defenders",
-     "position": "CB",
-     "number": 14,
-     "age": 35,
-     "born": "1991-10-27",
-     "country": "Croatia",
-     "height": 186,
-     "value": 118831,
-     "rating": 6.33,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1510875,
-     "name": "Novak Tepšić",
-     "role": "defenders",
-     "position": "CB",
-     "number": 16,
-     "age": 24,
-     "born": "2002-03-16",
-     "country": "Croatia",
-     "height": 185,
-     "value": 360952,
-     "rating": 6.98,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 1,
-     "injury": null
-    },
-    {
-     "id": 657661,
-     "name": "Gregor Sikošek",
-     "role": "defenders",
-     "position": "LB,LWB",
-     "number": 20,
-     "age": 32,
-     "born": "1994-02-13",
-     "country": "Slovenia",
-     "height": 176,
-     "value": 214759,
-     "rating": 6.98,
-     "goals": 0,
-     "assists": 2,
-     "penalties": 0,
-     "yellow": 3,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 583584,
-     "name": "Frane Maglica",
-     "role": "defenders",
-     "position": "RB,RWB",
-     "number": 23,
-     "age": 29,
-     "born": "1997-07-02",
-     "country": "Croatia",
-     "height": 190,
-     "value": 619484,
-     "rating": 7.16,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 3,
-     "red": 0,
-     "injury": {
-      "typeId": "69",
-      "expectedReturn": "About a week"
-     }
-    },
-    {
-     "id": 1723873,
-     "name": "Luka Posinković",
-     "role": "defenders",
-     "position": "RB",
-     "number": 30,
-     "age": 23,
-     "born": "2003-07-11",
-     "country": "Croatia",
-     "height": null,
-     "value": 293242,
-     "rating": 6.33,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 754567,
-     "name": "Mateo Barać",
-     "role": "defenders",
-     "position": "CB",
-     "number": 44,
-     "age": 32,
-     "born": "1994-07-20",
-     "country": "Croatia",
-     "height": 190,
-     "value": 93226,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 673030,
-     "name": "David Puclin",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": 6,
-     "age": 34,
-     "born": "1992-06-17",
-     "country": "Croatia",
-     "height": 175,
-     "value": 111390,
-     "rating": 6.43,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1510865,
-     "name": "Tomislav Duvnjak",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 8,
-     "age": 23,
-     "born": "2003-02-05",
-     "country": "Croatia",
-     "height": null,
-     "value": 674881,
-     "rating": 6.37,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1269521,
-     "name": "Silvio Ilinković",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": 15,
-     "age": 24,
-     "born": "2002-10-05",
-     "country": "Bosnia and Herzegovina",
-     "height": null,
-     "value": 284789,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "74",
-      "expectedReturn": "Unknown"
-     }
-    },
-    {
-     "id": 1520597,
-     "name": "Luka Lukanić",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 19,
-     "age": 22,
-     "born": "2004-05-03",
-     "country": "Croatia",
-     "height": null,
-     "value": 294448,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1102511,
-     "name": "Ivan Posavec",
-     "role": "midfielders",
-     "position": "LW",
-     "number": 21,
-     "age": 28,
-     "born": "1998-07-05",
-     "country": "Croatia",
-     "height": null,
-     "value": 193899,
-     "rating": 6.45,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1532189,
-     "name": "Luka Mamić",
-     "role": "midfielders",
-     "position": "CAM,CM",
-     "number": 22,
-     "age": 24,
-     "born": "2002-08-02",
-     "country": "Croatia",
-     "height": null,
-     "value": 1010125,
-     "rating": 7.29,
-     "goals": 5,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 847154,
-     "name": "Mario Marina",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": 24,
-     "age": 37,
-     "born": "1989-08-03",
-     "country": "Bosnia and Herzegovina",
-     "height": 184,
-     "value": 127928,
-     "rating": 7.06,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "About 1-2 weeks"
-     }
-    },
-    {
-     "id": 1516457,
-     "name": "Ivan Canjuga",
-     "role": "midfielders",
-     "position": "CDM,CAM",
-     "number": 28,
-     "age": 20,
-     "born": "2005-11-30",
-     "country": "Croatia",
-     "height": null,
-     "value": 582484,
-     "rating": 7.44,
-     "goals": 3,
-     "assists": 2,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1077687,
-     "name": "Matej Vuk",
-     "role": "attackers",
-     "position": "RW,CAM,LW",
-     "number": 7,
-     "age": 26,
-     "born": "2000-06-10",
-     "country": "Croatia",
-     "height": 182,
-     "value": 421398,
-     "rating": 6.68,
-     "goals": 0,
-     "assists": 2,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 857675,
-     "name": "Stipe Jurić",
-     "role": "attackers",
-     "position": "ST",
-     "number": 9,
-     "age": 27,
-     "born": "1998-11-19",
-     "country": "Bosnia and Herzegovina",
-     "height": 185,
-     "value": 315169,
-     "rating": 6.4,
-     "goals": 0,
-     "assists": 1,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1419949,
-     "name": "Aleksa Latković",
-     "role": "attackers",
-     "position": "ST,RW,CAM,LW",
-     "number": 10,
-     "age": 26,
-     "born": "2000-10-30",
-     "country": "Montenegro",
-     "height": null,
-     "value": 1105443,
-     "rating": 7.03,
-     "goals": 2,
-     "assists": 1,
-     "penalties": 0,
-     "yellow": 3,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1233394,
-     "name": "Emmanuel Uchegbu",
-     "role": "attackers",
-     "position": "RW",
-     "number": 11,
-     "age": 21,
-     "born": "2005-02-05",
-     "country": "Nigeria",
-     "height": 170,
-     "value": null,
-     "rating": 6.24,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 655956,
-     "name": "Petar Bočkaj",
-     "role": "attackers",
-     "position": "RW",
-     "number": 12,
-     "age": 30,
-     "born": "1996-07-23",
-     "country": "Croatia",
-     "height": 179,
-     "value": 146610,
-     "rating": 7.31,
-     "goals": 0,
-     "assists": 1,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1412837,
-     "name": "Valentin Akrap",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 17,
-     "age": 23,
-     "born": "2003-01-13",
-     "country": "Croatia",
-     "height": 202,
-     "value": 218283,
-     "rating": 6.33,
-     "goals": 1,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1325353,
-     "name": "Iuri Tavares",
-     "role": "attackers",
-     "position": "LW,ST",
-     "number": 38,
-     "age": 25,
-     "born": "2001-03-08",
-     "country": "Cabo Verde",
-     "height": 191,
-     "value": 1209462,
-     "rating": 7.09,
-     "goals": 1,
-     "assists": 1,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    }
-   ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
-   "coachHistory": [
-    {
-     "name": "Nikola Šafarić",
-     "firstSeen": "2026-09-29"
-    }
-   ],
-   "history": {
-    "158898": {
-     "name": "Roberto Punčec",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "583584": {
-     "name": "Frane Maglica",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "655956": {
-     "name": "Petar Bočkaj",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "657661": {
-     "name": "Gregor Sikošek",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "673030": {
-     "name": "David Puclin",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "700686": {
-     "name": "Robby McCrorie",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "754567": {
-     "name": "Mateo Barać",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "847154": {
-     "name": "Mario Marina",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "857675": {
-     "name": "Stipe Jurić",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1077687": {
-     "name": "Matej Vuk",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1100692": {
-     "name": "Mario Mladenovski",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1102511": {
-     "name": "Ivan Posavec",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1233394": {
-     "name": "Emmanuel Uchegbu",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1269521": {
-     "name": "Silvio Ilinković",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1325353": {
-     "name": "Iuri Tavares",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1405535": {
-     "name": "Elvir Duraković",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1412837": {
-     "name": "Valentin Akrap",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1419949": {
-     "name": "Aleksa Latković",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1510853": {
-     "name": "Luka Škaričić",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1510865": {
-     "name": "Tomislav Duvnjak",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1510875": {
-     "name": "Novak Tepšić",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1511022": {
-     "name": "Josip Silić",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1516457": {
-     "name": "Ivan Canjuga",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1520597": {
-     "name": "Luka Lukanić",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1532189": {
-     "name": "Luka Mamić",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1606869": {
-     "name": "Sven Lesjak",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1709727": {
-     "name": "Teo Novak",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1723873": {
-     "name": "Luka Posinković",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1927472": {
-     "name": "Paizinho",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-10-04"
-    },
-    "2386269": {
-     "name": "Rino Grubišić",
-     "firstSeen": "2026-10-22",
-     "lastSeen": "2026-11-04"
-    }
-   },
-   "left": [
-    {
-     "id": "1927472",
-     "name": "Paizinho",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-10-04"
-    }
-   ]
-  },
-  "Rijeka": {
-   "fotmobName": "Rijeka",
-   "fotmobId": 10162,
-   "coach": "Matjaž Kek",
-   "players": [
-    {
-     "id": 1695841,
-     "name": "Vito Kovač",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 1,
-     "age": 18,
-     "born": "2008-04-02",
-     "country": "Croatia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1240398,
-     "name": "Igor Vekić",
-     "role": "keepers",
-     "position": "GK",
-     "number": 13,
-     "age": 28,
-     "born": "1998-05-06",
-     "country": "Slovenia",
-     "height": 192,
-     "value": 313832,
-     "rating": 6.8,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 617841,
-     "name": "David Nwolokor",
-     "role": "keepers",
-     "position": "GK",
-     "number": 31,
-     "age": 30,
-     "born": "1996-01-10",
-     "country": "Nigeria",
-     "height": 185,
-     "value": 50000,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1531103,
-     "name": "Aleksa Todorović",
-     "role": "keepers",
-     "position": "GK",
-     "number": 99,
-     "age": 22,
-     "born": "2004-01-25",
-     "country": "Serbia",
-     "height": null,
-     "value": 305131,
-     "rating": 6.57,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1429682,
-     "name": "Calixte Ligue",
-     "role": "defenders",
-     "position": "LB",
-     "number": null,
-     "age": 21,
-     "born": "2005-03-21",
-     "country": "Switzerland",
-     "height": 180,
-     "value": 2222606,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "74",
-      "expectedReturn": "Unknown"
-     }
-    },
-    {
-     "id": 1505885,
-     "name": "Moreno Živković",
-     "role": "defenders",
-     "position": "CB,RB",
-     "number": 3,
-     "age": 22,
-     "born": "2004-05-22",
-     "country": "Croatia",
-     "height": null,
-     "value": 462019,
-     "rating": 6.84,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1276864,
-     "name": "Alfonso Barco",
-     "role": "defenders",
-     "position": "CB,CDM,CM",
-     "number": 5,
-     "age": 24,
-     "born": "2001-12-07",
-     "country": "Peru",
-     "height": 188,
-     "value": 756894,
-     "rating": 6.56,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1996888,
-     "name": "Viktor Vesligaj",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 16,
-     "age": 16,
-     "born": "2009-12-26",
-     "country": "Croatia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1178132,
-     "name": "Ante Oreč",
-     "role": "defenders",
-     "position": "RB,RWB,RM",
-     "number": 22,
-     "age": 25,
-     "born": "2001-08-29",
-     "country": "Croatia",
-     "height": null,
-     "value": 1432903,
-     "rating": 6.89,
-     "goals": 0,
-     "assists": 1,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 652962,
-     "name": "Justas Lasickas",
-     "role": "defenders",
-     "position": "LB,RB,LWB,RW,LM,RM",
-     "number": 23,
-     "age": 29,
-     "born": "1997-10-06",
-     "country": "Lithuania",
-     "height": 176,
-     "value": 305401,
-     "rating": 6.84,
-     "goals": 1,
-     "assists": 1,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1724555,
-     "name": "Téo Barišić",
-     "role": "defenders",
-     "position": "CB,RB",
-     "number": 28,
-     "age": 22,
-     "born": "2004-09-30",
-     "country": "Croatia",
-     "height": 185,
-     "value": 789928,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "130",
-      "expectedReturn": "About 1-2 weeks"
-     }
-    },
-    {
-     "id": 1093756,
-     "name": "Mladen Devetak",
-     "role": "defenders",
-     "position": "LB,CB",
-     "number": 34,
-     "age": 27,
-     "born": "1999-03-12",
-     "country": "Serbia",
-     "height": null,
-     "value": 521549,
-     "rating": 6.74,
-     "goals": 0,
-     "assists": 1,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 464334,
-     "name": "Ante Majstorović",
-     "role": "defenders",
-     "position": "CB",
-     "number": 45,
-     "age": 32,
-     "born": "1993-11-06",
-     "country": "Croatia",
-     "height": 185,
-     "value": 119729,
-     "rating": 7.03,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 703529,
-     "name": "Anel Husic",
-     "role": "defenders",
-     "position": "CB,CDM",
-     "number": 51,
-     "age": 25,
-     "born": "2001-03-01",
-     "country": "Switzerland",
-     "height": 186,
-     "value": 730700,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1428042,
-     "name": "Noel Bodetić",
-     "role": "defenders",
-     "position": "LB",
-     "number": 91,
-     "age": 22,
-     "born": "2004-02-24",
-     "country": "Croatia",
-     "height": null,
-     "value": 272081,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1645684,
-     "name": "Branko Pavić",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 6,
-     "age": 19,
-     "born": "2006-11-07",
-     "country": "Croatia",
-     "height": null,
-     "value": 1268393,
-     "rating": 7.41,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 3,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1281558,
-     "name": "Yusuf Kabadayı",
-     "role": "midfielders",
-     "position": "LM",
-     "number": 7,
-     "age": 22,
-     "born": "2004-02-02",
-     "country": "Germany",
-     "height": 186,
-     "value": 1089639,
-     "rating": 6.14,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1284461,
-     "name": "Ivan Ćubelić",
-     "role": "midfielders",
-     "position": "CDM,CM,CAM",
-     "number": 8,
-     "age": 23,
-     "born": "2003-06-02",
-     "country": "Croatia",
-     "height": null,
-     "value": 443799,
-     "rating": 6.78,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1300358,
-     "name": "Toni Fruk",
-     "role": "midfielders",
-     "position": "CAM,ST,RW",
-     "number": 10,
-     "age": 25,
-     "born": "2001-03-09",
-     "country": "Croatia",
-     "height": 178,
-     "value": 4431148,
-     "rating": 7.66,
-     "goals": 4,
-     "assists": 4,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 955554,
-     "name": "Tiago Dantas",
-     "role": "midfielders",
-     "position": "CDM,CM,CAM",
-     "number": 26,
-     "age": 25,
-     "born": "2000-12-24",
-     "country": "Portugal",
-     "height": 170,
-     "value": 2488049,
-     "rating": 7.54,
-     "goals": 3,
-     "assists": 2,
-     "penalties": 1,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1968794,
-     "name": "Simon Cletus",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 30,
-     "age": 18,
-     "born": "2008-02-10",
-     "country": "Nigeria",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1270116,
-     "name": "Niko Janković",
-     "role": "attackers",
-     "position": "LW,RW,CAM",
-     "number": 4,
-     "age": 25,
-     "born": "2001-08-25",
-     "country": "Croatia",
-     "height": 186,
-     "value": 2121162,
-     "rating": 6.82,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1073012,
-     "name": "Mohammad Mohebbi",
-     "role": "attackers",
-     "position": "ST,LM,LW",
-     "number": 9,
-     "age": 27,
-     "born": "1998-12-20",
-     "country": "Iran",
-     "height": 187,
-     "value": 1664609,
-     "rating": 6.24,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 527683,
-     "name": "Amer Gojak",
-     "role": "attackers",
-     "position": "LW,RW,LM,CAM",
-     "number": 14,
-     "age": 29,
-     "born": "1997-02-13",
-     "country": "Bosnia and Herzegovina",
-     "height": 184,
-     "value": 352201,
-     "rating": 6.4,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1980579,
-     "name": "Goran Grulović",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 15,
-     "age": 16,
-     "born": "2009-11-16",
-     "country": "Croatia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1427857,
-     "name": "Daniel Adu-Adjei",
-     "role": "attackers",
-     "position": "ST,CM",
-     "number": 18,
-     "age": 21,
-     "born": "2005-06-21",
-     "country": "England",
-     "height": 177,
-     "value": 4879463,
-     "rating": 6.9,
-     "goals": 4,
-     "assists": 3,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1251988,
-     "name": "Samuele Vignato",
-     "role": "attackers",
-     "position": "LW,RW,RM,CAM",
-     "number": 19,
-     "age": 22,
-     "born": "2004-02-24",
-     "country": "Italy",
-     "height": 172,
-     "value": 1728093,
-     "rating": 7.47,
-     "goals": 4,
-     "assists": 1,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 308350,
-     "name": "Jakov Puljić",
-     "role": "attackers",
-     "position": "ST,CAM",
-     "number": 21,
-     "age": 33,
-     "born": "1993-08-04",
-     "country": "Croatia",
-     "height": 187,
-     "value": 243399,
-     "rating": 6.44,
-     "goals": 1,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1516401,
-     "name": "Ante Jurič",
-     "role": "attackers",
-     "position": "ST,LW",
-     "number": 77,
-     "age": 23,
-     "born": "2002-11-26",
-     "country": "Croatia",
-     "height": 190,
-     "value": 811984,
-     "rating": 6.04,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    }
-   ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
-   "coachHistory": [
-    {
-     "name": "Matjaž Kek",
-     "firstSeen": "2026-09-28"
-    }
-   ],
-   "history": {
-    "308350": {
-     "name": "Jakov Puljić",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "464334": {
-     "name": "Ante Majstorović",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "527683": {
-     "name": "Amer Gojak",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "617841": {
-     "name": "David Nwolokor",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "652962": {
-     "name": "Justas Lasickas",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "703529": {
-     "name": "Anel Husic",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "955554": {
-     "name": "Tiago Dantas",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1073012": {
-     "name": "Mohammad Mohebbi",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1093756": {
-     "name": "Mladen Devetak",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1178132": {
-     "name": "Ante Oreč",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1240398": {
-     "name": "Igor Vekić",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1251988": {
-     "name": "Samuele Vignato",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1270116": {
-     "name": "Niko Janković",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1276864": {
-     "name": "Alfonso Barco",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1281558": {
-     "name": "Yusuf Kabadayı",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1284461": {
-     "name": "Ivan Ćubelić",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1300358": {
-     "name": "Toni Fruk",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1427857": {
-     "name": "Daniel Adu-Adjei",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1428042": {
-     "name": "Noel Bodetić",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1429682": {
-     "name": "Calixte Ligue",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1505885": {
-     "name": "Moreno Živković",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1516401": {
-     "name": "Ante Jurič",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1531103": {
-     "name": "Aleksa Todorović",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1645684": {
-     "name": "Branko Pavić",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1695841": {
-     "name": "Vito Kovač",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1724555": {
-     "name": "Téo Barišić",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1968794": {
-     "name": "Simon Cletus",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1980579": {
-     "name": "Goran Grulović",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1996888": {
-     "name": "Viktor Vesligaj",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    }
-   },
-   "left": []
-  },
-  "Istra 1961": {
-   "fotmobName": "NK Istra 1961",
-   "fotmobId": 6038,
-   "coach": "Javier Cabello",
-   "players": [
-    {
-     "id": 1607176,
-     "name": "Franko Kolić",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 23,
-     "born": "2003-02-07",
-     "country": "Croatia",
-     "height": null,
-     "value": 308471,
-     "rating": 7.21,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1842701,
-     "name": "Roko Banovac",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 12,
-     "age": 17,
-     "born": "2009-05-01",
-     "country": "Croatia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1510872,
-     "name": "Jan Paus-Kunšt",
-     "role": "keepers",
-     "position": "GK",
-     "number": 40,
-     "age": 25,
-     "born": "2001-08-17",
-     "country": "Croatia",
-     "height": null,
-     "value": 223887,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1520102,
-     "name": "Mohamed Nasraoui",
-     "role": "defenders",
-     "position": "CB,RB",
-     "number": 3,
-     "age": 24,
-     "born": "2002-08-18",
-     "country": "Tunisia",
-     "height": null,
-     "value": 584124,
-     "rating": 6.82,
-     "goals": 1,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1690077,
-     "name": "Niko Šepić",
-     "role": "defenders",
-     "position": "LB",
-     "number": 13,
-     "age": 20,
-     "born": "2006-02-06",
-     "country": "Croatia",
-     "height": null,
-     "value": 677574,
-     "rating": 7.09,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1269849,
-     "name": "Samuli Miettinen",
-     "role": "defenders",
-     "position": "CB",
-     "number": 16,
-     "age": 22,
-     "born": "2004-06-16",
-     "country": "Finland",
-     "height": 188,
-     "value": 463038,
-     "rating": 7,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": {
-      "typeId": "130",
-      "expectedReturn": "About a week"
-     }
-    },
-    {
-     "id": 1639143,
-     "name": "Raul Kumar",
-     "role": "defenders",
-     "position": "CB",
-     "number": 38,
-     "age": 18,
-     "born": "2008-02-06",
-     "country": "Croatia",
-     "height": null,
-     "value": null,
-     "rating": 7.06,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1480691,
-     "name": "Rene Hrvatin",
-     "role": "defenders",
-     "position": "RB,RWB,RM",
-     "number": 44,
-     "age": 19,
-     "born": "2006-12-08",
-     "country": "Slovenia",
-     "height": null,
-     "value": null,
-     "rating": 6.82,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2385368,
-     "name": "Roko Jenjić",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 50,
-     "age": 17,
-     "born": "2008-12-18",
-     "country": "Croatia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1909304,
-     "name": "Mutari Momoh",
-     "role": "defenders",
-     "position": "CB",
-     "number": 66,
-     "age": 18,
-     "born": "2008-01-16",
-     "country": "Nigeria",
-     "height": null,
-     "value": null,
-     "rating": 7.52,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 782400,
-     "name": "Advan Kadušić",
-     "role": "defenders",
-     "position": "RB,LWB",
-     "number": 97,
-     "age": 29,
-     "born": "1997-10-14",
-     "country": "Bosnia and Herzegovina",
-     "height": 178,
-     "value": 334913,
-     "rating": 6.21,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1667664,
-     "name": "Demirel Hodzic",
-     "role": "midfielders",
-     "position": "CM,CDM",
-     "number": 5,
-     "age": 21,
-     "born": "2005-03-08",
-     "country": "Kosovo",
-     "height": null,
-     "value": 339773,
-     "rating": 6.67,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1510864,
-     "name": "Antonio Maurić",
-     "role": "midfielders",
-     "position": "CDM,CAM,CM",
-     "number": 8,
-     "age": 22,
-     "born": "2003-11-04",
-     "country": "Croatia",
-     "height": null,
-     "value": 470298,
-     "rating": 6.55,
-     "goals": 1,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": {
-      "typeId": "76",
-      "expectedReturn": "Out for season"
-     }
-    },
-    {
-     "id": 1607310,
-     "name": "Dukan Ahmeti",
-     "role": "midfielders",
-     "position": "CAM",
-     "number": 20,
-     "age": 19,
-     "born": "2007-10-26",
-     "country": "Croatia",
-     "height": null,
-     "value": 1334632,
-     "rating": 7,
-     "goals": 3,
-     "assists": 4,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1682066,
-     "name": "Stipe Ukich",
-     "role": "midfielders",
-     "position": "RW",
-     "number": 23,
-     "age": 19,
-     "born": "2007-01-03",
-     "country": "New Zealand",
-     "height": 184,
-     "value": 409705,
-     "rating": 6.4,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1635822,
-     "name": "Gustavo Albarracín",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 25,
-     "age": 20,
-     "born": "2006-04-28",
-     "country": "Argentina",
-     "height": 178,
-     "value": 432821,
-     "rating": 6.81,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2119510,
-     "name": "Matija Kablar",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": 34,
-     "age": 18,
-     "born": "2008-08-31",
-     "country": "Croatia",
-     "height": null,
-     "value": null,
-     "rating": 6.19,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1424882,
-     "name": "Daouda Doumbia",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 88,
-     "age": 24,
-     "born": "2002-01-01",
-     "country": "Mali",
-     "height": 188,
-     "value": 308069,
-     "rating": 6.7,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": {
-      "typeId": "42",
-      "expectedReturn": "Out for season"
-     }
-    },
-    {
-     "id": 1388360,
-     "name": "Vinko Rozić",
-     "role": "attackers",
-     "position": "LW,CAM",
-     "number": 7,
-     "age": 23,
-     "born": "2003-08-01",
-     "country": "Bosnia and Herzegovina",
-     "height": null,
-     "value": 477855,
-     "rating": 6.41,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1459741,
-     "name": "Isaac",
-     "role": "attackers",
-     "position": "ST",
-     "number": 9,
-     "age": 22,
-     "born": "2004-03-26",
-     "country": "Brazil",
-     "height": 185,
-     "value": 844010,
-     "rating": 6.47,
-     "goals": 1,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1302394,
-     "name": "Silvio Goričan",
-     "role": "attackers",
-     "position": "LW",
-     "number": 11,
-     "age": 26,
-     "born": "2000-02-27",
-     "country": "Croatia",
-     "height": null,
-     "value": 277832,
-     "rating": 6.18,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 952676,
-     "name": "Emil Frederiksen",
-     "role": "attackers",
-     "position": "RW,LW,RWB",
-     "number": 22,
-     "age": 26,
-     "born": "2000-09-05",
-     "country": "Denmark",
-     "height": 175,
-     "value": 1200168,
-     "rating": 8.02,
-     "goals": 8,
-     "assists": 5,
-     "penalties": 2,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2357094,
-     "name": "Ivano Svraka",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 24,
-     "age": 18,
-     "born": "2008-03-09",
-     "country": "Croatia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1794381,
-     "name": "Dominik Celija",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 27,
-     "age": 20,
-     "born": "2006-06-14",
-     "country": "Croatia",
-     "height": null,
-     "value": 328381,
-     "rating": 6.55,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1897525,
-     "name": "Nik Žužić",
-     "role": "attackers",
-     "position": "LW",
-     "number": 30,
-     "age": 17,
-     "born": "2009-06-03",
-     "country": "Croatia",
-     "height": null,
-     "value": 1719431,
-     "rating": 6.98,
-     "goals": 2,
-     "assists": 2,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2140570,
-     "name": "Toni Brajković",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 39,
-     "age": 18,
-     "born": "2008-08-05",
-     "country": "Croatia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1492563,
-     "name": "Hamza Jaganjac",
-     "role": "attackers",
-     "position": "ST",
-     "number": 94,
-     "age": 22,
-     "born": "2004-02-27",
-     "country": "Bosnia and Herzegovina",
-     "height": 192,
-     "value": 599738,
-     "rating": 7.48,
-     "goals": 5,
-     "assists": 1,
-     "penalties": 0,
-     "yellow": 5,
-     "red": 0,
-     "injury": null
-    }
-   ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
-   "coachHistory": [
-    {
-     "name": "Javier Cabello",
-     "firstSeen": "2026-09-29"
-    }
-   ],
-   "history": {
-    "782400": {
-     "name": "Advan Kadušić",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "952676": {
-     "name": "Emil Frederiksen",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1269849": {
-     "name": "Samuli Miettinen",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1302394": {
-     "name": "Silvio Goričan",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1388360": {
-     "name": "Vinko Rozić",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1424882": {
-     "name": "Daouda Doumbia",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1459741": {
-     "name": "Isaac",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1480691": {
-     "name": "Rene Hrvatin",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1492563": {
-     "name": "Hamza Jaganjac",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1510864": {
-     "name": "Antonio Maurić",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1510872": {
-     "name": "Jan Paus-Kunšt",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1520102": {
-     "name": "Mohamed Nasraoui",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1607176": {
-     "name": "Franko Kolić",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1607310": {
-     "name": "Dukan Ahmeti",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1635822": {
-     "name": "Gustavo Albarracín",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1639143": {
-     "name": "Raul Kumar",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1667664": {
-     "name": "Demirel Hodzic",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1682066": {
-     "name": "Stipe Ukich",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1690077": {
-     "name": "Niko Šepić",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1794381": {
-     "name": "Dominik Celija",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1842701": {
-     "name": "Roko Banovac",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1897525": {
-     "name": "Nik Žužić",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "1909304": {
-     "name": "Mutari Momoh",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "2119510": {
-     "name": "Matija Kablar",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "2140570": {
-     "name": "Toni Brajković",
-     "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
-    },
-    "2357094": {
-     "name": "Ivano Svraka",
-     "firstSeen": "2026-10-22",
-     "lastSeen": "2026-11-04"
-    },
-    "2385368": {
-     "name": "Roko Jenjić",
-     "firstSeen": "2026-10-22",
-     "lastSeen": "2026-11-04"
-    }
-   },
-   "left": []
   },
   "Slaven Belupo Koprivnica": {
    "fotmobName": "Slaven",
@@ -4395,11 +4608,11 @@
      "country": "Croatia",
      "height": null,
      "value": 295763,
-     "rating": 6.39,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -4414,7 +4627,7 @@
      "country": "Croatia",
      "height": 194,
      "value": 69422,
-     "rating": 6.23,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4433,8 +4646,8 @@
      "country": "Albania",
      "height": null,
      "value": 135593,
-     "rating": 6.96,
-     "goals": 2,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -4471,16 +4684,13 @@
      "country": "Croatia",
      "height": null,
      "value": 301783,
-     "rating": 6.8,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "About 1-2 weeks"
-     }
+     "injury": null
     },
     {
      "id": 428816,
@@ -4493,11 +4703,11 @@
      "country": "Croatia",
      "height": 192,
      "value": 156978,
-     "rating": 6.52,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -4507,12 +4717,12 @@
      "role": "defenders",
      "position": "CB",
      "number": 5,
-     "age": 20,
+     "age": 21,
      "born": "2005-11-23",
      "country": "Croatia",
      "height": null,
      "value": 430258,
-     "rating": 5.93,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4531,16 +4741,13 @@
      "country": "Croatia",
      "height": 184,
      "value": 111986,
-     "rating": 6.77,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "130",
-      "expectedReturn": "About a week"
-     }
+     "injury": null
     },
     {
      "id": 2426351,
@@ -4548,7 +4755,7 @@
      "role": "defenders",
      "position": "Defender",
      "number": 16,
-     "age": 17,
+     "age": 18,
      "born": "2008-11-14",
      "country": "Croatia",
      "height": null,
@@ -4572,7 +4779,7 @@
      "country": "Croatia",
      "height": 178,
      "value": null,
-     "rating": 6.63,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4591,16 +4798,13 @@
      "country": "Croatia",
      "height": null,
      "value": 184450,
-     "rating": 6.75,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "About 1-2 weeks"
-     }
+     "injury": null
     },
     {
      "id": 307890,
@@ -4635,11 +4839,11 @@
      "country": "Japan",
      "height": 178,
      "value": 99461,
-     "rating": 6.57,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -4654,12 +4858,12 @@
      "country": "Croatia",
      "height": null,
      "value": null,
-     "rating": 6.27,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
-     "red": 1,
+     "red": 0,
      "injury": null
     },
     {
@@ -4685,14 +4889,14 @@
      "id": 1178884,
      "name": "Mihail Caimacov",
      "role": "midfielders",
-     "position": "CAM,CDM",
+     "position": "CDM",
      "number": 10,
      "age": 28,
      "born": "1998-07-22",
      "country": "Moldova",
      "height": 183,
      "value": 132848,
-     "rating": 6.23,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4711,12 +4915,12 @@
      "country": "Croatia",
      "height": null,
      "value": 473039,
-     "rating": 6.68,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
-     "red": 1,
+     "yellow": 0,
+     "red": 0,
      "injury": {
       "typeId": "130",
       "expectedReturn": "About 1-2 weeks"
@@ -4733,7 +4937,7 @@
      "country": "Croatia",
      "height": 187,
      "value": 280444,
-     "rating": 6,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4752,11 +4956,11 @@
      "country": "Croatia",
      "height": 178,
      "value": 119930,
-     "rating": 6.84,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -4771,11 +4975,11 @@
      "country": "Nigeria",
      "height": null,
      "value": 511307,
-     "rating": 6.7,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 4,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -4783,14 +4987,14 @@
      "id": 1070783,
      "name": "Arnór Jónsson",
      "role": "midfielders",
-     "position": "CDM,CM",
+     "position": "CDM",
      "number": 23,
      "age": 24,
      "born": "2002-05-31",
      "country": "Iceland",
      "height": null,
      "value": 300184,
-     "rating": 6.04,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4809,11 +5013,11 @@
      "country": "Croatia",
      "height": null,
      "value": 408769,
-     "rating": 6.43,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -4828,9 +5032,9 @@
      "country": "Croatia",
      "height": null,
      "value": null,
-     "rating": 6.55,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -4840,23 +5044,20 @@
      "id": 427054,
      "name": "Marko Dabro",
      "role": "attackers",
-     "position": "ST,RW",
+     "position": "ST,RW,CAM",
      "number": 7,
      "age": 29,
      "born": "1997-03-28",
      "country": "Croatia",
      "height": 178,
      "value": 204215,
-     "rating": 6.91,
+     "rating": null,
      "goals": 0,
-     "assists": 3,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "130",
-      "expectedReturn": "About a week"
-     }
+     "injury": null
     },
     {
      "id": 1511026,
@@ -4869,9 +5070,9 @@
      "country": "Croatia",
      "height": null,
      "value": 462326,
-     "rating": 6.87,
-     "goals": 2,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -4888,13 +5089,16 @@
      "country": "Croatia",
      "height": 174,
      "value": 880339,
-     "rating": 7.37,
-     "goals": 2,
-     "assists": 2,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "130",
+      "expectedReturn": "Doubtful"
+     }
     },
     {
      "id": 1870145,
@@ -4907,11 +5111,11 @@
      "country": "Botswana",
      "height": null,
      "value": null,
-     "rating": 6.12,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -4921,12 +5125,12 @@
      "role": "attackers",
      "position": "Attacker",
      "number": 19,
-     "age": 19,
+     "age": 20,
      "born": "2006-11-20",
      "country": "Croatia",
      "height": null,
      "value": 362061,
-     "rating": 6.15,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4945,16 +5149,13 @@
      "country": "Croatia",
      "height": 187,
      "value": 138070,
-     "rating": 6.82,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "74",
-      "expectedReturn": "Mid December 2026"
-     }
+     "injury": null
     },
     {
      "id": 1612411,
@@ -4973,7 +5174,10 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "About 1-2 weeks"
+     }
     },
     {
      "id": 1780292,
@@ -4986,7 +5190,7 @@
      "country": "Croatia",
      "height": null,
      "value": null,
-     "rating": 6.61,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5005,7 +5209,7 @@
      "country": "Croatia",
      "height": 195,
      "value": null,
-     "rating": 5.99,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5024,16 +5228,16 @@
      "country": "North Macedonia",
      "height": 183,
      "value": 172505,
-     "rating": 7.29,
-     "goals": 7,
-     "assists": 2,
-     "penalties": 1,
-     "yellow": 2,
-     "red": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Silvijo Čabraja",
@@ -5044,172 +5248,172 @@
     "94260": {
      "name": "Tomislav Božić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "142217": {
      "name": "Ivan Čović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "196236": {
      "name": "Ilija Nestorovski",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "307890": {
      "name": "Leonard Zuta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "427054": {
      "name": "Marko Dabro",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "428816": {
      "name": "Dominik Kovačić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "460003": {
      "name": "Ljuban Crepulja",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "474377": {
      "name": "Alen Grgić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "655557": {
      "name": "Vinko Međimorec",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "924265": {
      "name": "Itsuki Urata",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1067391": {
      "name": "Josip Mitrović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1070783": {
      "name": "Arnór Jónsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1157636": {
      "name": "Jon Mersinaj",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1178884": {
      "name": "Mihail Caimacov",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1392383": {
      "name": "Karlo Sentić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1418753": {
      "name": "Ivan Cvetko",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1511026": {
      "name": "Lovro Banovec",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1515986": {
      "name": "Filip Krušelj",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1524639": {
      "name": "Adetunji Adeshina",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1612411": {
      "name": "Patrik Marić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1612414": {
      "name": "Leon Bošnjak",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1643960": {
      "name": "Filip Mažar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1657751": {
      "name": "Karlo Išasegi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1695634": {
      "name": "Marko Petrović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1714787": {
      "name": "Antonio Jakir",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1780292": {
      "name": "Lovre Lončar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1783962": {
      "name": "Maj Pavli",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1789742": {
      "name": "Lukas Zahora",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1827425": {
      "name": "David Bosak",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1870145": {
      "name": "Losika Ratshukudu",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1959901": {
      "name": "Leon Geci",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1967855": {
      "name": "Filip Kutleša",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2131011": {
      "name": "Vito Papac",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2426351": {
      "name": "Domagoj Maltar",
      "firstSeen": "2026-10-31",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []
@@ -5268,11 +5472,11 @@
      "country": "Croatia",
      "height": 189,
      "value": 96471,
-     "rating": 6.59,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5280,18 +5484,18 @@
      "id": 1379330,
      "name": "Toni Kolega",
      "role": "defenders",
-     "position": "RW,LB",
+     "position": "RW",
      "number": 2,
      "age": 28,
      "born": "1998-10-10",
      "country": "Croatia",
      "height": null,
      "value": 141455,
-     "rating": 6.55,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5306,12 +5510,12 @@
      "country": "Croatia",
      "height": 187,
      "value": 115403,
-     "rating": 6.44,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
-     "red": 1,
+     "red": 0,
      "injury": null
     },
     {
@@ -5325,12 +5529,12 @@
      "country": "Croatia",
      "height": 186,
      "value": 117492,
-     "rating": 6.4,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
-     "red": 1,
+     "yellow": 0,
+     "red": 0,
      "injury": null
     },
     {
@@ -5344,11 +5548,30 @@
      "country": "Croatia",
      "height": null,
      "value": 301714,
-     "rating": 6.59,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1827458,
+     "name": "Gabriel Jerečić",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 16,
+     "age": 18,
+     "born": "2008-10-15",
+     "country": "Croatia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5363,12 +5586,12 @@
      "country": "Croatia",
      "height": 178,
      "value": 333780,
-     "rating": 5.96,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
-     "red": 1,
+     "yellow": 0,
+     "red": 0,
      "injury": null
     },
     {
@@ -5396,31 +5619,12 @@
      "role": "defenders",
      "position": "Defender",
      "number": 26,
-     "age": 25,
+     "age": 26,
      "born": "2000-11-05",
      "country": "Croatia",
      "height": null,
      "value": 208777,
      "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 675328,
-     "name": "Felipe Curcio",
-     "role": "defenders",
-     "position": "LB,LWB",
-     "number": 27,
-     "age": 33,
-     "born": "1993-08-06",
-     "country": "Brazil",
-     "height": 185,
-     "value": 100800,
-     "rating": 6.15,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5439,11 +5643,11 @@
      "country": "Croatia",
      "height": 191,
      "value": 79549,
-     "rating": 7.45,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5458,11 +5662,11 @@
      "country": "Croatia",
      "height": null,
      "value": 640293,
-     "rating": 6.94,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5477,11 +5681,11 @@
      "country": "Bosnia and Herzegovina",
      "height": null,
      "value": 806426,
-     "rating": 6.83,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5496,7 +5700,7 @@
      "country": "Croatia",
      "height": null,
      "value": null,
-     "rating": 6.15,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5508,20 +5712,25 @@
      "id": 2120291,
      "name": "Vid Seitz",
      "role": "midfielders",
-     "position": "RM",
+     "position": "CAM",
      "number": 10,
-     "age": 16,
+     "age": 17,
      "born": "2009-11-27",
      "country": "Croatia",
      "height": null,
      "value": null,
-     "rating": 6.22,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "30/06/2027",
+      "name": "Cruciate ligament tear",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1639186,
@@ -5534,8 +5743,8 @@
      "country": "Croatia",
      "height": null,
      "value": null,
-     "rating": 7.17,
-     "goals": 3,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -5553,7 +5762,7 @@
      "country": "Croatia",
      "height": 174,
      "value": 268228,
-     "rating": 6.37,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5572,11 +5781,30 @@
      "country": "Serbia",
      "height": 183,
      "value": 98167,
-     "rating": 6.68,
-     "goals": 1,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 675328,
+     "name": "Felipe Curcio",
+     "role": "midfielders",
+     "position": "LWB,LB",
+     "number": 27,
+     "age": 33,
+     "born": "1993-08-06",
+     "country": "Brazil",
+     "height": 185,
+     "value": 100800,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5591,11 +5819,11 @@
      "country": "Portugal",
      "height": 172,
      "value": 217547,
-     "rating": 6.58,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5603,7 +5831,7 @@
      "id": 938992,
      "name": "Martin Šlogar",
      "role": "midfielders",
-     "position": "RM,RW",
+     "position": "RM",
      "number": 30,
      "age": 26,
      "born": "2000-09-21",
@@ -5624,38 +5852,35 @@
      "role": "midfielders",
      "position": "CAM",
      "number": 61,
-     "age": 19,
+     "age": 20,
      "born": "2006-11-08",
      "country": "Côte d'Ivoire",
      "height": null,
      "value": null,
-     "rating": 6.77,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "About 1-2 weeks"
-     }
+     "injury": null
     },
     {
-     "id": 107844,
-     "name": "Junior Fernándes",
+     "id": 1674890,
+     "name": "Saad El Haddad",
      "role": "midfielders",
-     "position": "CAM,ST",
-     "number": 78,
-     "age": 38,
-     "born": "1988-04-10",
-     "country": "Chile",
-     "height": 184,
-     "value": 152737,
-     "rating": 7.05,
-     "goals": 2,
+     "position": "LW,CAM",
+     "number": 88,
+     "age": 21,
+     "born": "2005-07-24",
+     "country": "Morocco",
+     "height": 175,
+     "value": 254190,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5670,9 +5895,9 @@
      "country": "Croatia",
      "height": 180,
      "value": 295962,
-     "rating": 6.64,
-     "goals": 2,
-     "assists": 2,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -5689,11 +5914,11 @@
      "country": "Serbia",
      "height": 189,
      "value": 103781,
-     "rating": 6.25,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5701,18 +5926,18 @@
      "id": 1385227,
      "name": "Jurica Poldrugač",
      "role": "attackers",
-     "position": "LW,ST",
+     "position": "ST,LW,CAM",
      "number": 11,
      "age": 29,
      "born": "1997-08-10",
      "country": "Croatia",
      "height": null,
      "value": 154866,
-     "rating": 7.03,
+     "rating": null,
      "goals": 0,
-     "assists": 4,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5727,9 +5952,9 @@
      "country": "Croatia",
      "height": 187,
      "value": 206152,
-     "rating": 6.9,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -5746,11 +5971,11 @@
      "country": "Gambia",
      "height": null,
      "value": 336199,
-     "rating": 6.59,
-     "goals": 2,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5784,11 +6009,11 @@
      "country": "Croatia",
      "height": null,
      "value": 175736,
-     "rating": 5.98,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5803,30 +6028,30 @@
      "country": "Switzerland",
      "height": null,
      "value": 423722,
-     "rating": 6.86,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
     {
-     "id": 1674890,
-     "name": "Saad El Haddad",
+     "id": 107844,
+     "name": "Junior Fernándes",
      "role": "attackers",
-     "position": "LW,CAM",
-     "number": 88,
-     "age": 21,
-     "born": "2005-07-24",
-     "country": "Morocco",
-     "height": 175,
-     "value": 254190,
-     "rating": 6.94,
-     "goals": 1,
+     "position": "ST,CAM",
+     "number": 78,
+     "age": 38,
+     "born": "1988-04-10",
+     "country": "Chile",
+     "height": 184,
+     "value": 152737,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -5853,7 +6078,7 @@
      }
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Alen Peternac",
@@ -5864,142 +6089,147 @@
     "107844": {
      "name": "Junior Fernándes",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "167091": {
      "name": "Vedran Celjak",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "462273": {
      "name": "Slavko Bralić",
      "firstSeen": "2026-10-22",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "651431": {
      "name": "Marko Stolnik",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "656532": {
      "name": "Ivan Djoric",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "675328": {
      "name": "Felipe Curcio",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "824720": {
      "name": "Kristijan Lovrić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "938992": {
      "name": "Martin Šlogar",
      "firstSeen": "2026-10-22",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1178883": {
      "name": "Jakov Blagaić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1179375": {
      "name": "Stefan Vukić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1222082": {
      "name": "Xavi Fernandes",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1379330": {
      "name": "Toni Kolega",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1385227": {
      "name": "Jurica Poldrugač",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1507399": {
      "name": "Lovre Rogić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1520499": {
      "name": "Lenny Ilečić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1631612": {
      "name": "Filip Taraba",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1639186": {
      "name": "Noa Skoko",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1645685": {
      "name": "Ante Sušak",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1657809": {
      "name": "Bruno Unušić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1674890": {
      "name": "Saad El Haddad",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1699520": {
      "name": "Marko Zebić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1714775": {
      "name": "Cherno Saho",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1781846": {
      "name": "Josip Pejić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1827452": {
      "name": "Ivan Žutić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1827455": {
      "name": "Domagoj Đurković",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-10-04"
     },
+    "1827458": {
+     "name": "Gabriel Jerečić",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-11-27"
+    },
     "1827459": {
      "name": "Filip Holjevac",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1827461": {
      "name": "Luka Popović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1827462": {
      "name": "Allyson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1827467": {
      "name": "Nikica Peranović",
@@ -6009,27 +6239,27 @@
     "1840553": {
      "name": "Josip Bralić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2081351": {
      "name": "Cheick Diabaté",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2120287": {
      "name": "Stipe Duvnjak",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2120288": {
      "name": "Ante Udovičić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2120289": {
      "name": "Ante Pripuz Špekuljuk",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2120290": {
      "name": "Josip Radman",
@@ -6039,7 +6269,7 @@
     "2120291": {
      "name": "Vid Seitz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -6098,7 +6328,7 @@
      "country": "Croatia",
      "height": 190,
      "value": 119729,
-     "rating": 6.97,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6126,36 +6356,17 @@
      "injury": null
     },
     {
-     "id": 1536211,
-     "name": "Luka Ćurković",
-     "role": "defenders",
-     "position": "Defender",
-     "number": null,
-     "age": 21,
-     "born": "2005-08-26",
-     "country": "Croatia",
-     "height": null,
-     "value": 184568,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 307339,
      "name": "Matej Mitrović",
      "role": "defenders",
      "position": "CB",
      "number": 3,
-     "age": 32,
+     "age": 33,
      "born": "1993-11-10",
      "country": "Croatia",
      "height": 188,
      "value": 98167,
-     "rating": 6.06,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6174,11 +6385,11 @@
      "country": "Greece",
      "height": 192,
      "value": 305966,
-     "rating": 6.95,
-     "goals": 1,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -6193,11 +6404,11 @@
      "country": "Croatia",
      "height": null,
      "value": 120949,
-     "rating": 6.34,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -6212,13 +6423,38 @@
      "country": "Australia",
      "height": 181,
      "value": 334913,
-     "rating": 6.56,
-     "goals": 1,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "About 1-2 weeks"
+     }
+    },
+    {
+     "id": 1388757,
+     "name": "Marcel Lorber",
+     "role": "defenders",
+     "position": "RB,RWB,CAM",
+     "number": 14,
+     "age": 22,
+     "born": "2004-04-26",
+     "country": "Slovenia",
+     "height": null,
+     "value": 406487,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "130",
+      "expectedReturn": "Doubtful"
+     }
     },
     {
      "id": 251266,
@@ -6250,11 +6486,11 @@
      "country": "Croatia",
      "height": null,
      "value": 213611,
-     "rating": 6.79,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -6269,7 +6505,26 @@
      "country": "Croatia",
      "height": null,
      "value": null,
-     "rating": 6.64,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1536211,
+     "name": "Luka Ćurković",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 27,
+     "age": 21,
+     "born": "2005-08-26",
+     "country": "Croatia",
+     "height": null,
+     "value": 184568,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6288,7 +6543,7 @@
      "country": "Croatia",
      "height": null,
      "value": 219713,
-     "rating": 6.5,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6307,11 +6562,11 @@
      "country": "Albania",
      "height": 172,
      "value": 713938,
-     "rating": 6.75,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -6319,18 +6574,18 @@
      "id": 1714788,
      "name": "Ivan Katić",
      "role": "midfielders",
-     "position": "CDM,CAM,CM",
+     "position": "CDM,CAM,RB,CM",
      "number": 8,
      "age": 21,
      "born": "2005-09-25",
      "country": "Croatia",
      "height": null,
      "value": 405516,
-     "rating": 6.55,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -6338,19 +6593,19 @@
      "id": 1511013,
      "name": "Leon Belcar",
      "role": "midfielders",
-     "position": "CDM,LW,CAM",
+     "position": "LW,CDM,CAM",
      "number": 9,
      "age": 24,
      "born": "2002-01-04",
      "country": "Croatia",
      "height": null,
      "value": 487943,
-     "rating": 6.5,
-     "goals": 1,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
-     "red": 1,
+     "yellow": 0,
+     "red": 0,
      "injury": null
     },
     {
@@ -6364,31 +6619,12 @@
      "country": "Croatia",
      "height": null,
      "value": 1560291,
-     "rating": 6.61,
-     "goals": 0,
-     "assists": 1,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1388757,
-     "name": "Marcel Lorber",
-     "role": "midfielders",
-     "position": "RB,RWB,CAM",
-     "number": 14,
-     "age": 22,
-     "born": "2004-04-26",
-     "country": "Slovenia",
-     "height": null,
-     "value": 406487,
-     "rating": 6.21,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 3,
-     "red": 1,
+     "yellow": 0,
+     "red": 0,
      "injury": null
     },
     {
@@ -6402,12 +6638,12 @@
      "country": "Croatia",
      "height": 185,
      "value": 212292,
-     "rating": 7.21,
+     "rating": null,
      "goals": 0,
-     "assists": 2,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 2,
-     "red": 1,
+     "yellow": 0,
+     "red": 0,
      "injury": {
       "typeId": "20",
       "expectedReturn": "Mid December 2026"
@@ -6424,7 +6660,7 @@
      "country": "Tunisia",
      "height": null,
      "value": 192918,
-     "rating": 6.7,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6436,37 +6672,40 @@
      "id": 249204,
      "name": "Marko Vešović",
      "role": "midfielders",
-     "position": "RWB,RB,RW",
+     "position": "RB,RWB,RW",
      "number": 23,
      "age": 35,
      "born": "1991-08-28",
      "country": "Montenegro",
      "height": 177,
      "value": 117492,
-     "rating": 6.09,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "About a week"
+     }
     },
     {
      "id": 1875856,
      "name": "Pavle Smiljanić",
      "role": "midfielders",
-     "position": "CDM",
+     "position": "CDM,CAM",
      "number": 25,
      "age": 18,
      "born": "2008-05-08",
      "country": "Croatia",
      "height": null,
      "value": 591216,
-     "rating": 6.03,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -6481,11 +6720,11 @@
      "country": "Kosovo",
      "height": null,
      "value": 209496,
-     "rating": 6.41,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -6500,7 +6739,7 @@
      "country": "Croatia",
      "height": null,
      "value": 305966,
-     "rating": 6.32,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6519,30 +6758,30 @@
      "country": "Croatia",
      "height": null,
      "value": 345209,
-     "rating": 6.06,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
-     "red": 1,
+     "red": 0,
      "injury": null
     },
     {
      "id": 1649995,
-     "name": "Dušan Vuković",
+     "name": "Dusan Vukovic",
      "role": "attackers",
-     "position": "CAM,RW,LW",
+     "position": "RW,LW,CAM",
      "number": 7,
      "age": 24,
      "born": "2002-08-06",
      "country": "Montenegro",
      "height": null,
      "value": null,
-     "rating": 6.84,
-     "goals": 3,
-     "assists": 2,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -6550,18 +6789,18 @@
      "id": 1666522,
      "name": "Lovre Kulušić",
      "role": "attackers",
-     "position": "ST,LW",
+     "position": "ST,LW,RW",
      "number": 11,
-     "age": 19,
+     "age": 20,
      "born": "2006-11-15",
      "country": "Croatia",
      "height": null,
      "value": 755181,
-     "rating": 6.7,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -6569,18 +6808,18 @@
      "id": 1701794,
      "name": "Dominik Thaqi",
      "role": "attackers",
-     "position": "RW,LW",
+     "position": "LW",
      "number": 15,
      "age": 19,
      "born": "2007-02-02",
      "country": "Croatia",
      "height": 178,
      "value": 620478,
-     "rating": 6.24,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -6595,7 +6834,7 @@
      "country": "Brazil",
      "height": null,
      "value": null,
-     "rating": 6.09,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6614,7 +6853,7 @@
      "country": "Kyrgyz Republic",
      "height": 175,
      "value": 237005,
-     "rating": 5.99,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6633,11 +6872,11 @@
      "country": "Croatia",
      "height": null,
      "value": 279869,
-     "rating": 6.13,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -6652,9 +6891,9 @@
      "country": "Croatia",
      "height": 188,
      "value": 243639,
-     "rating": 6.72,
-     "goals": 2,
-     "assists": 1,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -6671,8 +6910,8 @@
      "country": "Croatia",
      "height": 178,
      "value": 650372,
-     "rating": 6.08,
-     "goals": 2,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -6680,7 +6919,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Nikica Jelavić",
@@ -6691,52 +6930,52 @@
     "178112": {
      "name": "Krunoslav Hendija",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "249204": {
      "name": "Marko Vešović",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "251266": {
      "name": "Mario Šitum",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "274221": {
      "name": "Marko Pajač",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "307339": {
      "name": "Matej Mitrović",
      "firstSeen": "2026-10-22",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "447680": {
      "name": "Mirko Marić",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "653965": {
      "name": "Fran Karačić",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "655544": {
      "name": "Josip Posavec",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "949493": {
      "name": "Marijan Čabraja",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1059853": {
      "name": "Wajdi Sahli",
      "firstSeen": "2026-11-04",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1253915": {
      "name": "Dušan Vuković",
@@ -6746,92 +6985,92 @@
     "1270127": {
      "name": "Jakov-Anton Vasilj",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1352689": {
      "name": "Thanasis Triantafyllou",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1370591": {
      "name": "Erbol Atabaev",
      "firstSeen": "2026-10-22",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1388757": {
      "name": "Marcel Lorber",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1417096": {
      "name": "Mate Antunović",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1508367": {
      "name": "Jakov Gurlica",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1511001": {
      "name": "Luka Savatović",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1511013": {
      "name": "Leon Belcar",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1516458": {
      "name": "Feta Fetai",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1518959": {
      "name": "Dardan Morina",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1536211": {
      "name": "Luka Ćurković",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1649995": {
-     "name": "Dušan Vuković",
+     "name": "Dusan Vukovic",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1663533": {
      "name": "Kristijan Čabrajić",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1666522": {
      "name": "Lovre Kulušić",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1678859": {
      "name": "Noel Djurkovic",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1701794": {
      "name": "Dominik Thaqi",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1710216": {
      "name": "Matija Subotić",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1714788": {
      "name": "Ivan Katić",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1798007": {
      "name": "Noa Godec",
@@ -6841,22 +7080,22 @@
     "1835474": {
      "name": "Teodor Kralevski",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1839694": {
      "name": "Duje Reić",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1875856": {
      "name": "Pavle Smiljanić",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2140735": {
      "name": "Kayke",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -6877,7 +7116,7 @@
   "HNK Gorica": {
    "fotmobName": "HNK Gorica",
    "fotmobId": 206560,
-   "coach": "Mario Carević",
+   "coach": "Damir Krznar",
    "players": [
     {
      "id": 1072702,
@@ -6890,7 +7129,7 @@
      "country": "Croatia",
      "height": null,
      "value": 285829,
-     "rating": 7.02,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6947,7 +7186,26 @@
      "country": "Croatia",
      "height": 188,
      "value": 226094,
-     "rating": 6.56,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1190349,
+     "name": "Filip Braut",
+     "role": "defenders",
+     "position": "RB,RWB",
+     "number": 2,
+     "age": 24,
+     "born": "2002-06-05",
+     "country": "Croatia",
+     "height": null,
+     "value": 272375,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6966,11 +7224,11 @@
      "country": "Portugal",
      "height": 179,
      "value": 396535,
-     "rating": 7.07,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -6985,17 +7243,20 @@
      "country": "Serbia",
      "height": 186,
      "value": 129798,
-     "rating": 6.62,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "130",
+      "expectedReturn": "A few days"
+     }
     },
     {
      "id": 1450782,
-     "name": "Hadji Moustapha",
+     "name": "Hadji Issa Moustapha",
      "role": "defenders",
      "position": "LB",
      "number": 21,
@@ -7042,11 +7303,11 @@
      "country": "Croatia",
      "height": 185,
      "value": 319007,
-     "rating": 6.62,
-     "goals": 1,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -7061,13 +7322,16 @@
      "country": "Austria",
      "height": 185,
      "value": 119930,
-     "rating": 6.21,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "About a week"
+     }
     },
     {
      "id": 767488,
@@ -7080,30 +7344,11 @@
      "country": "Croatia",
      "height": 190,
      "value": 135671,
-     "rating": 6.38,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1190349,
-     "name": "Filip Braut",
-     "role": "midfielders",
-     "position": "RWB,RB",
-     "number": 2,
-     "age": 24,
-     "born": "2002-06-05",
-     "country": "Croatia",
-     "height": null,
-     "value": 272375,
-     "rating": 6.43,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -7118,16 +7363,13 @@
      "country": "Sweden",
      "height": 187,
      "value": 257427,
-     "rating": 6.51,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "About 1-2 weeks"
-     }
+     "injury": null
     },
     {
      "id": 1219010,
@@ -7140,11 +7382,11 @@
      "country": "France",
      "height": 182,
      "value": 419932,
-     "rating": 6.86,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -7159,27 +7401,8 @@
      "country": "Montenegro",
      "height": null,
      "value": 304947,
-     "rating": 6.34,
+     "rating": null,
      "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1717583,
-     "name": "Jakov Pranjić",
-     "role": "midfielders",
-     "position": "LW,CAM",
-     "number": 8,
-     "age": 25,
-     "born": "2001-01-13",
-     "country": "Croatia",
-     "height": null,
-     "value": 301880,
-     "rating": 7.03,
-     "goals": 2,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -7197,7 +7420,7 @@
      "country": "Croatia",
      "height": null,
      "value": 347382,
-     "rating": 6.33,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7205,25 +7428,25 @@
      "red": 0,
      "injury": {
       "typeId": "87",
-      "expectedReturn": "About 1-2 weeks"
+      "expectedReturn": "Unknown"
      }
     },
     {
      "id": 384188,
      "name": "Domagoj Pavičić",
      "role": "midfielders",
-     "position": "CAM",
+     "position": "CAM,CDM",
      "number": 24,
      "age": 32,
      "born": "1994-03-09",
      "country": "Croatia",
      "height": 179,
      "value": 135872,
-     "rating": 6.78,
+     "rating": null,
      "goals": 0,
-     "assists": 2,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -7238,10 +7461,10 @@
      "country": "Croatia",
      "height": 186,
      "value": 196565,
-     "rating": 6.87,
-     "goals": 4,
+     "rating": null,
+     "goals": 0,
      "assists": 0,
-     "penalties": 2,
+     "penalties": 0,
      "yellow": 0,
      "red": 0,
      "injury": null
@@ -7250,18 +7473,18 @@
      "id": 1525752,
      "name": "Ante Kavelj",
      "role": "midfielders",
-     "position": "CDM,CM",
+     "position": "CDM,CM,CB",
      "number": 36,
      "age": 21,
      "born": "2005-08-26",
      "country": "Croatia",
      "height": null,
      "value": 1453201,
-     "rating": 6.6,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -7276,11 +7499,11 @@
      "country": "Croatia",
      "height": null,
      "value": 656021,
-     "rating": 6.68,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -7323,21 +7546,40 @@
      "injury": null
     },
     {
+     "id": 1717583,
+     "name": "Jakov Pranjić",
+     "role": "attackers",
+     "position": "LW,CAM",
+     "number": 8,
+     "age": 25,
+     "born": "2001-01-13",
+     "country": "Croatia",
+     "height": null,
+     "value": 301880,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
      "id": 1338941,
      "name": "Patrik Mijić",
      "role": "attackers",
      "position": "ST",
      "number": 9,
-     "age": 27,
+     "age": 28,
      "born": "1998-11-04",
      "country": "Croatia",
      "height": 186,
      "value": 256983,
-     "rating": 6.24,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -7352,7 +7594,7 @@
      "country": "Croatia",
      "height": 180,
      "value": 386204,
-     "rating": 6.06,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7362,7 +7604,7 @@
     },
     {
      "id": 1619618,
-     "name": "Wisdom Sule",
+     "name": "Sule Wisdom Aondowase",
      "role": "attackers",
      "position": "ST",
      "number": 11,
@@ -7379,7 +7621,7 @@
      "red": 0,
      "injury": {
       "typeId": "130",
-      "expectedReturn": "About a week"
+      "expectedReturn": "Unknown"
      }
     },
     {
@@ -7412,9 +7654,9 @@
      "country": "Croatia",
      "height": null,
      "value": 884797,
-     "rating": 6.77,
+     "rating": null,
      "goals": 0,
-     "assists": 1,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -7431,7 +7673,7 @@
      "country": "France",
      "height": null,
      "value": 288104,
-     "rating": 6.05,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7450,7 +7692,7 @@
      "country": "Croatia",
      "height": 179,
      "value": 152737,
-     "rating": 6.64,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7469,7 +7711,7 @@
      "country": "Kosovo",
      "height": null,
      "value": 209177,
-     "rating": 6.02,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7478,168 +7720,172 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Mario Carević",
      "firstSeen": "2026-09-28"
+    },
+    {
+     "name": "Damir Krznar",
+     "firstSeen": "2026-11-27"
     }
    ],
    "history": {
     "206388": {
      "name": "Ante Erceg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "384188": {
      "name": "Domagoj Pavičić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "392864": {
      "name": "Darijan Žarkov",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "427058": {
      "name": "Fran Brodić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "491737": {
      "name": "Stefan Perić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "767488": {
      "name": "Jakov Filipović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "796704": {
      "name": "Bruno Bogojević",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "940678": {
      "name": "Davor Matijaš",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1034817": {
      "name": "Kevin Čustović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1072702": {
      "name": "Renato Josipović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1187338": {
      "name": "Keenan Carole",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1190349": {
      "name": "Filip Braut",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1219010": {
      "name": "Tom Lacoux",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1284438": {
      "name": "Dušan Stevanović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1338941": {
      "name": "Patrik Mijić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1354243": {
      "name": "Gonçalo Costa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1384266": {
      "name": "Ognjen Bakić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1450782": {
-     "name": "Hadji Moustapha",
+     "name": "Hadji Issa Moustapha",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1525752": {
      "name": "Ante Kavelj",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1609037": {
      "name": "Bartol Kardum",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1619618": {
-     "name": "Wisdom Sule",
+     "name": "Sule Wisdom Aondowase",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1637449": {
      "name": "Luka Vrzić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1661594": {
      "name": "Ivan Cvijanović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1680001": {
      "name": "Medin Gashi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1717583": {
      "name": "Jakov Pranjić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1760056": {
      "name": "Juraj Frigan",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1794904": {
      "name": "Stjepan Kučiš",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1821741": {
      "name": "Tin Došen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1988571": {
      "name": "Mihael Kelava",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1996886": {
      "name": "Tomislav Prgomet",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2119679": {
      "name": "Elisandro Kožina",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []

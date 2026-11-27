@@ -1,7 +1,7 @@
 {
  "product": "europatipset",
  "month": "2026-11",
- "updatedAt": "2026-11-04T05:49:15.247Z",
+ "updatedAt": "2026-11-27T20:50:49.700Z",
  "items": {
   "europatipset-2621-1": {
    "id": "europatipset-2621-1",
@@ -1145,7 +1145,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "2",
+    "score": "1-2"
+   },
+   "settledAt": "2026-11-27T20:50:49.700Z"
   },
   "europatipset-2622-2": {
    "id": "europatipset-2622-2",
@@ -1223,7 +1227,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "2",
+    "score": "2-3"
+   },
+   "settledAt": "2026-11-27T20:50:49.700Z"
   },
   "europatipset-2622-3": {
    "id": "europatipset-2622-3",
@@ -1301,7 +1309,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "2-1"
+   },
+   "settledAt": "2026-11-27T20:50:49.700Z"
   },
   "europatipset-2622-4": {
    "id": "europatipset-2622-4",
@@ -1379,7 +1391,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "4-1"
+   },
+   "settledAt": "2026-11-27T20:50:49.700Z"
   },
   "europatipset-2622-5": {
    "id": "europatipset-2622-5",
@@ -1457,7 +1473,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "2",
+    "score": "1-2"
+   },
+   "settledAt": "2026-11-27T20:50:49.700Z"
   },
   "europatipset-2622-6": {
    "id": "europatipset-2622-6",
@@ -1535,7 +1555,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "2",
+    "score": "1-9"
+   },
+   "settledAt": "2026-11-27T20:50:49.700Z"
   },
   "europatipset-2622-7": {
    "id": "europatipset-2622-7",
@@ -1613,7 +1637,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "4-1"
+   },
+   "settledAt": "2026-11-27T20:50:49.700Z"
   },
   "europatipset-2622-8": {
    "id": "europatipset-2622-8",
@@ -1691,7 +1719,11 @@
     },
     "lineupStatus": "pending"
    },
-   "result": null
+   "result": {
+    "outcome": "2",
+    "score": "1-2"
+   },
+   "settledAt": "2026-11-27T20:50:49.700Z"
   },
   "europatipset-2622-9": {
    "id": "europatipset-2622-9",
@@ -1769,7 +1801,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "X",
+    "score": "3-3"
+   },
+   "settledAt": "2026-11-27T20:50:49.700Z"
   },
   "europatipset-2622-10": {
    "id": "europatipset-2622-10",
@@ -1847,7 +1883,11 @@
     },
     "lineupStatus": "pending"
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "2-0"
+   },
+   "settledAt": "2026-11-27T20:50:49.700Z"
   },
   "europatipset-2622-11": {
    "id": "europatipset-2622-11",
@@ -1925,7 +1965,11 @@
     },
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "2-0"
+   },
+   "settledAt": "2026-11-27T20:50:49.700Z"
   },
   "europatipset-2622-12": {
    "id": "europatipset-2622-12",
@@ -2003,7 +2047,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "1-0"
+   },
+   "settledAt": "2026-11-27T20:50:49.700Z"
   },
   "europatipset-2622-13": {
    "id": "europatipset-2622-13",
@@ -2069,6 +2117,1024 @@
      0.429,
      0.296,
      0.275
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "result": {
+    "outcome": "X",
+    "score": "0-0"
+   },
+   "settledAt": "2026-11-27T20:50:49.700Z"
+  },
+  "europatipset-2629-1": {
+   "id": "europatipset-2629-1",
+   "product": "europatipset",
+   "draw": 2629,
+   "event": 1,
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T17:30:00+01:00",
+   "league": "Premier League",
+   "home": "Arsenal",
+   "away": "Manchester City",
+   "firstAt": "2026-11-27T20:50:48.783Z",
+   "first": {
+    "probs": [
+     0.492,
+     0.276,
+     0.232
+    ],
+    "folk": [
+     0.54,
+     0.27,
+     0.19
+    ],
+    "odds": [
+     1.97,
+     3.95,
+     3.8
+    ],
+    "market": [
+     0.482,
+     0.26,
+     0.258
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-11-27T20:50:48.783Z",
+   "latest": {
+    "probs": [
+     0.492,
+     0.276,
+     0.232
+    ],
+    "folk": [
+     0.54,
+     0.27,
+     0.19
+    ],
+    "odds": [
+     1.97,
+     3.95,
+     3.8
+    ],
+    "market": [
+     0.482,
+     0.26,
+     0.258
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "europatipset-2629-2": {
+   "id": "europatipset-2629-2",
+   "product": "europatipset",
+   "draw": 2629,
+   "event": 2,
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T15:05:00+01:00",
+   "league": "Premier League",
+   "home": "Sunderland",
+   "away": "Tottenham",
+   "firstAt": "2026-11-27T20:50:48.783Z",
+   "first": {
+    "probs": [
+     0.362,
+     0.307,
+     0.331
+    ],
+    "folk": [
+     0.16,
+     0.25,
+     0.59
+    ],
+    "odds": [
+     3.85,
+     3.5,
+     2.1
+    ],
+    "market": [
+     0.232,
+     0.281,
+     0.487
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-11-27T20:50:48.783Z",
+   "latest": {
+    "probs": [
+     0.362,
+     0.307,
+     0.331
+    ],
+    "folk": [
+     0.16,
+     0.25,
+     0.59
+    ],
+    "odds": [
+     3.85,
+     3.5,
+     2.1
+    ],
+    "market": [
+     0.232,
+     0.281,
+     0.487
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "europatipset-2629-3": {
+   "id": "europatipset-2629-3",
+   "product": "europatipset",
+   "draw": 2629,
+   "event": 3,
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T15:05:00+01:00",
+   "league": "Premier League",
+   "home": "Brighton",
+   "away": "Newcastle",
+   "firstAt": "2026-11-27T20:50:48.783Z",
+   "first": {
+    "probs": [
+     0.604,
+     0.221,
+     0.175
+    ],
+    "folk": [
+     0.75,
+     0.15,
+     0.1
+    ],
+    "odds": [
+     1.57,
+     4.8,
+     5.6
+    ],
+    "market": [
+     0.611,
+     0.212,
+     0.177
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1",
+      "type": "Spik"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-11-27T20:50:48.783Z",
+   "latest": {
+    "probs": [
+     0.604,
+     0.221,
+     0.175
+    ],
+    "folk": [
+     0.75,
+     0.15,
+     0.1
+    ],
+    "odds": [
+     1.57,
+     4.8,
+     5.6
+    ],
+    "market": [
+     0.611,
+     0.212,
+     0.177
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1",
+      "type": "Spik"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "europatipset-2629-4": {
+   "id": "europatipset-2629-4",
+   "product": "europatipset",
+   "draw": 2629,
+   "event": 4,
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T15:05:00+01:00",
+   "league": "Premier League",
+   "home": "Crystal Palace",
+   "away": "Hull",
+   "firstAt": "2026-11-27T20:50:48.783Z",
+   "first": {
+    "probs": [
+     0.389,
+     0.26,
+     0.351
+    ],
+    "folk": [
+     0.52,
+     0.24,
+     0.24
+    ],
+    "odds": [
+     1.89,
+     3.9,
+     4.25
+    ],
+    "market": [
+     0.494,
+     0.257,
+     0.249
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-11-27T20:50:48.783Z",
+   "latest": {
+    "probs": [
+     0.389,
+     0.26,
+     0.351
+    ],
+    "folk": [
+     0.52,
+     0.24,
+     0.24
+    ],
+    "odds": [
+     1.89,
+     3.9,
+     4.25
+    ],
+    "market": [
+     0.494,
+     0.257,
+     0.249
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "europatipset-2629-5": {
+   "id": "europatipset-2629-5",
+   "product": "europatipset",
+   "draw": 2629,
+   "event": 5,
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T15:05:00+01:00",
+   "league": "Premier League",
+   "home": "Fulham",
+   "away": "Bournemouth",
+   "firstAt": "2026-11-27T20:50:48.783Z",
+   "first": {
+    "probs": [
+     0.323,
+     0.284,
+     0.393
+    ],
+    "folk": [
+     0.24,
+     0.25,
+     0.51
+    ],
+    "odds": [
+     2.8,
+     3.55,
+     2.6
+    ],
+    "market": [
+     0.334,
+     0.275,
+     0.391
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-11-27T20:50:48.783Z",
+   "latest": {
+    "probs": [
+     0.323,
+     0.284,
+     0.393
+    ],
+    "folk": [
+     0.24,
+     0.25,
+     0.51
+    ],
+    "odds": [
+     2.8,
+     3.55,
+     2.6
+    ],
+    "market": [
+     0.334,
+     0.275,
+     0.391
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "europatipset-2629-6": {
+   "id": "europatipset-2629-6",
+   "product": "europatipset",
+   "draw": 2629,
+   "event": 6,
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T20:45:00+01:00",
+   "league": "Serie A",
+   "home": "Como",
+   "away": "Juventus",
+   "firstAt": "2026-11-27T20:50:48.783Z",
+   "first": {
+    "probs": [
+     0.406,
+     0.306,
+     0.288
+    ],
+    "folk": [
+     0.48,
+     0.29,
+     0.23
+    ],
+    "odds": [
+     2.05,
+     3.75,
+     3.75
+    ],
+    "market": [
+     0.476,
+     0.275,
+     0.249
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-11-27T20:50:48.783Z",
+   "latest": {
+    "probs": [
+     0.406,
+     0.306,
+     0.288
+    ],
+    "folk": [
+     0.48,
+     0.29,
+     0.23
+    ],
+    "odds": [
+     2.05,
+     3.75,
+     3.75
+    ],
+    "market": [
+     0.476,
+     0.275,
+     0.249
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "result": null
+  },
+  "europatipset-2629-7": {
+   "id": "europatipset-2629-7",
+   "product": "europatipset",
+   "draw": 2629,
+   "event": 7,
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T21:00:00+01:00",
+   "league": "La Liga",
+   "home": "Real Sociedad",
+   "away": "Sevilla",
+   "firstAt": "2026-11-27T20:50:48.783Z",
+   "first": {
+    "probs": [
+     0.504,
+     0.241,
+     0.255
+    ],
+    "folk": [
+     0.65,
+     0.21,
+     0.14
+    ],
+    "odds": [
+     2.16,
+     3.75,
+     3.4
+    ],
+    "market": [
+     0.449,
+     0.256,
+     0.295
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-11-27T20:50:48.783Z",
+   "latest": {
+    "probs": [
+     0.504,
+     0.241,
+     0.255
+    ],
+    "folk": [
+     0.65,
+     0.21,
+     0.14
+    ],
+    "odds": [
+     2.16,
+     3.75,
+     3.4
+    ],
+    "market": [
+     0.449,
+     0.256,
+     0.295
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "result": null
+  },
+  "europatipset-2629-8": {
+   "id": "europatipset-2629-8",
+   "product": "europatipset",
+   "draw": 2629,
+   "event": 8,
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T19:30:00+01:00",
+   "league": "Bundesliga",
+   "home": "Dortmund",
+   "away": "Bayer Leverkusen",
+   "firstAt": "2026-11-27T20:50:48.783Z",
+   "first": {
+    "probs": [
+     0.522,
+     0.24,
+     0.238
+    ],
+    "folk": [
+     0.72,
+     0.15,
+     0.13
+    ],
+    "odds": [
+     2.15,
+     3.95,
+     3.3
+    ],
+    "market": [
+     0.457,
+     0.235,
+     0.308
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-11-27T20:50:48.783Z",
+   "latest": {
+    "probs": [
+     0.522,
+     0.24,
+     0.238
+    ],
+    "folk": [
+     0.72,
+     0.15,
+     0.13
+    ],
+    "odds": [
+     2.15,
+     3.95,
+     3.3
+    ],
+    "market": [
+     0.457,
+     0.235,
+     0.308
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "result": null
+  },
+  "europatipset-2629-9": {
+   "id": "europatipset-2629-9",
+   "product": "europatipset",
+   "draw": 2629,
+   "event": 9,
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T16:00:00+01:00",
+   "league": "Superligan",
+   "home": "FC Köpenhamn",
+   "away": "Midtjylland",
+   "firstAt": "2026-11-27T20:50:48.783Z",
+   "first": {
+    "probs": [
+     0.333,
+     0.333,
+     0.333
+    ],
+    "folk": [
+     0.53,
+     0.26,
+     0.21
+    ],
+    "odds": [
+     2.23,
+     3.75,
+     3.25
+    ],
+    "market": [
+     0.438,
+     0.261,
+     0.301
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "latestAt": "2026-11-27T20:50:48.783Z",
+   "latest": {
+    "probs": [
+     0.333,
+     0.333,
+     0.333
+    ],
+    "folk": [
+     0.53,
+     0.26,
+     0.21
+    ],
+    "odds": [
+     2.23,
+     3.75,
+     3.25
+    ],
+    "market": [
+     0.438,
+     0.261,
+     0.301
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "result": null
+  },
+  "europatipset-2629-10": {
+   "id": "europatipset-2629-10",
+   "product": "europatipset",
+   "draw": 2629,
+   "event": 10,
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T15:00:00+01:00",
+   "league": "Allsvenskan",
+   "home": "Västerås",
+   "away": "Hammarby",
+   "firstAt": "2026-11-27T20:50:48.783Z",
+   "first": {
+    "probs": [
+     0.265,
+     0.284,
+     0.451
+    ],
+    "folk": [
+     0.07,
+     0.12,
+     0.81
+    ],
+    "odds": [
+     11.5,
+     6.5,
+     1.27
+    ],
+    "market": [
+     0.085,
+     0.15,
+     0.766
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "latestAt": "2026-11-27T20:50:48.783Z",
+   "latest": {
+    "probs": [
+     0.265,
+     0.284,
+     0.451
+    ],
+    "folk": [
+     0.07,
+     0.12,
+     0.81
+    ],
+    "odds": [
+     11.5,
+     6.5,
+     1.27
+    ],
+    "market": [
+     0.085,
+     0.15,
+     0.766
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "result": null
+  },
+  "europatipset-2629-11": {
+   "id": "europatipset-2629-11",
+   "product": "europatipset",
+   "draw": 2629,
+   "event": 11,
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T15:00:00+01:00",
+   "league": "Allsvenskan",
+   "home": "IFK Göteborg",
+   "away": "Sirius",
+   "firstAt": "2026-11-27T20:50:48.783Z",
+   "first": {
+    "probs": [
+     0.351,
+     0.291,
+     0.358
+    ],
+    "folk": [
+     0.22,
+     0.22,
+     0.56
+    ],
+    "odds": [
+     3.85,
+     4.1,
+     1.89
+    ],
+    "market": [
+     0.252,
+     0.236,
+     0.512
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1",
+      "type": "Spik"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "latestAt": "2026-11-27T20:50:48.783Z",
+   "latest": {
+    "probs": [
+     0.351,
+     0.291,
+     0.358
+    ],
+    "folk": [
+     0.22,
+     0.22,
+     0.56
+    ],
+    "odds": [
+     3.85,
+     4.1,
+     1.89
+    ],
+    "market": [
+     0.252,
+     0.236,
+     0.512
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1",
+      "type": "Spik"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "result": null
+  },
+  "europatipset-2629-12": {
+   "id": "europatipset-2629-12",
+   "product": "europatipset",
+   "draw": 2629,
+   "event": 12,
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T15:00:00+01:00",
+   "league": "Allsvenskan",
+   "home": "Djurgården",
+   "away": "Häcken",
+   "firstAt": "2026-11-27T20:50:48.783Z",
+   "first": {
+    "probs": [
+     0.484,
+     0.279,
+     0.238
+    ],
+    "folk": [
+     0.53,
+     0.24,
+     0.23
+    ],
+    "odds": [
+     2.04,
+     4,
+     3.5
+    ],
+    "market": [
+     0.478,
+     0.244,
+     0.278
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "latestAt": "2026-11-27T20:50:48.783Z",
+   "latest": {
+    "probs": [
+     0.484,
+     0.279,
+     0.238
+    ],
+    "folk": [
+     0.53,
+     0.24,
+     0.23
+    ],
+    "odds": [
+     2.04,
+     4,
+     3.5
+    ],
+    "market": [
+     0.478,
+     0.244,
+     0.278
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "result": null
+  },
+  "europatipset-2629-13": {
+   "id": "europatipset-2629-13",
+   "product": "europatipset",
+   "draw": 2629,
+   "event": 13,
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T15:00:00+01:00",
+   "league": "Allsvenskan",
+   "home": "Degerfors",
+   "away": "Örgryte",
+   "firstAt": "2026-11-27T20:50:48.783Z",
+   "first": {
+    "probs": [
+     0.411,
+     0.288,
+     0.301
+    ],
+    "folk": [
+     0.42,
+     0.26,
+     0.32
+    ],
+    "odds": [
+     2.12,
+     3.6,
+     3.6
+    ],
+    "market": [
+     0.459,
+     0.27,
+     0.27
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "latestAt": "2026-11-27T20:50:48.783Z",
+   "latest": {
+    "probs": [
+     0.411,
+     0.288,
+     0.301
+    ],
+    "folk": [
+     0.42,
+     0.26,
+     0.32
+    ],
+    "odds": [
+     2.12,
+     3.6,
+     3.6
+    ],
+    "market": [
+     0.459,
+     0.27,
+     0.27
     ],
     "single": "1",
     "coupons": {

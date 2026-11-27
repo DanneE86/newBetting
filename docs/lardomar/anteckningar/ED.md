@@ -4,16 +4,16 @@ En fil per liga. Den automatiska delen visar hur tipsen gått och vad som blivit
 
 <!-- AUTO:START (skrivs om av scripts/tips-felanalys.mjs, ändra inte här) -->
 
-Uppdaterad 2026-11-04. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/ED.csv`.
+Uppdaterad 2026-11-27. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/ED.csv`.
 
 ### Tipsens träff (1X2, samma motor som live)
 
 | Säsong | Matcher | Träff | Väntat (tipsens procent) | Skillnad (z) | Alltid hemma | Missar: kryss / skräll | Styrs av |
 |---|---|---|---|---|---|---|---|
 | 2025/26 | 306 | 52,0 % | 52,4 % | −0,5 pe (−0,2) | 44,4 % | 80 / 67 | modell (inga odds) |
-| 2026/27 | 99 | 50,5 % | 48,3 % | +2,2 pe (0,4) | 34,3 % | 27 / 22 | modell (inga odds) |
+| 2026/27 | 117 | 48,7 % | 48,3 % | +0,5 pe (0,1) | 33,3 % | 30 / 30 | modell (inga odds) |
 
-Bedömning 2026/27: inom slumpen (z 0,4). Tipsen slår att alltid tippa hemma.
+Bedömning 2026/27: inom slumpen (z 0,1). Tipsen slår att alltid tippa hemma.
 
 ### Oddsfavoriten och kryssen per säsong
 
@@ -23,16 +23,16 @@ Bedömning 2026/27: inom slumpen (z 0,4). Tipsen slår att alltid tippa hemma.
 | 2023/24 | 306 | 58,5 % | 58,5 % | 0,0 | 24,8 % | 21,5 % | 1,4 |
 | 2024/25 | 306 | 55,2 % | 56,2 % | −0,3 | 25,2 % | 23,1 % | 0,9 |
 | 2025/26 | 306 | 52,9 % | 54,5 % | −0,6 | 26,1 % | 22,7 % | 1,4 |
-| 2026/27 | 99 | 50,5 % | 58,3 % | −1,6 | 27,3 % | 20,9 % | 1,6 |
+| 2026/27 | 117 | 50,4 % | 57,8 % | −1,7 | 25,6 % | 21,0 % | 1,2 |
 
 ### 2026/27: vad gick fel
 
-- Kryss: 27 av 99 (27,3 %) mot väntat 20,7 (z 1,6).
-- Hemmafavoriter vann 26 av 63 (väntat 37,7), bortafavoriter 24 av 36 (väntat 20,0), favoriter ≥ 60 % 30 av 48 (väntat 34,0).
-- Lag sämst mot oddsen (poäng mot förväntat): Nijmegen −7,0 (11 m), Willem II −6,4 (11 m), Den Haag −4,7 (11 m), Utrecht −1,8 (11 m).
-- Lag bäst mot oddsen: For Sittard +9,4 (11 m), Cambuur +5,2 (11 m), Heerenveen +2,5 (11 m), Feyenoord +1,4 (11 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
-- Grundmodellen och oddsen var oense i 6 matcher: grundmodellen rätt 3, oddsen rätt 2.
-- Dixon-Coles och oddsen var oense i 10 matcher: DC rätt 3.
+- Kryss: 30 av 117 (25,6 %) mot väntat 24,6 (z 1,2).
+- Hemmafavoriter vann 30 av 74 (väntat 44,0), bortafavoriter 29 av 43 (väntat 23,6), favoriter ≥ 60 % 34 av 53 (väntat 37,8).
+- Lag sämst mot oddsen (poäng mot förväntat): Willem II −6,8 (13 m), Nijmegen −6,1 (13 m), Utrecht −5,0 (13 m), Den Haag −3,5 (13 m).
+- Lag bäst mot oddsen: For Sittard +10,9 (13 m), Cambuur +6,6 (13 m), Heerenveen +6,1 (13 m), Zwolle +2,1 (13 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
+- Grundmodellen och oddsen var oense i 7 matcher: grundmodellen rätt 3, oddsen rätt 3.
+- Dixon-Coles och oddsen var oense i 12 matcher: DC rätt 3.
 
 ### Vad systemet kan missa: situationer mot öppningsoddsen
 
@@ -40,11 +40,11 @@ Favoritens vinst och kryss mot oddsens förväntan. Träning = före 2023/24, ko
 
 | Situation | n tr / ko | Favorit tr (z) | Favorit ko (z) | Kryss tr (z) | Kryss ko (z) | Bedömning |
 |---|---|---|---|---|---|---|
-| Bortafavorit | 637 / 364 | −1,0 pe (−0,5) | +0,9 pe (0,3) | +1,3 pe (0,8) | +0,9 pe (0,4) | ingen säker effekt |
+| Bortafavorit | 637 / 370 | −1,0 pe (−0,5) | +1,1 pe (0,4) | +1,3 pe (0,8) | +0,8 pe (0,4) | ingen säker effekt |
 | Omgång 1–5 | 276 / 187 | −1,2 pe (−0,4) | +2,3 pe (0,7) | +0,6 pe (0,3) | +1,0 pe (0,3) | ingen säker effekt |
-| Oddsen rör sig bort från favoriten (öppning → stängning) | 676 / 332 | −5,6 pe (−3,0) | −5,7 pe (−2,2) | +1,5 pe (0,9) | +6,3 pe (2,8) | bekräftad: favoriten överskattad |
-| Jämn match (favorit < 45 %) | 492 / 292 | −0,6 pe (−0,3) | −4,5 pe (−1,6) | +1,2 pe (0,6) | +3,5 pe (1,4) | ingen säker effekt |
-| Storfavorit (≥ 70 %) | 371 / 191 | +0,9 pe (0,4) | −0,5 pe (−0,2) | −0,6 pe (−0,3) | +3,4 pe (1,4) | ingen säker effekt |
+| Oddsen rör sig bort från favoriten (öppning → stängning) | 676 / 339 | −5,6 pe (−3,0) | −5,7 pe (−2,2) | +1,5 pe (0,9) | +6,3 pe (2,8) | bekräftad: favoriten överskattad |
+| Jämn match (favorit < 45 %) | 492 / 297 | −0,6 pe (−0,3) | −4,5 pe (−1,6) | +1,2 pe (0,6) | +3,4 pe (1,3) | ingen säker effekt |
+| Storfavorit (≥ 70 %) | 371 / 194 | +0,9 pe (0,4) | −0,7 pe (−0,2) | −0,6 pe (−0,3) | +3,2 pe (1,3) | ingen säker effekt |
 
 Oddsrörelser mot favoriten är redan inräknade när tipset bygger på de senaste oddsen (motorn läser om oddsen vid varje körning). Storfavoriters underskattning ändrar inte vilket tecken som tippas.
 

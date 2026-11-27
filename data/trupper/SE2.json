@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-04T05:49:32.008Z",
+ "updatedAt": "2026-11-27T20:51:08.390Z",
  "league": "SE2",
  "fotmobId": 168,
  "source": "FotMob",
@@ -33,12 +33,12 @@
      "name": "Hugo Fagerberg",
      "role": "keepers",
      "position": "GK",
-     "number": 40,
+     "number": 45,
      "age": 22,
      "born": "2004-05-04",
      "country": "Sweden",
      "height": null,
-     "value": null,
+     "value": 132451,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -63,25 +63,6 @@
      "assists": 0,
      "penalties": 0,
      "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2407908,
-     "name": "Jakob Simsek",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 2,
-     "age": 16,
-     "born": "2010-09-13",
-     "country": "Sweden",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -117,7 +98,7 @@
      "value": 167628,
      "rating": null,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
      "yellow": 1,
      "red": 0,
@@ -129,7 +110,7 @@
      "role": "defenders",
      "position": "CB,RB",
      "number": 23,
-     "age": 21,
+     "age": 22,
      "born": "2004-11-15",
      "country": "Norway",
      "height": 182,
@@ -184,7 +165,7 @@
      "id": 1197341,
      "name": "Fabian Holst-Larsen",
      "role": "defenders",
-     "position": "LB",
+     "position": "CB",
      "number": 30,
      "age": 21,
      "born": "2004-12-30",
@@ -288,7 +269,7 @@
      "value": 157008,
      "rating": null,
      "goals": 1,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
      "yellow": 1,
      "red": 0,
@@ -398,7 +379,7 @@
      "id": 800516,
      "name": "Ryan Nelson",
      "role": "attackers",
-     "position": "RW,CM",
+     "position": "CM,RW",
      "number": 8,
      "age": 29,
      "born": "1997-10-14",
@@ -444,7 +425,7 @@
      "height": null,
      "value": 192245,
      "rating": null,
-     "goals": 4,
+     "goals": 5,
      "assists": 5,
      "penalties": 0,
      "yellow": 1,
@@ -495,7 +476,7 @@
      "role": "attackers",
      "position": "ST",
      "number": 15,
-     "age": 19,
+     "age": 20,
      "born": "2006-11-23",
      "country": "Burkina Faso",
      "height": null,
@@ -520,7 +501,7 @@
      "height": null,
      "value": null,
      "rating": null,
-     "goals": 0,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -528,7 +509,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Eldar Abdulic",
@@ -539,132 +520,132 @@
     "169347": {
      "name": "David Mitov Nilsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "212831": {
      "name": "Christoffer Nyman",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "438780": {
      "name": "Alexander Fransson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "566157": {
      "name": "Filip Dagerstål",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "800516": {
      "name": "Ryan Nelson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "940290": {
      "name": "Viktor Christiansson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "956156": {
      "name": "Tim Prica",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "965713": {
      "name": "Ísak Sigurgeirsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1108990": {
      "name": "Anton Eriksson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1197341": {
      "name": "Fabian Holst-Larsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1281735": {
      "name": "Alexander Opsahl",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1338860": {
      "name": "Hugo Fagerberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1377463": {
      "name": "Jonas Weber",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1406298": {
      "name": "Noel Sernelius",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1412849": {
      "name": "Leo Lif",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1413151": {
      "name": "Moutaz Neffati",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1414417": {
      "name": "Elias Jemal",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1419413": {
      "name": "Ture Sandberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1429609": {
      "name": "Stephen Bolma",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1637865": {
      "name": "Albert Aleksanjan",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1693533": {
      "name": "Theo Krantz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1717372": {
      "name": "Axel Brönner",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1800427": {
      "name": "Kylian Seka",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1807796": {
      "name": "Viggo Fälth",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1821410": {
      "name": "Algot Hjelm",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1909453": {
      "name": "Mbaye Cisse",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1939768": {
      "name": "Victor Romanus",
@@ -683,6 +664,12 @@
      "name": "Victor Romanus",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "2407908",
+     "name": "Jakob Simsek",
+     "firstSeen": "2026-11-01",
+     "lastSeen": "2026-11-04"
     }
    ]
   },
@@ -801,7 +788,7 @@
      "goals": 1,
      "assists": 2,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 2,
      "red": 0,
      "injury": null
     },
@@ -815,7 +802,7 @@
      "born": "2005-07-18",
      "country": "Sweden",
      "height": null,
-     "value": null,
+     "value": 179759,
      "rating": null,
      "goals": 0,
      "assists": 1,
@@ -925,7 +912,7 @@
      "role": "midfielders",
      "position": "CM",
      "number": 18,
-     "age": 24,
+     "age": 25,
      "born": "2001-11-20",
      "country": "Ivory Coast",
      "height": 183,
@@ -1129,7 +1116,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Christoffer Andersson",
@@ -1145,117 +1132,117 @@
     "858728": {
      "name": "Godwin Aguda",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "980247": {
      "name": "Nils Bertilsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1016609": {
      "name": "William Videhult",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1034556": {
      "name": "Alexander Salo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1083226": {
      "name": "Melker Nilsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1126153": {
      "name": "Tim Stålheden",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1134262": {
      "name": "Gabriel Johansson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1156563": {
      "name": "Linus Borgström",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1172701": {
      "name": "Noel Hansson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1178397": {
      "name": "Hugo Komano",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1323910": {
      "name": "Lassina Sangaré",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1338756": {
      "name": "Gustav Lillienberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1351903": {
      "name": "Oskar Lindberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1352019": {
      "name": "Anton Andersson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1419412": {
      "name": "Argjend Miftari",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1457807": {
      "name": "Elias Mohammad",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1489395": {
      "name": "Ayo Rupia-Ellis",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1527127": {
      "name": "Hampus Källström",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1614745": {
      "name": "Lion Beqiri",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1733435": {
      "name": "Albin Andersson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1910042": {
      "name": "Wilton Ljunggren",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1946851": {
      "name": "Gazton Alexandersson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1979058": {
      "name": "Ted Fritiofsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -1344,7 +1331,7 @@
      "goals": 2,
      "assists": 3,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 4,
      "red": 0,
      "injury": null
     },
@@ -1382,7 +1369,7 @@
      "goals": 0,
      "assists": 2,
      "penalties": 0,
-     "yellow": 4,
+     "yellow": 5,
      "red": 0,
      "injury": null
     },
@@ -1494,7 +1481,7 @@
      "value": 72482,
      "rating": null,
      "goals": 3,
-     "assists": 7,
+     "assists": 8,
      "penalties": 0,
      "yellow": 3,
      "red": 0,
@@ -1555,7 +1542,7 @@
      "height": 180,
      "value": 130918,
      "rating": null,
-     "goals": 6,
+     "goals": 8,
      "assists": 3,
      "penalties": 1,
      "yellow": 5,
@@ -1577,7 +1564,7 @@
      "goals": 1,
      "assists": 2,
      "penalties": 0,
-     "yellow": 6,
+     "yellow": 7,
      "red": 0,
      "injury": null
     },
@@ -1623,7 +1610,7 @@
      "id": 892380,
      "name": "Laorent Shabani",
      "role": "attackers",
-     "position": "RW,LW",
+     "position": "LW,RW",
      "number": 9,
      "age": 27,
      "born": "1999-08-19",
@@ -1701,7 +1688,7 @@
      "role": "attackers",
      "position": "LW",
      "number": 19,
-     "age": 24,
+     "age": 25,
      "born": "2001-11-16",
      "country": "Sweden",
      "height": 180,
@@ -1791,7 +1778,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Victor Salwen",
@@ -1802,7 +1789,7 @@
     "258184": {
      "name": "Joakim Lindner",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "311261": {
      "name": "Oliver Silverholt",
@@ -1812,132 +1799,132 @@
     "330663": {
      "name": "Hampus Zackrisson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "864701": {
      "name": "Albin Winbo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "892380": {
      "name": "Laorent Shabani",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "895778": {
      "name": "Oscar Ekman",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "932289": {
      "name": "Erion Sadiku",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "932910": {
      "name": "Wilhelm Ärlig",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1031427": {
      "name": "Axel Vidjeskog",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1063330": {
      "name": "Anton Thorsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1078088": {
      "name": "Shanyder Borgelin",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1159058": {
      "name": "Niklas Dahlström",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1161871": {
      "name": "Emil Hellman",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1175947": {
      "name": "Lucas Kåhed",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1203828": {
      "name": "Daniel Strindholm",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1211421": {
      "name": "Noah Johansson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1231713": {
      "name": "Gustav Broman",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1246262": {
      "name": "Isak Vidjeskog",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1255070": {
      "name": "Oliver Alfonsi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1311389": {
      "name": "Lucas Sibelius",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1312012": {
      "name": "Edvin Tellgren",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1459918": {
      "name": "Oliver Brynéus",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1627301": {
      "name": "William Selvén",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1716518": {
      "name": "Nuurdin Ali Mohudin",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1716520": {
      "name": "Olle Werner",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1735113": {
      "name": "Jonathan Nilsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1980574": {
      "name": "Milan Kordik",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2130833": {
      "name": "Oliver Maartensson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -1998,7 +1985,7 @@
      "role": "keepers",
      "position": "GK",
      "number": 30,
-     "age": 42,
+     "age": 43,
      "born": "1983-11-15",
      "country": "Kenya",
      "height": 186,
@@ -2083,7 +2070,7 @@
      "goals": 0,
      "assists": 1,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 4,
      "red": 0,
      "injury": null
     },
@@ -2102,7 +2089,7 @@
      "goals": 1,
      "assists": 0,
      "penalties": 1,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -2235,7 +2222,7 @@
      "goals": 5,
      "assists": 3,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 4,
      "red": 0,
      "injury": null
     },
@@ -2319,7 +2306,7 @@
      "id": 1110551,
      "name": "Abel William Stensrud",
      "role": "attackers",
-     "position": "ST,LW",
+     "position": "ST",
      "number": 9,
      "age": 24,
      "born": "2002-05-23",
@@ -2392,7 +2379,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Nemanja Miljanović",
@@ -2403,107 +2390,107 @@
     "78522": {
      "name": "Arnold Origi Otieno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "438893": {
      "name": "Dennis Widgren",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "690103": {
      "name": "Simon Marklund",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "763228": {
      "name": "Curtis Edwards",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "935007": {
      "name": "Daniel Miljanović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1110551": {
      "name": "Abel William Stensrud",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1180031": {
      "name": "Jabir Abdihakim Ali",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1231769": {
      "name": "Yannick Adjoumani",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1256504": {
      "name": "Emil Özkan",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1269094": {
      "name": "Donald Molls Ntchamda",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1269942": {
      "name": "Amar Begić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1313682": {
      "name": "José Masllorens",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1350841": {
      "name": "Melker Uppenberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1351584": {
      "name": "Tyree Griffiths",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1362356": {
      "name": "Abdulla Qasem",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1366349": {
      "name": "Gustav Odenlind",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1387098": {
      "name": "Luka Božičković",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1388053": {
      "name": "Hugo Azzi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1584851": {
      "name": "Sunday Anyanwu",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1624607": {
      "name": "Rasmus Forsell",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1625360": {
      "name": "Jonathan Westerberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1761453": {
      "name": "Eseg Yossief Worke",
@@ -2513,12 +2500,12 @@
     "1916829": {
      "name": "Elliot Caarls",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1940001": {
      "name": "Mario Palomino",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -2634,7 +2621,7 @@
      "id": 1338730,
      "name": "Gustaf Bruzelius",
      "role": "defenders",
-     "position": "RB,CB",
+     "position": "RB",
      "number": 4,
      "age": 24,
      "born": "2002-08-24",
@@ -2664,7 +2651,7 @@
      "goals": 1,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 3,
      "red": 0,
      "injury": null
     },
@@ -2683,7 +2670,7 @@
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 3,
      "red": 1,
      "injury": null
     },
@@ -2710,7 +2697,7 @@
      "id": 1797378,
      "name": "Maximilian Milosevic",
      "role": "defenders",
-     "position": "Defender",
+     "position": "RB",
      "number": 28,
      "age": 19,
      "born": "2007-05-07",
@@ -2729,7 +2716,7 @@
      "id": 945623,
      "name": "Adam Egnell",
      "role": "midfielders",
-     "position": "CM,CAM,CDM",
+     "position": "CM,CAM",
      "number": 5,
      "age": 27,
      "born": "1999-09-30",
@@ -2778,7 +2765,7 @@
      "goals": 0,
      "assists": 2,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 4,
      "red": 0,
      "injury": null
     },
@@ -2822,7 +2809,7 @@
     },
     {
      "id": 1429380,
-     "name": "André Alvarez Perez",
+     "name": "André Álvarez Pérez",
      "role": "midfielders",
      "position": "CM,CDM",
      "number": 18,
@@ -2835,7 +2822,7 @@
      "goals": 0,
      "assists": 2,
      "penalties": 0,
-     "yellow": 10,
+     "yellow": 11,
      "red": 0,
      "injury": null
     },
@@ -2852,7 +2839,7 @@
      "value": 644476,
      "rating": null,
      "goals": 2,
-     "assists": 3,
+     "assists": 4,
      "penalties": 0,
      "yellow": 5,
      "red": 0,
@@ -2881,7 +2868,7 @@
      "id": 800502,
      "name": "Edi Sylisufaj",
      "role": "attackers",
-     "position": "ST",
+     "position": "ST,LW",
      "number": 9,
      "age": 26,
      "born": "2000-03-08",
@@ -2927,7 +2914,7 @@
      "height": null,
      "value": 139244,
      "rating": null,
-     "goals": 5,
+     "goals": 6,
      "assists": 1,
      "penalties": 0,
      "yellow": 0,
@@ -2938,7 +2925,7 @@
      "id": 932275,
      "name": "Kevin Jensen",
      "role": "attackers",
-     "position": "RW,LW,RB",
+     "position": "RW,LW",
      "number": 21,
      "age": 25,
      "born": "2001-06-15",
@@ -2992,7 +2979,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Robin Asterhed",
@@ -3003,97 +2990,97 @@
     "270847": {
      "name": "Amr Kaddoura",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "800502": {
      "name": "Edi Sylisufaj",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "879423": {
      "name": "Andreas Murbeck",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "922363": {
      "name": "Salomo Ojala",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "932275": {
      "name": "Kevin Jensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "945623": {
      "name": "Adam Egnell",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1178911": {
      "name": "Roni Arabaci",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1245292": {
      "name": "Tobias Karlsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1296416": {
      "name": "Allen Smajic",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1335636": {
      "name": "Mathias Andreasen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1338730": {
      "name": "Gustaf Bruzelius",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1342752": {
      "name": "Constantino Capotondi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1372307": {
      "name": "Enes Hebibovic",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1429380": {
-     "name": "André Alvarez Perez",
+     "name": "André Álvarez Pérez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1516275": {
      "name": "Marcus Pettersson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1532709": {
      "name": "Zakaria Loukili",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1611435": {
      "name": "Gustaf Westström",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1611438": {
      "name": "Max'Med Mohamed",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1661641": {
      "name": "Kota Sakurai",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1663288": {
      "name": "Christian Stark",
@@ -3103,27 +3090,27 @@
     "1699809": {
      "name": "Albin Andersson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1699879": {
      "name": "William Åkesson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1797378": {
      "name": "Maximilian Milosevic",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1911093": {
      "name": "Emmanuel Moungam",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2107106": {
      "name": "Viggo Benndoff",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -3383,7 +3370,7 @@
      "goals": 2,
      "assists": 2,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 2,
      "red": 0,
      "injury": null
     },
@@ -3486,7 +3473,7 @@
      "id": 1397828,
      "name": "Adam Engelbrektsson",
      "role": "midfielders",
-     "position": "RM",
+     "position": "RB",
      "number": 20,
      "age": 30,
      "born": "1996-08-23",
@@ -3543,7 +3530,7 @@
      "id": 876443,
      "name": "Oscar Iglicar Berntsson",
      "role": "attackers",
-     "position": "LW,ST,RW,LM",
+     "position": "LW,ST,LM,RW",
      "number": 8,
      "age": 29,
      "born": "1997-07-31",
@@ -3554,7 +3541,7 @@
      "goals": 2,
      "assists": 6,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 4,
      "red": 0,
      "injury": null
     },
@@ -3619,7 +3606,7 @@
      "id": 1608956,
      "name": "Olle Kjellman Olblad",
      "role": "attackers",
-     "position": "LW,CM,CAM,RW",
+     "position": "LW,CAM,RW",
      "number": 17,
      "age": 24,
      "born": "2002-06-19",
@@ -3638,7 +3625,7 @@
      "id": 1603428,
      "name": "Gustav Forssell",
      "role": "attackers",
-     "position": "RW,ST,CAM,CM",
+     "position": "RW,CAM,CM",
      "number": 18,
      "age": 26,
      "born": "2000-04-06",
@@ -3673,7 +3660,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Rikard Nilsson",
@@ -3684,132 +3671,132 @@
     "546534": {
      "name": "Morten Sætra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "876443": {
      "name": "Oscar Iglicar Berntsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "919852": {
      "name": "Jesper Merbom Adolfsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "923221": {
      "name": "Daniel Krezic",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1191937": {
      "name": "Leonardo Shahin",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1272348": {
      "name": "Philip Engelbrektsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1289179": {
      "name": "Hugo Engström",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1338899": {
      "name": "Filip Järlesand",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1351652": {
      "name": "Erik Hedenquist",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1395213": {
      "name": "Vincent Sundberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1397828": {
      "name": "Adam Engelbrektsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1418036": {
      "name": "Elias Forsberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1447825": {
      "name": "Gabriel Sandberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1457845": {
      "name": "Aulon Bitiqi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1457846": {
      "name": "Mattias Bahno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1477658": {
      "name": "Noel Hermansson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1504739": {
      "name": "Oliver Thoreson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1540779": {
      "name": "Esim Mehmed",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1603428": {
      "name": "Gustav Forssell",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1608956": {
      "name": "Olle Kjellman Olblad",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1624602": {
      "name": "Emmanuel Gono",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1685491": {
      "name": "Jimi Nikko",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1711512": {
      "name": "Awaka Djoro",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1717492": {
      "name": "Oskar Cotton",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1734064": {
      "name": "Rudi Vikström",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1781842": {
      "name": "Freddie Lantz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1917430": {
      "name": "Riane Haidar",
@@ -3819,12 +3806,12 @@
     "2025384": {
      "name": "Ahmad Daniel Alsaady",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2405821": {
      "name": "Timi Destiny",
      "firstSeen": "2026-10-25",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -3956,6 +3943,25 @@
      "injury": null
     },
     {
+     "id": 1980649,
+     "name": "Isak Jaerdler",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 7,
+     "age": 17,
+     "born": "2009-04-24",
+     "country": "Sweden",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 1,
+     "red": 0,
+     "injury": null
+    },
+    {
      "id": 1236143,
      "name": "Dennis Olsson",
      "role": "defenders",
@@ -4009,25 +4015,6 @@
      "assists": 1,
      "penalties": 0,
      "yellow": 4,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1980649,
-     "name": "Isak Jaerdler",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 18,
-     "age": 17,
-     "born": "2009-04-24",
-     "country": "Sweden",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -4233,7 +4220,7 @@
      "height": 176,
      "value": 460708,
      "rating": null,
-     "goals": 13,
+     "goals": 14,
      "assists": 4,
      "penalties": 3,
      "yellow": 5,
@@ -4253,7 +4240,7 @@
      "value": 604875,
      "rating": null,
      "goals": 6,
-     "assists": 4,
+     "assists": 5,
      "penalties": 0,
      "yellow": 5,
      "red": 0,
@@ -4265,7 +4252,7 @@
      "role": "attackers",
      "position": "LW,ST,RW,CM",
      "number": 19,
-     "age": 24,
+     "age": 25,
      "born": "2001-11-21",
      "country": "Finland",
      "height": null,
@@ -4336,7 +4323,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Daniel Friberg",
@@ -4347,7 +4334,7 @@
     "275734": {
      "name": "Christian Kouakou",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "631784": {
      "name": "Aapo Mäenpää",
@@ -4357,112 +4344,112 @@
     "657922": {
      "name": "Sebastian Starke Hedlund",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "759094": {
      "name": "Magnus Christensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "835949": {
      "name": "Tatu Varmanen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "866832": {
      "name": "Marinus Grandt",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "927877": {
      "name": "Daniel Ask",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "932272": {
      "name": "Axel Lindahl",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "948931": {
      "name": "Matias Tamminen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1109473": {
      "name": "Filip Olsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1152699": {
      "name": "Michael Hartmann",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1170951": {
      "name": "Mattis Adolfsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1186602": {
      "name": "Noah Söderberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1236143": {
      "name": "Dennis Olsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1245541": {
      "name": "Oscar Uddenäs",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1351565": {
      "name": "Samuel Burakovsky",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1401336": {
      "name": "William Thellsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1418943": {
      "name": "Raymond Adjei",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1455863": {
      "name": "Carl Lundahl Persson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1455864": {
      "name": "Hannes Bladh Pijaca",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1457808": {
      "name": "Kingsley Gyamfi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1484409": {
      "name": "Keyano Marrah",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1532138": {
      "name": "Kalipha Jawla",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1781304": {
      "name": "Vincent Lind",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1980647": {
      "name": "Leo Enzenross",
@@ -4472,17 +4459,17 @@
     "1980649": {
      "name": "Isak Jaerdler",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2025395": {
      "name": "Naid Ganovic",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2089825": {
      "name": "Noah Ayorinde",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -4499,6 +4486,729 @@
      "lastSeen": "2026-10-30"
     }
    ]
+  },
+  "Sandvikens IF": {
+   "fotmobName": "Sandvikens IF",
+   "fotmobId": 6241,
+   "coach": "Thomas Lagerlöf",
+   "players": [
+    {
+     "id": 1035301,
+     "name": "Hannes Sveijer",
+     "role": "keepers",
+     "position": "GK",
+     "number": 1,
+     "age": 24,
+     "born": "2002-04-28",
+     "country": "Sweden",
+     "height": 187,
+     "value": 76927,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 1,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1414490,
+     "name": "Adrian Persson",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": 27,
+     "age": 19,
+     "born": "2007-02-08",
+     "country": "Sweden",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1648951,
+     "name": "Mahmoud Kiki Kharsi",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": 29,
+     "age": 19,
+     "born": "2007-01-15",
+     "country": "Sweden",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1237637,
+     "name": "Otto Lindell",
+     "role": "keepers",
+     "position": "GK",
+     "number": 30,
+     "age": 24,
+     "born": "2002-03-16",
+     "country": "Sweden",
+     "height": null,
+     "value": 158261,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 2,
+     "red": 0,
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "unknown injury",
+      "source": "Transfermarkt"
+     }
+    },
+    {
+     "id": 570490,
+     "name": "Gustav Thörn",
+     "role": "defenders",
+     "position": "CB",
+     "number": 2,
+     "age": 29,
+     "born": "1997-03-11",
+     "country": "Sweden",
+     "height": 183,
+     "value": 50000,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 3,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1734861,
+     "name": "Viggo van der Laan",
+     "role": "defenders",
+     "position": "CB",
+     "number": 4,
+     "age": 20,
+     "born": "2006-04-12",
+     "country": "Sweden",
+     "height": null,
+     "value": 199138,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1372034,
+     "name": "Isac Lindholm",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 13,
+     "age": 22,
+     "born": "2004-11-11",
+     "country": "Sweden",
+     "height": null,
+     "value": 53591,
+     "rating": null,
+     "goals": 1,
+     "assists": 1,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 1,
+     "injury": null
+    },
+    {
+     "id": 1350864,
+     "name": "Wilhelm Nilsson",
+     "role": "defenders",
+     "position": "CB,LB",
+     "number": 17,
+     "age": 29,
+     "born": "1997-09-15",
+     "country": "Sweden",
+     "height": 183,
+     "value": 105596,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 3,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1780595,
+     "name": "Christopher Rogers",
+     "role": "defenders",
+     "position": "CB",
+     "number": 18,
+     "age": 20,
+     "born": "2006-01-01",
+     "country": "USA",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 1,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1160090,
+     "name": "Kasper Harletun",
+     "role": "defenders",
+     "position": "CB,RB",
+     "number": 23,
+     "age": 23,
+     "born": "2002-12-18",
+     "country": "Sweden",
+     "height": null,
+     "value": 150005,
+     "rating": null,
+     "goals": 1,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 4,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2356280,
+     "name": "Ilias Sangare",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 25,
+     "age": 18,
+     "born": "2008-05-17",
+     "country": "Ivory Coast",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1156461,
+     "name": "Linus Tagesson",
+     "role": "defenders",
+     "position": "RB,RM,RW",
+     "number": 26,
+     "age": 24,
+     "born": "2002-02-11",
+     "country": "Sweden",
+     "height": 178,
+     "value": 166160,
+     "rating": null,
+     "goals": 5,
+     "assists": 10,
+     "penalties": 0,
+     "yellow": 2,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1632384,
+     "name": "Oskar Löfström",
+     "role": "midfielders",
+     "position": "RB",
+     "number": 5,
+     "age": 22,
+     "born": "2004-06-29",
+     "country": "Sweden",
+     "height": 182,
+     "value": 215189,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1457857,
+     "name": "Liam Vabö",
+     "role": "midfielders",
+     "position": "CM",
+     "number": 6,
+     "age": 22,
+     "born": "2004-06-19",
+     "country": "Sweden",
+     "height": null,
+     "value": 50000,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 3,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1350886,
+     "name": "Mohammed Mahammed",
+     "role": "midfielders",
+     "position": "RW,CM,ST,CDM,CAM",
+     "number": 14,
+     "age": 29,
+     "born": "1997-09-26",
+     "country": "Sweden",
+     "height": null,
+     "value": 50000,
+     "rating": null,
+     "goals": 0,
+     "assists": 2,
+     "penalties": 0,
+     "yellow": 1,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1734849,
+     "name": "Fabian Andersson",
+     "role": "midfielders",
+     "position": "CM,CDM",
+     "number": 15,
+     "age": 20,
+     "born": "2006-04-11",
+     "country": "Sweden",
+     "height": null,
+     "value": 349966,
+     "rating": null,
+     "goals": 1,
+     "assists": 3,
+     "penalties": 0,
+     "yellow": 2,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1065346,
+     "name": "Mohammed Sadat",
+     "role": "midfielders",
+     "position": "LM,LB,CDM",
+     "number": 16,
+     "age": 27,
+     "born": "1999-08-20",
+     "country": "Ghana",
+     "height": null,
+     "value": 120293,
+     "rating": null,
+     "goals": 3,
+     "assists": 1,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1340891,
+     "name": "Adam Kiani",
+     "role": "midfielders",
+     "position": "CM,LB",
+     "number": 21,
+     "age": 23,
+     "born": "2003-03-18",
+     "country": "Sweden",
+     "height": null,
+     "value": 83395,
+     "rating": null,
+     "goals": 1,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 4,
+     "red": 0,
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Knee injury",
+      "source": "Transfermarkt"
+     }
+    },
+    {
+     "id": 1602355,
+     "name": "Daniel Bergman",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 22,
+     "age": 22,
+     "born": "2004-04-13",
+     "country": "Sweden",
+     "height": null,
+     "value": 171850,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 1,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1805117,
+     "name": "August Soederholm",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 24,
+     "age": 18,
+     "born": "2008-08-28",
+     "country": "Sweden",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1606365,
+     "name": "Yabets Yaliso Yaya",
+     "role": "midfielders",
+     "position": "LM",
+     "number": 24,
+     "age": 20,
+     "born": "2006-02-15",
+     "country": "Norway",
+     "height": null,
+     "value": 191413,
+     "rating": null,
+     "goals": 0,
+     "assists": 2,
+     "penalties": 0,
+     "yellow": 1,
+     "red": 1,
+     "injury": null
+    },
+    {
+     "id": 1722737,
+     "name": "Anton Lund",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 28,
+     "age": 20,
+     "born": "2006-05-13",
+     "country": "Sweden",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1134965,
+     "name": "Johan Arvidsson",
+     "role": "attackers",
+     "position": "LW,RM,CAM,ST,LM",
+     "number": 7,
+     "age": 26,
+     "born": "2000-02-25",
+     "country": "Sweden",
+     "height": null,
+     "value": 103923,
+     "rating": null,
+     "goals": 6,
+     "assists": 9,
+     "penalties": 1,
+     "yellow": 3,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 462530,
+     "name": "Karl Bohm",
+     "role": "attackers",
+     "position": "ST,CAM,LW",
+     "number": 8,
+     "age": 31,
+     "born": "1995-08-24",
+     "country": "Sweden",
+     "height": 177,
+     "value": 123078,
+     "rating": null,
+     "goals": 3,
+     "assists": 3,
+     "penalties": 0,
+     "yellow": 3,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1229519,
+     "name": "Christian Wagner",
+     "role": "attackers",
+     "position": "ST",
+     "number": 9,
+     "age": 23,
+     "born": "2003-02-13",
+     "country": "Denmark",
+     "height": 186,
+     "value": 370011,
+     "rating": null,
+     "goals": 19,
+     "assists": 1,
+     "penalties": 3,
+     "yellow": 2,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1167709,
+     "name": "Victor Backman",
+     "role": "attackers",
+     "position": "RW,LM",
+     "number": 11,
+     "age": 25,
+     "born": "2001-03-16",
+     "country": "Sweden",
+     "height": 168,
+     "value": 99210,
+     "rating": null,
+     "goals": 2,
+     "assists": 1,
+     "penalties": 0,
+     "yellow": 2,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1353667,
+     "name": "Alan Carleton",
+     "role": "attackers",
+     "position": "RW,LM,LW,CM,CDM,ST",
+     "number": 12,
+     "age": 21,
+     "born": "2005-03-20",
+     "country": "USA",
+     "height": 173,
+     "value": 218339,
+     "rating": null,
+     "goals": 4,
+     "assists": 8,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1458157,
+     "name": "Anomnachi Chidi",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 19,
+     "age": 22,
+     "born": "2004-07-13",
+     "country": "Sweden",
+     "height": null,
+     "value": 133248,
+     "rating": null,
+     "goals": 1,
+     "assists": 1,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1946217,
+     "name": "Nicholas Vainio",
+     "role": "attackers",
+     "position": "LW",
+     "number": 20,
+     "age": 18,
+     "born": "2008-09-11",
+     "country": "Finland",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    }
+   ],
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "coachHistory": [
+    {
+     "name": "Thomas Lagerlöf",
+     "firstSeen": "2026-09-28"
+    }
+   ],
+   "history": {
+    "462530": {
+     "name": "Karl Bohm",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "570490": {
+     "name": "Gustav Thörn",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1035301": {
+     "name": "Hannes Sveijer",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1065346": {
+     "name": "Mohammed Sadat",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1134965": {
+     "name": "Johan Arvidsson",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1156461": {
+     "name": "Linus Tagesson",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1160090": {
+     "name": "Kasper Harletun",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1167709": {
+     "name": "Victor Backman",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1229519": {
+     "name": "Christian Wagner",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1237637": {
+     "name": "Otto Lindell",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1340891": {
+     "name": "Adam Kiani",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1350864": {
+     "name": "Wilhelm Nilsson",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1350886": {
+     "name": "Mohammed Mahammed",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1353667": {
+     "name": "Alan Carleton",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1372034": {
+     "name": "Isac Lindholm",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1414490": {
+     "name": "Adrian Persson",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1457857": {
+     "name": "Liam Vabö",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1458157": {
+     "name": "Anomnachi Chidi",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1602355": {
+     "name": "Daniel Bergman",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1606365": {
+     "name": "Yabets Yaliso Yaya",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1632384": {
+     "name": "Oskar Löfström",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1648951": {
+     "name": "Mahmoud Kiki Kharsi",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1722737": {
+     "name": "Anton Lund",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1734849": {
+     "name": "Fabian Andersson",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1734861": {
+     "name": "Viggo van der Laan",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1780595": {
+     "name": "Christopher Rogers",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1805117": {
+     "name": "August Soederholm",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "1946217": {
+     "name": "Nicholas Vainio",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
+    },
+    "2356280": {
+     "name": "Ilias Sangare",
+     "firstSeen": "2026-10-22",
+     "lastSeen": "2026-11-27"
+    }
+   },
+   "left": []
   },
   "Nordic United FC": {
    "fotmobName": "Nordic United FC",
@@ -4529,7 +5239,7 @@
      "name": "Fahad Ghazala",
      "role": "keepers",
      "position": "Keeper",
-     "number": 30,
+     "number": 1,
      "age": 21,
      "born": "2005-03-24",
      "country": "Sweden",
@@ -4582,25 +5292,6 @@
      "injury": null
     },
     {
-     "id": 2426816,
-     "name": "Linus Keto",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 2,
-     "age": 0,
-     "born": null,
-     "country": "Sweden",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1087963,
      "name": "Matteus Behnan",
      "role": "defenders",
@@ -4636,32 +5327,18 @@
      "penalties": 0,
      "yellow": 3,
      "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2426819,
-     "name": "Johannes Oyal",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 4,
-     "age": 0,
-     "born": null,
-     "country": "Sweden",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Hamstring injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1441365,
      "name": "Liiban Abdirahman Abadid",
      "role": "defenders",
-     "position": "CB,RB",
+     "position": "CB",
      "number": 4,
      "age": 24,
      "born": "2002-07-09",
@@ -4680,7 +5357,7 @@
      "id": 1395934,
      "name": "Sammi Davis",
      "role": "defenders",
-     "position": "CB,RB",
+     "position": "CB",
      "number": 12,
      "age": 21,
      "born": "2005-05-11",
@@ -4834,7 +5511,7 @@
      "role": "midfielders",
      "position": "LM,ST",
      "number": 7,
-     "age": 26,
+     "age": 27,
      "born": "1999-11-04",
      "country": "Sweden",
      "height": null,
@@ -4889,7 +5566,7 @@
      "id": 1457802,
      "name": "Emanuel Swedi",
      "role": "midfielders",
-     "position": "RB,RM,RWB,CM",
+     "position": "RM,RB,CM,RWB",
      "number": 21,
      "age": 22,
      "born": "2003-12-16",
@@ -4900,7 +5577,7 @@
      "goals": 2,
      "assists": 3,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 3,
      "red": 0,
      "injury": null
     },
@@ -4973,7 +5650,7 @@
      "height": 177,
      "value": 89465,
      "rating": null,
-     "goals": 2,
+     "goals": 3,
      "assists": 1,
      "penalties": 1,
      "yellow": 4,
@@ -5019,7 +5696,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Steven Younan",
@@ -5030,27 +5707,27 @@
     "441548": {
      "name": "Elias Andersson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "444247": {
      "name": "William Eskelinen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "841787": {
      "name": "Elias Durmaz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "846284": {
      "name": "Gabriel Aphrem",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "858162": {
      "name": "Amar Eminovic",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1022440": {
      "name": "Jake Larsson",
@@ -5060,97 +5737,97 @@
     "1034568": {
      "name": "Jonathan Gürsac",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1087963": {
      "name": "Matteus Behnan",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1245840": {
      "name": "Mohammad Fazal",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1333171": {
      "name": "Aziz Harabi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1338749": {
      "name": "Theodor Johansson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1351944": {
      "name": "Amar Dževlan",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1352251": {
      "name": "Teo Grönborg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1395934": {
      "name": "Sammi Davis",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1441365": {
      "name": "Liiban Abdirahman Abadid",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1442510": {
      "name": "Adi Fisic",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1445431": {
      "name": "Angelo Melkemichel",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1457802": {
      "name": "Emanuel Swedi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1457839": {
      "name": "Shergo Shhab",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1457843": {
      "name": "Christian Aphrem",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1556730": {
      "name": "Nhome Daneyl",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1693253": {
      "name": "Ninos Issa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1767784": {
      "name": "Liam Nesvik-Andersson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1776467": {
      "name": "Lexus Ygberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1810204": {
      "name": "Alexander Lindgren",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1813345": {
      "name": "Carl Lennstroem",
@@ -5160,7 +5837,7 @@
     "1939879": {
      "name": "Fahad Ghazala",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2356791": {
      "name": "Philip Halef",
@@ -5207,731 +5884,20 @@
      "name": "Gabriel Alan",
      "firstSeen": "2026-10-20",
      "lastSeen": "2026-10-20"
+    },
+    {
+     "id": "2426816",
+     "name": "Linus Keto",
+     "firstSeen": "2026-11-01",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "2426819",
+     "name": "Johannes Oyal",
+     "firstSeen": "2026-11-01",
+     "lastSeen": "2026-11-04"
     }
    ]
-  },
-  "Sandvikens IF": {
-   "fotmobName": "Sandvikens IF",
-   "fotmobId": 6241,
-   "coach": "Thomas Lagerlöf",
-   "players": [
-    {
-     "id": 1035301,
-     "name": "Hannes Sveijer",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 24,
-     "born": "2002-04-28",
-     "country": "Sweden",
-     "height": 187,
-     "value": 76927,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1414490,
-     "name": "Adrian Persson",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 27,
-     "age": 19,
-     "born": "2007-02-08",
-     "country": "Sweden",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1648951,
-     "name": "Mahmoud Kiki Kharsi",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 29,
-     "age": 19,
-     "born": "2007-01-15",
-     "country": "Sweden",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1237637,
-     "name": "Otto Lindell",
-     "role": "keepers",
-     "position": "GK",
-     "number": 30,
-     "age": 24,
-     "born": "2002-03-16",
-     "country": "Sweden",
-     "height": null,
-     "value": 158261,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
-    },
-    {
-     "id": 570490,
-     "name": "Gustav Thörn",
-     "role": "defenders",
-     "position": "CB",
-     "number": 2,
-     "age": 29,
-     "born": "1997-03-11",
-     "country": "Sweden",
-     "height": 183,
-     "value": 50000,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 3,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1734861,
-     "name": "Viggo van der Laan",
-     "role": "defenders",
-     "position": "CB",
-     "number": 4,
-     "age": 20,
-     "born": "2006-04-12",
-     "country": "Sweden",
-     "height": null,
-     "value": 199138,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1372034,
-     "name": "Isac Lindholm",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 13,
-     "age": 21,
-     "born": "2004-11-11",
-     "country": "Sweden",
-     "height": null,
-     "value": 53591,
-     "rating": null,
-     "goals": 1,
-     "assists": 1,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 1,
-     "injury": null
-    },
-    {
-     "id": 1350864,
-     "name": "Wilhelm Nilsson",
-     "role": "defenders",
-     "position": "CB,LB",
-     "number": 17,
-     "age": 29,
-     "born": "1997-09-15",
-     "country": "Sweden",
-     "height": 183,
-     "value": 105596,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 3,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1780595,
-     "name": "Christopher Rogers",
-     "role": "defenders",
-     "position": "CB",
-     "number": 18,
-     "age": 20,
-     "born": "2006-01-01",
-     "country": "USA",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1160090,
-     "name": "Kasper Harletun",
-     "role": "defenders",
-     "position": "CB,RB",
-     "number": 23,
-     "age": 23,
-     "born": "2002-12-18",
-     "country": "Sweden",
-     "height": null,
-     "value": 150005,
-     "rating": null,
-     "goals": 1,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 4,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2356280,
-     "name": "Ilias Sangare",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 25,
-     "age": 18,
-     "born": "2008-05-17",
-     "country": "Ivory Coast",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1156461,
-     "name": "Linus Tagesson",
-     "role": "defenders",
-     "position": "RB,RM,RW",
-     "number": 26,
-     "age": 24,
-     "born": "2002-02-11",
-     "country": "Sweden",
-     "height": 178,
-     "value": 166160,
-     "rating": null,
-     "goals": 4,
-     "assists": 9,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1632384,
-     "name": "Oskar Löfström",
-     "role": "midfielders",
-     "position": "RB",
-     "number": 5,
-     "age": 22,
-     "born": "2004-06-29",
-     "country": "Sweden",
-     "height": 182,
-     "value": 215189,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1457857,
-     "name": "Liam Vabö",
-     "role": "midfielders",
-     "position": "CM",
-     "number": 6,
-     "age": 22,
-     "born": "2004-06-19",
-     "country": "Sweden",
-     "height": null,
-     "value": 50000,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 3,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1350886,
-     "name": "Mohammed Mahammed",
-     "role": "midfielders",
-     "position": "RW,CM,ST,CDM,CAM",
-     "number": 14,
-     "age": 29,
-     "born": "1997-09-26",
-     "country": "Sweden",
-     "height": null,
-     "value": 50000,
-     "rating": null,
-     "goals": 0,
-     "assists": 2,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1734849,
-     "name": "Fabian Andersson",
-     "role": "midfielders",
-     "position": "CM,CDM",
-     "number": 15,
-     "age": 20,
-     "born": "2006-04-11",
-     "country": "Sweden",
-     "height": null,
-     "value": 349966,
-     "rating": null,
-     "goals": 1,
-     "assists": 3,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1065346,
-     "name": "Mohammed Sadat",
-     "role": "midfielders",
-     "position": "LM,LB,CDM",
-     "number": 16,
-     "age": 27,
-     "born": "1999-08-20",
-     "country": "Ghana",
-     "height": null,
-     "value": 120293,
-     "rating": null,
-     "goals": 3,
-     "assists": 1,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1340891,
-     "name": "Adam Kiani",
-     "role": "midfielders",
-     "position": "CM,LB",
-     "number": 21,
-     "age": 23,
-     "born": "2003-03-18",
-     "country": "Sweden",
-     "height": null,
-     "value": 83395,
-     "rating": null,
-     "goals": 1,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 4,
-     "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Knee injury",
-      "source": "Transfermarkt"
-     }
-    },
-    {
-     "id": 1602355,
-     "name": "Daniel Bergman",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": 22,
-     "age": 22,
-     "born": "2004-04-13",
-     "country": "Sweden",
-     "height": null,
-     "value": 171850,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1805117,
-     "name": "August Soederholm",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 24,
-     "age": 18,
-     "born": "2008-08-28",
-     "country": "Sweden",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1606365,
-     "name": "Yabets Yaliso Yaya",
-     "role": "midfielders",
-     "position": "LM",
-     "number": 24,
-     "age": 20,
-     "born": "2006-02-15",
-     "country": "Norway",
-     "height": null,
-     "value": 191413,
-     "rating": null,
-     "goals": 0,
-     "assists": 2,
-     "penalties": 0,
-     "yellow": 1,
-     "red": 1,
-     "injury": null
-    },
-    {
-     "id": 1722737,
-     "name": "Anton Lund",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 28,
-     "age": 20,
-     "born": "2006-05-13",
-     "country": "Sweden",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1134965,
-     "name": "Johan Arvidsson",
-     "role": "attackers",
-     "position": "LW,RM,CAM,ST,LM",
-     "number": 7,
-     "age": 26,
-     "born": "2000-02-25",
-     "country": "Sweden",
-     "height": null,
-     "value": 103923,
-     "rating": null,
-     "goals": 6,
-     "assists": 7,
-     "penalties": 1,
-     "yellow": 3,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 462530,
-     "name": "Karl Bohm",
-     "role": "attackers",
-     "position": "ST,CAM,LW",
-     "number": 8,
-     "age": 31,
-     "born": "1995-08-24",
-     "country": "Sweden",
-     "height": 177,
-     "value": 123078,
-     "rating": null,
-     "goals": 3,
-     "assists": 3,
-     "penalties": 0,
-     "yellow": 3,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1229519,
-     "name": "Christian Wagner",
-     "role": "attackers",
-     "position": "ST",
-     "number": 9,
-     "age": 23,
-     "born": "2003-02-13",
-     "country": "Denmark",
-     "height": 186,
-     "value": 370011,
-     "rating": null,
-     "goals": 17,
-     "assists": 1,
-     "penalties": 3,
-     "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1167709,
-     "name": "Victor Backman",
-     "role": "attackers",
-     "position": "RW,LM",
-     "number": 11,
-     "age": 25,
-     "born": "2001-03-16",
-     "country": "Sweden",
-     "height": 168,
-     "value": 99210,
-     "rating": null,
-     "goals": 2,
-     "assists": 1,
-     "penalties": 0,
-     "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1353667,
-     "name": "Alan Carleton",
-     "role": "attackers",
-     "position": "RW,LM,LW,CM,CDM,ST",
-     "number": 12,
-     "age": 21,
-     "born": "2005-03-20",
-     "country": "USA",
-     "height": 173,
-     "value": 218339,
-     "rating": null,
-     "goals": 4,
-     "assists": 8,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1458157,
-     "name": "Anomnachi Chidi",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 19,
-     "age": 22,
-     "born": "2004-07-13",
-     "country": "Sweden",
-     "height": null,
-     "value": 133248,
-     "rating": null,
-     "goals": 1,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1946217,
-     "name": "Nicholas Vainio",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 20,
-     "age": 18,
-     "born": "2008-09-11",
-     "country": "Finland",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    }
-   ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
-   "coachHistory": [
-    {
-     "name": "Thomas Lagerlöf",
-     "firstSeen": "2026-09-28"
-    }
-   ],
-   "history": {
-    "462530": {
-     "name": "Karl Bohm",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "570490": {
-     "name": "Gustav Thörn",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1035301": {
-     "name": "Hannes Sveijer",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1065346": {
-     "name": "Mohammed Sadat",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1134965": {
-     "name": "Johan Arvidsson",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1156461": {
-     "name": "Linus Tagesson",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1160090": {
-     "name": "Kasper Harletun",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1167709": {
-     "name": "Victor Backman",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1229519": {
-     "name": "Christian Wagner",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1237637": {
-     "name": "Otto Lindell",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1340891": {
-     "name": "Adam Kiani",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1350864": {
-     "name": "Wilhelm Nilsson",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1350886": {
-     "name": "Mohammed Mahammed",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1353667": {
-     "name": "Alan Carleton",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1372034": {
-     "name": "Isac Lindholm",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1414490": {
-     "name": "Adrian Persson",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1457857": {
-     "name": "Liam Vabö",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1458157": {
-     "name": "Anomnachi Chidi",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1602355": {
-     "name": "Daniel Bergman",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1606365": {
-     "name": "Yabets Yaliso Yaya",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1632384": {
-     "name": "Oskar Löfström",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1648951": {
-     "name": "Mahmoud Kiki Kharsi",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1722737": {
-     "name": "Anton Lund",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1734849": {
-     "name": "Fabian Andersson",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1734861": {
-     "name": "Viggo van der Laan",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1780595": {
-     "name": "Christopher Rogers",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1805117": {
-     "name": "August Soederholm",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1946217": {
-     "name": "Nicholas Vainio",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "2356280": {
-     "name": "Ilias Sangare",
-     "firstSeen": "2026-10-22",
-     "lastSeen": "2026-11-04"
-    }
-   },
-   "left": []
   },
   "IFK Värnamo": {
    "fotmobName": "IFK Värnamo",
@@ -6029,7 +5995,7 @@
      "goals": 3,
      "assists": 3,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 3,
      "red": 1,
      "injury": null
     },
@@ -6067,7 +6033,7 @@
      "goals": 0,
      "assists": 1,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 2,
      "red": 0,
      "injury": null
     },
@@ -6229,7 +6195,7 @@
      "role": "midfielders",
      "position": "CM",
      "number": 13,
-     "age": 20,
+     "age": 21,
      "born": "2005-11-10",
      "country": "Sweden",
      "height": 184,
@@ -6238,7 +6204,7 @@
      "goals": 0,
      "assists": 2,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 3,
      "red": 0,
      "injury": null
     },
@@ -6284,7 +6250,7 @@
      "id": 255221,
      "name": "Simon Thern",
      "role": "midfielders",
-     "position": "CM,CDM",
+     "position": "CM",
      "number": 22,
      "age": 34,
      "born": "1992-09-18",
@@ -6417,7 +6383,7 @@
      "id": 237629,
      "name": "Marcus Antonsson",
      "role": "attackers",
-     "position": "ST,CM",
+     "position": "ST",
      "number": 14,
      "age": 35,
      "born": "1991-05-08",
@@ -6428,7 +6394,7 @@
      "goals": 7,
      "assists": 2,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 2,
      "red": 0,
      "injury": null
     },
@@ -6452,7 +6418,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Kim Bergstrand",
@@ -6463,72 +6429,72 @@
     "237629": {
      "name": "Marcus Antonsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "255221": {
      "name": "Simon Thern",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "258226": {
      "name": "Viktor Claesson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "261427": {
      "name": "Doug Bergqvist",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "682428": {
      "name": "Carl Johansson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "759579": {
      "name": "Hugo Keto",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "809553": {
      "name": "Axel Björnström",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "892419": {
      "name": "Hugo Andersson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "941539": {
      "name": "Samuel Ohlsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1056476": {
      "name": "Kai Meriluoto",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1079824": {
      "name": "Arash Motaraghebjafarpour",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1080982": {
      "name": "Logi Róbertsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1157897": {
      "name": "Ishaq Abdulrazak",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1214159": {
      "name": "Johan Rapp",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1339435": {
      "name": "Souleymane Coulibaly",
@@ -6538,42 +6504,42 @@
     "1373206": {
      "name": "Liam Selin",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1441945": {
      "name": "August Ljungberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1447799": {
      "name": "Sigge Jansson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1556195": {
      "name": "Fred Božičević",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1612777": {
      "name": "Zakarias Råvik",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1612928": {
      "name": "Hugo Andersson Mella",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1613135": {
      "name": "Calle Johansson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1635933": {
      "name": "Malcom Moulare",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1658825": {
      "name": "Antonio Kujundžić",
@@ -6588,12 +6554,12 @@
     "1802796": {
      "name": "Armandas Raudonis",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1833171": {
      "name": "Mamadou Diallo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1939778": {
      "name": "Blazej Sapielak",
@@ -6603,17 +6569,17 @@
     "1941163": {
      "name": "Mohamed Kamara",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1962152": {
      "name": "Benjamin Zulovic",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2121260": {
      "name": "Musa Akinfewa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -6690,7 +6656,7 @@
      "id": 1170984,
      "name": "Femi Awodesu",
      "role": "defenders",
-     "position": "CB",
+     "position": "CB,RB",
      "number": 2,
      "age": 25,
      "born": "2001-04-05",
@@ -6776,6 +6742,25 @@
      "rating": null,
      "goals": 1,
      "assists": 0,
+     "penalties": 0,
+     "yellow": 2,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1970610,
+     "name": "Lino Wernberg Hyppaenen",
+     "role": "defenders",
+     "position": "CB",
+     "number": 42,
+     "age": 17,
+     "born": "2009-01-26",
+     "country": "Sweden",
+     "height": null,
+     "value": 513685,
+     "rating": null,
+     "goals": 1,
+     "assists": 1,
      "penalties": 0,
      "yellow": 2,
      "red": 0,
@@ -6901,7 +6886,7 @@
      "goals": 1,
      "assists": 2,
      "penalties": 0,
-     "yellow": 3,
+     "yellow": 4,
      "red": 0,
      "injury": null
     },
@@ -6936,7 +6921,7 @@
      "height": null,
      "value": 159893,
      "rating": null,
-     "goals": 0,
+     "goals": 1,
      "assists": 2,
      "penalties": 0,
      "yellow": 2,
@@ -7116,7 +7101,7 @@
     },
     {
      "id": 1777466,
-     "name": "Lucas Persson",
+     "name": "Lucas Landgren Persson",
      "role": "attackers",
      "position": "ST",
      "number": 19,
@@ -7134,7 +7119,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Mikael Stahre",
@@ -7145,107 +7130,107 @@
     "258220": {
      "name": "Loret Sadiku",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "439064": {
      "name": "Johan Brattberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "752843": {
      "name": "Erik Lindell",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "767776": {
      "name": "Max Svensson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "919849": {
      "name": "Julian Larsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "924719": {
      "name": "Marcus Gudmann",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "941853": {
      "name": "Jakob Voelkerling Persson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "956608": {
      "name": "Alexander Johansson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1170984": {
      "name": "Femi Awodesu",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1176771": {
      "name": "Samuel Asoma",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1180935": {
      "name": "Leo Hedenberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1193350": {
      "name": "Timothé Rupil",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1227686": {
      "name": "Simon Bengtsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1362290": {
      "name": "Amin Al-Hamawi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1412196": {
      "name": "Alexander Fesshaie Beraki",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1433866": {
      "name": "Lukas Kjellnäs",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1466564": {
      "name": "Demba N'Diaye",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1485160": {
      "name": "Daouda Amadou",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1608921": {
      "name": "Osman Addo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1617036": {
      "name": "Emil Rådahl",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1625486": {
      "name": "Adam Akimey",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1676320": {
      "name": "Harold Romana",
@@ -7255,17 +7240,17 @@
     "1718166": {
      "name": "Ture Goerefaelt",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1777466": {
-     "name": "Lucas Persson",
+     "name": "Lucas Landgren Persson",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1910755": {
      "name": "Jonathan Hasselqvist",
      "firstSeen": "2026-11-04",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1910759": {
      "name": "Sam-Ely Bomboko",
@@ -7275,12 +7260,12 @@
     "1917232": {
      "name": "Clancy Biten",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1970610": {
      "name": "Lino Wernberg Hyppaenen",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-10-30"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -7295,12 +7280,6 @@
      "name": "Sam-Ely Bomboko",
      "firstSeen": "2026-10-20",
      "lastSeen": "2026-10-20"
-    },
-    {
-     "id": "1970610",
-     "name": "Lino Wernberg Hyppaenen",
-     "firstSeen": "2026-10-20",
-     "lastSeen": "2026-10-30"
     }
    ]
   },
@@ -7427,7 +7406,7 @@
      "id": 1441367,
      "name": "Emilio Reljanovic",
      "role": "defenders",
-     "position": "RB,LB,LM,CB",
+     "position": "RB,LB,LM,RM,CB",
      "number": 16,
      "age": 25,
      "born": "2001-08-14",
@@ -7496,25 +7475,6 @@
      "assists": 1,
      "penalties": 0,
      "yellow": 2,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2429383,
-     "name": "Linus Nilsson",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 45,
-     "age": 16,
-     "born": "2010-10-21",
-     "country": "Sweden",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -7609,7 +7569,7 @@
      "goals": 2,
      "assists": 1,
      "penalties": 0,
-     "yellow": 6,
+     "yellow": 7,
      "red": 0,
      "injury": null
     },
@@ -7723,7 +7683,7 @@
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 2,
      "red": 0,
      "injury": null
     },
@@ -7731,7 +7691,7 @@
      "id": 1136688,
      "name": "Daniel Ljung",
      "role": "midfielders",
-     "position": "CAM,CM,CDM,LW,ST",
+     "position": "CAM,CM,CDM,ST",
      "number": 71,
      "age": 27,
      "born": "1998-11-29",
@@ -7740,9 +7700,9 @@
      "value": 64250,
      "rating": null,
      "goals": 4,
-     "assists": 4,
+     "assists": 5,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 3,
      "red": 0,
      "injury": null
     },
@@ -7796,7 +7756,7 @@
      "height": null,
      "value": 180835,
      "rating": null,
-     "goals": 3,
+     "goals": 4,
      "assists": 3,
      "penalties": 0,
      "yellow": 4,
@@ -7880,7 +7840,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Tor-Arne Fredheim",
@@ -7891,147 +7851,147 @@
     "797799": {
      "name": "Samuel Adrian",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "836982": {
      "name": "Filip Örnblom",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1127036": {
      "name": "Jonathan Liljedahl",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1129360": {
      "name": "Cameron Hogg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1136688": {
      "name": "Daniel Ljung",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1165174": {
      "name": "William Henriksson-Liljedahl",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1176203": {
      "name": "Gideon Mensah",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1245701": {
      "name": "Filip Ambrož",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1290296": {
      "name": "Lukas Eriksson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1316358": {
      "name": "David Frisk",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1379436": {
      "name": "Ivan Maric",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1406864": {
      "name": "Lukas Lindholm Corner",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1410901": {
      "name": "William Nilsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1441367": {
      "name": "Emilio Reljanovic",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1457383": {
      "name": "Isaac Shears",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1457815": {
      "name": "Gustav Hedin",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1504337": {
      "name": "Elton Hedström",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1524627": {
      "name": "Vilmer Tyrén",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1573174": {
      "name": "Rasmus Nåfors Dahlin",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1626927": {
      "name": "Mehmet Uzel",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1677227": {
      "name": "Samuel Hoegblom",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1680139": {
      "name": "Ludvig Jagdell",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1724534": {
      "name": "Alfons Borén",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1735222": {
      "name": "Daniel Lagerloef",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1735229": {
      "name": "Alex Rasheed",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1735232": {
      "name": "Alexander Bjoerk",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1735235": {
      "name": "Ailo Zackrisson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1764414": {
      "name": "Hugo Borstam",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1800438": {
      "name": "Shakur Omar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2429383": {
      "name": "Linus Nilsson",
@@ -8039,7 +7999,14 @@
      "lastSeen": "2026-11-04"
     }
    },
-   "left": []
+   "left": [
+    {
+     "id": "2429383",
+     "name": "Linus Nilsson",
+     "firstSeen": "2026-11-01",
+     "lastSeen": "2026-11-04"
+    }
+   ]
   },
   "Örebro": {
    "fotmobName": "Örebro",
@@ -8052,7 +8019,7 @@
      "role": "keepers",
      "position": "GK",
      "number": 30,
-     "age": 19,
+     "age": 20,
      "born": "2006-11-08",
      "country": "Sweden",
      "height": null,
@@ -8188,7 +8155,7 @@
      "id": 1192409,
      "name": "Dino Salihović",
      "role": "defenders",
-     "position": "RWB",
+     "position": "RB",
      "number": 12,
      "age": 23,
      "born": "2002-12-02",
@@ -8228,7 +8195,7 @@
      "role": "defenders",
      "position": "RB,CM",
      "number": 16,
-     "age": 25,
+     "age": 26,
      "born": "2000-11-07",
      "country": "Sweden",
      "height": null,
@@ -8285,7 +8252,7 @@
      "role": "defenders",
      "position": "RB",
      "number": 22,
-     "age": 21,
+     "age": 22,
      "born": "2004-11-11",
      "country": "Australia",
      "height": 176,
@@ -8370,7 +8337,7 @@
      "goals": 2,
      "assists": 1,
      "penalties": 0,
-     "yellow": 2,
+     "yellow": 3,
      "red": 0,
      "injury": null
     },
@@ -8424,7 +8391,7 @@
      "height": null,
      "value": 168433,
      "rating": null,
-     "goals": 0,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 1,
@@ -8435,7 +8402,7 @@
      "id": 1355797,
      "name": "Antonio Yakoub",
      "role": "midfielders",
-     "position": "RM,ST,RW,CM,CAM",
+     "position": "RM,ST,RW,CM,CAM,LM",
      "number": 9,
      "age": 24,
      "born": "2002-06-12",
@@ -8539,7 +8506,7 @@
      "value": 67576,
      "rating": null,
      "goals": 3,
-     "assists": 7,
+     "assists": 8,
      "penalties": 0,
      "yellow": 4,
      "red": 0,
@@ -8568,7 +8535,7 @@
      "id": 255430,
      "name": "Ahmed Yasin",
      "role": "attackers",
-     "position": "ST,LW,LM,RM,LWB,CAM",
+     "position": "LW,LM,ST,RM,LWB,CAM",
      "number": 99,
      "age": 35,
      "born": "1991-04-22",
@@ -8584,7 +8551,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Rikard Norling",
@@ -8595,142 +8562,142 @@
     "255430": {
      "name": "Ahmed Yasin",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "269814": {
      "name": "Kalle Holmberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "451909": {
      "name": "Erdal Rakip",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "490541": {
      "name": "Max Watson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "553780": {
      "name": "Jacob Ortmark",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "749864": {
      "name": "Rasmus Wiedesheim-Paul",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "776247": {
      "name": "Chovanie Amatkarijo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "932277": {
      "name": "Jetmir Haliti",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "939681": {
      "name": "Christopher Redenstrand",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "940315": {
      "name": "Manasse Kusu",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1026063": {
      "name": "Erik McCue",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1113805": {
      "name": "Jakub Ojrzyński",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1142193": {
      "name": "John Stenberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1192409": {
      "name": "Dino Salihović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1203909": {
      "name": "Samuel Wikman",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1353009": {
      "name": "Hampus Söderström",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1355797": {
      "name": "Antonio Yakoub",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1356197": {
      "name": "Buster Runheim",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1398823": {
      "name": "Alai Ghasem",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1565712": {
      "name": "Giuseppe Bovalina",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1580117": {
      "name": "Victor Sandberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1716641": {
      "name": "Lowe Astvald",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1720204": {
      "name": "Nils Larsson",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1776908": {
      "name": "Hasan Dana",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1909295": {
      "name": "Edwin Ibrahimbegovic",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1910033": {
      "name": "Amer Zeljkovic",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1918560": {
      "name": "Fabian Wahlstroem",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1921232": {
      "name": "Neo Almkvist",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []
@@ -8847,7 +8814,7 @@
      "height": null,
      "value": 102875,
      "rating": null,
-     "goals": 0,
+     "goals": 1,
      "assists": 1,
      "penalties": 0,
      "yellow": 5,
@@ -8884,25 +8851,6 @@
      "country": "Sweden",
      "height": null,
      "value": 316794,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2426818,
-     "name": "Ibrahima Dembele",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 20,
-     "age": 0,
-     "born": null,
-     "country": "Senegal",
-     "height": null,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -9029,7 +8977,7 @@
      "id": 748863,
      "name": "Kevin Liimatainen",
      "role": "midfielders",
-     "position": "RM,ST",
+     "position": "RM,ST,LM",
      "number": 11,
      "age": 25,
      "born": "2001-02-25",
@@ -9097,7 +9045,7 @@
      "goals": 2,
      "assists": 0,
      "penalties": 0,
-     "yellow": 5,
+     "yellow": 6,
      "red": 0,
      "injury": null
     },
@@ -9111,6 +9059,25 @@
      "born": "2005-02-01",
      "country": "Sweden",
      "height": 180,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2426818,
+     "name": "Ibrahima Dembele",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 20,
+     "age": 0,
+     "born": null,
+     "country": "Senegal",
+     "height": null,
      "value": null,
      "rating": null,
      "goals": 0,
@@ -9209,7 +9176,7 @@
      "value": null,
      "rating": null,
      "goals": 6,
-     "assists": 3,
+     "assists": 4,
      "penalties": 0,
      "yellow": 8,
      "red": 0,
@@ -9221,7 +9188,7 @@
      "role": "attackers",
      "position": "Attacker",
      "number": 15,
-     "age": 19,
+     "age": 20,
      "born": "2006-11-22",
      "country": "Portugal",
      "height": null,
@@ -9269,11 +9236,11 @@
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
-     "red": 0,
+     "red": 1,
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Tobias Linderoth",
@@ -9284,72 +9251,72 @@
     "748863": {
      "name": "Kevin Liimatainen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "934009": {
      "name": "Tim Svensson Lillvik",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1022708": {
      "name": "Azeez Temitope Yusuf",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1106548": {
      "name": "Julius Johansson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1338745": {
      "name": "David Bendrik",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1339271": {
      "name": "Filip Gustafsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1340856": {
      "name": "Leon Isa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1355081": {
      "name": "Joel Hjalmar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1356796": {
      "name": "Johannes Engvall",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1378821": {
      "name": "Sebastian Banožić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1406610": {
      "name": "Olle Backlund",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1441850": {
      "name": "Vidar Svendsén",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1457319": {
      "name": "Hugo Tilly",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1467250": {
      "name": "Charlie Axede",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1470674": {
      "name": "Lendi Haziraj",
@@ -9359,42 +9326,42 @@
     "1477326": {
      "name": "Adam Sjöberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1489909": {
      "name": "Jamie Bichis",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1572319": {
      "name": "Alfred Lydén",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1612929": {
      "name": "Johan Brådenmark",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1627206": {
      "name": "Ture Spendler",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1635647": {
      "name": "Musse Bäck Engström",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1735111": {
      "name": "Aldin Nedzibovic",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1735708": {
      "name": "Ibrahim Adewale",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1741515": {
      "name": "Albin Neziri",
@@ -9404,27 +9371,27 @@
     "1756307": {
      "name": "Malte Wester",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1759996": {
      "name": "Malte Ljungkull",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1775241": {
      "name": "Wilhelm Ekdahl",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1782169": {
      "name": "Finlay Neat",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1897975": {
      "name": "Eloi Ferreira",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1939911": {
      "name": "Tim Ekelund",
@@ -9434,7 +9401,7 @@
     "2426818": {
      "name": "Ibrahima Dembele",
      "firstSeen": "2026-11-01",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -9535,7 +9502,7 @@
      "goals": 2,
      "assists": 2,
      "penalties": 0,
-     "yellow": 5,
+     "yellow": 6,
      "red": 0,
      "injury": null
     },
@@ -9630,7 +9597,7 @@
      "goals": 1,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 2,
      "red": 0,
      "injury": null
     },
@@ -9752,7 +9719,7 @@
      "id": 1005371,
      "name": "Albin Sporrong",
      "role": "midfielders",
-     "position": "CM,LW,CAM,LM",
+     "position": "CM,LW,LM,CAM",
      "number": 8,
      "age": 26,
      "born": "1999-12-06",
@@ -9760,7 +9727,7 @@
      "height": 186,
      "value": 63035,
      "rating": null,
-     "goals": 3,
+     "goals": 4,
      "assists": 7,
      "penalties": 0,
      "yellow": 1,
@@ -9847,7 +9814,7 @@
      "id": 406263,
      "name": "Anton Lundin",
      "role": "attackers",
-     "position": "ST,RM,RW",
+     "position": "ST,RW,RM",
      "number": 11,
      "age": 30,
      "born": "1995-12-23",
@@ -9866,7 +9833,7 @@
      "id": 1229462,
      "name": "Alex Mortensen",
      "role": "attackers",
-     "position": "RW,LM,ST,LW,CM",
+     "position": "RW,LM,ST,LW,CM,RM",
      "number": 12,
      "age": 24,
      "born": "2002-07-13",
@@ -9877,7 +9844,7 @@
      "goals": 5,
      "assists": 2,
      "penalties": 0,
-     "yellow": 4,
+     "yellow": 5,
      "red": 0,
      "injury": null
     },
@@ -9923,7 +9890,7 @@
      "id": 895285,
      "name": "Pontus Jonsson",
      "role": "attackers",
-     "position": "RM,ST,RW,RB",
+     "position": "RM,ST,RB,RW",
      "number": 17,
      "age": 25,
      "born": "2001-05-20",
@@ -9977,7 +9944,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Anders Bååth-Sjöblom",
@@ -9988,27 +9955,27 @@
     "322859": {
      "name": "Alexander Zetterström",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "406263": {
      "name": "Anton Lundin",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "619367": {
      "name": "Adrian Engdahl",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "751838": {
      "name": "Viktor Frodig",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "782356": {
      "name": "York Rafael",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "805505": {
      "name": "Haris Brkic",
@@ -10018,72 +9985,72 @@
     "831042": {
      "name": "Jacob Stensson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "895285": {
      "name": "Pontus Jonsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "927875": {
      "name": "Felix Hörberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "941578": {
      "name": "Teodor Wålemark",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1005371": {
      "name": "Albin Sporrong",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1102756": {
      "name": "Jakob Rømo Skille",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1122422": {
      "name": "Malte Persson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1135779": {
      "name": "Gustav Berggren",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1229462": {
      "name": "Alex Mortensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1245261": {
      "name": "Anders Hellblom",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1269668": {
      "name": "Johan Guadagno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1284208": {
      "name": "Tobias Stagaard",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1339300": {
      "name": "Filip Trpcevski",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1351562": {
      "name": "Lorik Konjuhi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1375020": {
      "name": "Marinus Larsen",
@@ -10093,42 +10060,42 @@
     "1436677": {
      "name": "Lasse Bruun Madsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1449711": {
      "name": "Gideon Granström",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1525636": {
      "name": "Mass Modou Sise",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1675641": {
      "name": "Oliwer Stark",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1693303": {
      "name": "Albin Pihlstroem",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1717495": {
      "name": "Noah Oestberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1727684": {
      "name": "Victor Okeke",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1909294": {
      "name": "Noel Sigurdsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -10197,25 +10164,6 @@
      "number": 35,
      "age": 20,
      "born": "2006-04-07",
-     "country": "Sweden",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2160140,
-     "name": "Emil Bengtsson",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 2,
-     "age": 17,
-     "born": "2008-12-19",
      "country": "Sweden",
      "height": null,
      "value": null,
@@ -10326,7 +10274,7 @@
      "id": 1733518,
      "name": "Charles Baah",
      "role": "defenders",
-     "position": "Defender",
+     "position": "CB",
      "number": 25,
      "age": 21,
      "born": "2005-03-25",
@@ -10380,12 +10328,31 @@
      "injury": null
     },
     {
+     "id": 2160140,
+     "name": "Emil Bengtsson",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 28,
+     "age": 17,
+     "born": "2008-12-19",
+     "country": "Sweden",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
      "id": 799218,
      "name": "Marc Manchón",
      "role": "midfielders",
      "position": "CM,CB",
      "number": 6,
-     "age": 28,
+     "age": 29,
      "born": "1997-11-19",
      "country": "Spain",
      "height": 171,
@@ -10497,7 +10464,7 @@
      "id": 1612309,
      "name": "Elvis Hansson",
      "role": "midfielders",
-     "position": "RM",
+     "position": "RM,CM",
      "number": 16,
      "age": 21,
      "born": "2005-08-14",
@@ -10546,7 +10513,7 @@
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 1,
+     "yellow": 2,
      "red": 0,
      "injury": null
     },
@@ -10608,31 +10575,12 @@
      "injury": null
     },
     {
-     "id": 1733519,
-     "name": "Abdulahi Shino",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 14,
-     "age": 20,
-     "born": "2005-12-31",
-     "country": "Sweden",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1670054,
      "name": "Shalom Ekong",
      "role": "attackers",
      "position": "ST",
      "number": 15,
-     "age": 22,
+     "age": 23,
      "born": "2003-11-20",
      "country": "Sweden",
      "height": 190,
@@ -10701,9 +10649,28 @@
      "yellow": 2,
      "red": 0,
      "injury": null
+    },
+    {
+     "id": 1733519,
+     "name": "Abdulahi Shino",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 29,
+     "age": 20,
+     "born": "2005-12-31",
+     "country": "Sweden",
+     "height": null,
+     "value": 149219,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Per Joar Hansen",
@@ -10714,132 +10681,132 @@
     "657910": {
      "name": "Jonas Olsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "716425": {
      "name": "Amaro Bahtijar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "799218": {
      "name": "Marc Manchón",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "917221": {
      "name": "Samuel Tammivuori",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "940331": {
      "name": "Carl Björk",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1056475": {
      "name": "Taiki Kagayama",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1064941": {
      "name": "Nils Eriksson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1126419": {
      "name": "Ludvig Nåvik",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1231604": {
      "name": "Jakob Hedenquist",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232446": {
      "name": "Lucas Forsberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1259376": {
      "name": "Miguel Sandberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1339308": {
      "name": "Alper Demirol",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1406692": {
      "name": "Hugo Aviander",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1460950": {
      "name": "Jakob Jäger Röding",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1487060": {
      "name": "Edvard Carrick",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1524202": {
      "name": "Jeremiah Björnler",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1612309": {
      "name": "Elvis Hansson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1613256": {
      "name": "Alieu Atlee Manneh",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1654356": {
      "name": "Eron Gojani",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1670054": {
      "name": "Shalom Ekong",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1733518": {
      "name": "Charles Baah",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1733519": {
      "name": "Abdulahi Shino",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1733520": {
      "name": "Henrik Baeckstroem",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1733525": {
      "name": "Mille Eriksson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1735250": {
      "name": "Malte Hallin",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1737894": {
      "name": "Wilmer Bjuhr",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1800384": {
      "name": "Suwaibou Kebbeh",
@@ -10849,12 +10816,12 @@
     "1910089": {
      "name": "Hugo Oestlund",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1910094": {
      "name": "Isak Lindstroem Halling",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1939741": {
      "name": "Randy Bandolo Obam",
@@ -10864,7 +10831,7 @@
     "2160140": {
      "name": "Emil Bengtsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [

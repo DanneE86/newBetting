@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-04T05:49:32.008Z",
+ "updatedAt": "2026-11-27T20:51:08.390Z",
  "league": "BR2",
  "fotmobId": 8814,
  "name": "Série B",
@@ -11,13 +11,13 @@
    "fotmobName": "Novorizontino",
    "fotmobId": 581838,
    "group": null,
-   "played": 36,
-   "won": 19,
+   "played": 38,
+   "won": 21,
    "drawn": 10,
    "lost": 7,
-   "goals": "64-31",
-   "gd": 33,
-   "pts": 67
+   "goals": "67-32",
+   "gd": 35,
+   "pts": 73
   },
   {
    "rank": 2,
@@ -25,13 +25,13 @@
    "fotmobName": "Juventude",
    "fotmobId": 10274,
    "group": null,
-   "played": 36,
-   "won": 18,
+   "played": 38,
+   "won": 20,
    "drawn": 11,
    "lost": 7,
-   "goals": "47-25",
-   "gd": 22,
-   "pts": 65
+   "goals": "51-26",
+   "gd": 25,
+   "pts": 71
   },
   {
    "rank": 3,
@@ -39,125 +39,125 @@
    "fotmobName": "Vila Nova",
    "fotmobId": 109706,
    "group": null,
-   "played": 36,
-   "won": 18,
+   "played": 38,
+   "won": 19,
    "drawn": 9,
-   "lost": 9,
-   "goals": "52-38",
+   "lost": 10,
+   "goals": "53-39",
    "gd": 14,
-   "pts": 63
+   "pts": 66
   },
   {
    "rank": 4,
-   "team": "Criciúma",
-   "fotmobName": "Criciúma",
-   "fotmobId": 7729,
-   "group": null,
-   "played": 36,
-   "won": 18,
-   "drawn": 8,
-   "lost": 10,
-   "goals": "38-30",
-   "gd": 8,
-   "pts": 62
-  },
-  {
-   "rank": 5,
    "team": "Fortaleza",
    "fotmobName": "Fortaleza",
    "fotmobId": 8287,
    "group": null,
-   "played": 36,
-   "won": 16,
+   "played": 38,
+   "won": 17,
    "drawn": 14,
-   "lost": 6,
-   "goals": "43-31",
+   "lost": 7,
+   "goals": "45-33",
    "gd": 12,
+   "pts": 65
+  },
+  {
+   "rank": 5,
+   "team": "Criciúma",
+   "fotmobName": "Criciúma",
+   "fotmobId": 7729,
+   "group": null,
+   "played": 38,
+   "won": 18,
+   "drawn": 8,
+   "lost": 12,
+   "goals": "38-32",
+   "gd": 6,
    "pts": 62
   },
   {
    "rank": 6,
-   "team": "CRB",
-   "fotmobName": "CRB",
-   "fotmobId": 104821,
-   "group": null,
-   "played": 36,
-   "won": 16,
-   "drawn": 7,
-   "lost": 13,
-   "goals": "54-51",
-   "gd": 3,
-   "pts": 55
-  },
-  {
-   "rank": 7,
-   "team": "Goiás",
-   "fotmobName": "Goiás",
-   "fotmobId": 9862,
-   "group": null,
-   "played": 36,
-   "won": 16,
-   "drawn": 7,
-   "lost": 13,
-   "goals": "38-41",
-   "gd": -3,
-   "pts": 55
-  },
-  {
-   "rank": 8,
-   "team": "Sport",
-   "fotmobName": "Sport Recife",
-   "fotmobId": 6305,
-   "group": null,
-   "played": 36,
-   "won": 14,
-   "drawn": 13,
-   "lost": 9,
-   "goals": "48-39",
-   "gd": 9,
-   "pts": 55
-  },
-  {
-   "rank": 9,
    "team": "Atlético Goianiense",
    "fotmobName": "Atlético-GO",
    "fotmobId": 165545,
    "group": null,
-   "played": 36,
-   "won": 14,
+   "played": 38,
+   "won": 16,
    "drawn": 13,
    "lost": 9,
-   "goals": "42-33",
-   "gd": 9,
-   "pts": 55
+   "goals": "46-35",
+   "gd": 11,
+   "pts": 61
+  },
+  {
+   "rank": 7,
+   "team": "CRB",
+   "fotmobName": "CRB",
+   "fotmobId": 104821,
+   "group": null,
+   "played": 38,
+   "won": 17,
+   "drawn": 8,
+   "lost": 13,
+   "goals": "58-52",
+   "gd": 6,
+   "pts": 59
+  },
+  {
+   "rank": 8,
+   "team": "Goiás",
+   "fotmobName": "Goiás",
+   "fotmobId": 9862,
+   "group": null,
+   "played": 38,
+   "won": 17,
+   "drawn": 7,
+   "lost": 14,
+   "goals": "39-44",
+   "gd": -5,
+   "pts": 58
+  },
+  {
+   "rank": 9,
+   "team": "Sport",
+   "fotmobName": "Sport Recife",
+   "fotmobId": 6305,
+   "group": null,
+   "played": 38,
+   "won": 15,
+   "drawn": 13,
+   "lost": 10,
+   "goals": "53-42",
+   "gd": 11,
+   "pts": 58
   },
   {
    "rank": 10,
-   "team": "São Bernardo",
-   "fotmobName": "São Bernardo",
-   "fotmobId": 231931,
-   "group": null,
-   "played": 36,
-   "won": 14,
-   "drawn": 10,
-   "lost": 12,
-   "goals": "51-40",
-   "gd": 11,
-   "pts": 52
-  },
-  {
-   "rank": 11,
    "team": "Operário PR",
    "fotmobName": "Operário-PR",
    "fotmobId": 197429,
    "group": null,
-   "played": 36,
-   "won": 14,
+   "played": 38,
+   "won": 16,
    "drawn": 9,
    "lost": 13,
-   "goals": "46-48",
-   "gd": -2,
-   "pts": 51
+   "goals": "51-50",
+   "gd": 1,
+   "pts": 57
+  },
+  {
+   "rank": 11,
+   "team": "São Bernardo",
+   "fotmobName": "São Bernardo",
+   "fotmobId": 231931,
+   "group": null,
+   "played": 38,
+   "won": 14,
+   "drawn": 11,
+   "lost": 13,
+   "goals": "54-44",
+   "gd": 10,
+   "pts": 53
   },
   {
    "rank": 12,
@@ -165,39 +165,39 @@
    "fotmobName": "Botafogo SP",
    "fotmobId": 8355,
    "group": null,
-   "played": 36,
-   "won": 13,
+   "played": 38,
+   "won": 14,
    "drawn": 9,
-   "lost": 14,
-   "goals": "41-39",
-   "gd": 2,
-   "pts": 48
+   "lost": 15,
+   "goals": "45-41",
+   "gd": 4,
+   "pts": 51
   },
   {
    "rank": 13,
-   "team": "Cuiabá",
-   "fotmobName": "Cuiabá",
-   "fotmobId": 197815,
-   "group": null,
-   "played": 36,
-   "won": 11,
-   "drawn": 14,
-   "lost": 11,
-   "goals": "33-30",
-   "gd": 3,
-   "pts": 47
-  },
-  {
-   "rank": 14,
    "team": "Athletic",
    "fotmobName": "Athletic Club MG",
    "fotmobId": 1221604,
    "group": null,
-   "played": 36,
+   "played": 38,
+   "won": 11,
+   "drawn": 15,
+   "lost": 12,
+   "goals": "46-46",
+   "gd": 0,
+   "pts": 48
+  },
+  {
+   "rank": 14,
+   "team": "Cuiabá",
+   "fotmobName": "Cuiabá",
+   "fotmobId": 197815,
+   "group": null,
+   "played": 38,
    "won": 11,
    "drawn": 14,
-   "lost": 11,
-   "goals": "42-41",
+   "lost": 13,
+   "goals": "34-33",
    "gd": 1,
    "pts": 47
   },
@@ -207,12 +207,12 @@
    "fotmobName": "Náutico",
    "fotmobId": 2369,
    "group": null,
-   "played": 36,
+   "played": 38,
    "won": 12,
    "drawn": 10,
-   "lost": 14,
-   "goals": "40-46",
-   "gd": -6,
+   "lost": 16,
+   "goals": "41-51",
+   "gd": -10,
    "pts": 46
   },
   {
@@ -221,13 +221,13 @@
    "fotmobName": "Ceará",
    "fotmobId": 172341,
    "group": null,
-   "played": 36,
+   "played": 38,
    "won": 11,
-   "drawn": 10,
-   "lost": 15,
-   "goals": "38-46",
-   "gd": -8,
-   "pts": 43
+   "drawn": 11,
+   "lost": 16,
+   "goals": "39-48",
+   "gd": -9,
+   "pts": 44
   },
   {
    "rank": 17,
@@ -235,13 +235,13 @@
    "fotmobName": "Avaí",
    "fotmobId": 104822,
    "group": null,
-   "played": 36,
-   "won": 10,
+   "played": 38,
+   "won": 12,
    "drawn": 7,
    "lost": 19,
-   "goals": "33-46",
-   "gd": -13,
-   "pts": 37
+   "goals": "37-47",
+   "gd": -10,
+   "pts": 43
   },
   {
    "rank": 18,
@@ -249,13 +249,13 @@
    "fotmobName": "Londrina",
    "fotmobId": 298660,
    "group": null,
-   "played": 36,
-   "won": 8,
+   "played": 38,
+   "won": 9,
    "drawn": 8,
-   "lost": 20,
-   "goals": "45-54",
-   "gd": -9,
-   "pts": 32
+   "lost": 21,
+   "goals": "47-59",
+   "gd": -12,
+   "pts": 35
   },
   {
    "rank": 19,
@@ -263,13 +263,13 @@
    "fotmobName": "América-MG",
    "fotmobId": 1757,
    "group": null,
-   "played": 36,
-   "won": 7,
+   "played": 38,
+   "won": 8,
    "drawn": 5,
-   "lost": 24,
-   "goals": "26-55",
-   "gd": -29,
-   "pts": 26
+   "lost": 25,
+   "goals": "27-57",
+   "gd": -30,
+   "pts": 29
   },
   {
    "rank": 20,
@@ -277,12 +277,12 @@
    "fotmobName": "Ponte Preta",
    "fotmobId": 8630,
    "group": null,
-   "played": 36,
+   "played": 38,
    "won": 3,
    "drawn": 6,
-   "lost": 27,
-   "goals": "21-78",
-   "gd": -57,
+   "lost": 29,
+   "goals": "21-81",
+   "gd": -60,
    "pts": 15
   }
  ],
@@ -2557,6 +2557,148 @@
     36,
     15,
     -57
+   ]
+  ],
+  "2026-11-27": [
+   [
+    "Novorizontino",
+    1,
+    38,
+    73,
+    35
+   ],
+   [
+    "Juventude",
+    2,
+    38,
+    71,
+    25
+   ],
+   [
+    "Vila Nova",
+    3,
+    38,
+    66,
+    14
+   ],
+   [
+    "Fortaleza",
+    4,
+    38,
+    65,
+    12
+   ],
+   [
+    "Criciúma",
+    5,
+    38,
+    62,
+    6
+   ],
+   [
+    "Atlético Goianiense",
+    6,
+    38,
+    61,
+    11
+   ],
+   [
+    "CRB",
+    7,
+    38,
+    59,
+    6
+   ],
+   [
+    "Goiás",
+    8,
+    38,
+    58,
+    -5
+   ],
+   [
+    "Sport",
+    9,
+    38,
+    58,
+    11
+   ],
+   [
+    "Operário PR",
+    10,
+    38,
+    57,
+    1
+   ],
+   [
+    "São Bernardo",
+    11,
+    38,
+    53,
+    10
+   ],
+   [
+    "Botafogo-SP",
+    12,
+    38,
+    51,
+    4
+   ],
+   [
+    "Athletic",
+    13,
+    38,
+    48,
+    0
+   ],
+   [
+    "Cuiabá",
+    14,
+    38,
+    47,
+    1
+   ],
+   [
+    "Náutico",
+    15,
+    38,
+    46,
+    -10
+   ],
+   [
+    "Ceará",
+    16,
+    38,
+    44,
+    -9
+   ],
+   [
+    "Avaí",
+    17,
+    38,
+    43,
+    -10
+   ],
+   [
+    "Londrina",
+    18,
+    38,
+    35,
+    -12
+   ],
+   [
+    "América Mineiro",
+    19,
+    38,
+    29,
+    -30
+   ],
+   [
+    "Ponte Preta",
+    20,
+    38,
+    15,
+    -60
    ]
   ]
  }

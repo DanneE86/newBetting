@@ -4,7 +4,7 @@ En fil per liga. Den automatiska delen visar hur tipsen gått och vad som blivit
 
 <!-- AUTO:START (skrivs om av scripts/tips-felanalys.mjs, ändra inte här) -->
 
-Uppdaterad 2026-11-04. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/EL2.csv`.
+Uppdaterad 2026-11-27. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/EL2.csv`.
 
 ### Tipsens träff (1X2, samma motor som live)
 
@@ -18,14 +18,14 @@ Ligan finns inte i webben och tippas inte. Oddsfavoritens facit nedan visar hur 
 | 2023/24 | 552 | 47,5 % | 47,8 % | −0,1 | 23,7 % | 26,0 % | −1,2 |
 | 2024/25 | 552 | 45,3 % | 46,8 % | −0,7 | 28,6 % | 27,0 % | 0,8 |
 | 2025/26 | 552 | 51,1 % | 47,2 % | 1,9 | 24,8 % | 26,8 % | −1,0 |
-| 2026/27 | 163 | 42,9 % | 47,0 % | −1,0 | 33,1 % | 26,5 % | 1,9 |
+| 2026/27 | 188 | 44,1 % | 47,2 % | −0,8 | 33,5 % | 26,5 % | 2,2 |
 
 ### 2026/27: vad gick fel
 
-- Kryss: 54 av 163 (33,1 %) mot väntat 43,2 (z 1,9).
-- Hemmafavoriter vann 59 av 114 (väntat 55,3), bortafavoriter 11 av 49 (väntat 21,2), favoriter ≥ 60 % 9 av 14 (väntat 8,9).
-- Lag sämst mot oddsen (poäng mot förväntat): Oldham −8,5 (13 m), Bristol Rvs −6,7 (14 m), Rotherham −5,9 (14 m), Colchester −5,4 (13 m).
-- Lag bäst mot oddsen: Cheltenham +5,7 (14 m), Salford +5,7 (14 m), Walsall +4,6 (13 m), Barnet +4,4 (13 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
+- Kryss: 63 av 188 (33,5 %) mot väntat 49,8 (z 2,2).
+- Hemmafavoriter vann 68 av 131 (väntat 63,8), bortafavoriter 15 av 57 (väntat 24,9), favoriter ≥ 60 % 9 av 15 (väntat 9,5).
+- Lag sämst mot oddsen (poäng mot förväntat): Oldham −8,8 (16 m), Bristol Rvs −6,4 (16 m), Rotherham −5,6 (15 m), Colchester −5,3 (15 m).
+- Lag bäst mot oddsen: Barnet +5,0 (15 m), Walsall +4,7 (14 m), Newport County +4,1 (16 m), Exeter +4,0 (16 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
 
 ### Vad systemet kan missa: situationer mot öppningsoddsen
 
@@ -34,10 +34,10 @@ Favoritens vinst och kryss mot oddsens förväntan. Träning = före 2023/24, ko
 | Situation | n tr / ko | Favorit tr (z) | Favorit ko (z) | Kryss tr (z) | Kryss ko (z) | Bedömning |
 |---|---|---|---|---|---|---|
 | Omgång 1–5 | 365 / 244 | +0,8 pe (0,3) | +1,1 pe (0,3) | +1,6 pe (0,7) | +0,3 pe (0,1) | ingen säker effekt |
-| Jämn match (favorit < 45 %) | 1864 / 880 | +0,4 pe (0,4) | +1,1 pe (0,6) | +0,5 pe (0,5) | −1,3 pe (−0,8) | ingen säker effekt |
-| Oddsen rör sig bort från favoriten (öppning → stängning) | 1242 / 613 | −2,1 pe (−1,5) | −3,0 pe (−1,5) | +0,4 pe (0,3) | −0,6 pe (−0,3) | ingen säker effekt |
-| Bortafavorit | 923 / 522 | +0,9 pe (0,6) | −1,3 pe (−0,6) | −2,3 pe (−1,5) | −0,4 pe (−0,2) | ingen säker effekt |
-| Målsnål match (över 2,5 < 45 %) | 1164 / 301 | +0,2 pe (0,1) | −1,3 pe (−0,4) | +0,2 pe (0,1) | +1,8 pe (0,7) | ingen säker effekt |
+| Jämn match (favorit < 45 %) | 1864 / 891 | +0,4 pe (0,4) | +1,2 pe (0,7) | +0,5 pe (0,5) | −1,2 pe (−0,8) | ingen säker effekt |
+| Oddsen rör sig bort från favoriten (öppning → stängning) | 1242 / 619 | −2,1 pe (−1,5) | −2,7 pe (−1,4) | +0,4 pe (0,3) | −0,5 pe (−0,3) | ingen säker effekt |
+| Bortafavorit | 923 / 530 | +0,9 pe (0,6) | −1,2 pe (−0,6) | −2,3 pe (−1,5) | −0,2 pe (−0,1) | ingen säker effekt |
+| Målsnål match (över 2,5 < 45 %) | 1164 / 303 | +0,2 pe (0,1) | −1,5 pe (−0,5) | +0,2 pe (0,1) | +1,9 pe (0,7) | ingen säker effekt |
 
 Oddsrörelser mot favoriten är redan inräknade när tipset bygger på de senaste oddsen (motorn läser om oddsen vid varje körning). Storfavoriters underskattning ändrar inte vilket tecken som tippas.
 

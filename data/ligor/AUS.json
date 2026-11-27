@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-04T05:49:32.008Z",
+ "updatedAt": "2026-11-27T20:51:08.390Z",
  "league": "AUS",
  "fotmobId": 113,
  "name": "A-League",
@@ -7,87 +7,87 @@
  "table": [
   {
    "rank": 1,
-   "team": "Wellington Phoenix",
-   "fotmobName": "Wellington Phoenix",
-   "fotmobId": 78785,
-   "group": null,
-   "played": 3,
-   "won": 3,
-   "drawn": 0,
-   "lost": 0,
-   "goals": "7-1",
-   "gd": 6,
-   "pts": 9
-  },
-  {
-   "rank": 2,
-   "team": "Western Sydney Wanderers FC",
-   "fotmobName": "Western Sydney Wanderers FC",
-   "fotmobId": 323834,
-   "group": null,
-   "played": 3,
-   "won": 1,
-   "drawn": 2,
-   "lost": 0,
-   "goals": "5-2",
-   "gd": 3,
-   "pts": 5
-  },
-  {
-   "rank": 3,
    "team": "Macarthur FC",
    "fotmobName": "Macarthur FC",
    "fotmobId": 1209973,
    "group": null,
-   "played": 3,
-   "won": 1,
+   "played": 6,
+   "won": 3,
    "drawn": 2,
-   "lost": 0,
-   "goals": "3-2",
-   "gd": 1,
-   "pts": 5
+   "lost": 1,
+   "goals": "8-5",
+   "gd": 3,
+   "pts": 11
+  },
+  {
+   "rank": 2,
+   "team": "Wellington Phoenix",
+   "fotmobName": "Wellington Phoenix",
+   "fotmobId": 78785,
+   "group": null,
+   "played": 5,
+   "won": 3,
+   "drawn": 1,
+   "lost": 1,
+   "goals": "8-3",
+   "gd": 5,
+   "pts": 10
+  },
+  {
+   "rank": 3,
+   "team": "Western Sydney Wanderers FC",
+   "fotmobName": "Western Sydney Wanderers FC",
+   "fotmobId": 323834,
+   "group": null,
+   "played": 5,
+   "won": 2,
+   "drawn": 2,
+   "lost": 1,
+   "goals": "10-6",
+   "gd": 4,
+   "pts": 8
   },
   {
    "rank": 4,
-   "team": "Brisbane Roar FC",
-   "fotmobName": "Brisbane Roar FC",
-   "fotmobId": 8118,
-   "group": null,
-   "played": 2,
-   "won": 1,
-   "drawn": 1,
-   "lost": 0,
-   "goals": "3-2",
-   "gd": 1,
-   "pts": 4
-  },
-  {
-   "rank": 5,
    "team": "Sydney FC",
    "fotmobName": "Sydney FC",
    "fotmobId": 10164,
    "group": null,
-   "played": 3,
-   "won": 1,
-   "drawn": 1,
+   "played": 5,
+   "won": 2,
+   "drawn": 2,
    "lost": 1,
-   "goals": "3-3",
-   "gd": 0,
-   "pts": 4
+   "goals": "7-4",
+   "gd": 3,
+   "pts": 8
+  },
+  {
+   "rank": 5,
+   "team": "Brisbane Roar FC",
+   "fotmobName": "Brisbane Roar FC",
+   "fotmobId": 8118,
+   "group": null,
+   "played": 4,
+   "won": 2,
+   "drawn": 2,
+   "lost": 0,
+   "goals": "5-3",
+   "gd": 2,
+   "pts": 8
   },
   {
    "rank": 6,
-   "team": "Auckland FC",
-   "fotmobName": "Auckland FC",
-   "fotmobId": 1642068,
+   "team": "Perth Glory",
+   "fotmobName": "Perth Glory",
+   "fotmobId": 7961,
    "group": null,
-   "played": 3,
-   "won": 1,
+   "played": 5,
+   "won": 2,
    "drawn": 1,
-   "lost": 1,
-   "goals": "6-7",
-   "gd": -1,
-   "pts": 4
+   "lost": 2,
+   "goals": "8-5",
+   "gd": 3,
+   "pts": 7
   },
   {
    "rank": 7,
@@ -95,27 +95,27 @@
    "fotmobName": "Melbourne City FC",
    "fotmobId": 203576,
    "group": null,
-   "played": 3,
-   "won": 1,
+   "played": 5,
+   "won": 2,
    "drawn": 1,
-   "lost": 1,
-   "goals": "4-5",
-   "gd": -1,
-   "pts": 4
+   "lost": 2,
+   "goals": "6-8",
+   "gd": -2,
+   "pts": 7
   },
   {
    "rank": 8,
-   "team": "Perth Glory",
-   "fotmobName": "Perth Glory",
-   "fotmobId": 7961,
+   "team": "Auckland FC",
+   "fotmobName": "Auckland FC",
+   "fotmobId": 1642068,
    "group": null,
-   "played": 3,
+   "played": 5,
    "won": 1,
-   "drawn": 0,
-   "lost": 2,
-   "goals": "6-4",
-   "gd": 2,
-   "pts": 3
+   "drawn": 3,
+   "lost": 1,
+   "goals": "7-8",
+   "gd": -1,
+   "pts": 6
   },
   {
    "rank": 9,
@@ -123,13 +123,13 @@
    "fotmobName": "Melbourne Victory",
    "fotmobId": 6230,
    "group": null,
-   "played": 3,
+   "played": 5,
    "won": 0,
-   "drawn": 2,
+   "drawn": 4,
    "lost": 1,
-   "goals": "3-4",
+   "goals": "6-7",
    "gd": -1,
-   "pts": 2
+   "pts": 4
   },
   {
    "rank": 10,
@@ -137,13 +137,13 @@
    "fotmobName": "Central Coast Mariners",
    "fotmobId": 8164,
    "group": null,
-   "played": 3,
+   "played": 5,
    "won": 0,
-   "drawn": 2,
-   "lost": 1,
-   "goals": "3-5",
-   "gd": -2,
-   "pts": 2
+   "drawn": 3,
+   "lost": 2,
+   "goals": "4-9",
+   "gd": -5,
+   "pts": 3
   },
   {
    "rank": 11,
@@ -151,12 +151,12 @@
    "fotmobName": "Newcastle Jets",
    "fotmobId": 6454,
    "group": null,
-   "played": 3,
+   "played": 4,
    "won": 0,
    "drawn": 2,
-   "lost": 1,
-   "goals": "3-6",
-   "gd": -3,
+   "lost": 2,
+   "goals": "4-8",
+   "gd": -4,
    "pts": 2
   },
   {
@@ -165,13 +165,13 @@
    "fotmobName": "Adelaide United",
    "fotmobId": 8008,
    "group": null,
-   "played": 2,
+   "played": 4,
    "won": 0,
-   "drawn": 0,
-   "lost": 2,
-   "goals": "1-6",
-   "gd": -5,
-   "pts": 0
+   "drawn": 1,
+   "lost": 3,
+   "goals": "5-12",
+   "gd": -7,
+   "pts": 1
   }
  ],
  "tableHistory": {
@@ -861,6 +861,92 @@
     2,
     0,
     -5
+   ]
+  ],
+  "2026-11-27": [
+   [
+    "Macarthur FC",
+    1,
+    6,
+    11,
+    3
+   ],
+   [
+    "Wellington Phoenix",
+    2,
+    5,
+    10,
+    5
+   ],
+   [
+    "Western Sydney Wanderers FC",
+    3,
+    5,
+    8,
+    4
+   ],
+   [
+    "Sydney FC",
+    4,
+    5,
+    8,
+    3
+   ],
+   [
+    "Brisbane Roar FC",
+    5,
+    4,
+    8,
+    2
+   ],
+   [
+    "Perth Glory",
+    6,
+    5,
+    7,
+    3
+   ],
+   [
+    "Melbourne City FC",
+    7,
+    5,
+    7,
+    -2
+   ],
+   [
+    "Auckland FC",
+    8,
+    5,
+    6,
+    -1
+   ],
+   [
+    "Melbourne Victory",
+    9,
+    5,
+    4,
+    -1
+   ],
+   [
+    "Central Coast Mariners",
+    10,
+    5,
+    3,
+    -5
+   ],
+   [
+    "Newcastle Jets",
+    11,
+    4,
+    2,
+    -4
+   ],
+   [
+    "Adelaide United",
+    12,
+    4,
+    1,
+    -7
    ]
   ]
  }

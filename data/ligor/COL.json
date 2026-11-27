@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-04T05:49:32.008Z",
+ "updatedAt": "2026-11-27T20:51:08.390Z",
  "league": "COL",
  "fotmobId": 274,
  "name": "Primera A",
@@ -10,14 +10,126 @@
    "team": "Atlético Nacional",
    "fotmobName": "Atlético Nacional",
    "fotmobId": 6368,
+   "group": "Group A",
+   "played": 2,
+   "won": 1,
+   "drawn": 1,
+   "lost": 0,
+   "goals": "3-1",
+   "gd": 2,
+   "pts": 4
+  },
+  {
+   "rank": 2,
+   "team": "Independiente Santa Fe",
+   "fotmobName": "Santa Fe",
+   "fotmobId": 7818,
+   "group": "Group A",
+   "played": 2,
+   "won": 1,
+   "drawn": 0,
+   "lost": 1,
+   "goals": "3-1",
+   "gd": 2,
+   "pts": 3
+  },
+  {
+   "rank": 3,
+   "team": "Independiente Medellín",
+   "fotmobName": "Independiente Medellín",
+   "fotmobId": 2528,
+   "group": "Group A",
+   "played": 2,
+   "won": 1,
+   "drawn": 0,
+   "lost": 1,
+   "goals": "2-3",
+   "gd": -1,
+   "pts": 3
+  },
+  {
+   "rank": 4,
+   "team": "Once Caldas",
+   "fotmobName": "Once Caldas",
+   "fotmobId": 6024,
+   "group": "Group A",
+   "played": 2,
+   "won": 0,
+   "drawn": 1,
+   "lost": 1,
+   "goals": "0-3",
+   "gd": -3,
+   "pts": 1
+  },
+  {
+   "rank": 1,
+   "team": "América de Cali",
+   "fotmobName": "América de Cali",
+   "fotmobId": 10280,
+   "group": "Group B",
+   "played": 2,
+   "won": 1,
+   "drawn": 1,
+   "lost": 0,
+   "goals": "4-3",
+   "gd": 1,
+   "pts": 4
+  },
+  {
+   "rank": 2,
+   "team": "Millonarios",
+   "fotmobName": "Millonarios",
+   "fotmobId": 4403,
+   "group": "Group B",
+   "played": 2,
+   "won": 1,
+   "drawn": 1,
+   "lost": 0,
+   "goals": "4-1",
+   "gd": 3,
+   "pts": 4
+  },
+  {
+   "rank": 3,
+   "team": "Deportivo Cali",
+   "fotmobName": "Deportivo Cali",
+   "fotmobId": 6387,
+   "group": "Group B",
+   "played": 2,
+   "won": 0,
+   "drawn": 1,
+   "lost": 1,
+   "goals": "1-2",
+   "gd": -1,
+   "pts": 1
+  },
+  {
+   "rank": 4,
+   "team": "Atlético Bucaramanga",
+   "fotmobName": "Bucaramanga",
+   "fotmobId": 4401,
+   "group": "Group B",
+   "played": 2,
+   "won": 0,
+   "drawn": 1,
+   "lost": 1,
+   "goals": "3-6",
+   "gd": -3,
+   "pts": 1
+  },
+  {
+   "rank": 1,
+   "team": "Atlético Nacional",
+   "fotmobName": "Atlético Nacional",
+   "fotmobId": 6368,
    "group": "Clausura",
-   "played": 17,
-   "won": 11,
-   "drawn": 3,
+   "played": 19,
+   "won": 12,
+   "drawn": 4,
    "lost": 3,
-   "goals": "33-14",
-   "gd": 19,
-   "pts": 36
+   "goals": "38-18",
+   "gd": 20,
+   "pts": 40
   },
   {
    "rank": 2,
@@ -25,13 +137,13 @@
    "fotmobName": "América de Cali",
    "fotmobId": 10280,
    "group": "Clausura",
-   "played": 16,
+   "played": 19,
    "won": 10,
-   "drawn": 4,
-   "lost": 2,
-   "goals": "31-12",
-   "gd": 19,
-   "pts": 34
+   "drawn": 6,
+   "lost": 3,
+   "goals": "31-15",
+   "gd": 16,
+   "pts": 36
   },
   {
    "rank": 3,
@@ -39,13 +151,13 @@
    "fotmobName": "Deportivo Cali",
    "fotmobId": 6387,
    "group": "Clausura",
-   "played": 17,
+   "played": 19,
    "won": 9,
-   "drawn": 6,
+   "drawn": 8,
    "lost": 2,
-   "goals": "26-10",
+   "goals": "28-12",
    "gd": 16,
-   "pts": 33
+   "pts": 35
   },
   {
    "rank": 4,
@@ -53,13 +165,13 @@
    "fotmobName": "Bucaramanga",
    "fotmobId": 4401,
    "group": "Clausura",
-   "played": 17,
-   "won": 7,
+   "played": 19,
+   "won": 9,
    "drawn": 8,
    "lost": 2,
-   "goals": "26-17",
-   "gd": 9,
-   "pts": 29
+   "goals": "31-17",
+   "gd": 14,
+   "pts": 35
   },
   {
    "rank": 5,
@@ -67,181 +179,181 @@
    "fotmobName": "Santa Fe",
    "fotmobId": 7818,
    "group": "Clausura",
-   "played": 16,
-   "won": 8,
+   "played": 19,
+   "won": 10,
    "drawn": 4,
-   "lost": 4,
-   "goals": "23-17",
-   "gd": 6,
-   "pts": 28
+   "lost": 5,
+   "goals": "30-18",
+   "gd": 12,
+   "pts": 34
   },
   {
    "rank": 6,
-   "team": "Millonarios",
-   "fotmobName": "Millonarios",
-   "fotmobId": 4403,
-   "group": "Clausura",
-   "played": 16,
-   "won": 6,
-   "drawn": 8,
-   "lost": 2,
-   "goals": "24-14",
-   "gd": 10,
-   "pts": 26
-  },
-  {
-   "rank": 7,
    "team": "Independiente Medellín",
    "fotmobName": "Independiente Medellín",
    "fotmobId": 2528,
    "group": "Clausura",
-   "played": 17,
-   "won": 8,
+   "played": 19,
+   "won": 10,
    "drawn": 2,
    "lost": 7,
-   "goals": "25-25",
-   "gd": 0,
-   "pts": 26
+   "goals": "29-25",
+   "gd": 4,
+   "pts": 32
+  },
+  {
+   "rank": 7,
+   "team": "Millonarios",
+   "fotmobName": "Millonarios",
+   "fotmobId": 4403,
+   "group": "Clausura",
+   "played": 19,
+   "won": 7,
+   "drawn": 9,
+   "lost": 3,
+   "goals": "27-16",
+   "gd": 11,
+   "pts": 30
   },
   {
    "rank": 8,
-   "team": "Águilas Doradas",
-   "fotmobName": "Águilas Doradas",
-   "fotmobId": 193025,
-   "group": "Clausura",
-   "played": 17,
-   "won": 6,
-   "drawn": 7,
-   "lost": 4,
-   "goals": "22-20",
-   "gd": 2,
-   "pts": 25
-  },
-  {
-   "rank": 9,
    "team": "Once Caldas",
    "fotmobName": "Once Caldas",
    "fotmobId": 6024,
    "group": "Clausura",
-   "played": 17,
-   "won": 6,
-   "drawn": 6,
+   "played": 19,
+   "won": 7,
+   "drawn": 7,
    "lost": 5,
-   "goals": "21-18",
-   "gd": 3,
-   "pts": 24
+   "goals": "23-19",
+   "gd": 4,
+   "pts": 28
   },
   {
-   "rank": 10,
+   "rank": 9,
    "team": "Deportes Tolima",
    "fotmobName": "Tolima",
    "fotmobId": 1894,
    "group": "Clausura",
-   "played": 17,
-   "won": 6,
-   "drawn": 5,
+   "played": 19,
+   "won": 7,
+   "drawn": 6,
    "lost": 6,
-   "goals": "21-20",
-   "gd": 1,
-   "pts": 23
+   "goals": "25-23",
+   "gd": 2,
+   "pts": 27
   },
   {
-   "rank": 11,
+   "rank": 10,
    "team": "Cúcuta Deportivo",
    "fotmobName": "Cúcuta",
    "fotmobId": 6254,
    "group": "Clausura",
-   "played": 16,
-   "won": 6,
+   "played": 19,
+   "won": 8,
    "drawn": 3,
-   "lost": 7,
-   "goals": "18-24",
-   "gd": -6,
-   "pts": 21
+   "lost": 8,
+   "goals": "21-26",
+   "gd": -5,
+   "pts": 27
+  },
+  {
+   "rank": 11,
+   "team": "Águilas Doradas",
+   "fotmobName": "Águilas Doradas",
+   "fotmobId": 193025,
+   "group": "Clausura",
+   "played": 19,
+   "won": 6,
+   "drawn": 7,
+   "lost": 6,
+   "goals": "22-22",
+   "gd": 0,
+   "pts": 25
   },
   {
    "rank": 12,
-   "team": "Internacional de Bogotá",
-   "fotmobName": "Internacional de Bogotá",
-   "fotmobId": 47240,
-   "group": "Clausura",
-   "played": 17,
-   "won": 4,
-   "drawn": 8,
-   "lost": 5,
-   "goals": "21-23",
-   "gd": -2,
-   "pts": 20
-  },
-  {
-   "rank": 13,
    "team": "Llaneros FC",
    "fotmobName": "Llaneros FC",
    "fotmobId": 348397,
    "group": "Clausura",
-   "played": 17,
-   "won": 6,
-   "drawn": 2,
+   "played": 19,
+   "won": 7,
+   "drawn": 3,
    "lost": 9,
-   "goals": "19-23",
-   "gd": -4,
-   "pts": 20
+   "goals": "21-24",
+   "gd": -3,
+   "pts": 24
+  },
+  {
+   "rank": 13,
+   "team": "Internacional de Bogotá",
+   "fotmobName": "Internacional de Bogotá",
+   "fotmobId": 47240,
+   "group": "Clausura",
+   "played": 19,
+   "won": 5,
+   "drawn": 8,
+   "lost": 6,
+   "goals": "25-25",
+   "gd": 0,
+   "pts": 23
   },
   {
    "rank": 14,
-   "team": "Alianza FC",
-   "fotmobName": "Alianza FC",
-   "fotmobId": 193029,
-   "group": "Clausura",
-   "played": 17,
-   "won": 5,
-   "drawn": 3,
-   "lost": 9,
-   "goals": "17-29",
-   "gd": -12,
-   "pts": 18
-  },
-  {
-   "rank": 15,
-   "team": "Deportivo Pereira",
-   "fotmobName": "Deportivo Pereira",
-   "fotmobId": 4404,
-   "group": "Clausura",
-   "played": 17,
-   "won": 3,
-   "drawn": 8,
-   "lost": 6,
-   "goals": "13-22",
-   "gd": -9,
-   "pts": 17
-  },
-  {
-   "rank": 16,
    "team": "Atlético Junior",
    "fotmobName": "Junior FC",
    "fotmobId": 2254,
    "group": "Clausura",
-   "played": 17,
-   "won": 3,
+   "played": 19,
+   "won": 5,
    "drawn": 7,
    "lost": 7,
-   "goals": "23-27",
-   "gd": -4,
-   "pts": 16
+   "goals": "26-27",
+   "gd": -1,
+   "pts": 22
   },
   {
-   "rank": 17,
+   "rank": 15,
    "team": "Boyacá Chicó FC",
    "fotmobName": "Chicó FC",
    "fotmobId": 6255,
    "group": "Clausura",
-   "played": 17,
-   "won": 4,
-   "drawn": 4,
+   "played": 19,
+   "won": 5,
+   "drawn": 5,
    "lost": 9,
-   "goals": "13-28",
+   "goals": "15-29",
+   "gd": -14,
+   "pts": 20
+  },
+  {
+   "rank": 16,
+   "team": "Alianza FC",
+   "fotmobName": "Alianza FC",
+   "fotmobId": 193029,
+   "group": "Clausura",
+   "played": 19,
+   "won": 5,
+   "drawn": 3,
+   "lost": 11,
+   "goals": "18-33",
    "gd": -15,
-   "pts": 16
+   "pts": 18
+  },
+  {
+   "rank": 17,
+   "team": "Deportivo Pereira",
+   "fotmobName": "Deportivo Pereira",
+   "fotmobId": 4404,
+   "group": "Clausura",
+   "played": 19,
+   "won": 3,
+   "drawn": 8,
+   "lost": 8,
+   "goals": "16-28",
+   "gd": -12,
+   "pts": 17
   },
   {
    "rank": 18,
@@ -249,12 +361,12 @@
    "fotmobName": "Deportivo Pasto",
    "fotmobId": 4405,
    "group": "Clausura",
-   "played": 17,
+   "played": 19,
    "won": 4,
    "drawn": 3,
-   "lost": 10,
-   "goals": "13-24",
-   "gd": -11,
+   "lost": 12,
+   "goals": "13-30",
+   "gd": -17,
    "pts": 15
   },
   {
@@ -263,12 +375,12 @@
    "fotmobName": "CD Jaguares",
    "fotmobId": 424270,
    "group": "Clausura",
-   "played": 17,
+   "played": 19,
    "won": 3,
    "drawn": 4,
-   "lost": 10,
-   "goals": "17-31",
-   "gd": -14,
+   "lost": 12,
+   "goals": "17-37",
+   "gd": -20,
    "pts": 13
   },
   {
@@ -277,12 +389,12 @@
    "fotmobName": "Fortaleza FC",
    "fotmobId": 244167,
    "group": "Clausura",
-   "played": 17,
+   "played": 19,
    "won": 1,
    "drawn": 9,
-   "lost": 7,
-   "goals": "17-25",
-   "gd": -8,
+   "lost": 9,
+   "goals": "17-29",
+   "gd": -12,
    "pts": 12
   },
   {
@@ -4937,6 +5049,344 @@
     17,
     12,
     -8
+   ],
+   [
+    "Atlético Nacional",
+    1,
+    19,
+    40,
+    20
+   ],
+   [
+    "Atlético Junior",
+    2,
+    19,
+    35,
+    7
+   ],
+   [
+    "Deportivo Pasto",
+    3,
+    19,
+    34,
+    4
+   ],
+   [
+    "América de Cali",
+    4,
+    19,
+    33,
+    10
+   ],
+   [
+    "Once Caldas",
+    5,
+    19,
+    33,
+    9
+   ],
+   [
+    "Deportes Tolima",
+    6,
+    19,
+    31,
+    10
+   ],
+   [
+    "Independiente Santa Fe",
+    7,
+    19,
+    29,
+    7
+   ],
+   [
+    "Internacional de Bogotá",
+    8,
+    19,
+    28,
+    0
+   ],
+   [
+    "Deportivo Cali",
+    9,
+    19,
+    27,
+    4
+   ],
+   [
+    "Millonarios",
+    10,
+    19,
+    26,
+    8
+   ],
+   [
+    "Independiente Medellín",
+    11,
+    19,
+    26,
+    2
+   ],
+   [
+    "Águilas Doradas",
+    12,
+    19,
+    26,
+    -5
+   ],
+   [
+    "Atlético Bucaramanga",
+    13,
+    19,
+    23,
+    6
+   ],
+   [
+    "Llaneros FC",
+    14,
+    19,
+    22,
+    -3
+   ],
+   [
+    "Fortaleza CEIF",
+    15,
+    19,
+    22,
+    -5
+   ],
+   [
+    "Jaguares de Córdoba",
+    16,
+    19,
+    18,
+    -13
+   ],
+   [
+    "Alianza FC",
+    17,
+    19,
+    17,
+    -14
+   ],
+   [
+    "Boyacá Chicó FC",
+    18,
+    19,
+    17,
+    -17
+   ],
+   [
+    "Cúcuta Deportivo",
+    19,
+    19,
+    16,
+    -13
+   ],
+   [
+    "Deportivo Pereira",
+    20,
+    19,
+    10,
+    -17
+   ]
+  ],
+  "2026-11-27": [
+   [
+    "Atlético Nacional",
+    1,
+    2,
+    4,
+    2
+   ],
+   [
+    "Independiente Santa Fe",
+    2,
+    2,
+    3,
+    2
+   ],
+   [
+    "Independiente Medellín",
+    3,
+    2,
+    3,
+    -1
+   ],
+   [
+    "Once Caldas",
+    4,
+    2,
+    1,
+    -3
+   ],
+   [
+    "América de Cali",
+    1,
+    2,
+    4,
+    1
+   ],
+   [
+    "Millonarios",
+    2,
+    2,
+    4,
+    3
+   ],
+   [
+    "Deportivo Cali",
+    3,
+    2,
+    1,
+    -1
+   ],
+   [
+    "Atlético Bucaramanga",
+    4,
+    2,
+    1,
+    -3
+   ],
+   [
+    "Atlético Nacional",
+    1,
+    19,
+    40,
+    20
+   ],
+   [
+    "América de Cali",
+    2,
+    19,
+    36,
+    16
+   ],
+   [
+    "Deportivo Cali",
+    3,
+    19,
+    35,
+    16
+   ],
+   [
+    "Atlético Bucaramanga",
+    4,
+    19,
+    35,
+    14
+   ],
+   [
+    "Independiente Santa Fe",
+    5,
+    19,
+    34,
+    12
+   ],
+   [
+    "Independiente Medellín",
+    6,
+    19,
+    32,
+    4
+   ],
+   [
+    "Millonarios",
+    7,
+    19,
+    30,
+    11
+   ],
+   [
+    "Once Caldas",
+    8,
+    19,
+    28,
+    4
+   ],
+   [
+    "Deportes Tolima",
+    9,
+    19,
+    27,
+    2
+   ],
+   [
+    "Cúcuta Deportivo",
+    10,
+    19,
+    27,
+    -5
+   ],
+   [
+    "Águilas Doradas",
+    11,
+    19,
+    25,
+    0
+   ],
+   [
+    "Llaneros FC",
+    12,
+    19,
+    24,
+    -3
+   ],
+   [
+    "Internacional de Bogotá",
+    13,
+    19,
+    23,
+    0
+   ],
+   [
+    "Atlético Junior",
+    14,
+    19,
+    22,
+    -1
+   ],
+   [
+    "Boyacá Chicó FC",
+    15,
+    19,
+    20,
+    -14
+   ],
+   [
+    "Alianza FC",
+    16,
+    19,
+    18,
+    -15
+   ],
+   [
+    "Deportivo Pereira",
+    17,
+    19,
+    17,
+    -12
+   ],
+   [
+    "Deportivo Pasto",
+    18,
+    19,
+    15,
+    -17
+   ],
+   [
+    "Jaguares de Córdoba",
+    19,
+    19,
+    13,
+    -20
+   ],
+   [
+    "Fortaleza CEIF",
+    20,
+    19,
+    12,
+    -12
    ],
    [
     "Atlético Nacional",

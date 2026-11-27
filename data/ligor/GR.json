@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-04T05:49:32.008Z",
+ "updatedAt": "2026-11-27T20:51:08.390Z",
  "league": "GR",
  "fotmobId": 135,
  "name": "Super League 1",
@@ -11,13 +11,13 @@
    "fotmobName": "Panathinaikos",
    "fotmobId": 10200,
    "group": null,
-   "played": 9,
-   "won": 8,
+   "played": 11,
+   "won": 10,
    "drawn": 0,
    "lost": 1,
-   "goals": "20-4",
-   "gd": 16,
-   "pts": 24
+   "goals": "24-5",
+   "gd": 19,
+   "pts": 30
   },
   {
    "rank": 2,
@@ -25,41 +25,41 @@
    "fotmobName": "Olympiacos",
    "fotmobId": 8638,
    "group": null,
-   "played": 9,
-   "won": 7,
-   "drawn": 1,
+   "played": 11,
+   "won": 8,
+   "drawn": 2,
    "lost": 1,
-   "goals": "15-4",
-   "gd": 11,
-   "pts": 22
+   "goals": "22-7",
+   "gd": 15,
+   "pts": 26
   },
   {
    "rank": 3,
-   "team": "PAOK",
-   "fotmobName": "PAOK Thessaloniki",
-   "fotmobId": 8619,
-   "group": null,
-   "played": 9,
-   "won": 6,
-   "drawn": 0,
-   "lost": 3,
-   "goals": "18-12",
-   "gd": 6,
-   "pts": 18
-  },
-  {
-   "rank": 4,
    "team": "AEK",
    "fotmobName": "AEK Athens",
    "fotmobId": 8563,
    "group": null,
-   "played": 8,
-   "won": 5,
+   "played": 10,
+   "won": 7,
    "drawn": 2,
    "lost": 1,
-   "goals": "21-5",
-   "gd": 16,
-   "pts": 17
+   "goals": "24-6",
+   "gd": 18,
+   "pts": 23
+  },
+  {
+   "rank": 4,
+   "team": "PAOK",
+   "fotmobName": "PAOK Thessaloniki",
+   "fotmobId": 8619,
+   "group": null,
+   "played": 11,
+   "won": 7,
+   "drawn": 1,
+   "lost": 3,
+   "goals": "23-13",
+   "gd": 10,
+   "pts": 22
   },
   {
    "rank": 5,
@@ -67,13 +67,13 @@
    "fotmobName": "Aris Thessaloniki",
    "fotmobId": 8239,
    "group": null,
-   "played": 9,
-   "won": 5,
+   "played": 11,
+   "won": 7,
    "drawn": 1,
    "lost": 3,
-   "goals": "13-17",
-   "gd": -4,
-   "pts": 16
+   "goals": "17-17",
+   "gd": 0,
+   "pts": 22
   },
   {
    "rank": 6,
@@ -81,13 +81,13 @@
    "fotmobName": "OFI Crete",
    "fotmobId": 7753,
    "group": null,
-   "played": 9,
+   "played": 11,
    "won": 5,
-   "drawn": 1,
-   "lost": 3,
-   "goals": "14-12",
-   "gd": 2,
-   "pts": 16
+   "drawn": 2,
+   "lost": 4,
+   "goals": "14-14",
+   "gd": 0,
+   "pts": 17
   },
   {
    "rank": 7,
@@ -95,83 +95,83 @@
    "fotmobName": "Kifisia FC",
    "fotmobId": 488099,
    "group": null,
-   "played": 9,
-   "won": 3,
+   "played": 11,
+   "won": 4,
    "drawn": 2,
-   "lost": 4,
-   "goals": "12-14",
-   "gd": -2,
-   "pts": 11
+   "lost": 5,
+   "goals": "15-19",
+   "gd": -4,
+   "pts": 14
   },
   {
    "rank": 8,
-   "team": "Kalamata",
-   "fotmobName": "Kalamata",
-   "fotmobId": 1585,
-   "group": null,
-   "played": 9,
-   "won": 3,
-   "drawn": 2,
-   "lost": 4,
-   "goals": "14-18",
-   "gd": -4,
-   "pts": 11
-  },
-  {
-   "rank": 9,
-   "team": "Iraklis",
-   "fotmobName": "Iraklis",
-   "fotmobId": 8675,
-   "group": null,
-   "played": 9,
-   "won": 2,
-   "drawn": 4,
-   "lost": 3,
-   "goals": "10-12",
-   "gd": -2,
-   "pts": 10
-  },
-  {
-   "rank": 10,
    "team": "Panetolikos",
    "fotmobName": "Panetolikos",
    "fotmobId": 162386,
    "group": null,
-   "played": 9,
-   "won": 3,
+   "played": 11,
+   "won": 4,
    "drawn": 0,
-   "lost": 6,
-   "goals": "8-17",
-   "gd": -9,
-   "pts": 9
+   "lost": 7,
+   "goals": "9-20",
+   "gd": -11,
+   "pts": 12
+  },
+  {
+   "rank": 9,
+   "team": "Kalamata",
+   "fotmobName": "Kalamata",
+   "fotmobId": 1585,
+   "group": null,
+   "played": 11,
+   "won": 3,
+   "drawn": 3,
+   "lost": 5,
+   "goals": "15-20",
+   "gd": -5,
+   "pts": 12
+  },
+  {
+   "rank": 10,
+   "team": "Iraklis",
+   "fotmobName": "Iraklis",
+   "fotmobId": 8675,
+   "group": null,
+   "played": 11,
+   "won": 2,
+   "drawn": 4,
+   "lost": 5,
+   "goals": "13-20",
+   "gd": -7,
+   "pts": 10
   },
   {
    "rank": 11,
-   "team": "Levadeiakos",
-   "fotmobName": "Levadiakos",
-   "fotmobId": 4493,
-   "group": null,
-   "played": 9,
-   "won": 1,
-   "drawn": 3,
-   "lost": 5,
-   "goals": "3-11",
-   "gd": -8,
-   "pts": 6
-  },
-  {
-   "rank": 12,
    "team": "Asteras Tripolis",
    "fotmobName": "Asteras Tripolis",
    "fotmobId": 80654,
    "group": null,
-   "played": 9,
+   "played": 11,
    "won": 1,
-   "drawn": 3,
-   "lost": 5,
-   "goals": "8-17",
+   "drawn": 4,
+   "lost": 6,
+   "goals": "9-19",
+   "gd": -10,
+   "pts": 7
+  },
+  {
+   "rank": 12,
+   "team": "Levadeiakos",
+   "fotmobName": "Levadiakos",
+   "fotmobId": 4493,
+   "group": null,
+   "played": 11,
+   "won": 1,
+   "drawn": 4,
+   "lost": 6,
+   "goals": "5-14",
    "gd": -9,
-   "pts": 6
+   "pts": 7
   },
   {
    "rank": 13,
@@ -179,13 +179,13 @@
    "fotmobName": "Atromitos",
    "fotmobId": 10187,
    "group": null,
-   "played": 8,
+   "played": 10,
    "won": 1,
-   "drawn": 2,
+   "drawn": 4,
    "lost": 5,
-   "goals": "9-12",
+   "goals": "10-13",
    "gd": -3,
-   "pts": 5
+   "pts": 7
   },
   {
    "rank": 14,
@@ -193,12 +193,12 @@
    "fotmobName": "NFC Volos",
    "fotmobId": 885256,
    "group": null,
-   "played": 9,
+   "played": 11,
    "won": 0,
    "drawn": 3,
-   "lost": 6,
-   "goals": "6-16",
-   "gd": -10,
+   "lost": 8,
+   "goals": "7-20",
+   "gd": -13,
    "pts": 0
   }
  ],
@@ -1401,6 +1401,106 @@
     9,
     0,
     -10
+   ]
+  ],
+  "2026-11-27": [
+   [
+    "Panathinaikos",
+    1,
+    11,
+    30,
+    19
+   ],
+   [
+    "Olympiakos",
+    2,
+    11,
+    26,
+    15
+   ],
+   [
+    "AEK",
+    3,
+    10,
+    23,
+    18
+   ],
+   [
+    "PAOK",
+    4,
+    11,
+    22,
+    10
+   ],
+   [
+    "Aris",
+    5,
+    11,
+    22,
+    0
+   ],
+   [
+    "OFI Crete",
+    6,
+    11,
+    17,
+    0
+   ],
+   [
+    "Kifisia",
+    7,
+    11,
+    14,
+    -4
+   ],
+   [
+    "Panetolikos",
+    8,
+    11,
+    12,
+    -11
+   ],
+   [
+    "Kalamata",
+    9,
+    11,
+    12,
+    -5
+   ],
+   [
+    "Iraklis",
+    10,
+    11,
+    10,
+    -7
+   ],
+   [
+    "Asteras Tripolis",
+    11,
+    11,
+    7,
+    -10
+   ],
+   [
+    "Levadeiakos",
+    12,
+    11,
+    7,
+    -9
+   ],
+   [
+    "Atromitos",
+    13,
+    10,
+    7,
+    -3
+   ],
+   [
+    "Volos NFC",
+    14,
+    11,
+    0,
+    -13
    ]
   ]
  }

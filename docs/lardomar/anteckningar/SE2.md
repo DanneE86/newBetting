@@ -4,29 +4,29 @@ En fil per liga. Den automatiska delen visar hur tipsen gått och vad som blivit
 
 <!-- AUTO:START (skrivs om av scripts/tips-felanalys.mjs, ändra inte här) -->
 
-Uppdaterad 2026-11-04. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/SE2.csv`.
+Uppdaterad 2026-11-27. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/SE2.csv`.
 
 ### Tipsens träff (1X2, samma motor som live)
 
 | Säsong | Matcher | Träff | Väntat (tipsens procent) | Skillnad (z) | Alltid hemma | Missar: kryss / skräll | Styrs av |
 |---|---|---|---|---|---|---|---|
 | 2025/26 | 186 | 46,2 % | 49,5 % | −3,3 pe (−0,9) | 43,0 % | 51 / 49 | modell (inga odds) |
-| 2026/27 | 231 | 46,8 % | 44,5 % | +2,3 pe (0,7) | 41,1 % | 62 / 61 | modell (inga odds) |
+| 2026/27 | 239 | 46,4 % | 44,6 % | +1,8 pe (0,6) | 40,6 % | 66 / 62 | modell (inga odds) |
 
-Bedömning 2026/27: inom slumpen (z 0,7). Tipsen slår att alltid tippa hemma.
+Bedömning 2026/27: inom slumpen (z 0,6). Tipsen slår att alltid tippa hemma.
 
 ### Oddsfavoriten och kryssen per säsong
 
 | Säsong | Matcher | Favoriten vann | Oddsens förväntan | z | Kryss | Kryss väntat | z |
 |---|---|---|---|---|---|---|---|
-| 2026/27 | 16 | 68,8 % | 49,5 % | 1,6 | 18,8 % | 24,4 % | −0,5 |
+| 2026/27 | 18 | 72,2 % | 49,9 % | 1,9 | 16,7 % | 24,4 % | −0,8 |
 
 ### 2026/27: vad gick fel
 
-- Kryss: 3 av 16 (18,8 %) mot väntat 3,9 (z −0,5).
-- Hemmafavoriter vann 11 av 16 (väntat 7,9), bortafavoriter 0 av 0 (väntat 0,0), favoriter ≥ 60 % 2 av 2 (väntat 1,4).
-- Grundmodellen och oddsen var oense i 2 matcher: grundmodellen rätt 2, oddsen rätt 0.
-- Dixon-Coles och oddsen var oense i 7 matcher: DC rätt 3.
+- Kryss: 3 av 18 (16,7 %) mot väntat 4,4 (z −0,8).
+- Hemmafavoriter vann 12 av 17 (väntat 8,5), bortafavoriter 1 av 1 (väntat 0,5), favoriter ≥ 60 % 2 av 2 (väntat 1,4).
+- Grundmodellen och oddsen var oense i 4 matcher: grundmodellen rätt 2, oddsen rätt 1.
+- Dixon-Coles och oddsen var oense i 10 matcher: DC rätt 3.
 
 Mer om ligan (signaler, kalibrering, Stryktipset): [ligor/SE2.md](../ligor/SE2.md).
 

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-04T05:49:32.008Z",
+ "updatedAt": "2026-11-27T20:51:08.390Z",
  "league": "KR",
  "fotmobId": 9080,
  "source": "FotMob",
@@ -39,7 +39,7 @@
      "country": "Korea Republic",
      "height": 198,
      "value": 299999,
-     "rating": 6.39,
+     "rating": 7.17,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -115,7 +115,7 @@
      "country": "Korea Republic",
      "height": 188,
      "value": 206676,
-     "rating": 6.29,
+     "rating": 6.72,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -134,7 +134,7 @@
      "country": "Jordan",
      "height": 185,
      "value": 646579,
-     "rating": 6.91,
+     "rating": 7.05,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -146,14 +146,14 @@
      "id": 1054179,
      "name": "Choi Jun",
      "role": "defenders",
-     "position": "RB,CM,LB",
+     "position": "RB",
      "number": 16,
      "age": 27,
      "born": "1999-04-17",
      "country": "Korea Republic",
      "height": 177,
      "value": 393756,
-     "rating": 6.8,
+     "rating": 6.63,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -191,8 +191,8 @@
      "country": "Korea Republic",
      "height": 185,
      "value": 171295,
-     "rating": 6.09,
-     "goals": 0,
+     "rating": 6.87,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -210,7 +210,7 @@
      "country": "Korea Republic",
      "height": 177,
      "value": 243069,
-     "rating": null,
+     "rating": 7.3,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -220,7 +220,7 @@
     },
     {
      "id": 736516,
-     "name": "Juan Antonio Ros",
+     "name": "Juan Antonio",
      "role": "defenders",
      "position": "CB",
      "number": 37,
@@ -229,7 +229,7 @@
      "country": "Spain",
      "height": 188,
      "value": 511842,
-     "rating": null,
+     "rating": 7.88,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -267,7 +267,7 @@
      "country": "Korea Republic",
      "height": 178,
      "value": 212485,
-     "rating": 7.53,
+     "rating": 7.38,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -286,7 +286,7 @@
      "country": "Croatia",
      "height": null,
      "value": 824823,
-     "rating": 6.87,
+     "rating": 6.99,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -324,11 +324,11 @@
      "country": "Korea Republic",
      "height": 176,
      "value": 272549,
-     "rating": 6.55,
+     "rating": 6.32,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -336,7 +336,7 @@
      "id": 2195874,
      "name": "Jung Ha-Won",
      "role": "midfielders",
-     "position": "Midfielder",
+     "position": "CM",
      "number": 21,
      "age": 17,
      "born": "2009-03-30",
@@ -393,14 +393,33 @@
      "id": 438899,
      "name": "Moon Seon-Min",
      "role": "midfielders",
-     "position": "CAM,RM,LM,ST",
+     "position": "CAM,ST,LM,RM",
      "number": 27,
      "age": 34,
      "born": "1992-06-09",
      "country": "Korea Republic",
      "height": 172,
      "value": 241510,
-     "rating": 6.47,
+     "rating": 6.8,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1109167,
+     "name": "Paik Sang-Hoon",
+     "role": "midfielders",
+     "position": "CM",
+     "number": 35,
+     "age": 24,
+     "born": "2002-01-07",
+     "country": "Korea Republic",
+     "height": 173,
+     "value": 291919,
+     "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -431,14 +450,14 @@
      "id": 1440100,
      "name": "Hwang Do-Yun",
      "role": "midfielders",
-     "position": "CM,CDM",
+     "position": "CM,CDM,CAM",
      "number": 41,
      "age": 23,
      "born": "2003-04-09",
      "country": "Korea Republic",
      "height": 175,
      "value": 279924,
-     "rating": 6.46,
+     "rating": 6.12,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -457,7 +476,7 @@
      "country": "Korea Republic",
      "height": 180,
      "value": 1044330,
-     "rating": 6.5,
+     "rating": 6.48,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -488,7 +507,7 @@
      "id": 1337097,
      "name": "Park Jang Han-Gyeol",
      "role": "midfielders",
-     "position": "RM",
+     "position": "CM",
      "number": 88,
      "age": 22,
      "born": "2004-02-15",
@@ -514,9 +533,9 @@
      "country": "Korea Republic",
      "height": 173,
      "value": 339384,
-     "rating": 5.79,
+     "rating": 7.06,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -533,11 +552,11 @@
      "country": "Poland",
      "height": 183,
      "value": 450087,
-     "rating": 5.95,
+     "rating": 6,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -552,8 +571,8 @@
      "country": "Brazil",
      "height": 169,
      "value": 347325,
-     "rating": null,
-     "goals": 0,
+     "rating": 7.42,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -571,7 +590,7 @@
      "country": "Colombia",
      "height": 185,
      "value": 240150,
-     "rating": null,
+     "rating": 6.41,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -590,7 +609,7 @@
      "country": "Korea Republic",
      "height": 178,
      "value": 281291,
-     "rating": 6.46,
+     "rating": 6.22,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -638,7 +657,7 @@
     },
     {
      "id": 1710585,
-     "name": "Gbato Samuel",
+     "name": "Gbato Seloh Samuel",
      "role": "attackers",
      "position": "RM",
      "number": 99,
@@ -656,7 +675,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Kim Gi-Dong",
@@ -667,172 +686,177 @@
     "309496": {
      "name": "Kim Jin-Su",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "430823": {
      "name": "Gu Sung-Yun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "438899": {
      "name": "Moon Seon-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "623032": {
      "name": "Kang Hyeon-Mu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "643447": {
      "name": "Leonardo Ruiz",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "730658": {
      "name": "Lee Han-Do",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "734965": {
      "name": "Jeong Seung-Won",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "736516": {
-     "name": "Juan Antonio Ros",
+     "name": "Juan Antonio",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "796751": {
      "name": "Patryk Klimala",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "828044": {
      "name": "Lee Seung-Mo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "848087": {
      "name": "Lee Sang-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "848097": {
      "name": "Cho Young-Wook",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "852168": {
      "name": "Yazan Al Arab",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "931837": {
      "name": "Park Soo-Il",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1041907": {
      "name": "Cheon Seong-Hoon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1047931": {
      "name": "Anderson Oliveira",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1054179": {
      "name": "Choi Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
+    },
+    "1109167": {
+     "name": "Paik Sang-Hoon",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-11-27"
     },
     "1135919": {
      "name": "Baek Jong-Beom",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1180668": {
      "name": "Hrvoje Babec",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1337096": {
      "name": "Park Seong-Hoon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1337097": {
      "name": "Park Jang Han-Gyeol",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1337157": {
      "name": "Lim Jun-Sub",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1440075": {
      "name": "Ahn Jae-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1440100": {
      "name": "Hwang Do-Yun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1636117": {
      "name": "Jeong Hyeon-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1710585": {
-     "name": "Gbato Samuel",
+     "name": "Gbato Seloh Samuel",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1729376": {
      "name": "Kim Jee-Won",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1831839": {
      "name": "Yun Ki-Wook",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1844485": {
      "name": "Jeong Hyeon-Ung",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1902396": {
      "name": "Son Jeong-Beom",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1908986": {
      "name": "Ko Pil-Gwan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2001741": {
      "name": "Kim Min-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2159647": {
      "name": "Shin Ji-Seop",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2195874": {
      "name": "Jung Ha-Won",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []
@@ -872,7 +896,7 @@
      "country": "Korea Republic",
      "height": 189,
      "value": 562803,
-     "rating": null,
+     "rating": 6.76,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -910,7 +934,7 @@
      "country": "Korea Republic",
      "height": 193,
      "value": 153909,
-     "rating": 6.4,
+     "rating": 7.02,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -967,11 +991,11 @@
      "country": "Korea Republic",
      "height": 173,
      "value": 176346,
-     "rating": 7.19,
+     "rating": 7.16,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -981,7 +1005,7 @@
      "role": "defenders",
      "position": "CB",
      "number": 4,
-     "age": 23,
+     "age": 24,
      "born": "2002-11-23",
      "country": "Korea Republic",
      "height": 186,
@@ -1005,7 +1029,7 @@
      "country": "Korea Republic",
      "height": 188,
      "value": 872629,
-     "rating": 7.09,
+     "rating": 7.02,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1025,10 +1049,10 @@
      "height": 187,
      "value": 199516,
      "rating": 7.13,
-     "goals": 0,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 2,
      "red": 0,
      "injury": null
     },
@@ -1043,11 +1067,11 @@
      "country": "Korea Republic",
      "height": 182,
      "value": 416154,
-     "rating": 8.26,
+     "rating": 7.45,
      "goals": 0,
-     "assists": 1,
+     "assists": 2,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -1074,14 +1098,14 @@
      "id": 527548,
      "name": "Sim Sang-Min",
      "role": "defenders",
-     "position": "LB,RB,RM",
+     "position": "RB,LB,RM",
      "number": 77,
      "age": 33,
      "born": "1993-05-21",
      "country": "Korea Republic",
      "height": 172,
      "value": 206561,
-     "rating": null,
+     "rating": 5.84,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1119,7 +1143,7 @@
      "country": "Sweden",
      "height": 186,
      "value": 637843,
-     "rating": 6.9,
+     "rating": 6.45,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1157,7 +1181,7 @@
      "country": "Korea Republic",
      "height": 174,
      "value": 332809,
-     "rating": 6.89,
+     "rating": 6.72,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1195,11 +1219,11 @@
      "country": "Korea Republic",
      "height": 188,
      "value": 444846,
-     "rating": 6.9,
+     "rating": 6.54,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -1224,7 +1248,7 @@
     },
     {
      "id": 660154,
-     "name": "Thomas Oude Kotte",
+     "name": "Thomas Kotte",
      "role": "midfielders",
      "position": "CM,CB,CDM",
      "number": 55,
@@ -1233,13 +1257,18 @@
      "country": "Netherlands",
      "height": 184,
      "value": 232544,
-     "rating": 7.15,
+     "rating": 7.29,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "unknown injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 491879,
@@ -1252,26 +1281,7 @@
      "country": "Poland",
      "height": 191,
      "value": 193057,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1711614,
-     "name": "Back In-Woo",
-     "role": "midfielders",
-     "position": "LW",
-     "number": 72,
-     "age": 19,
-     "born": "2006-11-29",
-     "country": "Korea Republic",
-     "height": 179,
-     "value": 503347,
-     "rating": null,
+     "rating": 7.65,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1290,7 +1300,7 @@
      "country": "Korea Republic",
      "height": 168,
      "value": 226273,
-     "rating": 7.17,
+     "rating": 6.53,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1328,8 +1338,8 @@
      "country": "Korea Republic",
      "height": 175,
      "value": 1077314,
-     "rating": 7.41,
-     "goals": 0,
+     "rating": 7.47,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -1347,26 +1357,31 @@
      "country": "Brazil",
      "height": 173,
      "value": 701446,
-     "rating": 8.74,
+     "rating": 7.67,
      "goals": 2,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Achilles tendon surgery",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 848096,
      "name": "Lee Jin-Hyun",
      "role": "attackers",
-     "position": "RW,LW,CM,CAM",
+     "position": "RW,LW,CAM,CM",
      "number": 14,
      "age": 29,
      "born": "1997-08-26",
      "country": "Korea Republic",
      "height": 172,
      "value": 354170,
-     "rating": 7.13,
+     "rating": 6.67,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1432,6 +1447,25 @@
      "injury": null
     },
     {
+     "id": 1711614,
+     "name": "Back In-Woo",
+     "role": "attackers",
+     "position": "LW",
+     "number": 72,
+     "age": 19,
+     "born": "2006-11-29",
+     "country": "Korea Republic",
+     "height": 179,
+     "value": 503347,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
      "id": 1026086,
      "name": "Benji Michel",
      "role": "attackers",
@@ -1461,8 +1495,8 @@
      "country": "Brazil",
      "height": 186,
      "value": 580980,
-     "rating": 6.24,
-     "goals": 0,
+     "rating": 6.59,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -1470,7 +1504,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Hyun-Seok Kim",
@@ -1481,167 +1515,167 @@
     "196261": {
      "name": "Kim Young-Gwon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "259307": {
      "name": "Darijan Bojanić",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "433265": {
      "name": "Jo Hyeon-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "491879": {
      "name": "Miłosz Trojak",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "527548": {
      "name": "Sim Sang-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "528168": {
      "name": "Kang Sang-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "620995": {
      "name": "Park Yong-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "622124": {
      "name": "Lee Gyu-Sung",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "631622": {
      "name": "Jung Seung-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "655361": {
      "name": "Hwang Byeong-Geun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "660154": {
-     "name": "Thomas Oude Kotte",
+     "name": "Thomas Kotte",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "670941": {
      "name": "Marcão",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "827576": {
      "name": "Yoon Jong-Gyu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "827996": {
      "name": "Moon Jung-In",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "848096": {
      "name": "Lee Jin-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "878741": {
      "name": "Erick Farias",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "925329": {
      "name": "Lee Jae-Ik",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "954131": {
      "name": "Lee Dong-Gyeong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1026086": {
      "name": "Benji Michel",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1027460": {
      "name": "Lee Hui-Gyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1136082": {
      "name": "Cho Hyun-Taek",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1317111": {
      "name": "Pedrinho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1326406": {
      "name": "Moon Hyun-Ho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1354250": {
      "name": "Yago Cariello",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1430779": {
      "name": "Jang Si-Young",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1478084": {
      "name": "Choi Seok-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1543595": {
      "name": "Seo Myong-Gwan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1613064": {
      "name": "Jeong Jae-Sang",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1711614": {
      "name": "Back In-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1711616": {
      "name": "Ryu Seong-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1714868": {
      "name": "Jung Seong-Bin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1836423": {
      "name": "Park Woo-Jin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1903058": {
      "name": "Jo Min-seo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []
@@ -1662,7 +1696,7 @@
      "country": "Korea Republic",
      "height": 186,
      "value": 276540,
-     "rating": 7.41,
+     "rating": 8.27,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1738,7 +1772,7 @@
      "country": "Korea Republic",
      "height": 183,
      "value": 279856,
-     "rating": null,
+     "rating": 6.92,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1757,7 +1791,7 @@
      "country": "Korea Republic",
      "height": 183,
      "value": 232744,
-     "rating": null,
+     "rating": 7.39,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1769,14 +1803,14 @@
      "id": 1440163,
      "name": "Cho Seong-Gwon",
      "role": "defenders",
-     "position": "CB,RB",
+     "position": "CB",
      "number": 4,
      "age": 25,
      "born": "2001-02-24",
      "country": "Korea Republic",
      "height": 182,
      "value": 485036,
-     "rating": 6.39,
+     "rating": 6.8,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1807,16 +1841,16 @@
      "id": 735016,
      "name": "Kang Yoon-Seong",
      "role": "defenders",
-     "position": "RB,CM,LB,CDM",
+     "position": "RB,CM,CDM,LB",
      "number": 6,
      "age": 29,
      "born": "1997-07-01",
      "country": "Korea Republic",
      "height": 172,
      "value": 322609,
-     "rating": 6.73,
+     "rating": 7.27,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
      "yellow": 1,
      "red": 0,
@@ -1847,13 +1881,13 @@
      "role": "defenders",
      "position": "LB",
      "number": 16,
-     "age": 32,
+     "age": 33,
      "born": "1993-11-04",
      "country": "Korea Republic",
      "height": 181,
      "value": 326095,
-     "rating": 7.37,
-     "goals": 0,
+     "rating": 7.48,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -1928,7 +1962,7 @@
      "country": "Korea Republic",
      "height": 173,
      "value": 637149,
-     "rating": 6.97,
+     "rating": 7.24,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1966,7 +2000,7 @@
      "country": "Azerbaijan",
      "height": 186,
      "value": 497865,
-     "rating": 6.66,
+     "rating": 7.4,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -1985,8 +2019,8 @@
      "country": "Japan",
      "height": 178,
      "value": 331730,
-     "rating": null,
-     "goals": 0,
+     "rating": 7.57,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -2023,7 +2057,7 @@
      "country": "Korea Republic",
      "height": 171,
      "value": 335744,
-     "rating": 6.09,
+     "rating": 6.44,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2073,16 +2107,16 @@
      "id": 1232490,
      "name": "Kim Bong-Soo",
      "role": "midfielders",
-     "position": "CM,CDM,CB",
+     "position": "CM,CDM,CAM",
      "number": 30,
      "age": 26,
      "born": "1999-12-26",
      "country": "Korea Republic",
      "height": 182,
      "value": 581397,
-     "rating": 7.41,
+     "rating": 7.66,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -2147,7 +2181,7 @@
     },
     {
      "id": 1136605,
-     "name": "Diogo Oliveira",
+     "name": "Diogo",
      "role": "attackers",
      "position": "ST",
      "number": 9,
@@ -2156,8 +2190,8 @@
      "country": "Brazil",
      "height": 194,
      "value": 464419,
-     "rating": 6.5,
-     "goals": 0,
+     "rating": 7.34,
+     "goals": 2,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -2175,9 +2209,9 @@
      "country": "Korea Republic",
      "height": 183,
      "value": 346002,
-     "rating": 5.87,
+     "rating": 6.3,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -2194,11 +2228,11 @@
      "country": "Sweden",
      "height": 182,
      "value": 418739,
-     "rating": 6.91,
-     "goals": 0,
-     "assists": 0,
+     "rating": 7.85,
+     "goals": 1,
+     "assists": 1,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -2213,9 +2247,9 @@
      "country": "Korea Republic",
      "height": 183,
      "value": 394492,
-     "rating": 6.91,
+     "rating": 7.01,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -2232,7 +2266,7 @@
      "country": "Korea Republic",
      "height": 174,
      "value": 245225,
-     "rating": null,
+     "rating": 6.9,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2298,7 +2332,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Hwang Sun-Hong",
@@ -2309,172 +2343,172 @@
     "167778": {
      "name": "Lim Jong-Eun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "197274": {
      "name": "Oh Jae-Suk",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "433499": {
      "name": "Lee Chang-Geun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "523732": {
      "name": "Lee Myung-Jae",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "623036": {
      "name": "Yu Kang-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "631626": {
      "name": "Joo Min-Kyu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "648410": {
      "name": "Masatoshi Ishida",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "735011": {
      "name": "Jeong Jae-Hee",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "735016": {
      "name": "Kang Yoon-Seong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "788377": {
      "name": "Seo Young-Jae",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "828048": {
      "name": "Lee Soon-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "828118": {
      "name": "Kim Hyeon-Ug",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "828199": {
      "name": "Ha Chang-Rae",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "828204": {
      "name": "Kim Jin-Ya",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "828273": {
      "name": "Kim Moon-Hwan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "834242": {
      "name": "Kyung-Tae Lee",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "887135": {
      "name": "Anton Krivotsyuk",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "925334": {
      "name": "Lee Hyun-Sik",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "926617": {
      "name": "Kim Jun-Beom",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "932282": {
      "name": "Gustav Ludwigson",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1027084": {
      "name": "Um Won-Sang",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1043120": {
      "name": "Kim Min-Duk",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1062592": {
      "name": "Seo Jin-Su",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1129324": {
      "name": "João Victor",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1136605": {
-     "name": "Diogo Oliveira",
+     "name": "Diogo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1146388": {
      "name": "Park Kyu-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232490": {
      "name": "Kim Bong-Soo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232945": {
      "name": "Lee Jun-Seo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1248669": {
      "name": "Victor Bobsin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1440163": {
      "name": "Cho Seong-Gwon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1457033": {
      "name": "Lee Jung-Taek",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1613075": {
      "name": "Kim Min-Soo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1644801": {
      "name": "Moon Geon-Ho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2089561": {
      "name": "Park Byeong-Chan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []
@@ -2514,7 +2548,7 @@
      "country": "Korea Republic",
      "height": 196,
      "value": 699530,
-     "rating": 7.57,
+     "rating": 7.29,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2552,7 +2586,7 @@
      "country": "Korea Republic",
      "height": 185,
      "value": 160252,
-     "rating": 6.85,
+     "rating": 6.81,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2564,14 +2598,14 @@
      "id": 1326507,
      "name": "Cho Wi-Je",
      "role": "defenders",
-     "position": "CB",
+     "position": "CB,RB",
      "number": 4,
      "age": 25,
      "born": "2001-08-25",
      "country": "Korea Republic",
      "height": 189,
      "value": 307081,
-     "rating": 7.43,
+     "rating": 7.16,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2590,7 +2624,7 @@
      "country": "Korea Republic",
      "height": 187,
      "value": 319533,
-     "rating": 7.55,
+     "rating": 6.84,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2640,7 +2674,7 @@
      "id": 1836913,
      "name": "Lee Sang-Myung",
      "role": "defenders",
-     "position": "RB,CB",
+     "position": "RB",
      "number": 24,
      "age": 23,
      "born": "2003-04-23",
@@ -2666,7 +2700,7 @@
      "country": "Korea Republic",
      "height": 175,
      "value": 449545,
-     "rating": 6.99,
+     "rating": 6.44,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2685,7 +2719,7 @@
      "country": "Korea Republic",
      "height": 173,
      "value": null,
-     "rating": null,
+     "rating": 6.73,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2704,7 +2738,7 @@
      "country": "Korea Republic",
      "height": 183,
      "value": 240825,
-     "rating": 6.63,
+     "rating": 6.41,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2723,7 +2757,7 @@
      "country": "Korea Republic",
      "height": 168,
      "value": 641612,
-     "rating": 7.55,
+     "rating": 7.16,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2742,7 +2776,7 @@
      "country": "Portugal",
      "height": 187,
      "value": 194076,
-     "rating": 6.21,
+     "rating": 6.27,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2761,11 +2795,11 @@
      "country": "Korea Republic",
      "height": 175,
      "value": 207581,
-     "rating": 7.16,
+     "rating": 7.24,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -2799,7 +2833,7 @@
      "country": "Korea Republic",
      "height": 177,
      "value": 575885,
-     "rating": null,
+     "rating": 6.42,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2818,8 +2852,8 @@
      "country": "Korea Republic",
      "height": 173,
      "value": 271030,
-     "rating": null,
-     "goals": 0,
+     "rating": 7.58,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -2837,7 +2871,7 @@
      "country": "Brazil",
      "height": 188,
      "value": 445024,
-     "rating": 6.01,
+     "rating": 6.4,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2856,7 +2890,7 @@
      "country": "Korea Republic",
      "height": 173,
      "value": 253926,
-     "rating": 6.4,
+     "rating": 6.33,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2868,7 +2902,7 @@
      "id": 926374,
      "name": "Kim Seung-Sub",
      "role": "attackers",
-     "position": "LW,LM,RW",
+     "position": "LW,RW,LM",
      "number": 11,
      "age": 30,
      "born": "1996-11-01",
@@ -2931,8 +2965,8 @@
      "born": "2002-10-13",
      "country": "Brazil",
      "height": 180,
-     "value": null,
-     "rating": 7.29,
+     "value": 1088014,
+     "rating": 6.98,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -2951,10 +2985,10 @@
      "country": "Italy",
      "height": 194,
      "value": 1215781,
-     "rating": 6.25,
-     "goals": 0,
+     "rating": 6.73,
+     "goals": 1,
      "assists": 0,
-     "penalties": 0,
+     "penalties": 1,
      "yellow": 0,
      "red": 0,
      "injury": null
@@ -2979,7 +3013,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Chung Jung-Yong",
@@ -2990,97 +3024,97 @@
     "252178": {
      "name": "Kim Tae-Hwan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "310783": {
      "name": "Patrick Twumasi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "468826": {
      "name": "Park Ji-Soo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "622980": {
      "name": "Kim Jin-Gyu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "622993": {
      "name": "Lee Yeong-Jae",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "623910": {
      "name": "Kim Young-Bin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "632709": {
      "name": "João Gamboa",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "730745": {
      "name": "Yeon Je-Un",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "828272": {
      "name": "Lee Dong-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "848068": {
      "name": "Song Bum-Keun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "848098": {
      "name": "Lee Seung-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "926374": {
      "name": "Kim Seung-Sub",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "947492": {
      "name": "Kim Tae-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1026730": {
      "name": "Lee Ju-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1026783": {
      "name": "Maeng Seong-Ung",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1060635": {
      "name": "Bruno Mota",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1063377": {
      "name": "Andrea Compagno",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1169354": {
      "name": "Gytis Paulauskas",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1173651": {
      "name": "Tiago Orobó",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232942": {
      "name": "Jeon Byung-Kwan",
@@ -3090,37 +3124,37 @@
     "1326507": {
      "name": "Cho Wi-Je",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1364202": {
      "name": "Kang Sang-Yoon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1436321": {
      "name": "Dodô",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1440173": {
      "name": "Choi Woo-Jin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1575997": {
      "name": "Kim Ha-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1669646": {
      "name": "Italo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1836913": {
      "name": "Lee Sang-Myung",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
@@ -3214,6 +3248,25 @@
      "injury": null
     },
     {
+     "id": 1712404,
+     "name": "Jeong Seung-Bin",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 3,
+     "age": 20,
+     "born": "2006-07-03",
+     "country": "Korea Republic",
+     "height": 197,
+     "value": 317055,
+     "rating": 6.52,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 1,
+     "red": 0,
+     "injury": null
+    },
+    {
      "id": 941201,
      "name": "Abdelkarim Mammar Chaouche",
      "role": "defenders",
@@ -3224,7 +3277,7 @@
      "country": "Sweden",
      "height": 180,
      "value": 184517,
-     "rating": 6.4,
+     "rating": 6.3,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -3243,7 +3296,7 @@
      "country": "Korea Republic",
      "height": 184,
      "value": 754235,
-     "rating": 6.59,
+     "rating": 6.57,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -3281,7 +3334,7 @@
      "country": "Korea Republic",
      "height": 198,
      "value": 210404,
-     "rating": null,
+     "rating": 6.93,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -3300,7 +3353,7 @@
      "country": "Korea Republic",
      "height": 177,
      "value": 291813,
-     "rating": null,
+     "rating": 6.75,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -3357,11 +3410,11 @@
      "country": "Korea Republic",
      "height": 186,
      "value": 666311,
-     "rating": 5.14,
-     "goals": 0,
+     "rating": 6.51,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -3433,7 +3486,7 @@
      "country": "Korea Republic",
      "height": 184,
      "value": 265346,
-     "rating": 7.3,
+     "rating": 7.21,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -3452,7 +3505,7 @@
      "country": "Korea Republic",
      "height": 182,
      "value": 383234,
-     "rating": null,
+     "rating": 6.21,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -3471,9 +3524,9 @@
      "country": "Korea Republic",
      "height": 170,
      "value": 420155,
-     "rating": 6.75,
+     "rating": 7.82,
      "goals": 0,
-     "assists": 0,
+     "assists": 2,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -3528,7 +3581,7 @@
      "country": "Korea Republic",
      "height": 174,
      "value": 331695,
-     "rating": 6.04,
+     "rating": 6.18,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -3547,8 +3600,8 @@
      "country": "Korea Republic",
      "height": 184,
      "value": 666244,
-     "rating": 7.47,
-     "goals": 0,
+     "rating": 7.5,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -3585,7 +3638,7 @@
      "country": "Korea Republic",
      "height": 179,
      "value": 214526,
-     "rating": 6.65,
+     "rating": 6.76,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -3623,9 +3676,9 @@
      "country": "Korea Republic",
      "height": 168,
      "value": 553359,
-     "rating": 6.33,
+     "rating": 7.2,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -3642,8 +3695,8 @@
      "country": "Korea Republic",
      "height": 182,
      "value": 348474,
-     "rating": null,
-     "goals": 0,
+     "rating": 6.17,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -3699,7 +3752,7 @@
      "country": "Israel",
      "height": null,
      "value": 284230,
-     "rating": null,
+     "rating": 5.88,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -3718,8 +3771,8 @@
      "country": "Korea Republic",
      "height": 175,
      "value": 253071,
-     "rating": 6.49,
-     "goals": 0,
+     "rating": 7.27,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -3727,7 +3780,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Chung Kyeong-Ho",
@@ -3738,157 +3791,157 @@
     "195840": {
      "name": "Hong Chul",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "468156": {
      "name": "Park Cheong-Hyo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "667902": {
      "name": "Hwang Mun-Ki",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "727423": {
      "name": "Kim Gun-Hee",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "734964": {
      "name": "Kim Dae-Won",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "828059": {
      "name": "Lee You-Hyeon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "828381": {
      "name": "Mo Jae-Hyeon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "860427": {
      "name": "Marko Tući",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "881709": {
      "name": "Jesse Sekidika",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "925873": {
      "name": "Choe Byeong-Chan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "926371": {
      "name": "Kim Dong-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "941201": {
      "name": "Abdelkarim Mammar Chaouche",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "947759": {
      "name": "Park Ho-Yeong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1122603": {
      "name": "Abdalla Halaihal",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1135942": {
      "name": "Seo Min-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1136002": {
      "name": "Goh Young-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1228525": {
      "name": "Kang Yun-Gu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232264": {
      "name": "Lee Gi-Hyuk",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232813": {
      "name": "Park Sang-Hyeok",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232816": {
      "name": "Kim Yi-Seok",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1337112": {
      "name": "Kwon Seok-Joo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1429678": {
      "name": "Kim Do-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1440154": {
      "name": "Lee Seung-Won",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1440156": {
      "name": "Cho Min-Kyu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1478081": {
      "name": "Kim Jung-Hun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1613076": {
      "name": "Kang Seong-Yun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1613224": {
      "name": "Shin Min-Ha",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1636734": {
      "name": "Kang Joon-Hyuck",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1712404": {
      "name": "Jeong Seung-Bin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-10-30"
+     "lastSeen": "2026-11-27"
     },
     "1712410": {
      "name": "Lee Ji-Ho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1789868": {
      "name": "Hong Jin-Hyeok",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1903069": {
      "name": "Lee Hyo-Bin",
@@ -3898,7 +3951,7 @@
     "1909017": {
      "name": "Lee Eun-Ho",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1909018": {
      "name": "Cho Won-Woo",
@@ -3912,12 +3965,6 @@
     }
    },
    "left": [
-    {
-     "id": "1712404",
-     "name": "Jeong Seung-Bin",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-10-30"
-    },
     {
      "id": "1903069",
      "name": "Lee Hyo-Bin",
@@ -3954,7 +4001,7 @@
      "country": "Korea Republic",
      "height": 186,
      "value": 216343,
-     "rating": null,
+     "rating": 7.56,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -3972,8 +4019,8 @@
      "born": "1995-04-26",
      "country": "Korea Republic",
      "height": 188,
-     "value": null,
-     "rating": 7.23,
+     "value": 126924,
+     "rating": 7.52,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4011,7 +4058,7 @@
      "country": "Spain",
      "height": 187,
      "value": 220708,
-     "rating": 7.52,
+     "rating": 7.19,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4030,7 +4077,7 @@
      "country": "Korea Republic",
      "height": 179,
      "value": 173217,
-     "rating": null,
+     "rating": 5.85,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4049,11 +4096,11 @@
      "country": "Korea Republic",
      "height": 192,
      "value": 312130,
-     "rating": 7.36,
+     "rating": 7.33,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -4087,11 +4134,11 @@
      "country": "Korea Republic",
      "height": null,
      "value": 351461,
-     "rating": null,
+     "rating": 6.45,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -4102,7 +4149,7 @@
      "position": "Defender",
      "number": 22,
      "age": 19,
-     "born": "2007-02-01",
+     "born": "2007-08-10",
      "country": "Korea Republic",
      "height": 188,
      "value": null,
@@ -4175,16 +4222,16 @@
      "id": 523746,
      "name": "Lee Ju-Yong",
      "role": "defenders",
-     "position": "LB,CB",
+     "position": "LB",
      "number": 32,
      "age": 34,
      "born": "1992-09-26",
      "country": "Korea Republic",
      "height": 180,
      "value": 219689,
-     "rating": 8.32,
+     "rating": 7.87,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -4201,7 +4248,7 @@
      "country": "Korea Republic",
      "height": 177,
      "value": 404325,
-     "rating": 6.83,
+     "rating": 6.95,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4220,11 +4267,11 @@
      "country": "Korea Republic",
      "height": 176,
      "value": 205698,
-     "rating": 6.56,
+     "rating": 6.8,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -4277,7 +4324,7 @@
      "country": "Korea Republic",
      "height": 177,
      "value": 306448,
-     "rating": 6.29,
+     "rating": 6.22,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4289,15 +4336,15 @@
      "id": 362711,
      "name": "Gerso",
      "role": "midfielders",
-     "position": "LM,RW,LW,RM,CM",
+     "position": "LM,RM",
      "number": 11,
      "age": 35,
      "born": "1991-02-23",
      "country": "Guinea-Bissau",
      "height": 172,
      "value": 278624,
-     "rating": null,
-     "goals": 1,
+     "rating": 6.67,
+     "goals": 2,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -4315,11 +4362,11 @@
      "country": "Korea Republic",
      "height": 178,
      "value": 421256,
-     "rating": 8,
+     "rating": 7.62,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -4334,7 +4381,7 @@
      "country": "Korea Republic",
      "height": 171,
      "value": 309382,
-     "rating": 6.9,
+     "rating": 6.69,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4384,7 +4431,7 @@
      "id": 1693371,
      "name": "Kim Young-Whan",
      "role": "midfielders",
-     "position": "ST",
+     "position": "CM",
      "number": 30,
      "age": 24,
      "born": "2002-03-23",
@@ -4392,6 +4439,25 @@
      "height": 180,
      "value": 216916,
      "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 545309,
+     "name": "Leandro",
+     "role": "midfielders",
+     "position": "LM,LW",
+     "number": 70,
+     "age": 31,
+     "born": "1995-01-13",
+     "country": "Brazil",
+     "height": 178,
+     "value": 211175,
+     "rating": 6.19,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4448,13 +4514,18 @@
      "country": "Montenegro",
      "height": 188,
      "value": 271741,
-     "rating": 6.52,
-     "goals": 0,
+     "rating": 6.9,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "unknown injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1613278,
@@ -4462,31 +4533,12 @@
      "role": "attackers",
      "position": "LM",
      "number": 14,
-     "age": 20,
+     "age": 21,
      "born": "2005-11-20",
      "country": "Korea Republic",
      "height": 183,
      "value": 304881,
      "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 545309,
-     "name": "Leandro Ribeiro",
-     "role": "attackers",
-     "position": "LM,LW",
-     "number": 70,
-     "age": 31,
-     "born": "1995-01-13",
-     "country": "Brazil",
-     "height": 178,
-     "value": 211175,
-     "rating": 6.22,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4524,7 +4576,7 @@
      "country": "Korea Republic",
      "height": 180,
      "value": 480446,
-     "rating": null,
+     "rating": 6.49,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4538,12 +4590,12 @@
      "role": "attackers",
      "position": "ST",
      "number": 99,
-     "age": 31,
+     "age": 32,
      "born": "1994-11-15",
      "country": "Guyana",
      "height": 185,
      "value": 217357,
-     "rating": 6.05,
+     "rating": 6.54,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4552,7 +4604,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Yoon Jong-Hwan",
@@ -4563,162 +4615,162 @@
     "130670": {
      "name": "Lee Chung-Yong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "208637": {
      "name": "Stefan Mugoša",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "308676": {
      "name": "Lee Myung-Joo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "358136": {
      "name": "Iker Undabarrena",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "362711": {
      "name": "Gerso",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "523746": {
      "name": "Lee Ju-Yong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "545309": {
-     "name": "Leandro Ribeiro",
+     "name": "Leandro",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "623748": {
      "name": "Lee Tae-Hui",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "675084": {
      "name": "Juan Ibiza",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "693177": {
      "name": "Morgan Ferrier",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "729194": {
      "name": "Jung Won-Jin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "734969": {
      "name": "Jeong Chi-In",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "828050": {
      "name": "Lee Sang-Gi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "828325": {
      "name": "Mun Ji-Hwan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "925646": {
      "name": "Kim Yeon-Soo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "948966": {
      "name": "Oh Hu-Seong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1035983": {
      "name": "Kim Dong-Heon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1067481": {
      "name": "Lee Dong-Ryul",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1287638": {
      "name": "Kim Myung-Sun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1337152": {
      "name": "Kim Seong-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1351102": {
      "name": "Yeo Seung-Won",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1440076": {
      "name": "Lee Min-Hyeok",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1440137": {
      "name": "Seo Jae-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1440167": {
      "name": "Kim Geon-Hui",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1440169": {
      "name": "Park Seung-Ho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1613278": {
      "name": "Baek Min-Gyu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1613288": {
      "name": "Choi Seung-Gu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1693371": {
      "name": "Kim Young-Whan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1752117": {
      "name": "Park Kyung-Sub",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1909130": {
      "name": "Go Jeong-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1909132": {
      "name": "Lee Jun-Seop",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1909141": {
      "name": "Wang Min-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []
@@ -4726,7 +4778,7 @@
   "Jeju SK": {
    "fotmobName": "Jeju SK",
    "fotmobId": 133898,
-   "coach": "Sergio Costa",
+   "coach": "Sérgio Costa",
    "players": [
     {
      "id": 533182,
@@ -4739,7 +4791,7 @@
      "country": "Korea Republic",
      "height": 189,
      "value": 270051,
-     "rating": 6.68,
+     "rating": 6.84,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4815,11 +4867,11 @@
      "country": "Portugal",
      "height": 188,
      "value": 305975,
-     "rating": 7.52,
+     "rating": 7.21,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -4834,7 +4886,7 @@
      "country": "France",
      "height": 191,
      "value": 214981,
-     "rating": null,
+     "rating": 7.77,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4929,7 +4981,7 @@
      "country": "Korea Republic",
      "height": 184,
      "value": 184517,
-     "rating": null,
+     "rating": 6.45,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4948,7 +5000,7 @@
      "country": "Korea Republic",
      "height": 175,
      "value": 481497,
-     "rating": 8,
+     "rating": 7.57,
      "goals": 0,
      "assists": 1,
      "penalties": 0,
@@ -4967,7 +5019,7 @@
      "country": "Korea Republic",
      "height": 190,
      "value": 219868,
-     "rating": 7.56,
+     "rating": 7.6,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -4986,7 +5038,7 @@
      "country": "Korea Republic",
      "height": 174,
      "value": 346681,
-     "rating": 7.24,
+     "rating": 6.9,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5000,7 +5052,7 @@
      "role": "defenders",
      "position": "LB",
      "number": 88,
-     "age": 20,
+     "age": 21,
      "born": "2005-11-08",
      "country": "Korea Republic",
      "height": 184,
@@ -5015,20 +5067,20 @@
     },
     {
      "id": 1532009,
-     "name": "Italo Moreira",
+     "name": "Italo",
      "role": "midfielders",
-     "position": "CM,CDM,CAM",
+     "position": "CM,CDM,CAM,ST",
      "number": 5,
      "age": 29,
      "born": "1997-08-03",
      "country": "Brazil",
      "height": null,
      "value": 203295,
-     "rating": null,
+     "rating": 6.58,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -5043,7 +5095,7 @@
      "country": "Korea Republic",
      "height": 179,
      "value": 200459,
-     "rating": 7.58,
+     "rating": 7.27,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5081,11 +5133,11 @@
      "country": "Korea Republic",
      "height": 177,
      "value": 520614,
-     "rating": 6.46,
+     "rating": 6.71,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -5100,7 +5152,7 @@
      "country": "Korea Republic",
      "height": null,
      "value": 186136,
-     "rating": 6.3,
+     "rating": 6.87,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5129,7 +5181,7 @@
     },
     {
      "id": 1910261,
-     "name": "Kang Dong-Hui",
+     "name": "Kang Dong-Hwi",
      "role": "midfielders",
      "position": "Midfielder",
      "number": 55,
@@ -5138,11 +5190,11 @@
      "country": "Korea DPR",
      "height": 186,
      "value": null,
-     "rating": null,
+     "rating": 6.77,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -5176,11 +5228,11 @@
      "country": "Korea Republic",
      "height": 187,
      "value": 332309,
-     "rating": null,
+     "rating": 6.26,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -5195,8 +5247,8 @@
      "country": "Korea Republic",
      "height": 176,
      "value": 331554,
-     "rating": 7.89,
-     "goals": 0,
+     "rating": 7.05,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -5233,7 +5285,7 @@
      "country": "Korea Republic",
      "height": 185,
      "value": 301491,
-     "rating": 6.03,
+     "rating": 5.99,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5252,11 +5304,11 @@
      "country": "Korea Republic",
      "height": 186,
      "value": 295281,
-     "rating": 6.64,
-     "goals": 0,
+     "rating": 7.1,
+     "goals": 1,
      "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
+     "penalties": 1,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -5264,14 +5316,14 @@
      "id": 956239,
      "name": "Eraldo Çinari",
      "role": "attackers",
-     "position": "ST,RW",
+     "position": "ST,CM",
      "number": 22,
      "age": 30,
      "born": "1996-10-11",
      "country": "Albania",
      "height": 179,
      "value": 523081,
-     "rating": 6.3,
+     "rating": 6.44,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5281,7 +5333,7 @@
     },
     {
      "id": 2428966,
-     "name": "Gu Bon-Seo",
+     "name": "Bon-Seo Gu",
      "role": "attackers",
      "position": "Attacker",
      "number": 30,
@@ -5300,186 +5352,190 @@
     },
     {
      "id": 1280914,
-     "name": "Emerson Negueba",
+     "name": "Negueba",
      "role": "attackers",
      "position": "LM,ST,LW",
      "number": 94,
-     "age": 25,
+     "age": 26,
      "born": "2000-11-24",
      "country": "Brazil",
      "height": 175,
      "value": 570088,
-     "rating": 7.94,
+     "rating": 7.25,
      "goals": 1,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Sergio Costa",
      "firstSeen": "2026-10-16"
+    },
+    {
+     "name": "Sérgio Costa",
+     "firstSeen": "2026-11-27"
     }
    ],
    "history": {
     "253834": {
      "name": "Rim Chang-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "361326": {
      "name": "Tobias Figueiredo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "430453": {
      "name": "Chung Woon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "526425": {
      "name": "Lee Chang-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "533182": {
      "name": "Kim Dong-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "673606": {
      "name": "Matheus Aiás",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "727421": {
      "name": "Yu In-Soo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "796256": {
      "name": "Kim Jae-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "862643": {
      "name": "Julien Célestine",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "925332": {
      "name": "Park Chang-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "956239": {
      "name": "Eraldo Çinari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1026835": {
      "name": "Kim Tae-Hwan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1134744": {
      "name": "Jang Min-gyu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1136069": {
      "name": "Heo Ja-Woong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1136249": {
      "name": "Lee Kun-Hee",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232400": {
      "name": "Kim Ryun-Seong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232555": {
      "name": "Heo Kang-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232941": {
      "name": "Shin Sang-Eun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1280914": {
-     "name": "Emerson Negueba",
+     "name": "Negueba",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1337099": {
      "name": "Kim Sin-Jin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1532009": {
-     "name": "Italo Moreira",
+     "name": "Italo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1616953": {
      "name": "Kim Jae-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1642488": {
      "name": "Jo In-Jung",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1714798": {
      "name": "Choi Byung-Wook",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1714799": {
      "name": "Joo Seung-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1735635": {
      "name": "Park Su-Bin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1910255": {
      "name": "Kwon Ki-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1910260": {
      "name": "Park Min-Jae",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1910261": {
-     "name": "Kang Dong-Hui",
+     "name": "Kang Dong-Hwi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1910262": {
      "name": "Yoo Seung-Jae",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2428966": {
-     "name": "Gu Bon-Seo",
+     "name": "Bon-Seo Gu",
      "firstSeen": "2026-11-04",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []
@@ -5489,6 +5545,25 @@
    "fotmobId": 429440,
    "coach": "Ryu Byeong-Hoon",
    "players": [
+    {
+     "id": 2459054,
+     "name": "Jung Min-Jae",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": null,
+     "age": 19,
+     "born": "2007-10-14",
+     "country": "Korea Republic",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
     {
      "id": 1076897,
      "name": "Kim Jeong-Hoon",
@@ -5500,7 +5575,7 @@
      "country": "Korea Republic",
      "height": 189,
      "value": 425903,
-     "rating": 7.04,
+     "rating": 6.8,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5557,11 +5632,11 @@
      "country": "Korea Republic",
      "height": 188,
      "value": 275924,
-     "rating": 7.76,
+     "rating": 7.56,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -5614,7 +5689,7 @@
      "country": "Korea Republic",
      "height": 177,
      "value": 192857,
-     "rating": 7.68,
+     "rating": 7.63,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5633,7 +5708,7 @@
      "country": "Korea Republic",
      "height": 188,
      "value": 192857,
-     "rating": 8.16,
+     "rating": 7.36,
      "goals": 1,
      "assists": 0,
      "penalties": 0,
@@ -5652,11 +5727,11 @@
      "country": "Korea Republic",
      "height": 177,
      "value": 192857,
-     "rating": 7.27,
+     "rating": 7.06,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -5690,7 +5765,7 @@
      "country": "Korea Republic",
      "height": 181,
      "value": 193057,
-     "rating": null,
+     "rating": 7.23,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5709,11 +5784,11 @@
      "country": "Netherlands",
      "height": 184,
      "value": 192631,
-     "rating": 7.3,
+     "rating": 7.24,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -5723,7 +5798,7 @@
      "role": "defenders",
      "position": "CM",
      "number": 66,
-     "age": 25,
+     "age": 26,
      "born": "2000-11-24",
      "country": "Korea Republic",
      "height": null,
@@ -5780,7 +5855,7 @@
      "role": "midfielders",
      "position": "Midfielder",
      "number": 6,
-     "age": 18,
+     "age": 19,
      "born": "2007-11-16",
      "country": "Korea Republic",
      "height": 184,
@@ -5804,10 +5879,10 @@
      "country": "Brazil",
      "height": 172,
      "value": 526011,
-     "rating": 8.01,
-     "goals": 0,
+     "rating": 7.89,
+     "goals": 1,
      "assists": 1,
-     "penalties": 0,
+     "penalties": 1,
      "yellow": 0,
      "red": 0,
      "injury": null
@@ -5823,7 +5898,7 @@
      "country": "Korea Republic",
      "height": 185,
      "value": 153030,
-     "rating": null,
+     "rating": 6.42,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5861,7 +5936,7 @@
      "country": "Serbia",
      "height": 188,
      "value": null,
-     "rating": 6.73,
+     "rating": 6.31,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5873,14 +5948,14 @@
      "id": 925671,
      "name": "Yu Jeong-Wan",
      "role": "midfielders",
-     "position": "LM",
+     "position": "LW",
      "number": 20,
      "age": 30,
      "born": "1996-04-05",
      "country": "Korea Republic",
      "height": 177,
      "value": 220931,
-     "rating": null,
+     "rating": 6.81,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5899,7 +5974,7 @@
      "country": "Korea Republic",
      "height": 178,
      "value": 163305,
-     "rating": null,
+     "rating": 6.06,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5918,7 +5993,7 @@
      "country": "Korea Republic",
      "height": 180,
      "value": 406975,
-     "rating": null,
+     "rating": 6.85,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5932,7 +6007,7 @@
      "role": "midfielders",
      "position": "Midfielder",
      "number": 77,
-     "age": 21,
+     "age": 22,
      "born": "2004-11-09",
      "country": "Korea Republic",
      "height": 177,
@@ -5956,7 +6031,7 @@
      "country": "Brazil",
      "height": 187,
      "value": 586682,
-     "rating": 6.09,
+     "rating": 6.38,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -5968,14 +6043,14 @@
      "id": 522146,
      "name": "Ivan Jukić",
      "role": "attackers",
-     "position": "LW,LM",
+     "position": "LW",
      "number": 10,
      "age": 30,
      "born": "1996-06-21",
      "country": "Bosnia and Herzegovina",
      "height": 176,
      "value": 211197,
-     "rating": 7.39,
+     "rating": 6.86,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6046,12 +6121,12 @@
      "role": "attackers",
      "position": "ST",
      "number": 19,
-     "age": 31,
+     "age": 32,
      "born": "1994-11-15",
      "country": "Korea Republic",
      "height": 180,
      "value": 248892,
-     "rating": 6.83,
+     "rating": 6.53,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6070,7 +6145,7 @@
      "country": "Korea Republic",
      "height": 175,
      "value": 272529,
-     "rating": 6.13,
+     "rating": 6.03,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6089,7 +6164,7 @@
      "country": "Cameroon",
      "height": 181,
      "value": 257059,
-     "rating": null,
+     "rating": 5.96,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6108,7 +6183,7 @@
      "country": "Korea Republic",
      "height": 172,
      "value": null,
-     "rating": null,
+     "rating": 6.43,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6139,14 +6214,14 @@
      "id": 1647584,
      "name": "Chae Hyun-Woo",
      "role": "attackers",
-     "position": "RW,LW,RM",
+     "position": "RW,LW",
      "number": 71,
      "age": 22,
      "born": "2004-08-19",
      "country": "Korea Republic",
      "height": 178,
      "value": 506234,
-     "rating": 7.18,
+     "rating": 6.4,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6155,7 +6230,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Ryu Byeong-Hoon",
@@ -6166,177 +6241,182 @@
     "117569": {
      "name": "Jeong Jun-Yeon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "197267": {
      "name": "Kim Da-Sol",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "197910": {
      "name": "Kim Bo-Kyung",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "417818": {
      "name": "Danny Bakker",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "430842": {
      "name": "Kim Jung-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "431123": {
      "name": "Kim Young-Chan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "431124": {
      "name": "Kwon Kyung-Won",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "468073": {
      "name": "Lee Chang-Yong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "522146": {
      "name": "Ivan Jukić",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "623013": {
      "name": "Kim Dong-Jin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "623628": {
      "name": "Lee Tae-Hee",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "623920": {
      "name": "Joo Hyun-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "783680": {
      "name": "Matheus Oliveira",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "848104": {
      "name": "Kang Ji-Hoon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "925671": {
      "name": "Yu Jeong-Wan",
      "firstSeen": "2026-11-04",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1076897": {
      "name": "Kim Jeong-Hoon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1080552": {
      "name": "Han Ka-Ram",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1132308": {
      "name": "Breno Herculano",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1135899": {
      "name": "Lee Jin-Yong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1140204": {
      "name": "Airton Moisés",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1149552": {
      "name": "Choi Geon-Joo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1197508": {
      "name": "Branislav Knežević",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1249527": {
      "name": "Kim Un",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1326660": {
      "name": "Park Jong-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1460120": {
      "name": "Moon Seong-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1647584": {
      "name": "Chae Hyun-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1689064": {
      "name": "Blaise Tsague",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1712378": {
      "name": "Kim Ji-Hoon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1712386": {
      "name": "Park Jeong-Hun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1712390": {
      "name": "Jang Jung-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1712393": {
      "name": "Kim Sung-Dong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1907817": {
      "name": "Kang Ji-Wan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1907820": {
      "name": "Kim Jae-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1907823": {
      "name": "Kim Kang",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1907826": {
      "name": "Oh Hyeong-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
+    },
+    "2459054": {
+     "name": "Jung Min-Jae",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []
@@ -6344,7 +6424,7 @@
   "Pohang Steelers": {
    "fotmobName": "Pohang Steelers",
    "fotmobId": 109373,
-   "coach": null,
+   "coach": "Kim Sung-Jae",
    "players": [
     {
      "id": 433196,
@@ -6376,7 +6456,7 @@
      "country": "Korea Republic",
      "height": 187,
      "value": 215902,
-     "rating": 6.63,
+     "rating": 6.51,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6426,7 +6506,7 @@
      "id": 1232940,
      "name": "Eo Jeong-Won",
      "role": "defenders",
-     "position": "LB,RWB,LWB,RB,LW,LM,RM,CM",
+     "position": "LB,RWB,LWB,RB,LW,LM,RM",
      "number": 2,
      "age": 27,
      "born": "1999-07-08",
@@ -6445,7 +6525,7 @@
      "id": 930020,
      "name": "Kim Ye-Sung",
      "role": "defenders",
-     "position": "LB,RB,RWB,LWB",
+     "position": "RWB,RB,RM",
      "number": 3,
      "age": 30,
      "born": "1996-10-21",
@@ -6471,7 +6551,7 @@
      "country": "Korea Republic",
      "height": 186,
      "value": 208799,
-     "rating": 7.19,
+     "rating": 6.86,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6490,7 +6570,7 @@
      "country": "Korea Republic",
      "height": 190,
      "value": 279924,
-     "rating": null,
+     "rating": 5.99,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6509,11 +6589,11 @@
      "country": "Korea Republic",
      "height": 172,
      "value": 333772,
-     "rating": 6.92,
+     "rating": 6.73,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -6528,7 +6608,7 @@
      "country": "Korea Republic",
      "height": 178,
      "value": 185114,
-     "rating": 6.48,
+     "rating": 6.66,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6547,7 +6627,7 @@
      "country": "Korea Republic",
      "height": 188,
      "value": 307404,
-     "rating": 6.93,
+     "rating": 6.88,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6642,11 +6722,11 @@
      "country": "Brazil",
      "height": 172,
      "value": 204599,
-     "rating": 8.62,
-     "goals": 1,
+     "rating": 8.22,
+     "goals": 2,
      "assists": 0,
-     "penalties": 1,
-     "yellow": 0,
+     "penalties": 2,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -6654,14 +6734,14 @@
      "id": 1381040,
      "name": "Kim Seung-Ho",
      "role": "midfielders",
-     "position": "CM,CDM,CAM",
+     "position": "CM,LM,CDM",
      "number": 8,
      "age": 28,
      "born": "1998-10-01",
      "country": "Korea Republic",
      "height": 173,
      "value": 345029,
-     "rating": 6.8,
+     "rating": 6.59,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6699,9 +6779,9 @@
      "country": "Korea Republic",
      "height": 181,
      "value": 437849,
-     "rating": 6.91,
+     "rating": 7.27,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -6718,7 +6798,7 @@
      "country": "Korea Republic",
      "height": null,
      "value": null,
-     "rating": null,
+     "rating": 6.48,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6749,14 +6829,14 @@
      "id": 1499949,
      "name": "Kento Nishiya",
      "role": "midfielders",
-     "position": "CAM,CM,CDM",
+     "position": "CM,CAM,CDM",
      "number": 31,
-     "age": 26,
+     "age": 27,
      "born": "1999-11-07",
      "country": "Japan",
      "height": 175,
      "value": 305229,
-     "rating": null,
+     "rating": 7.01,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6775,7 +6855,7 @@
      "country": "Korea Republic",
      "height": 189,
      "value": 183573,
-     "rating": 6.18,
+     "rating": 6.47,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6813,7 +6893,7 @@
      "country": "Korea Republic",
      "height": 177,
      "value": 558096,
-     "rating": null,
+     "rating": 6.99,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6825,14 +6905,14 @@
      "id": 925672,
      "name": "Won Ki-Jong",
      "role": "attackers",
-     "position": "ST,LM",
+     "position": "ST",
      "number": 7,
      "age": 30,
      "born": "1996-01-06",
      "country": "Korea Republic",
      "height": 178,
      "value": 244503,
-     "rating": null,
+     "rating": 5.87,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6844,14 +6924,14 @@
      "id": 1152742,
      "name": "An Jae-Jun",
      "role": "attackers",
-     "position": "CAM,RW,ST",
+     "position": "ST,CAM,RW",
      "number": 9,
      "age": 25,
      "born": "2001-04-03",
      "country": "Korea Republic",
      "height": 185,
      "value": 380321,
-     "rating": 6.51,
+     "rating": 6.29,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6870,7 +6950,7 @@
      "country": "Germany",
      "height": 190,
      "value": 357011,
-     "rating": 6.06,
+     "rating": 6.02,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -6884,13 +6964,13 @@
      "role": "attackers",
      "position": "RW,RM,CAM",
      "number": 11,
-     "age": 28,
+     "age": 29,
      "born": "1997-11-05",
      "country": "Brazil",
      "height": 170,
      "value": 217299,
-     "rating": 6.68,
-     "goals": 0,
+     "rating": 6.95,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 1,
@@ -6927,11 +7007,11 @@
      "country": "Korea Republic",
      "height": 189,
      "value": 352972,
-     "rating": null,
+     "rating": 6.7,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -6939,18 +7019,18 @@
      "id": 1184786,
      "name": "Jorge Teixeira",
      "role": "attackers",
-     "position": "LW,LM,ST",
+     "position": "LW,ST,LM",
      "number": 25,
      "age": 27,
      "born": "1999-06-21",
      "country": "Brazil",
      "height": null,
      "value": 275351,
-     "rating": 5.8,
+     "rating": 6.13,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -7003,7 +7083,7 @@
      "country": "Korea Republic",
      "height": 183,
      "value": 394511,
-     "rating": 6.21,
+     "rating": 6.27,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7012,188 +7092,192 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Park Tae-Ha",
      "firstSeen": "2026-10-16"
+    },
+    {
+     "name": "Kim Sung-Jae",
+     "firstSeen": "2026-11-27"
     }
    ],
    "history": {
     "130628": {
      "name": "Shin Kwang-Hoon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "144996": {
      "name": "Ki Sung-Yueng",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "331738": {
      "name": "Wanderson",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "433196": {
      "name": "Yoon Pyung-Guk",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "648405": {
      "name": "Park Chan-Yong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "654164": {
      "name": "Jeon Min-Gwang",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "730778": {
      "name": "Hwang In-Jae",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "925672": {
      "name": "Won Ki-Jong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "930020": {
      "name": "Kim Ye-Sung",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "937117": {
      "name": "Jo Sung-Wook",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1037550": {
      "name": "Juninho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1122646": {
      "name": "Hwang Jae-Hwan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1135928": {
      "name": "Jung Han-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1152742": {
      "name": "An Jae-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1184786": {
      "name": "Jorge Teixeira",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232940": {
      "name": "Eo Jeong-Won",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1381040": {
      "name": "Kim Seung-Ho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1388929": {
      "name": "Kim Yong-Hak",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1399589": {
      "name": "Jakob Tranziska",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1499949": {
      "name": "Kento Nishiya",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1611654": {
      "name": "Kim Dong-Jin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1612389": {
      "name": "Hwang Seo-Ung",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1612401": {
      "name": "Jin Si-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1711623": {
      "name": "Cho Sang-Hyeok",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1711628": {
      "name": "Baek Seung-Won",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1711629": {
      "name": "Lee Chang-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1711630": {
      "name": "Kang Min-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1711634": {
      "name": "Kwon Neung",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1711635": {
      "name": "Hong Seong-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1816704": {
      "name": "Kim Ho-Jin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1836883": {
      "name": "Lee Soo-Ah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1908810": {
      "name": "Kim Bum-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1908847": {
      "name": "Cho Young-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1908887": {
      "name": "Yun Dae-Geun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2118584": {
      "name": "Kim Gwang-won",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []
@@ -7233,11 +7317,11 @@
      "country": "Korea Republic",
      "height": 188,
      "value": 185477,
-     "rating": 6.26,
+     "rating": 7.01,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -7290,11 +7374,11 @@
      "country": "Korea Republic",
      "height": 174,
      "value": 262094,
-     "rating": 7.31,
+     "rating": 7,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -7328,7 +7412,7 @@
      "country": "Korea Republic",
      "height": 187,
      "value": 195386,
-     "rating": 7.34,
+     "rating": 7.04,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7359,14 +7443,14 @@
      "id": 1232409,
      "name": "Park Jin-Seong",
      "role": "defenders",
-     "position": "LB",
+     "position": "LB,CB",
      "number": 33,
      "age": 25,
      "born": "2001-05-15",
      "country": "Korea Republic",
      "height": 178,
      "value": 259689,
-     "rating": 7.61,
+     "rating": 7.34,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7423,9 +7507,9 @@
      "country": "Korea Republic",
      "height": 175,
      "value": 232442,
-     "rating": null,
+     "rating": 7.96,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -7442,7 +7526,7 @@
      "country": "Korea Republic",
      "height": 190,
      "value": 335155,
-     "rating": 6.79,
+     "rating": 6.69,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7532,7 +7616,7 @@
      "role": "defenders",
      "position": "LB",
      "number": 75,
-     "age": 20,
+     "age": 21,
      "born": "2005-11-14",
      "country": "Korea Republic",
      "height": 177,
@@ -7556,7 +7640,7 @@
      "country": "Korea Republic",
      "height": 173,
      "value": 235752,
-     "rating": 7.34,
+     "rating": 6.49,
      "goals": 1,
      "assists": 0,
      "penalties": 0,
@@ -7594,9 +7678,28 @@
      "country": "Korea Republic",
      "height": 177,
      "value": 352769,
-     "rating": 7.83,
+     "rating": 7.63,
      "goals": 0,
      "assists": 1,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1649282,
+     "name": "Kang Ju-Hyeok",
+     "role": "midfielders",
+     "position": "RM",
+     "number": 50,
+     "age": 20,
+     "born": "2006-08-27",
+     "country": "Korea Republic",
+     "height": null,
+     "value": 613595,
+     "rating": 6.39,
+     "goals": 0,
+     "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -7613,6 +7716,25 @@
      "country": "Korea Republic",
      "height": 174,
      "value": 243485,
+     "rating": 6.2,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1617282,
+     "name": "Yoon Jae-Seok",
+     "role": "midfielders",
+     "position": "RM",
+     "number": 54,
+     "age": 23,
+     "born": "2003-10-22",
+     "country": "Korea Republic",
+     "height": 177,
+     "value": 332373,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7632,7 +7754,7 @@
      "country": "Korea Republic",
      "height": 175,
      "value": 233781,
-     "rating": 6.93,
+     "rating": 6.71,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7651,7 +7773,7 @@
      "country": "Korea Republic",
      "height": 181,
      "value": 230040,
-     "rating": 7.12,
+     "rating": 6.9,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7670,26 +7792,7 @@
      "country": "Korea Republic",
      "height": null,
      "value": 412994,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1337187,
-     "name": "Park Ji-Won",
-     "role": "midfielders",
-     "position": "LM",
-     "number": 70,
-     "age": 26,
-     "born": "2000-11-01",
-     "country": "Korea Republic",
-     "height": 168,
-     "value": 356283,
-     "rating": null,
+     "rating": 5.88,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7765,7 +7868,7 @@
      "country": "Korea Republic",
      "height": 178,
      "value": 379090,
-     "rating": 6.3,
+     "rating": 6.66,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7784,45 +7887,7 @@
      "country": "Korea Republic",
      "height": null,
      "value": 254983,
-     "rating": 6.47,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1649282,
-     "name": "Kang Ju-Hyeok",
-     "role": "attackers",
-     "position": "RM",
-     "number": 50,
-     "age": 20,
-     "born": "2006-08-27",
-     "country": "Korea Republic",
-     "height": null,
-     "value": 613595,
-     "rating": 6.77,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1617282,
-     "name": "Yoon Jae-Seok",
-     "role": "attackers",
-     "position": "RW,RM",
-     "number": 54,
-     "age": 23,
-     "born": "2003-10-22",
-     "country": "Korea Republic",
-     "height": 177,
-     "value": 332373,
-     "rating": null,
+     "rating": 6.37,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -7840,9 +7905,9 @@
      "born": "2001-10-28",
      "country": "Korea Republic",
      "height": 192,
-     "value": null,
-     "rating": 5.94,
-     "goals": 0,
+     "value": 298640,
+     "rating": 6.45,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -7905,9 +7970,28 @@
      "yellow": 0,
      "red": 0,
      "injury": null
+    },
+    {
+     "id": 1337187,
+     "name": "Park Ji-Won",
+     "role": "attackers",
+     "position": "LM",
+     "number": 70,
+     "age": 26,
+     "born": "2000-11-01",
+     "country": "Korea Republic",
+     "height": 168,
+     "value": 356283,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Joo Seung-jin",
@@ -7918,187 +8002,187 @@
     "824471": {
      "name": "Ahn Joon-Soo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "827997": {
      "name": "Lee Sang-Heon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "828223": {
      "name": "Kim Min-Kyu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "925867": {
      "name": "Park Tae-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1054175": {
      "name": "Kim Hyun-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1135895": {
      "name": "Park Min-Seo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1135945": {
      "name": "Hong Won-Jin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1135960": {
      "name": "Heo Yool",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1136074": {
      "name": "An Chan-Gi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1136205": {
      "name": "Kim In-Gyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1136232": {
      "name": "Lim Dug-Keun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1149526": {
      "name": "Hong Si-Hoo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232393": {
      "name": "Roh Kyung-Ho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232409": {
      "name": "Park Jin-Seong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232489": {
      "name": "Byeon Gyung-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232526": {
      "name": "Lee Kang-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232556": {
      "name": "Song Jun-Seok",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232943": {
      "name": "Byeon Jun-Soo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1233817": {
      "name": "Oh Jae-Hyeok",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1242481": {
      "name": "Kang Young-Hun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1272121": {
      "name": "Hong Yun-Sang",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1326665": {
      "name": "Kang Min-Geu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1337150": {
      "name": "Min Gyeong-Hyeon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1337187": {
      "name": "Park Ji-Won",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1347356": {
      "name": "Kim Jin-Ho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1430786": {
      "name": "Lee Sang-Hyeok",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1437914": {
      "name": "Park Yong-Hui",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1451105": {
      "name": "Jeong Jae-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1613070": {
      "name": "Park Sang-Young",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1617282": {
      "name": "Yoon Jae-Seok",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1617321": {
      "name": "Chung Ma-Ho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1649282": {
      "name": "Kang Ju-Hyeok",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1649339": {
      "name": "Choi Gyu-Hyeon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1712337": {
      "name": "Park Man-Ho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1714797": {
      "name": "Kim Jun-Ha",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1816705": {
      "name": "Lim Jun-Young",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1836904": {
      "name": "Kim Seo-Jin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []
@@ -8118,8 +8202,8 @@
      "born": "1994-01-06",
      "country": "Korea Republic",
      "height": 188,
-     "value": null,
-     "rating": null,
+     "value": 200259,
+     "rating": 6.44,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -8138,7 +8222,7 @@
      "country": "Korea Republic",
      "height": 187,
      "value": 293729,
-     "rating": 6.71,
+     "rating": 7.13,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -8186,7 +8270,7 @@
     },
     {
      "id": 934713,
-     "name": "Patrick William",
+     "name": "Patrick",
      "role": "defenders",
      "position": "CB",
      "number": 3,
@@ -8195,7 +8279,7 @@
      "country": "Brazil",
      "height": 187,
      "value": 233348,
-     "rating": null,
+     "rating": 5.6,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -8214,7 +8298,7 @@
      "country": "Korea Republic",
      "height": 182,
      "value": 237052,
-     "rating": 7.08,
+     "rating": 6.61,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -8233,7 +8317,7 @@
      "country": "Korea Republic",
      "height": 187,
      "value": 355367,
-     "rating": 5.46,
+     "rating": 5.74,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -8271,11 +8355,11 @@
      "country": "Korea Republic",
      "height": null,
      "value": null,
-     "rating": null,
+     "rating": 6.03,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -8299,25 +8383,6 @@
      "injury": null
     },
     {
-     "id": 1037003,
-     "name": "Shin Jae-Won",
-     "role": "defenders",
-     "position": "RM,RB,RWB",
-     "number": 77,
-     "age": 28,
-     "born": "1998-09-16",
-     "country": "Korea Republic",
-     "height": 183,
-     "value": 208481,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1481281,
      "name": "Lee Jae-Won",
      "role": "defenders",
@@ -8328,7 +8393,7 @@
      "country": "Korea Republic",
      "height": 184,
      "value": 349709,
-     "rating": null,
+     "rating": 5.82,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -8347,7 +8412,7 @@
      "country": "Korea Republic",
      "height": 183,
      "value": null,
-     "rating": 6.14,
+     "rating": 6.22,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -8359,14 +8424,14 @@
      "id": 1659879,
      "name": "Thiaguinho Santos",
      "role": "midfielders",
-     "position": "RM,RWB,LM",
+     "position": "RM,LM,RWB",
      "number": 7,
      "age": 26,
      "born": "2000-01-04",
      "country": "Brazil",
      "height": 178,
      "value": 277274,
-     "rating": 6.38,
+     "rating": 6.57,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -8404,8 +8469,8 @@
      "country": "Korea Republic",
      "height": 180,
      "value": 200459,
-     "rating": 6.52,
-     "goals": 0,
+     "rating": 6.67,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 1,
@@ -8423,11 +8488,11 @@
      "country": "Korea Republic",
      "height": 185,
      "value": 292312,
-     "rating": 6.18,
+     "rating": 6.4,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -8480,7 +8545,7 @@
      "country": "Japan",
      "height": 175,
      "value": 206561,
-     "rating": null,
+     "rating": 6.84,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -8518,7 +8583,45 @@
      "country": "Korea Republic",
      "height": 174,
      "value": 192857,
-     "rating": 5.99,
+     "rating": 6.14,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1187635,
+     "name": "Kim Seung-Bin",
+     "role": "midfielders",
+     "position": "LW,CM,LM",
+     "number": 71,
+     "age": 25,
+     "born": "2000-12-28",
+     "country": "Korea Republic",
+     "height": null,
+     "value": 384717,
+     "rating": 6.66,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1037003,
+     "name": "Shin Jae-Won",
+     "role": "midfielders",
+     "position": "RM,RWB",
+     "number": 77,
+     "age": 28,
+     "born": "1998-09-16",
+     "country": "Korea Republic",
+     "height": 183,
+     "value": 208481,
+     "rating": 6.22,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -8532,7 +8635,7 @@
      "role": "midfielders",
      "position": "LM",
      "number": 83,
-     "age": 35,
+     "age": 36,
      "born": "1990-11-27",
      "country": "Korea Republic",
      "height": 176,
@@ -8575,11 +8678,11 @@
      "country": "Korea Republic",
      "height": 180,
      "value": 267048,
-     "rating": 7.66,
-     "goals": 1,
-     "assists": 0,
+     "rating": 7.49,
+     "goals": 2,
+     "assists": 1,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -8594,7 +8697,7 @@
      "country": "Brazil",
      "height": 177,
      "value": 270147,
-     "rating": 6.73,
+     "rating": 6.48,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -8604,17 +8707,17 @@
     },
     {
      "id": 1197318,
-     "name": "Jefferson Galego",
+     "name": "Galego",
      "role": "attackers",
-     "position": "LW,LM,LWB",
+     "position": "LW,LM,RW,CAM",
      "number": 11,
      "age": 29,
      "born": "1997-04-04",
      "country": "Brazil",
      "height": 176,
      "value": 244504,
-     "rating": 6.22,
-     "goals": 0,
+     "rating": 7.06,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -8632,11 +8735,11 @@
      "country": "Korea Republic",
      "height": 183,
      "value": 269234,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
+     "rating": 8.08,
+     "goals": 1,
+     "assists": 2,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 2,
      "red": 0,
      "injury": null
     },
@@ -8663,7 +8766,7 @@
      "id": 307809,
      "name": "Han Ji-Ho",
      "role": "attackers",
-     "position": "LW,RW",
+     "position": "LW",
      "number": 22,
      "age": 37,
      "born": "1988-12-15",
@@ -8682,19 +8785,19 @@
      "id": 1631647,
      "name": "Kim Dong-Hyeon",
      "role": "attackers",
-     "position": "LW",
+     "position": "RW",
      "number": 24,
      "age": 23,
      "born": "2002-12-15",
      "country": "Korea Republic",
      "height": 176,
      "value": 225011,
-     "rating": null,
+     "rating": 4.91,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
-     "red": 0,
+     "red": 1,
      "injury": null
     },
     {
@@ -8736,25 +8839,6 @@
      "injury": null
     },
     {
-     "id": 1187635,
-     "name": "Kim Seung-Bin",
-     "role": "attackers",
-     "position": "LW,CM,LM",
-     "number": 71,
-     "age": 25,
-     "born": "2000-12-28",
-     "country": "Korea Republic",
-     "height": null,
-     "value": 384717,
-     "rating": 6.83,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1298518,
      "name": "Gustavo Nescau",
      "role": "attackers",
@@ -8765,7 +8849,7 @@
      "country": "Brazil",
      "height": null,
      "value": 254963,
-     "rating": 5.84,
+     "rating": 5.9,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -8774,7 +8858,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Lee Young-Min",
@@ -8785,177 +8869,177 @@
     "212049": {
      "name": "Yoon Bit-Garam",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "307809": {
      "name": "Han Ji-Ho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "632482": {
      "name": "Kim Jong-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "654124": {
      "name": "Jo Seong-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "654132": {
      "name": "Baek Dong-Gyu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "664541": {
      "name": "Yeo Bong-Hun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "670804": {
      "name": "Rodrigo Bassani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "734790": {
      "name": "An Tae-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "734941": {
      "name": "Kim Hyung-Geun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "934713": {
-     "name": "Patrick William",
+     "name": "Patrick",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1028037": {
      "name": "Vitor Gabriel",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1034531": {
      "name": "Park Jeong-In",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1037003": {
      "name": "Shin Jae-Won",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1054176": {
      "name": "Jeong Ho-Jin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1090509": {
      "name": "Kazuki Takahashi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1109168": {
      "name": "Hong Sung-Wook",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1116074": {
      "name": "Kim Sang-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1136079": {
      "name": "Kim Min-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1187635": {
      "name": "Kim Seung-Bin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1197318": {
-     "name": "Jefferson Galego",
+     "name": "Galego",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1232374": {
      "name": "Kang Jae-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1233073": {
      "name": "Lee Eui-Hyung",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1298518": {
      "name": "Gustavo Nescau",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1326646": {
      "name": "Yu Seung-Hyeon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1326652": {
      "name": "Kim Gyu-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1377053": {
      "name": "Kim Jong-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1481281": {
      "name": "Lee Jae-Won",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1631647": {
      "name": "Kim Dong-Hyeon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1637666": {
      "name": "Lee Ye-Chan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1659879": {
      "name": "Thiaguinho Santos",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1816708": {
      "name": "Sung Shin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1836659": {
      "name": "Kim Hyeon-Yeop",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1836661": {
      "name": "Lee Sang-Hyeon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1907693": {
      "name": "Uh Dam",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2076075": {
      "name": "Sung Ye-Geon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []
@@ -8976,7 +9060,7 @@
      "country": "Korea Republic",
      "height": 190,
      "value": 193057,
-     "rating": null,
+     "rating": 6.82,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -8995,7 +9079,7 @@
      "country": "Korea Republic",
      "height": 185,
      "value": 266773,
-     "rating": 7.21,
+     "rating": 7.16,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -9013,25 +9097,6 @@
      "born": "2005-05-23",
      "country": "Korea Republic",
      "height": 188,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 925839,
-     "name": "Doo Hyeon-Seok",
-     "role": "defenders",
-     "position": "RB",
-     "number": null,
-     "age": 30,
-     "born": "1995-12-21",
-     "country": "Korea Republic",
-     "height": 169,
      "value": null,
      "rating": null,
      "goals": 0,
@@ -9071,7 +9136,7 @@
      "country": "Korea Republic",
      "height": 175,
      "value": 172588,
-     "rating": 6.59,
+     "rating": 6.5,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -9090,7 +9155,7 @@
      "country": "Netherlands",
      "height": 194,
      "value": 360570,
-     "rating": 6.22,
+     "rating": 6.06,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -9109,7 +9174,7 @@
      "country": "Korea Republic",
      "height": 185,
      "value": 181336,
-     "rating": 7.02,
+     "rating": 6.8,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -9118,19 +9183,19 @@
      "injury": null
     },
     {
-     "id": 848101,
-     "name": "Ha Seung-Un",
+     "id": 925839,
+     "name": "Doo Hyeon-Seok",
      "role": "defenders",
-     "position": "LM,RB,LB,LW",
-     "number": 9,
-     "age": 28,
-     "born": "1998-05-04",
+     "position": "RB",
+     "number": 13,
+     "age": 30,
+     "born": "1995-12-21",
      "country": "Korea Republic",
-     "height": 178,
-     "value": 198499,
-     "rating": 6.05,
-     "goals": 0,
-     "assists": 0,
+     "height": 169,
+     "value": 141027,
+     "rating": 8.83,
+     "goals": 1,
+     "assists": 1,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -9147,9 +9212,9 @@
      "country": "Brazil",
      "height": 184,
      "value": 372553,
-     "rating": 6.68,
+     "rating": 7.31,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -9185,7 +9250,7 @@
      "country": "Korea Republic",
      "height": 176,
      "value": 257050,
-     "rating": 7.03,
+     "rating": 6.91,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -9261,7 +9326,7 @@
      "country": "Korea Republic",
      "height": 184,
      "value": 200459,
-     "rating": 6.95,
+     "rating": 7.01,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -9318,9 +9383,28 @@
      "country": "Korea Republic",
      "height": 176,
      "value": 175234,
-     "rating": null,
+     "rating": 6.52,
      "goals": 0,
      "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 848101,
+     "name": "Ha Seung-Un",
+     "role": "midfielders",
+     "position": "LM,RB,LB,LW",
+     "number": 9,
+     "age": 28,
+     "born": "1998-05-04",
+     "country": "Korea Republic",
+     "height": 178,
+     "value": 198499,
+     "rating": 7.16,
+     "goals": 1,
+     "assists": 1,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
@@ -9337,7 +9421,7 @@
      "country": "Korea Republic",
      "height": 176,
      "value": 194076,
-     "rating": 6.9,
+     "rating": 6.83,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -9356,11 +9440,11 @@
      "country": "Korea Republic",
      "height": 178,
      "value": 256507,
-     "rating": 6.54,
+     "rating": 6.63,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -9370,12 +9454,12 @@
      "role": "midfielders",
      "position": "CM",
      "number": 21,
-     "age": 32,
-     "born": "1994-01-11",
+     "age": 31,
+     "born": "1995-01-11",
      "country": "Korea Republic",
      "height": 179,
      "value": null,
-     "rating": null,
+     "rating": 6.5,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -9432,11 +9516,11 @@
      "country": "Korea Republic",
      "height": 170,
      "value": 225697,
-     "rating": 6.19,
+     "rating": 7.03,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "penalties": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "injury": null
     },
@@ -9470,7 +9554,7 @@
      "country": "Korea Republic",
      "height": null,
      "value": null,
-     "rating": null,
+     "rating": 6.29,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -9480,7 +9564,7 @@
     },
     {
      "id": 1999291,
-     "name": "Oh Ha-Jong",
+     "name": "Ha-Jong Oh",
      "role": "midfielders",
      "position": "Midfielder",
      "number": 77,
@@ -9527,7 +9611,7 @@
      "country": "Korea Republic",
      "height": null,
      "value": 310812,
-     "rating": 6.33,
+     "rating": 6.3,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -9546,7 +9630,7 @@
      "country": "Korea Republic",
      "height": 173,
      "value": 291197,
-     "rating": null,
+     "rating": 6.33,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -9565,8 +9649,8 @@
      "country": "Iceland",
      "height": 195,
      "value": 244503,
-     "rating": null,
-     "goals": 0,
+     "rating": 7.93,
+     "goals": 1,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -9577,14 +9661,14 @@
      "id": 1440165,
      "name": "Jung Ji-Hun",
      "role": "attackers",
-     "position": "LM,LW,RM,ST",
+     "position": "LM,LW,ST,RM",
      "number": 16,
      "age": 22,
      "born": "2004-04-09",
      "country": "Korea Republic",
      "height": 175,
      "value": 459334,
-     "rating": null,
+     "rating": 6.58,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
@@ -9603,8 +9687,8 @@
      "country": "Australia",
      "height": 186,
      "value": 300433,
-     "rating": 7.26,
-     "goals": 1,
+     "rating": 7.07,
+     "goals": 2,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
@@ -9615,7 +9699,7 @@
      "id": 1613275,
      "name": "Ahn Hyeok-Joo",
      "role": "attackers",
-     "position": "ST,LM",
+     "position": "ST",
      "number": 19,
      "age": 22,
      "born": "2004-09-03",
@@ -9660,8 +9744,8 @@
      "country": "Côte d'Ivoire",
      "height": 170,
      "value": 407977,
-     "rating": 7.36,
-     "goals": 0,
+     "rating": 7.21,
+     "goals": 1,
      "assists": 1,
      "penalties": 0,
      "yellow": 0,
@@ -9669,7 +9753,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-04T05:49:32.008Z",
+   "fetchedAt": "2026-11-27T20:51:08.390Z",
    "coachHistory": [
     {
      "name": "Lee Jeong-Gyu",
@@ -9680,187 +9764,187 @@
     "264065": {
      "name": "Min Sang-Gi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "275997": {
      "name": "Hólmbert Fridjónsson",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "307789": {
      "name": "Ju Se-Jong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "431508": {
      "name": "Ahn Young-Kyu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "431899": {
      "name": "Lee Yong-Jick",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "520978": {
      "name": "Choi Kyoung-Rok",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "526462": {
      "name": "Kim Kyeong-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "623019": {
      "name": "Shin Chang-Moo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "730782": {
      "name": "Lee Min-Ki",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "730830": {
      "name": "Kim Jong-Suk",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "768613": {
      "name": "Adriel Ba Loua",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "828160": {
      "name": "Park Won-Jae",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "848101": {
      "name": "Ha Seung-Un",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "860921": {
      "name": "John Iredale",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "864453": {
      "name": "Lim Seung-Kyum",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "925839": {
      "name": "Doo Hyeon-Seok",
      "firstSeen": "2026-11-04",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1074934": {
      "name": "Teun van Grunsven",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1135926": {
      "name": "Kwon Sung-Yun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1284499": {
      "name": "Emir Saitoski",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1320963": {
      "name": "João Pedro",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1337196": {
      "name": "Yu Je-Ho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1440077": {
      "name": "Jang Seok-Hwan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1440165": {
      "name": "Jung Ji-Hun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1611217": {
      "name": "Lee Yoon-Sung",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1613275": {
      "name": "Ahn Hyeok-Joo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1613276": {
      "name": "Moon Min-Seo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1650131": {
      "name": "Hong Yong-Jun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1678855": {
      "name": "Bae Jin-Woo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1681722": {
      "name": "Kim Yun-Ho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1711654": {
      "name": "Kang Hui-Su",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1711655": {
      "name": "Kim Dong-Hwa",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1909092": {
      "name": "Kim Yong-Hyeok",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1909095": {
      "name": "Gong Bae-Hyeon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1909103": {
      "name": "Jung Gyu-Min",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1945841": {
      "name": "Park Sung-Hyun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "1999291": {
-     "name": "Oh Ha-Jong",
+     "name": "Ha-Jong Oh",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     },
     "2076071": {
      "name": "Kim Woo-Jin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    },
    "left": []

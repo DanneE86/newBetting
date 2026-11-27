@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-04T05:49:32.008Z",
+ "updatedAt": "2026-11-27T20:51:08.390Z",
  "league": "NO",
  "fotmobId": 59,
  "name": "Eliteserien",
@@ -7,45 +7,45 @@
  "table": [
   {
    "rank": 1,
-   "team": "Viking",
-   "fotmobName": "Viking",
-   "fotmobId": 8478,
-   "group": null,
-   "played": 25,
-   "won": 19,
-   "drawn": 2,
-   "lost": 4,
-   "goals": "64-26",
-   "gd": 38,
-   "pts": 59
-  },
-  {
-   "rank": 2,
    "team": "Bodo/Glimt",
    "fotmobName": "Bodø/Glimt",
    "fotmobId": 8402,
    "group": null,
-   "played": 25,
-   "won": 19,
+   "played": 27,
+   "won": 21,
    "drawn": 2,
    "lost": 4,
-   "goals": "61-23",
-   "gd": 38,
-   "pts": 59
+   "goals": "67-25",
+   "gd": 42,
+   "pts": 65
+  },
+  {
+   "rank": 2,
+   "team": "Viking",
+   "fotmobName": "Viking",
+   "fotmobId": 8478,
+   "group": null,
+   "played": 27,
+   "won": 20,
+   "drawn": 2,
+   "lost": 5,
+   "goals": "71-30",
+   "gd": 41,
+   "pts": 62
   },
   {
    "rank": 3,
-   "team": "Molde",
-   "fotmobName": "Molde",
-   "fotmobId": 9917,
+   "team": "Lillestrom",
+   "fotmobName": "Lillestrøm",
+   "fotmobId": 8476,
    "group": null,
-   "played": 25,
-   "won": 13,
-   "drawn": 4,
-   "lost": 8,
-   "goals": "59-39",
-   "gd": 20,
-   "pts": 43
+   "played": 27,
+   "won": 15,
+   "drawn": 3,
+   "lost": 9,
+   "goals": "41-35",
+   "gd": 6,
+   "pts": 48
   },
   {
    "rank": 4,
@@ -53,27 +53,27 @@
    "fotmobName": "Rosenborg",
    "fotmobId": 8422,
    "group": null,
-   "played": 25,
-   "won": 13,
-   "drawn": 4,
+   "played": 27,
+   "won": 14,
+   "drawn": 5,
    "lost": 8,
-   "goals": "49-31",
-   "gd": 18,
-   "pts": 43
+   "goals": "55-34",
+   "gd": 21,
+   "pts": 47
   },
   {
    "rank": 5,
-   "team": "Lillestrom",
-   "fotmobName": "Lillestrøm",
-   "fotmobId": 8476,
+   "team": "Molde",
+   "fotmobName": "Molde",
+   "fotmobId": 9917,
    "group": null,
-   "played": 25,
+   "played": 27,
    "won": 13,
-   "drawn": 3,
+   "drawn": 5,
    "lost": 9,
-   "goals": "36-33",
-   "gd": 3,
-   "pts": 42
+   "goals": "66-48",
+   "gd": 18,
+   "pts": 44
   },
   {
    "rank": 6,
@@ -81,13 +81,13 @@
    "fotmobName": "Tromsø",
    "fotmobId": 8608,
    "group": null,
-   "played": 25,
-   "won": 11,
+   "played": 27,
+   "won": 12,
    "drawn": 7,
-   "lost": 7,
-   "goals": "43-38",
-   "gd": 5,
-   "pts": 40
+   "lost": 8,
+   "goals": "46-42",
+   "gd": 4,
+   "pts": 43
   },
   {
    "rank": 7,
@@ -95,13 +95,13 @@
    "fotmobName": "Brann",
    "fotmobId": 8468,
    "group": null,
-   "played": 25,
-   "won": 10,
-   "drawn": 2,
+   "played": 27,
+   "won": 11,
+   "drawn": 3,
    "lost": 13,
-   "goals": "45-42",
-   "gd": 3,
-   "pts": 32
+   "goals": "51-47",
+   "gd": 4,
+   "pts": 36
   },
   {
    "rank": 8,
@@ -109,12 +109,12 @@
    "fotmobName": "Vålerenga",
    "fotmobId": 8007,
    "group": null,
-   "played": 25,
+   "played": 27,
    "won": 9,
    "drawn": 5,
-   "lost": 11,
-   "goals": "43-46",
-   "gd": -3,
+   "lost": 13,
+   "goals": "44-49",
+   "gd": -5,
    "pts": 32
   },
   {
@@ -123,12 +123,12 @@
    "fotmobName": "Sarpsborg 08",
    "fotmobId": 8509,
    "group": null,
-   "played": 25,
+   "played": 27,
    "won": 8,
    "drawn": 7,
-   "lost": 10,
-   "goals": "32-39",
-   "gd": -7,
+   "lost": 12,
+   "goals": "32-44",
+   "gd": -12,
    "pts": 31
   },
   {
@@ -137,83 +137,83 @@
    "fotmobName": "KFUM",
    "fotmobId": 2305,
    "group": null,
-   "played": 25,
+   "played": 27,
    "won": 8,
    "drawn": 7,
-   "lost": 10,
-   "goals": "32-41",
-   "gd": -9,
+   "lost": 12,
+   "goals": "36-50",
+   "gd": -14,
    "pts": 31
   },
   {
    "rank": 11,
-   "team": "Fredrikstad",
-   "fotmobName": "Fredrikstad",
-   "fotmobId": 8417,
-   "group": null,
-   "played": 25,
-   "won": 8,
-   "drawn": 5,
-   "lost": 12,
-   "goals": "29-44",
-   "gd": -15,
-   "pts": 29
-  },
-  {
-   "rank": 12,
-   "team": "Sandefjord",
-   "fotmobName": "Sandefjord",
-   "fotmobId": 8609,
-   "group": null,
-   "played": 25,
-   "won": 7,
-   "drawn": 6,
-   "lost": 12,
-   "goals": "26-34",
-   "gd": -8,
-   "pts": 27
-  },
-  {
-   "rank": 13,
    "team": "HamKam",
    "fotmobName": "Hamarkameratene",
    "fotmobId": 8448,
    "group": null,
-   "played": 25,
-   "won": 7,
-   "drawn": 6,
+   "played": 27,
+   "won": 8,
+   "drawn": 7,
    "lost": 12,
-   "goals": "35-53",
-   "gd": -18,
-   "pts": 27
+   "goals": "38-53",
+   "gd": -15,
+   "pts": 31
+  },
+  {
+   "rank": 12,
+   "team": "Fredrikstad",
+   "fotmobName": "Fredrikstad",
+   "fotmobId": 8417,
+   "group": null,
+   "played": 27,
+   "won": 8,
+   "drawn": 7,
+   "lost": 12,
+   "goals": "31-46",
+   "gd": -15,
+   "pts": 31
+  },
+  {
+   "rank": 13,
+   "team": "Sandefjord",
+   "fotmobName": "Sandefjord",
+   "fotmobId": 8609,
+   "group": null,
+   "played": 27,
+   "won": 7,
+   "drawn": 8,
+   "lost": 12,
+   "goals": "33-41",
+   "gd": -8,
+   "pts": 29
   },
   {
    "rank": 14,
-   "team": "Aalesund",
-   "fotmobName": "Aalesund",
-   "fotmobId": 8404,
-   "group": null,
-   "played": 25,
-   "won": 5,
-   "drawn": 9,
-   "lost": 11,
-   "goals": "43-57",
-   "gd": -14,
-   "pts": 24
-  },
-  {
-   "rank": 15,
    "team": "Kristiansund",
    "fotmobName": "Kristiansund",
    "fotmobId": 8605,
    "group": null,
-   "played": 25,
-   "won": 6,
-   "drawn": 5,
+   "played": 27,
+   "won": 7,
+   "drawn": 6,
    "lost": 14,
-   "goals": "29-51",
-   "gd": -22,
-   "pts": 23
+   "goals": "32-53",
+   "gd": -21,
+   "pts": 27
+  },
+  {
+   "rank": 15,
+   "team": "Aalesund",
+   "fotmobName": "Aalesund",
+   "fotmobId": 8404,
+   "group": null,
+   "played": 27,
+   "won": 5,
+   "drawn": 10,
+   "lost": 12,
+   "goals": "47-62",
+   "gd": -15,
+   "pts": 25
   },
   {
    "rank": 16,
@@ -221,13 +221,13 @@
    "fotmobName": "Start",
    "fotmobId": 9919,
    "group": null,
-   "played": 25,
-   "won": 5,
+   "played": 27,
+   "won": 6,
    "drawn": 4,
-   "lost": 16,
-   "goals": "26-55",
-   "gd": -29,
-   "pts": 19
+   "lost": 17,
+   "goals": "29-60",
+   "gd": -31,
+   "pts": 22
   }
  ],
  "tableHistory": {
@@ -1597,6 +1597,120 @@
     25,
     19,
     -29
+   ]
+  ],
+  "2026-11-27": [
+   [
+    "Bodo/Glimt",
+    1,
+    27,
+    65,
+    42
+   ],
+   [
+    "Viking",
+    2,
+    27,
+    62,
+    41
+   ],
+   [
+    "Lillestrom",
+    3,
+    27,
+    48,
+    6
+   ],
+   [
+    "Rosenborg",
+    4,
+    27,
+    47,
+    21
+   ],
+   [
+    "Molde",
+    5,
+    27,
+    44,
+    18
+   ],
+   [
+    "Tromso",
+    6,
+    27,
+    43,
+    4
+   ],
+   [
+    "Brann",
+    7,
+    27,
+    36,
+    4
+   ],
+   [
+    "Valerenga",
+    8,
+    27,
+    32,
+    -5
+   ],
+   [
+    "Sarpsborg 08",
+    9,
+    27,
+    31,
+    -12
+   ],
+   [
+    "KFUM Oslo",
+    10,
+    27,
+    31,
+    -14
+   ],
+   [
+    "HamKam",
+    11,
+    27,
+    31,
+    -15
+   ],
+   [
+    "Fredrikstad",
+    12,
+    27,
+    31,
+    -15
+   ],
+   [
+    "Sandefjord",
+    13,
+    27,
+    29,
+    -8
+   ],
+   [
+    "Kristiansund",
+    14,
+    27,
+    27,
+    -21
+   ],
+   [
+    "Aalesund",
+    15,
+    27,
+    25,
+    -15
+   ],
+   [
+    "Start",
+    16,
+    27,
+    22,
+    -31
    ]
   ]
  }

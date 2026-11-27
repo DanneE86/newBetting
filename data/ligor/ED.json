@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-04T05:49:32.008Z",
+ "updatedAt": "2026-11-27T20:51:08.390Z",
  "league": "ED",
  "fotmobId": 57,
  "name": "Eredivisie",
@@ -7,17 +7,17 @@
  "table": [
   {
    "rank": 1,
-   "team": "Feyenoord",
-   "fotmobName": "Feyenoord",
-   "fotmobId": 10235,
+   "team": "PSV Eindhoven",
+   "fotmobName": "PSV Eindhoven",
+   "fotmobId": 8640,
    "group": null,
-   "played": 11,
-   "won": 7,
-   "drawn": 4,
-   "lost": 0,
-   "goals": "33-12",
-   "gd": 21,
-   "pts": 25
+   "played": 13,
+   "won": 9,
+   "drawn": 2,
+   "lost": 2,
+   "goals": "44-16",
+   "gd": 28,
+   "pts": 29
   },
   {
    "rank": 2,
@@ -25,195 +25,195 @@
    "fotmobName": "Ajax",
    "fotmobId": 8593,
    "group": null,
-   "played": 11,
-   "won": 7,
-   "drawn": 3,
+   "played": 13,
+   "won": 8,
+   "drawn": 4,
    "lost": 1,
-   "goals": "30-13",
-   "gd": 17,
-   "pts": 24
+   "goals": "35-15",
+   "gd": 20,
+   "pts": 28
   },
   {
    "rank": 3,
-   "team": "PSV Eindhoven",
-   "fotmobName": "PSV Eindhoven",
-   "fotmobId": 8640,
-   "group": null,
-   "played": 11,
-   "won": 7,
-   "drawn": 2,
-   "lost": 2,
-   "goals": "35-13",
-   "gd": 22,
-   "pts": 23
-  },
-  {
-   "rank": 4,
    "team": "Twente",
    "fotmobName": "FC Twente",
    "fotmobId": 8611,
    "group": null,
-   "played": 11,
-   "won": 7,
-   "drawn": 2,
+   "played": 13,
+   "won": 8,
+   "drawn": 3,
    "lost": 2,
-   "goals": "28-10",
-   "gd": 18,
-   "pts": 23
+   "goals": "32-13",
+   "gd": 19,
+   "pts": 27
   },
   {
-   "rank": 5,
+   "rank": 4,
    "team": "AZ Alkmaar",
    "fotmobName": "AZ Alkmaar",
    "fotmobId": 10229,
    "group": null,
-   "played": 11,
-   "won": 6,
+   "played": 13,
+   "won": 8,
    "drawn": 2,
    "lost": 3,
-   "goals": "20-13",
-   "gd": 7,
-   "pts": 20
+   "goals": "29-17",
+   "gd": 12,
+   "pts": 26
+  },
+  {
+   "rank": 5,
+   "team": "Feyenoord",
+   "fotmobName": "Feyenoord",
+   "fotmobId": 10235,
+   "group": null,
+   "played": 13,
+   "won": 7,
+   "drawn": 4,
+   "lost": 2,
+   "goals": "38-20",
+   "gd": 18,
+   "pts": 25
   },
   {
    "rank": 6,
-   "team": "For Sittard",
-   "fotmobName": "Fortuna Sittard",
-   "fotmobId": 6422,
-   "group": null,
-   "played": 11,
-   "won": 5,
-   "drawn": 4,
-   "lost": 2,
-   "goals": "18-18",
-   "gd": 0,
-   "pts": 19
-  },
-  {
-   "rank": 7,
    "team": "Heerenveen",
    "fotmobName": "SC Heerenveen",
    "fotmobId": 10228,
    "group": null,
-   "played": 11,
-   "won": 5,
+   "played": 13,
+   "won": 7,
    "drawn": 3,
    "lost": 3,
-   "goals": "19-13",
-   "gd": 6,
-   "pts": 18
+   "goals": "27-17",
+   "gd": 10,
+   "pts": 24
+  },
+  {
+   "rank": 7,
+   "team": "For Sittard",
+   "fotmobName": "Fortuna Sittard",
+   "fotmobId": 6422,
+   "group": null,
+   "played": 13,
+   "won": 6,
+   "drawn": 5,
+   "lost": 2,
+   "goals": "21-20",
+   "gd": 1,
+   "pts": 23
   },
   {
    "rank": 8,
-   "team": "Groningen",
-   "fotmobName": "FC Groningen",
-   "fotmobId": 8674,
-   "group": null,
-   "played": 11,
-   "won": 4,
-   "drawn": 3,
-   "lost": 4,
-   "goals": "26-24",
-   "gd": 2,
-   "pts": 15
-  },
-  {
-   "rank": 9,
    "team": "Cambuur",
    "fotmobName": "Cambuur",
    "fotmobId": 7788,
    "group": null,
-   "played": 11,
-   "won": 4,
+   "played": 13,
+   "won": 5,
    "drawn": 3,
-   "lost": 4,
-   "goals": "23-22",
-   "gd": 1,
-   "pts": 15
+   "lost": 5,
+   "goals": "28-29",
+   "gd": -1,
+   "pts": 18
   },
   {
-   "rank": 10,
+   "rank": 9,
    "team": "Go Ahead Eagles",
    "fotmobName": "Go Ahead Eagles",
    "fotmobId": 6433,
    "group": null,
-   "played": 11,
-   "won": 3,
-   "drawn": 5,
-   "lost": 3,
-   "goals": "23-27",
-   "gd": -4,
-   "pts": 14
-  },
-  {
-   "rank": 11,
-   "team": "Sparta Rotterdam",
-   "fotmobName": "Sparta Rotterdam",
-   "fotmobId": 8614,
-   "group": null,
-   "played": 11,
-   "won": 3,
-   "drawn": 3,
-   "lost": 5,
-   "goals": "20-26",
-   "gd": -6,
-   "pts": 12
-  },
-  {
-   "rank": 12,
-   "team": "Utrecht",
-   "fotmobName": "FC Utrecht",
-   "fotmobId": 9908,
-   "group": null,
-   "played": 11,
-   "won": 3,
-   "drawn": 3,
-   "lost": 5,
-   "goals": "19-31",
-   "gd": -12,
-   "pts": 12
-  },
-  {
-   "rank": 13,
-   "team": "Nijmegen",
-   "fotmobName": "NEC Nijmegen",
-   "fotmobId": 8464,
-   "group": null,
-   "played": 11,
-   "won": 2,
+   "played": 13,
+   "won": 4,
    "drawn": 5,
    "lost": 4,
-   "goals": "17-19",
-   "gd": -2,
-   "pts": 11
+   "goals": "24-28",
+   "gd": -4,
+   "pts": 17
   },
   {
-   "rank": 14,
+   "rank": 10,
    "team": "Zwolle",
    "fotmobName": "PEC Zwolle",
    "fotmobId": 6413,
    "group": null,
-   "played": 11,
-   "won": 3,
-   "drawn": 2,
+   "played": 13,
+   "won": 4,
+   "drawn": 3,
    "lost": 6,
-   "goals": "12-23",
-   "gd": -11,
-   "pts": 11
+   "goals": "16-25",
+   "gd": -9,
+   "pts": 15
   },
   {
-   "rank": 15,
+   "rank": 11,
+   "team": "Groningen",
+   "fotmobName": "FC Groningen",
+   "fotmobId": 8674,
+   "group": null,
+   "played": 14,
+   "won": 4,
+   "drawn": 3,
+   "lost": 7,
+   "goals": "30-32",
+   "gd": -2,
+   "pts": 15
+  },
+  {
+   "rank": 12,
+   "team": "Nijmegen",
+   "fotmobName": "NEC Nijmegen",
+   "fotmobId": 8464,
+   "group": null,
+   "played": 13,
+   "won": 3,
+   "drawn": 5,
+   "lost": 5,
+   "goals": "21-25",
+   "gd": -4,
+   "pts": 14
+  },
+  {
+   "rank": 13,
    "team": "Excelsior",
    "fotmobName": "Excelsior",
    "fotmobId": 10218,
    "group": null,
-   "played": 11,
-   "won": 3,
+   "played": 13,
+   "won": 4,
    "drawn": 2,
-   "lost": 6,
-   "goals": "16-28",
+   "lost": 7,
+   "goals": "19-31",
    "gd": -12,
-   "pts": 11
+   "pts": 14
+  },
+  {
+   "rank": 14,
+   "team": "Sparta Rotterdam",
+   "fotmobName": "Sparta Rotterdam",
+   "fotmobId": 8614,
+   "group": null,
+   "played": 13,
+   "won": 3,
+   "drawn": 3,
+   "lost": 7,
+   "goals": "22-34",
+   "gd": -12,
+   "pts": 12
+  },
+  {
+   "rank": 15,
+   "team": "Utrecht",
+   "fotmobName": "FC Utrecht",
+   "fotmobId": 9908,
+   "group": null,
+   "played": 13,
+   "won": 3,
+   "drawn": 3,
+   "lost": 7,
+   "goals": "23-37",
+   "gd": -14,
+   "pts": 12
   },
   {
    "rank": 16,
@@ -221,13 +221,13 @@
    "fotmobName": "Telstar",
    "fotmobId": 6414,
    "group": null,
-   "played": 11,
+   "played": 13,
    "won": 2,
-   "drawn": 3,
-   "lost": 6,
-   "goals": "16-23",
-   "gd": -7,
-   "pts": 9
+   "drawn": 4,
+   "lost": 7,
+   "goals": "19-28",
+   "gd": -9,
+   "pts": 10
   },
   {
    "rank": 17,
@@ -235,13 +235,13 @@
    "fotmobName": "ADO Den Haag",
    "fotmobId": 10217,
    "group": null,
-   "played": 11,
-   "won": 1,
+   "played": 13,
+   "won": 2,
    "drawn": 3,
-   "lost": 7,
-   "goals": "13-24",
-   "gd": -11,
-   "pts": 6
+   "lost": 8,
+   "goals": "16-28",
+   "gd": -12,
+   "pts": 9
   },
   {
    "rank": 18,
@@ -249,13 +249,13 @@
    "fotmobName": "Willem II",
    "fotmobId": 8525,
    "group": null,
-   "played": 11,
-   "won": 0,
-   "drawn": 2,
-   "lost": 9,
-   "goals": "10-39",
+   "played": 14,
+   "won": 1,
+   "drawn": 3,
+   "lost": 10,
+   "goals": "13-42",
    "gd": -29,
-   "pts": 2
+   "pts": 6
   }
  ],
  "tableHistory": {
@@ -1664,6 +1664,134 @@
     18,
     11,
     2,
+    -29
+   ]
+  ],
+  "2026-11-27": [
+   [
+    "PSV Eindhoven",
+    1,
+    13,
+    29,
+    28
+   ],
+   [
+    "Ajax",
+    2,
+    13,
+    28,
+    20
+   ],
+   [
+    "Twente",
+    3,
+    13,
+    27,
+    19
+   ],
+   [
+    "AZ Alkmaar",
+    4,
+    13,
+    26,
+    12
+   ],
+   [
+    "Feyenoord",
+    5,
+    13,
+    25,
+    18
+   ],
+   [
+    "Heerenveen",
+    6,
+    13,
+    24,
+    10
+   ],
+   [
+    "For Sittard",
+    7,
+    13,
+    23,
+    1
+   ],
+   [
+    "Cambuur",
+    8,
+    13,
+    18,
+    -1
+   ],
+   [
+    "Go Ahead Eagles",
+    9,
+    13,
+    17,
+    -4
+   ],
+   [
+    "Zwolle",
+    10,
+    13,
+    15,
+    -9
+   ],
+   [
+    "Groningen",
+    11,
+    14,
+    15,
+    -2
+   ],
+   [
+    "Nijmegen",
+    12,
+    13,
+    14,
+    -4
+   ],
+   [
+    "Excelsior",
+    13,
+    13,
+    14,
+    -12
+   ],
+   [
+    "Sparta Rotterdam",
+    14,
+    13,
+    12,
+    -12
+   ],
+   [
+    "Utrecht",
+    15,
+    13,
+    12,
+    -14
+   ],
+   [
+    "Telstar",
+    16,
+    13,
+    10,
+    -9
+   ],
+   [
+    "Den Haag",
+    17,
+    13,
+    9,
+    -12
+   ],
+   [
+    "Willem II",
+    18,
+    14,
+    6,
     -29
    ]
   ]

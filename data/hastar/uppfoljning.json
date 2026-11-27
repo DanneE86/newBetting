@@ -1,172 +1,172 @@
 {
- "updatedAt": "2026-11-01T17:42:53.161Z",
- "games": 10,
+ "updatedAt": "2026-11-20T17:59:54.311Z",
+ "games": 14,
  "from": "2026-10-03",
  "summary": {
   "storvinst": {
    "200": {
-    "games": 5,
-    "cost": 948,
-    "win": 328,
-    "hitGames": 1,
+    "games": 9,
+    "cost": 1704,
+    "win": 527,
+    "hitGames": 3,
     "allRight": 0,
     "biggest": {
      "id": "V86_2026-10-21_40_1",
      "win": 328
     },
-    "roi": -0.6540084388185654
+    "roi": -0.6907276995305165
    },
    "500": {
-    "games": 5,
-    "cost": 2310,
-    "win": 376,
-    "hitGames": 1,
+    "games": 9,
+    "cost": 4152,
+    "win": 625,
+    "hitGames": 3,
     "allRight": 0,
     "biggest": {
      "id": "V86_2026-10-21_40_1",
      "win": 376
     },
-    "roi": -0.8372294372294372
+    "roi": -0.8494701348747591
    },
    "1000": {
-    "games": 5,
-    "cost": 4560,
-    "win": 408,
-    "hitGames": 1,
+    "games": 9,
+    "cost": 8340,
+    "win": 689,
+    "hitGames": 4,
     "allRight": 0,
     "biggest": {
      "id": "V86_2026-10-21_40_1",
      "win": 408
     },
-    "roi": -0.9105263157894736
+    "roi": -0.9173860911270983
    }
   },
   "standard": {
    "200": {
-    "games": 10,
-    "cost": 1910,
-    "win": 1556,
-    "hitGames": 6,
+    "games": 14,
+    "cost": 2678,
+    "win": 1656,
+    "hitGames": 7,
     "allRight": 0,
     "biggest": {
      "id": "V86_2026-10-21_40_1",
      "win": 1184
     },
-    "roi": -0.18534031413612562
+    "roi": -0.3816280806572069
    },
    "500": {
-    "games": 10,
-    "cost": 4824,
-    "win": 11108,
-    "hitGames": 6,
+    "games": 14,
+    "cost": 6744,
+    "win": 11208,
+    "hitGames": 7,
     "allRight": 1,
     "biggest": {
      "id": "V86_2026-10-07_40_1",
      "win": 9287
     },
-    "roi": 1.302653399668325
+    "roi": 0.6619217081850535
    },
    "1000": {
-    "games": 10,
-    "cost": 9724,
-    "win": 12014,
-    "hitGames": 7,
+    "games": 14,
+    "cost": 13576,
+    "win": 12426,
+    "hitGames": 10,
     "allRight": 1,
     "biggest": {
      "id": "V86_2026-10-07_40_1",
      "win": 9458
     },
-    "roi": 0.23549979432332369
+    "roi": -0.0847083087802003
    }
   },
   "utdelning": {
    "200": {
-    "games": 10,
-    "cost": 1928,
-    "win": 404,
-    "hitGames": 2,
+    "games": 14,
+    "cost": 2684,
+    "win": 504,
+    "hitGames": 3,
     "allRight": 0,
     "biggest": {
      "id": "V86_2026-10-21_40_1",
      "win": 344
     },
-    "roi": -0.7904564315352697
+    "roi": -0.812220566318927
    },
    "500": {
-    "games": 10,
-    "cost": 4768,
-    "win": 568,
-    "hitGames": 3,
+    "games": 14,
+    "cost": 6688,
+    "win": 668,
+    "hitGames": 4,
     "allRight": 0,
     "biggest": {
      "id": "V86_2026-10-21_40_1",
      "win": 376
     },
-    "roi": -0.8808724832214765
+    "roi": -0.9001196172248804
    },
    "1000": {
-    "games": 10,
-    "cost": 9617,
-    "win": 1737,
-    "hitGames": 5,
+    "games": 14,
+    "cost": 13497,
+    "win": 1769,
+    "hitGames": 6,
     "allRight": 0,
     "biggest": {
      "id": "V85_2026-10-03_11_5",
      "win": 1131
     },
-    "roi": -0.8193823437662473
+    "roi": -0.8689338371489961
    }
   },
   "skrall3": {
    "200": {
-    "games": 10,
-    "cost": 1300,
-    "win": 711,
-    "hitGames": 3,
+    "games": 14,
+    "cost": 1868,
+    "win": 743,
+    "hitGames": 4,
     "allRight": 0,
     "biggest": {
      "id": "V85_2026-10-03_11_5",
      "win": 377
     },
-    "roi": -0.45307692307692304
+    "roi": -0.6022483940042827
    },
    "500": {
-    "games": 10,
-    "cost": 4986,
-    "win": 1731,
-    "hitGames": 3,
+    "games": 14,
+    "cost": 6986,
+    "win": 1763,
+    "hitGames": 4,
     "allRight": 0,
     "biggest": {
      "id": "V86_2026-10-21_40_1",
      "win": 936
     },
-    "roi": -0.6528279181708785
+    "roi": -0.7476381334096764
    },
    "1000": {
-    "games": 10,
-    "cost": 10000,
-    "win": 3208,
-    "hitGames": 5,
+    "games": 14,
+    "cost": 14000,
+    "win": 3272,
+    "hitGames": 6,
     "allRight": 0,
     "biggest": {
      "id": "V86_2026-10-05_40_1",
      "win": 2226
     },
-    "roi": -0.6792
+    "roi": -0.7662857142857142
    }
   },
   "rad50k": {
    "2000": {
-    "games": 6,
-    "cost": 12000,
-    "win": 534,
-    "hitGames": 4,
+    "games": 10,
+    "cost": 20000,
+    "win": 4214,
+    "hitGames": 6,
     "allRight": 0,
     "biggest": {
-     "id": "V85_2026-10-17_16_5",
-     "win": 339
+     "id": "V86_2026-11-04_40_1",
+     "win": 3648
     },
-    "roi": -0.9555
+    "roi": -0.7893
    }
   }
  }
