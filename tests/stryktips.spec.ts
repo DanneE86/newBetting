@@ -61,7 +61,8 @@ test('stryktipset: engelska klubblag (PL–League Two) matchas mot lagmodellen',
   const english = data.products.flatMap((p: any) => p.events).filter((e: any) => e.country === 'England' && /League|Championship/.test(e.league));
   for (const e of english) {
     // Lagmodellen används, men icke-spikbara matcher tipsas som Oddset (tipBasis 'oddset', 2026-10-09)
-    expect(['club', 'oddset'], `${e.home} - ${e.away}`).toContain(e.basis);
+    // Sedan 2026-10-31 är Stryktipsets procent folkets streck (basis 'folk', STRYK_FOLK=0 ger data)
+    expect(['club', 'oddset', 'folk'], `${e.home} - ${e.away}`).toContain(e.basis);
     expect(e.homeProfile.played).toBeGreaterThan(0);
   }
 });

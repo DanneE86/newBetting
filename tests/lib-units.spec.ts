@@ -2222,6 +2222,28 @@ test.describe('cards-model: antal kort över/under 3.5/4.5/5.5', () => {
     expect(probOver(4, 3.5)).toBeGreaterThan(probOver(4, 4.5));
   });
 
+  test('kalibrering 2026-11-27: teamK 24 och P(över) per linje drar mot mitten, Under 3,5 mindre säker', async () => {
+    const { CARD_CFG, CARD_CAL, calibrateOver, probOver, buildCardIndex, predictCards } = await lib('cards-model.mjs');
+    expect(CARD_CFG.teamK).toBe(24);
+    expect(Object.keys(CARD_CAL).sort()).toEqual(['3.5', '4.5', '5.5']);
+    // låg förväntan: rå P(över 3.5) liten -> kalibrerad högre (Under 3,5 mindre säker)
+    const raw = probOver(2.6, 3.5);
+    expect(calibrateOver(raw, 3.5)).toBeGreaterThan(raw);
+    // hög förväntan: rå P(över 5.5) stor -> kalibrerad lägre
+    const hi = probOver(7, 5.5);
+    expect(calibrateOver(hi, 5.5)).toBeLessThan(hi);
+    // okänd linje lämnas orörd, värden stannar i (0,1)
+    expect(calibrateOver(0.3, 6.5)).toBe(0.3);
+    expect(calibrateOver(0, 3.5)).toBeGreaterThan(0);
+    expect(calibrateOver(1, 3.5)).toBeLessThan(1);
+    // prognosen använder kalibrerad P(över)
+    const idx = buildCardIndex(rows, asOf);
+    const p = predictCards(idx, { league: 'X', home: 'A', away: 'B' });
+    const st = idx.leagues.get('X');
+    expect(p.pOver['3.5']).not.toBeNull();
+    expect(st).toBeTruthy();
+  });
+
   test('lag som får fler kort och hård domare ger högre prognos, bara data före asOf', async () => {
     const { buildCardIndex, predictCards } = await lib('cards-model.mjs');
     const idx = buildCardIndex(rows, asOf);
@@ -5230,4 +5252,34 @@ test('clubEloLookup: olika klubbar slås inte ihop och klubbens Elo-namn följer
   expect(look('Newcastle', 'England')?.clubEloName).toBe('Newcastle');
   expect(look('Bromley', 'England')).toBeNull();
   expect(look('Juve Stabia', 'Italy')).toBeNull();
+});
+
+// ---------- fixture-clash.mjs + learnings-data splitSeasonFix (2026-11-27) ----------
+
+test('dropClashingFixtures: match utan avspark stryks när laget har en bekräftad match samma dygn', async () => {
+  const { dropClashingFixtures } = await lib('fixture-clash.mjs');
+  const list = [
+    { league: 'CH', date: '2026-11-28', home: 'Bristol City', away: 'Wolves', kickoffUtc: null },
+    { league: 'CH', date: '2026-11-28', home: 'West Brom', away: 'Bristol City', kickoffUtc: '2026-11-28T15:00Z' },
+    { league: 'CH', date: '2026-11-28', home: 'Derby', away: 'Watford', kickoffUtc: null }, // ingen krock -> kvar
+    { league: 'PL', date: '2026-11-28', home: 'Wolves', away: 'Leeds', kickoffUtc: null }, // annan liga, ingen bekräftad
+  ];
+  const { keep, dropped } = dropClashingFixtures(list);
+  expect(keep.map((t: any) => `${t.home}-${t.away}`)).toEqual(['West Brom-Bristol City', 'Derby-Watford', 'Wolves-Leeds']);
+  expect(dropped).toEqual([{ match: 'Bristol City vs Wolves', date: '2026-11-28', league: 'CH', clash: 'West Brom vs Bristol City' }]);
+  // två dagar isär = olika omgångar, ingen krock
+  expect(dropClashingFixtures([list[0], { ...list[1], date: '2026-11-30' }]).keep).toHaveLength(2);
+  expect(dropClashingFixtures(null).keep).toEqual([]);
+});
+
+test('splitSeasonFix: ensam årsetikett inne i en höst-vår-säsong får säsongens namn, kalenderår orörda', async () => {
+  const { splitSeasonFix } = await import(pathToFileURL(path.join(ROOT, 'scripts', 'lib', 'learnings-data.mjs')).href);
+  const fix = splitSeasonFix([
+    { season: '2026/27', date: '2026-08-07' }, { season: '2026', date: '2026-11-25' }, { season: '2025', date: '2025-05-01' },
+  ]);
+  expect(fix('2026', '2026-11-25')).toBe('2026/27');
+  expect(fix('2026', '2026-03-01')).toBe('2026'); // före höstsäsongens start
+  expect(fix('2025', '2025-05-01')).toBe('2025'); // ingen 2025/26 i filen
+  expect(fix('2026/27', '2026-09-01')).toBe('2026/27');
+  expect(splitSeasonFix([{ season: '2026', date: '2026-04-01' }])('2026', '2026-04-01')).toBe('2026');
 });

@@ -63,6 +63,23 @@ function seasonLabel(code) {
   return `20${code.slice(0, 2)}/${code.slice(2)}`;
 }
 
+/**
+ * football-data märker ibland enstaka rader i en höst-vår-säsong med bara året (J1 2026-11-25: "2026" mitt i
+ * "2026/2027"). En rad "Y" vars datum ligger inom säsongen "Y/Y+1" får den etiketten; riktiga kalenderårsligor
+ * (bara "Y" i filen) lämnas orörda.
+ */
+export function splitSeasonFix(list) {
+  const first = new Map();
+  for (const { season, date } of list) {
+    const m = /^(\d{4})\/\d{2}$/.exec(season);
+    if (m && date && (!first.has(m[1]) || date < first.get(m[1]))) first.set(m[1], date);
+  }
+  return (season, date) => {
+    if (!/^\d{4}$/.test(season) || !first.has(season)) return season;
+    return date && date >= first.get(season) ? `${season}/${String(Number(season) + 1).slice(2)}` : season;
+  };
+}
+
 function normSeason(s) {
   const m = String(s).match(/^(\d{4})\/(\d{4})$/);
   return m ? `${m[1]}/${m[2].slice(2)}` : String(s);
@@ -138,8 +155,11 @@ export function loadMatches() {
   for (const league of NEW) {
     const file = path.join(RAW, `${league}_all.csv`);
     if (!fs.existsSync(file)) continue;
-    for (const r of parseCsv(file)) {
-      add(row(league, normSeason(r.Season), r, isoDate(r.Date ?? ''), r.Home, r.Away, num(r.HG), num(r.AG)));
+    const rows = parseCsv(file);
+    const fix = splitSeasonFix(rows.map((r) => ({ season: normSeason(r.Season), date: isoDate(r.Date ?? '') })));
+    for (const r of rows) {
+      const date = isoDate(r.Date ?? '');
+      add(row(league, fix(normSeason(r.Season), date), r, date, r.Home, r.Away, num(r.HG), num(r.AG)));
     }
   }
   return out.filter((m) => m.close).sort((a, b) => a.date.localeCompare(b.date) || a.home.localeCompare(b.home));

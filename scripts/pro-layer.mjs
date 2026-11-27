@@ -19,6 +19,7 @@ import { sameTeamName } from './lib/team-aliases.mjs';
 import { nameSimilarity } from './lib/name-similarity.mjs';
 import { buildRefIndex, loadRefereeMatches, refereeFlags, refKey, REF_LEAGUES, resolveTeam } from './lib/referee-streaks.mjs';
 import { buildCardIndex, CARD_CFG, pickCardLine, predictCards } from './lib/cards-model.mjs';
+import { dropClashingFixtures } from './lib/fixture-clash.mjs';
 import { DRAW_LEAGUES, DRAW_MARGIN, pick1x2 } from './lib/pick-1x2.mjs';
 import { findUpset } from './lib/upset-pick.mjs';
 import { clubEloLookup, eloProbs, findClubElo } from './lib/elo-1x2.mjs';
@@ -59,6 +60,10 @@ const P = {
 
 export const CONFIG = {
   dcWeight: 0.5,        // andel Dixon-Coles i blandad sannolikhet (resten = befintlig modell)
+  // Oddset-tipsets 1X2 (utan odds): bara Dixon-Coles. Bakkörning 2026-11-27 på matcher med grundmodell:
+  // RPS 0,2137 -> 0,2118 (2026-01..07, kontroll) och 0,2120 -> 0,2102 (2026-08..11); 50/50 gav för platta
+  // procent (träff 50,6 % mot väntade 46,3 % hösten 2026). Stryktipset/Europatipset/Ö-U behåller dcWeight.
+  dcWeight1x2: 1,
   minEv: 0.03,          // minsta forvantade avkastning for value-bet (skarpt facit: Pinnacle/Betfair)
   minEvConsensus: 0.05, // hogre troskel nar facit ar snittet av bolagen (svagare facit, backtest)
   minEvThin: 0.08,      // facit fran bara 1-3 bolag: svagast, hogst troskel (ger anda alltid ett omdome)
@@ -188,6 +193,12 @@ for (const t of [...(tips.bestUpcoming ?? []), ...(tips.allCandidates ?? [])]) {
   t.pro = enriched.get(key);
   applyMarketLed(t);
   t.kickoffUtc ??= fixtureKick.get(key) ?? t.pro.kickoffUtc ?? null;
+}
+// Spökmatcher (gammal openfootball-rad, laget har en annan bekräftad match samma dygn) bort - scripts/lib/fixture-clash.mjs
+for (const k of ['bestUpcoming', 'allCandidates']) {
+  const { keep, dropped } = dropClashingFixtures(tips[k] ?? []);
+  tips[k] = keep;
+  if (k === 'allCandidates') for (const d of dropped) console.log(`Spökmatch borttagen: ${d.league} ${d.date} ${d.match} (laget spelar ${d.clash})`);
 }
 // Matcher med skarpa odds men utan modelltips (cuper, Superettan, lag utan historik) -> marknadstips
 const marketOnly = marketOnlyCandidates();
@@ -354,7 +365,11 @@ function buildPro(t) {
   // 1X2 utan odds (anvandaren 2026-10-12: "skit i vad oddset sager, basera allt pa data"): Dixon-Coles + grundmodell,
   // franvaro och vila - innan marknaden vags in nedan. Oddset-tipsets 1X2 tas harifran; blended (marknadsstyrd)
   // lever kvar for Ö/U och for Stryktipset/Europatipset som ar bakkorda mot den.
-  const data = blended.home > 0 ? { home: blended.home, draw: blended.draw, away: blended.away, source: t.dataSource ?? (dc ? 'dc' : 'grund') } : null;
+  const w1 = dc ? CONFIG.dcWeight1x2 : 0;
+  const mix1 = (k) => (dc && base[k] != null ? w1 * dc[k] + (1 - w1) * base[k] : dc ? dc[k] : base[k]);
+  const d1 = { home: mix1('home'), draw: mix1('draw'), away: mix1('away') };
+  const s1 = d1.home + d1.draw + d1.away;
+  const data = s1 > 0 ? { home: d1.home / s1, draw: d1.draw / s1, away: d1.away / s1, source: t.dataSource ?? (dc ? 'dc' : 'grund') } : null;
 
   const ev = findLiveOdds(t);
   if (ev) usedEvents.add(ev);
@@ -1419,7 +1434,7 @@ function tipAccuracy(rowsByLeague) {
       // Live-tipset bedoms utan odds sedan 2026-10-12 -> traffrutan raknar samma sak: Dixon-Coles + grundmodell.
       // Oddsens tecken raknas bredvid (marketCorrect) sa man ser vad det kostar/ger att strunta i dem.
       const src = 'modell';
-      const p = st ? d.map((x, i) => CONFIG.dcWeight * x + (1 - CONFIG.dcWeight) * st[i]) : d;
+      const p = st ? d.map((x, i) => CONFIG.dcWeight1x2 * x + (1 - CONFIG.dcWeight1x2) * st[i]) : d;
       const pick = p.indexOf(Math.max(...p));
       const act = idx[m.result];
       const hit = pick === act;

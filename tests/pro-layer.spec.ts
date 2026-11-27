@@ -298,7 +298,11 @@ test('nya ligor finns i store och kommande matcher', async () => {
   for (const lg of ['BL2', 'SB', 'PT', 'GR', 'AS', 'NO', 'DK', 'HR', 'BR', 'BR2']) expect(leagues, lg).toContain(lg);
   const fixtures = readJson(path.join(root, 'data', 'upcoming-fixtures.json'));
   const fxLeagues = new Set(fixtures.map((f: any) => f.league));
-  for (const lg of ['CL', 'EL', 'ECL', 'ACL', 'ACL2', 'LIB', 'SUD', 'AS', 'BR']) expect(fxLeagues, lg).toContain(lg);
+  for (const lg of ['CL', 'EL', 'ECL', 'ACL', 'ACL2', 'AS', 'BR']) expect(fxLeagues, lg).toContain(lg);
+  // Sydamerikas cuper (LIB, SUD) gör uppehåll efter finalerna i november till februari: krav bara februari-mitten av november,
+  // och då räcker en av dem (SUD:s final spelas veckan före LIB:s)
+  const md = new Date().toISOString().slice(5, 10);
+  if (md >= '02-15' && md <= '11-15') expect(['LIB', 'SUD'].some((lg) => fxLeagues.has(lg)), 'LIB/SUD').toBe(true);
 });
 
 test('ledger har CLV-sammanfattning', async () => {

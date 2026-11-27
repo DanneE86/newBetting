@@ -179,7 +179,8 @@ test('ny tränare: laget med ny tränare får lägre vinstchans och det står i 
       if (!t) continue;
       expect(t.isNew && t.changed, at).toBe(true);
       expect(t.matches, at).toBeLessThan(5);
-      if (!e.refereeAway?.flag && !(e.newCoach.home && e.newCoach.away)) expect(e.final[k], `${at}: lägre vinstchans`).toBeLessThan(e.finalBase[k]);
+      // Folkets streck (basis 'folk', Stryktipset sedan 2026-10-31) visas orörda - tränaren står bara i analysen
+      if (e.basis !== 'folk' && !e.refereeAway?.flag && !(e.newCoach.home && e.newCoach.away)) expect(e.final[k], `${at}: lägre vinstchans`).toBeLessThan(e.finalBase[k]);
     }
     expect(e.analysis.some((t: string) => t.startsWith('Ny tränare:')), at).toBe(true);
   }
@@ -237,7 +238,9 @@ test('sparade kuponger: senaste versionen följer reglerna och öppen omgång st
       expect(s.rows, at).toBe(s.rowList.length);
       expect(new Set(s.rowList).size, at).toBe(s.rows);
       expect(s.picks, at).toHaveLength(13);
-      for (const row of s.rowList) row.split('').forEach((c: string, i: number) => expect(s.picks[i], `${at} rad ${row}`).toContain(c));
+      // En samlad kontroll (18 omgångar x 500 rader x 13 = 422 000 tecken): ett expect per tecken fick testet att hänga
+      const outside = s.rowList.filter((row: string) => row.split('').some((c: string, i: number) => !s.picks[i]?.includes(c)));
+      expect(outside, `${at}: rader med tecken utanför systemet`).toEqual([]);
       // Äldre sparade kuponger har Gambling Cabin-länk; filkupongerna (2026-10-11) har ingen
       if (s.gamblingCabinUrl) expect(s.gamblingCabinUrl, at).toContain(`omg=${h.drawNumber}`);
     }

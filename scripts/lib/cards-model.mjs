@@ -10,7 +10,9 @@ export const CARD_CFG = {
   windowDays: 730, // två säsonger bakåt
   halfLifeDays: 300, // lag och domare: nyare matcher väger tyngre
   leagueHalfLifeDays: 30, // ligans kortnivå (backtest 2025-07 till 2026-10: 30 dgr bäst)
-  teamK: 8, // krympning mot ligasnitt (vägda matcher)
+  // krympning mot ligasnitt (vägda matcher). 8 -> 24 (2026-11-27): lag med låg/hög profil fick för få/många kort
+  // (väntat 2,6 gav 2,9, väntat 6,1 gav 5,8); log-loss 0,5954 -> 0,5927 på 2026-08..11, båda lagen 0,5318 -> 0,5304
+  teamK: 24,
   refK: 12,
   minTeamN: 3, // färre matcher för något av lagen -> inget tips
   minLeagueN: 80,
@@ -116,6 +118,19 @@ export function probOver(mu, line, r = null) {
 const shrink = (sum, w, prior, k) => (sum + k * prior) / (w + k);
 
 /**
+ * Kalibrering av P(över) per linje: logit(p') = a + b x logit(p). Anpassad 2026-11-27 på 2025-08..2026-07
+ * (8 900 matcher, teamK 24), prövad på 2026-08..11 (3 200): log-loss 0,5927 -> 0,5918, tippad linje väntat 57,2 % -> 56,6 %
+ * mot verkliga 55,9 %. Under 3,5 var för säker (tipsloggen: 48 % träff mot väntade 61 %).
+ */
+export const CARD_CAL = { '3.5': { a: 0.073, b: 0.919 }, '4.5': { a: 0, b: 0.932 }, '5.5': { a: -0.058, b: 0.970 } };
+export function calibrateOver(p, line, cal = CARD_CAL) {
+  const c = cal?.[String(line)];
+  if (!c) return p;
+  const q = Math.min(0.999, Math.max(0.001, p));
+  return 1 / (1 + Math.exp(-(c.a + c.b * Math.log(q / (1 - q)))));
+}
+
+/**
  * Båda lagen får kort: P(hemma >= 1) x P(borta >= 1) med P(0 kort) = e^(-k x lambda). Ett lag går mer sällan
  * kortlöst än Poisson säger (k = 1 gav 73 % Ja mot verkliga 78 %). k anpassat på 2024/25 och testat på
  * 2025/26-2026/10 (10 281 matcher): 77,4 % mot 77,9 %, log-loss 0,502 mot 0,508 (k = 1) och 0,517 (bara ligan).
@@ -152,7 +167,7 @@ export function predictCards(index, { league, home, away, referee = null }, { re
     ref = { name: referee, matches: R.n, cardsPg: round(R.tot / R.w, 2), factor: round(refFactor, 3) };
   }
   const exp = (lamH + lamA) * refFactor;
-  const pOver = Object.fromEntries(lines.map((l) => [String(l), round(probOver(exp, l, ls.dispersion))]));
+  const pOver = Object.fromEntries(lines.map((l) => [String(l), round(calibrateOver(probOver(exp, l, ls.dispersion), l))]));
   const pBoth = round(probBothCards(lamH * refFactor, lamA * refFactor));
   return {
     expCards: round(exp, 2), lambdaHome: round(lamH * refFactor, 2), lambdaAway: round(lamA * refFactor, 2),
