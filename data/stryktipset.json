@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T20:50:49.758Z",
+  "updatedAt": "2026-11-28T08:50:45.728Z",
   "source": "api.spela.svenskaspel.se + football-data.co.uk + eloratings.net",
   "method": {
     "blend": "Stryktipset: slutprocent = Svenska folkets streck (2026-10-31). Europatipset: bara data och historik – egen modell utan odds, justerad för domare, ny tränare och lärdomar.",
@@ -21,7 +21,7 @@
       "open": true,
       "closeDescription": "Stryktipset v 48, stänger 2026-11-28 15:59",
       "regCloseTime": "2026-11-28T15:59:00+01:00",
-      "turnover": "5720648,00",
+      "turnover": "8129624,00",
       "comment": "Stryktipset v. 2026-48",
       "modelCutoff": "2026-11-28",
       "events": [
@@ -33,7 +33,7 @@
           "country": "England",
           "kickoff": "2026-11-28T18:30:00+01:00",
           "odds": [
-            3.6,
+            3.55,
             4,
             2.02
           ],
@@ -44,9 +44,9 @@
             0.478
           ],
           "folk": [
-            0.23,
-            0.27,
-            0.5
+            0.21,
+            0.26,
+            0.53
           ],
           "model": [
             0.366,
@@ -323,9 +323,9 @@
             ]
           },
           "final": [
-            0.23,
-            0.27,
-            0.5
+            0.21,
+            0.26,
+            0.53
           ],
           "refereeAway": {
             "referee": "Michael Salisbury",
@@ -341,12 +341,12 @@
             0.379
           ],
           "tip": "2",
-          "tipP": 0.5,
+          "tipP": 0.53,
           "verdict": {
             "sign": "2",
-            "minOdds": 2.06,
+            "minOdds": 1.94,
             "odds": 2.02,
-            "value": false
+            "value": true
           },
           "streckvarde": [
             1,
@@ -476,7 +476,7 @@
               "draws": 4,
               "awayWins": 4
             },
-            "fetchedAt": "2026-11-27T20:50:37.361Z"
+            "fetchedAt": "2026-11-28T08:50:36.784Z"
           },
           "refereeStreak": {
             "referee": "Michael Salisbury",
@@ -635,7 +635,7 @@
           },
           "analysis": [
             "Data utan odds: Aston Villa 38 % – under spikkravet 55 %.",
-            "Aston Villa har ett övertag (50 %), men det är långt ifrån säkert.",
+            "Aston Villa har ett övertag (53 %), men det är långt ifrån säkert.",
             "Tabell: Ipswich 16:a, Aston Villa 12:a i Premier League (11 mot 14 poäng).",
             "Form senaste 6 (nyast först): Ipswich F F O O F V · Aston Villa O O O V V O.",
             "Ipswich hemma i år: 2V 1O 2F, mål 6-7.",
@@ -666,9 +666,9 @@
           "country": "England",
           "kickoff": "2026-11-28T16:00:00+01:00",
           "odds": [
-            2.18,
-            3.9,
-            3.25
+            2.25,
+            3.85,
+            3.1
           ],
           "marketSource": "Pinnacle",
           "market": [
@@ -1007,8 +1007,8 @@
           "verdict": {
             "sign": "1",
             "minOdds": 2.19,
-            "odds": 2.18,
-            "value": false
+            "odds": 2.25,
+            "value": true
           },
           "streckvarde": [
             1,
@@ -1149,7 +1149,7 @@
                 {
                   "name": "Antoni Milambo",
                   "type": "injury",
-                  "expectedReturn": "Late November 2026",
+                  "expectedReturn": "Back in training",
                   "marketValue": 20699154
                 },
                 {
@@ -1199,7 +1199,7 @@
               "draws": 2,
               "awayWins": 3
             },
-            "fetchedAt": "2026-11-27T20:50:36.384Z"
+            "fetchedAt": "2026-11-28T08:50:36.737Z"
           },
           "refereeStreak": {
             "referee": "Robert Jones",
@@ -1385,8 +1385,8 @@
           "country": "England",
           "kickoff": "2026-11-28T16:00:00+01:00",
           "odds": [
-            1.5,
-            4.6,
+            1.49,
+            4.7,
             7
           ],
           "marketSource": "Pinnacle",
@@ -1396,9 +1396,9 @@
             0.149
           ],
           "folk": [
-            0.76,
+            0.77,
             0.15,
-            0.09
+            0.08
           ],
           "model": [
             0.515,
@@ -1675,9 +1675,9 @@
             ]
           },
           "final": [
-            0.76,
+            0.77,
             0.15,
-            0.09
+            0.08
           ],
           "refereeAway": {
             "referee": "Paul Tierney",
@@ -1693,11 +1693,11 @@
             0.227
           ],
           "tip": "1",
-          "tipP": 0.76,
+          "tipP": 0.77,
           "verdict": {
             "sign": "1",
-            "minOdds": 1.36,
-            "odds": 1.5,
+            "minOdds": 1.34,
+            "odds": 1.49,
             "value": true
           },
           "streckvarde": [
@@ -1809,13 +1809,13 @@
                 {
                   "name": "Luke Woolfenden",
                   "type": "injury",
-                  "expectedReturn": "Late November 2026",
+                  "expectedReturn": "Early December 2026",
                   "marketValue": 1595327
                 },
                 {
                   "name": "Josh Eccles",
                   "type": "injury",
-                  "expectedReturn": "Late November 2026",
+                  "expectedReturn": "Mid December 2026",
                   "marketValue": 11564831
                 },
                 {
@@ -1865,7 +1865,7 @@
               "draws": 2,
               "awayWins": 2
             },
-            "fetchedAt": "2026-11-27T20:50:36.752Z"
+            "fetchedAt": "2026-11-28T08:50:37.067Z"
           },
           "refereeStreak": {
             "referee": "Paul Tierney",
@@ -1978,7 +1978,7 @@
           "streckFlop": null,
           "analysis": [
             "Data utan odds: Leeds 52 % – under spikkravet 55 %.",
-            "Leeds är klar favorit (76 %).",
+            "Leeds är klar favorit (77 %).",
             "Tabell: Leeds 7:a, Coventry 14:a i Premier League (17 mot 12 poäng).",
             "Form senaste 6 (nyast först): Leeds V V F O O F · Coventry V F V F F V.",
             "Leeds hemma i år: 2V 3O 0F, mål 7-3.",
@@ -2343,8 +2343,15 @@
                 "Liam Millar",
                 "August Priske"
               ],
-              "unavailable": [],
-              "missingValueShare": 0,
+              "unavailable": [
+                {
+                  "name": "Ethan Laird",
+                  "type": "injury",
+                  "expectedReturn": "About 1-2 weeks",
+                  "marketValue": 1824712
+                }
+              ],
+              "missingValueShare": 0.028,
               "starterValue": 63809580,
               "restDays": 2.8,
               "prevMatch": {
@@ -2442,7 +2449,7 @@
               "draws": 3,
               "awayWins": 7
             },
-            "fetchedAt": "2026-11-27T20:50:36.827Z"
+            "fetchedAt": "2026-11-28T08:50:36.583Z"
           },
           "refereeStreak": {
             "referee": "Thomas Kirk",
@@ -2551,6 +2558,7 @@
             "Birmingham har fått 4,0 poäng mer än spelet motiverar (tur – kan vända).",
             "Förväntade mål 2,19 – 0,94; troligast 2-0, 2-1, 1-1.",
             "Elvorna är inte bekräftade än (FotMob visar senaste elvan).",
+            "Birmingham saknar 1 spelare (Ethan Laird).",
             "Bolton saknar 5 spelare (Jayden Nelson, Ethan Erhahon, Ryan Hardie, Eoin Toal), 12 % av startelvans + frånvarandes marknadsvärde.",
             "Domare: Thomas Kirk."
           ],
@@ -3012,6 +3020,12 @@
                   "marketValue": 2200673
                 },
                 {
+                  "name": "Matthew Pollock",
+                  "type": "suspension",
+                  "expectedReturn": "Late November 2026",
+                  "marketValue": 1714329
+                },
+                {
                   "name": "Edoardo Bove",
                   "type": "injury",
                   "expectedReturn": "Doubtful",
@@ -3036,7 +3050,7 @@
                   "marketValue": 2318527
                 }
               ],
-              "missingValueShare": 0.223,
+              "missingValueShare": 0.249,
               "starterValue": 38792201,
               "restDays": 2.8,
               "prevMatch": {
@@ -3070,7 +3084,7 @@
               "draws": 1,
               "awayWins": 9
             },
-            "fetchedAt": "2026-11-27T20:50:37.810Z"
+            "fetchedAt": "2026-11-28T08:50:37.626Z"
           },
           "refereeStreak": {
             "referee": "Matthew Corlett",
@@ -3155,7 +3169,7 @@
             "Ny tränare: Watford spelar match 2 under Adrian Mariappa. Lag med ny tränare har vunnit mindre än oddsen sagt de fem första matcherna – Watford −2 procentenheter, krysset +1.",
             "Elvorna är inte bekräftade än (FotMob visar senaste elvan).",
             "Derby saknar 6 spelare (Sondre Klingen Langås, Henrik Meister, Sammie Szmodics, Derry Murkin), 44 % av startelvans + frånvarandes marknadsvärde.",
-            "Watford saknar 5 spelare (Edoardo Bove, Kwadwo Baah, Jordan Zemura, Jeremy Ngakia), 22 % av startelvans + frånvarandes marknadsvärde.",
+            "Watford saknar 6 spelare (Edoardo Bove, Kwadwo Baah, Jordan Zemura, Jeremy Ngakia), 25 % av startelvans + frånvarandes marknadsvärde.",
             "Domare: Matthew Corlett."
           ],
           "systemPick": {
@@ -3186,9 +3200,9 @@
             0.293
           ],
           "folk": [
-            0.51,
+            0.52,
             0.29,
-            0.2
+            0.19
           ],
           "model": [
             0.56,
@@ -3439,9 +3453,9 @@
             ]
           },
           "final": [
-            0.51,
+            0.52,
             0.29,
-            0.2
+            0.19
           ],
           "refereeAway": {
             "referee": "Matt Donohue",
@@ -3471,10 +3485,10 @@
             0.19
           ],
           "tip": "1",
-          "tipP": 0.51,
+          "tipP": 0.52,
           "verdict": {
             "sign": "1",
-            "minOdds": 2.02,
+            "minOdds": 1.98,
             "odds": 2.17,
             "value": true
           },
@@ -3527,6 +3541,12 @@
               ],
               "unavailable": [
                 {
+                  "name": "Zak Sturge",
+                  "type": "suspension",
+                  "expectedReturn": "Late November 2026",
+                  "marketValue": 4373491
+                },
+                {
                   "name": "Josh Coburn",
                   "type": "injury",
                   "expectedReturn": "Doubtful",
@@ -3557,7 +3577,7 @@
                   "marketValue": 4762192
                 }
               ],
-              "missingValueShare": 0.495,
+              "missingValueShare": 0.533,
               "starterValue": 27273736,
               "restDays": 2.8,
               "prevMatch": {
@@ -3667,7 +3687,7 @@
               "draws": 4,
               "awayWins": 7
             },
-            "fetchedAt": "2026-11-27T20:50:38.033Z"
+            "fetchedAt": "2026-11-28T08:50:38.355Z"
           },
           "refereeStreak": {
             "referee": "Matt Donohue",
@@ -3818,7 +3838,7 @@
           },
           "analysis": [
             "Data utan odds: Millwall 56 % – klarar spikkravet 55 %.",
-            "Millwall har ett övertag (51 %), men det är långt ifrån säkert.",
+            "Millwall har ett övertag (52 %), men det är långt ifrån säkert.",
             "Krysset ligger högt (29 %) – oavgjort är ett rimligt utfall.",
             "Tabell: Millwall 18:a, Burnley 23:a i Championship (18 mot 11 poäng).",
             "Form senaste 6 (nyast först): Millwall F F F F V F · Burnley F O F O O F.",
@@ -3833,7 +3853,7 @@
             "Streckfavorit utan seger: Burnley har varit streckat som favorit 2 gånger denna säsong (i snitt 59 %) men inte vunnit 2 av dem (1 kryss, 1 förluster, 100 %). Förra säsongen: 1 av 2 (50 %).",
             "Ny tränare: Burnley spelar match 5 under Fabio Celestini. Lag med ny tränare har vunnit mindre än oddsen sagt de fem första matcherna – Burnley −2 procentenheter, krysset +1.",
             "Elvorna är inte bekräftade än (FotMob visar senaste elvan).",
-            "Millwall saknar 5 spelare (Tristan Crama, Josh Coburn, Mathis Servais, Filip Marschall), 50 % av startelvans + frånvarandes marknadsvärde.",
+            "Millwall saknar 6 spelare (Tristan Crama, Josh Coburn, Mathis Servais, Zak Sturge), 53 % av startelvans + frånvarandes marknadsvärde.",
             "Burnley saknar 7 spelare (Hannibal Mejbri, Bashir Humphreys, Dastan Satpaev, Armando Broja), 43 % av startelvans + frånvarandes marknadsvärde.",
             "Domare: Matt Donohue."
           ],
@@ -3855,8 +3875,8 @@
           "kickoff": "2026-11-28T16:00:00+01:00",
           "odds": [
             1.76,
-            3.9,
-            4.8
+            3.85,
+            4.9
           ],
           "marketSource": "Pinnacle",
           "market": [
@@ -3865,9 +3885,9 @@
             0.193
           ],
           "folk": [
-            0.71,
+            0.72,
             0.16,
-            0.13
+            0.12
           ],
           "model": [
             0.541,
@@ -4131,9 +4151,9 @@
             ]
           },
           "final": [
-            0.71,
+            0.72,
             0.16,
-            0.13
+            0.12
           ],
           "refereeAway": {
             "referee": "Adam Herczeg",
@@ -4149,10 +4169,10 @@
             0.199
           ],
           "tip": "1",
-          "tipP": 0.71,
+          "tipP": 0.72,
           "verdict": {
             "sign": "1",
-            "minOdds": 1.45,
+            "minOdds": 1.43,
             "odds": 1.76,
             "value": true
           },
@@ -4205,9 +4225,15 @@
               ],
               "unavailable": [
                 {
+                  "name": "Rabby Nzingoula",
+                  "type": "suspension",
+                  "expectedReturn": "Late November 2026",
+                  "marketValue": 5239972
+                },
+                {
                   "name": "Isaac Price",
                   "type": "injury",
-                  "expectedReturn": "Doubtful",
+                  "expectedReturn": "Late December 2026",
                   "marketValue": 18120351
                 },
                 {
@@ -4235,7 +4261,7 @@
                   "marketValue": 2278546
                 }
               ],
-              "missingValueShare": 0.454,
+              "missingValueShare": 0.493,
               "starterValue": 37193900,
               "restDays": 2.8,
               "prevMatch": {
@@ -4271,7 +4297,7 @@
                 {
                   "name": "Luke McNally",
                   "type": "injury",
-                  "expectedReturn": "Doubtful",
+                  "expectedReturn": "Late December 2026",
                   "marketValue": 1434251
                 },
                 {
@@ -4315,7 +4341,7 @@
               "draws": 3,
               "awayWins": 5
             },
-            "fetchedAt": "2026-11-27T20:50:37.994Z"
+            "fetchedAt": "2026-11-28T08:50:37.620Z"
           },
           "refereeStreak": {
             "referee": "Adam Herczeg",
@@ -4375,7 +4401,7 @@
           "streckFlop": null,
           "analysis": [
             "Data utan odds: West Bromwich 54 % – under spikkravet 55 %.",
-            "West Bromwich är klar favorit (71 %).",
+            "West Bromwich är klar favorit (72 %).",
             "Tabell: West Bromwich 6:a, Bristol City 16:a i Championship (32 mot 19 poäng).",
             "Form senaste 6 (nyast först): West Bromwich V O V O V O · Bristol City O F F F V O.",
             "West Bromwich hemma i år: 4V 3O 1F, mål 13-7.",
@@ -4387,7 +4413,7 @@
             "Förväntade mål 1,68 – 0,93; troligast 1-1, 1-0, 2-0.",
             "Inbördes (senaste 2): Bristol City 0-1 West Brom · West Brom 1-2 Bristol City.",
             "Elvorna är inte bekräftade än (FotMob visar senaste elvan).",
-            "West Bromwich saknar 5 spelare (Isaac Price, Toby Collyer, Nolan Galves, Michael Johnston), 45 % av startelvans + frånvarandes marknadsvärde.",
+            "West Bromwich saknar 6 spelare (Isaac Price, Toby Collyer, Rabby Nzingoula, Nolan Galves), 49 % av startelvans + frånvarandes marknadsvärde.",
             "Bristol City saknar 2 spelare (Noah Eile, Luke McNally), 11 % av startelvans + frånvarandes marknadsvärde.",
             "Domare: Adam Herczeg."
           ],
@@ -4419,8 +4445,8 @@
             0.252
           ],
           "folk": [
-            0.45,
-            0.3,
+            0.44,
+            0.31,
             0.25
           ],
           "model": [
@@ -4685,8 +4711,8 @@
             ]
           },
           "final": [
-            0.45,
-            0.3,
+            0.44,
+            0.31,
             0.25
           ],
           "refereeAway": {
@@ -4703,10 +4729,10 @@
             0.289
           ],
           "tip": "1",
-          "tipP": 0.45,
+          "tipP": 0.44,
           "verdict": {
             "sign": "1",
-            "minOdds": 2.29,
+            "minOdds": 2.34,
             "odds": 2.08,
             "value": false
           },
@@ -4857,7 +4883,7 @@
               "draws": 3,
               "awayWins": 8
             },
-            "fetchedAt": "2026-11-27T20:50:37.916Z"
+            "fetchedAt": "2026-11-28T08:50:37.643Z"
           },
           "refereeStreak": {
             "referee": "Thomas Parsons",
@@ -4949,8 +4975,8 @@
           },
           "analysis": [
             "Data utan odds: Queens Park Rangers 44 % – under spikkravet 55 %.",
-            "Queens Park Rangers har ett övertag (45 %), men det är långt ifrån säkert.",
-            "Krysset ligger högt (30 %) – oavgjort är ett rimligt utfall.",
+            "Queens Park Rangers har ett övertag (44 %), men det är långt ifrån säkert.",
+            "Krysset ligger högt (31 %) – oavgjort är ett rimligt utfall.",
             "Tabell: Queens Park Rangers 7:a, Sheffield U 9:a i Championship (28 mot 26 poäng).",
             "Form senaste 6 (nyast först): Queens Park Rangers O V V O F V · Sheffield U O V F V V O.",
             "Queens Park Rangers hemma i år: 4V 3O 1F, mål 16-7.",
@@ -4982,9 +5008,9 @@
           "country": "England",
           "kickoff": "2026-11-28T16:00:00+01:00",
           "odds": [
-            1.71,
-            4.1,
-            4.9
+            1.76,
+            4,
+            4.7
           ],
           "marketSource": "Pinnacle",
           "market": [
@@ -4993,9 +5019,9 @@
             0.202
           ],
           "folk": [
-            0.51,
+            0.52,
             0.22,
-            0.27
+            0.26
           ],
           "model": [
             0.586,
@@ -5246,9 +5272,9 @@
             ]
           },
           "final": [
-            0.51,
+            0.52,
             0.22,
-            0.27
+            0.26
           ],
           "refereeAway": {
             "referee": "Tom Nield",
@@ -5278,11 +5304,11 @@
             0.193
           ],
           "tip": "1",
-          "tipP": 0.51,
+          "tipP": 0.52,
           "verdict": {
             "sign": "1",
-            "minOdds": 2.02,
-            "odds": 1.71,
+            "minOdds": 1.98,
+            "odds": 1.76,
             "value": false
           },
           "streckvarde": [
@@ -5438,7 +5464,7 @@
               "draws": 8,
               "awayWins": 4
             },
-            "fetchedAt": "2026-11-27T20:50:38.451Z"
+            "fetchedAt": "2026-11-28T08:50:39.445Z"
           },
           "refereeStreak": {
             "referee": "Tom Nield",
@@ -5574,7 +5600,7 @@
           },
           "analysis": [
             "Data utan odds: West Ham 59 % – klarar spikkravet 55 %.",
-            "West Ham har ett övertag (51 %), men det är långt ifrån säkert.",
+            "West Ham har ett övertag (52 %), men det är långt ifrån säkert.",
             "Tabell: West Ham 13:a, Stoke 2:a i Championship (24 mot 35 poäng).",
             "Form senaste 6 (nyast först): West Ham F O F O F F · Stoke V V V V V O.",
             "West Ham hemma i år: 3V 2O 3F, mål 19-12.",
@@ -5619,9 +5645,9 @@
             0.277
           ],
           "folk": [
-            0.56,
+            0.57,
             0.26,
-            0.18
+            0.17
           ],
           "model": [
             0.449,
@@ -5885,9 +5911,9 @@
             ]
           },
           "final": [
-            0.56,
+            0.57,
             0.26,
-            0.18
+            0.17
           ],
           "refereeAway": {
             "referee": "Robert Madley",
@@ -5903,10 +5929,10 @@
             0.255
           ],
           "tip": "1",
-          "tipP": 0.56,
+          "tipP": 0.57,
           "verdict": {
             "sign": "1",
-            "minOdds": 1.84,
+            "minOdds": 1.81,
             "odds": 2.2,
             "value": true
           },
@@ -5961,13 +5987,13 @@
                 {
                   "name": "Callum O'Hare",
                   "type": "injury",
-                  "expectedReturn": "Doubtful",
+                  "expectedReturn": "Early December 2026",
                   "marketValue": 6072141
                 },
                 {
                   "name": "Sam Smith",
                   "type": "injury",
-                  "expectedReturn": "Early January 2027",
+                  "expectedReturn": "Out for season",
                   "marketValue": 1054913
                 },
                 {
@@ -6031,7 +6057,7 @@
                 {
                   "name": "Jayden Meghoma",
                   "type": "injury",
-                  "expectedReturn": "Doubtful",
+                  "expectedReturn": "Late December 2027",
                   "marketValue": 2292858
                 },
                 {
@@ -6117,7 +6143,7 @@
               "draws": 1,
               "awayWins": 0
             },
-            "fetchedAt": "2026-11-27T20:50:38.480Z"
+            "fetchedAt": "2026-11-28T08:50:38.862Z"
           },
           "refereeStreak": {
             "referee": "Robert Madley",
@@ -6254,7 +6280,7 @@
           },
           "analysis": [
             "Data utan odds: Wrexham 45 % – under spikkravet 55 %.",
-            "Wrexham har ett övertag (56 %), men det är långt ifrån säkert.",
+            "Wrexham har ett övertag (57 %), men det är långt ifrån säkert.",
             "Tabell: Wrexham 14:a, Portsmouth 10:a i Championship (22 mot 26 poäng).",
             "Form senaste 6 (nyast först): Wrexham O V O V F F · Portsmouth V O F V O V.",
             "Wrexham hemma i år: 3V 3O 2F, mål 13-9.",
@@ -6298,9 +6324,9 @@
             0.22
           ],
           "folk": [
-            0.59,
+            0.61,
             0.23,
-            0.18
+            0.16
           ],
           "model": [
             0.397,
@@ -6549,9 +6575,9 @@
             ]
           },
           "final": [
-            0.59,
+            0.61,
             0.23,
-            0.18
+            0.16
           ],
           "refereeAway": {
             "referee": "Seb Stockbridge",
@@ -6567,12 +6593,12 @@
             0.329
           ],
           "tip": "1",
-          "tipP": 0.59,
+          "tipP": 0.61,
           "verdict": {
             "sign": "1",
-            "minOdds": 1.75,
+            "minOdds": 1.69,
             "odds": 1.73,
-            "value": false
+            "value": true
           },
           "streckvarde": [
             1,
@@ -6689,7 +6715,7 @@
               "draws": 3,
               "awayWins": 2
             },
-            "fetchedAt": "2026-11-27T20:50:38.543Z"
+            "fetchedAt": "2026-11-28T08:50:39.014Z"
           },
           "refereeStreak": {
             "referee": "Seb Stockbridge",
@@ -6844,7 +6870,7 @@
           },
           "analysis": [
             "Data utan odds: Luton 40 % – under spikkravet 55 %.",
-            "Luton har ett övertag (59 %), men det är långt ifrån säkert.",
+            "Luton är klar favorit (61 %).",
             "Tabell: Luton 5:a, Oxford 3:a i League One (27 mot 29 poäng).",
             "Form senaste 6 (nyast först): Luton V O V V V V · Oxford V V O V O V.",
             "Luton hemma i år: 4V 2O 1F, mål 12-7.",
@@ -6876,9 +6902,9 @@
           "country": "England",
           "kickoff": "2026-11-28T16:00:00+01:00",
           "odds": [
-            2.32,
+            2.43,
             3.6,
-            2.8
+            2.65
           ],
           "marketSource": "Pinnacle",
           "market": [
@@ -6888,8 +6914,8 @@
           ],
           "folk": [
             0.56,
-            0.23,
-            0.21
+            0.22,
+            0.22
           ],
           "model": [
             0.37,
@@ -7139,8 +7165,8 @@
           },
           "final": [
             0.56,
-            0.23,
-            0.21
+            0.22,
+            0.22
           ],
           "refereeAway": {
             "referee": "Martin Coy",
@@ -7174,7 +7200,7 @@
           "verdict": {
             "sign": "1",
             "minOdds": 1.84,
-            "odds": 2.32,
+            "odds": 2.43,
             "value": true
           },
           "streckvarde": [
@@ -7292,7 +7318,7 @@
               "draws": 5,
               "awayWins": 5
             },
-            "fetchedAt": "2026-11-27T20:50:38.653Z"
+            "fetchedAt": "2026-11-28T08:50:38.854Z"
           },
           "refereeStreak": {
             "referee": "Martin Coy",
@@ -7395,8 +7421,8 @@
           "country": "England",
           "kickoff": "2026-11-28T16:00:00+01:00",
           "odds": [
-            2.28,
-            3.3,
+            2.3,
+            3.35,
             3
           ],
           "marketSource": "Pinnacle",
@@ -7407,8 +7433,8 @@
           ],
           "folk": [
             0.32,
-            0.33,
-            0.35
+            0.34,
+            0.34
           ],
           "model": [
             0.373,
@@ -7671,8 +7697,8 @@
           },
           "final": [
             0.32,
-            0.33,
-            0.35
+            0.34,
+            0.34
           ],
           "refereeAway": {
             "referee": "Ollie Yates",
@@ -7687,12 +7713,12 @@
             0.293,
             0.334
           ],
-          "tip": "2",
-          "tipP": 0.35,
+          "tip": "X",
+          "tipP": 0.34,
           "verdict": {
-            "sign": "2",
-            "minOdds": 2.94,
-            "odds": 3,
+            "sign": "X",
+            "minOdds": 3.03,
+            "odds": 3.35,
             "value": true
           },
           "streckvarde": [
@@ -7823,7 +7849,7 @@
               "draws": 1,
               "awayWins": 5
             },
-            "fetchedAt": "2026-11-27T20:50:39.279Z"
+            "fetchedAt": "2026-11-28T08:50:40.024Z"
           },
           "refereeStreak": {
             "referee": "Ollie Yates",
@@ -7936,8 +7962,8 @@
           "streckFlop": null,
           "analysis": [
             "Data utan odds: Wycombe 37 % – under spikkravet 55 %.",
-            "Jämnt mellan lagen – Wycombe 32 % mot Bradford 35 %.",
-            "Krysset ligger högt (33 %) – oavgjort är ett rimligt utfall.",
+            "Jämnt mellan lagen – Wycombe 32 % mot Bradford 34 %.",
+            "Krysset ligger högt (34 %) – oavgjort är ett rimligt utfall.",
             "Tabell: Wycombe 15:a, Bradford 6:a i League One (19 mot 26 poäng).",
             "Form senaste 6 (nyast först): Wycombe O F V O O V · Bradford V O F O O V.",
             "Wycombe hemma i år: 2V 3O 2F, mål 12-12.",
@@ -7963,8 +7989,8 @@
       ],
       "system": {
         "rows": 19683,
-        "hitAll": 0.009656669657221367,
-        "hitSingle": 0.0003073740777309593
+        "hitAll": 0.00970475276245382,
+        "hitSingle": 0.00034786153340684976
       },
       "value": {
         "ratio": 0.778,
@@ -7976,10 +8002,10 @@
         "rows": 500,
         "cost": 500,
         "rowPrice": 1,
-        "hitAll": 0.009656669657221367,
-        "expectedPayout": 40300.855979772896,
-        "expectedReturn": 389.17205309992124,
-        "minPayout": 30016.2213765533,
+        "hitAll": 0.00970475276245382,
+        "expectedPayout": 40101.65366384623,
+        "expectedReturn": 389.176634173178,
+        "minPayout": 30007.421484336734,
         "grundRows": 19683,
         "rules": {
           "free": true,
@@ -7995,506 +8021,506 @@
           "utdVikt": 0.35
         },
         "rowList": [
-          "XX11111112111",
-          "1111211X111X1",
-          "X211211111X11",
-          "1X11111111121",
-          "21112111112X1",
-          "2111211112X11",
-          "21X111111X111",
-          "211121X211111",
-          "X111111211211",
-          "2211X11211X11",
-          "2211211211121",
-          "11X1111111111",
-          "2211X11X12111",
-          "X1112112111X1",
           "2X11111211211",
-          "1211X1111X111",
-          "2111X11X1X1X1",
-          "221111XX11111",
-          "2111212X11111",
-          "1111X11X111X1",
-          "X11121X111111",
-          "2111111211XX1",
-          "XX11111X1X111",
-          "2X112112111X1",
-          "X211X11111X11",
-          "2211211X11211",
-          "2111X111112X1",
-          "2111X11112X11",
-          "2111X1X211111",
-          "2111211X1XX11",
-          "X211211111121",
-          "2111211112121",
-          "1211111112111",
-          "X211111X111X1",
-          "2111111X121X1",
-          "211111X111X11",
-          "2211X11211121",
-          "111111111X1X1",
-          "2X1121X111111",
-          "XX11111111211",
-          "1111211X11X11",
-          "X111X112111X1",
-          "2211111111X21",
-          "111121121X111",
-          "2121211111111",
-          "X111111111XX1",
-          "2111X12X11111",
-          "XX112111111X1",
-          "X111X1X111111",
-          "22X1211111111",
-          "2X11X112111X1",
-          "2211X11X11211",
-          "X111211211X11",
-          "2111X11X1XX11",
-          "X211X11111121",
-          "2111X11112121",
-          "2X11111111XX1",
-          "211111211X111",
-          "2111211X1X121",
-          "1211111X1X111",
-          "2X11X1X111111",
-          "X111211X12111",
-          "1111X11X11X11",
-          "211111X111121",
-          "221111111X211",
-          "2X11211211X11",
-          "1111112111111",
-          "1111211X11121",
-          "1111X1121X111",
-          "2121X11111111",
-          "2111211111221",
-          "1211111111211",
-          "X211111X11X11",
           "2111111X12X11",
-          "2111111X112X1",
-          "XX11X111111X1",
-          "2X11211X12111",
-          "111111111XX11",
-          "22X1X11111111",
-          "1X1121111X111",
-          "221121111X1X1",
-          "X21111121X111",
-          "X111X11211X11",
-          "12112111111X1",
-          "X111211211121",
-          "1111111212111",
-          "2111X11X1X121",
-          "XX11211111X11",
-          "X111X11X12111",
-          "2X11X11211X11",
-          "1111X11X11121",
-          "2111111211X21",
-          "X11111XX11111",
-          "2X11211211121",
-          "21X11111111X1",
-          "2111X11111221",
           "2X11X11X12111",
-          "X211111X11121",
-          "X111211X11211",
-          "2111111X12121",
-          "2211X1111X1X1",
-          "1X11X1111X111",
-          "21X1211211111",
-          "111111111X121",
-          "2X1111XX11111",
-          "2211212111111",
-          "1211X111111X1",
-          "X111X11211121",
-          "XX11X11111X11",
-          "2X11211X11211",
-          "2121111X11111",
-          "X111111111X21",
-          "221121111XX11",
-          "XX11211111121",
-          "211111121X211",
-          "XX11111X111X1",
-          "1X11111112111",
-          "22111111121X1",
-          "22X1111X11111",
-          "2X11X11211121",
-          "1211211111X11",
-          "2111211X11XX1",
-          "X1X1211111111",
-          "1111111211211",
-          "2211211212111",
+          "2X11111111XX1",
           "2X11111111X21",
-          "X111X11X11211",
+          "121121111X111",
           "21X1X11211111",
-          "211121121X1X1",
-          "2211X12111111",
-          "21X1111111X11",
-          "2XX1211111111",
-          "11112112111X1",
-          "211121X11X111",
-          "2X11X11X11211",
-          "X11111111X211",
-          "2111111X11221",
-          "2211X1111XX11",
-          "XX11X11111121",
+          "2111111112211",
+          "221121111X1X1",
           "221121111X121",
-          "111121X111111",
-          "1X11111X1X111",
-          "2211111X1X1X1",
-          "X211211112111",
-          "1211X11111X11",
-          "2111X11X11XX1",
-          "X1X1X11111111",
-          "X11121111X1X1",
-          "2X1111111X211",
-          "2211X11212111",
-          "21111121111X1",
-          "1211211111121",
-          "1211111X111X1",
-          "2111X1121X1X1",
-          "1X11111111211",
-          "2211111112X11",
-          "XX11111X11X11",
-          "22111111112X1",
-          "221111X211111",
-          "2111212211111",
-          "211111111XXX1",
-          "2XX1X11111111",
-          "1111X112111X1",
-          "2X1121111X1X1",
-          "XX1111121X111",
+          "X211X11111X11",
+          "2211X11X11211",
+          "XX11111112111",
+          "X211111X11X11",
+          "1111X11X11121",
+          "1111X11X111X1",
+          "X111X112111X1",
+          "X111X11211121",
+          "11X1111111111",
+          "X111X1X111111",
+          "1111211X11X11",
+          "X111211211X11",
+          "X11111XX11111",
+          "X211111111211",
+          "21X11111111X1",
           "21X1111111121",
-          "2111X1X11X111",
-          "2211211211211",
-          "1111111111XX1",
-          "211121121XX11",
-          "1X112111111X1",
-          "X2111112111X1",
-          "2211X1111X121",
-          "21111112121X1",
-          "1111X1X111111",
-          "X211X11112111",
-          "1111211211X11",
-          "X211211X1X111",
-          "X111X1111X1X1",
-          "2211112X11111",
-          "1211X11111121",
-          "X21111X111111",
-          "211111X112111",
-          "X111212111111",
-          "1111211X12111",
-          "2111X12211111",
-          "2211111X1XX11",
-          "X211211111211",
-          "2211111112121",
-          "XX11111X11121",
-          "2111211112211",
-          "2X11X1111X1X1",
-          "X11121111XX11",
-          "2211X11211211",
-          "2111112111X11",
+          "2111211X11XX1",
           "2111211X11X21",
-          "X1111111121X1",
-          "2X11212111111",
-          "1211111X11X11",
-          "2111X1121XX11",
-          "1X11X111111X1",
-          "X1X1111X11111",
-          "211121121X121",
-          "121111121X111",
-          "X111211212111",
-          "2221111111111",
-          "1111X11211X11",
-          "2X1121111XX11",
-          "X211X11X1X111",
-          "2X111111121X1",
-          "1111211211121",
-          "2XX1111X11111",
-          "X111X12111111",
-          "1X11211111X11",
-          "2211211111XX1",
-          "211111XX1X111",
-          "1111X11X12111",
-          "X211111211X11",
-          "21111112112X1",
-          "2111111212X11",
-          "2X11211212111",
-          "X211X11111211",
-          "2111X11112211",
+          "1211X1111X111",
+          "1111211111211",
+          "211111211X111",
+          "2121211111111",
+          "1211111X1X111",
+          "2XX1211111111",
+          "X21111121X111",
+          "2211X1111X1X1",
+          "2211X1111X121",
+          "X111211X12111",
+          "21112111112X1",
+          "2111211111221",
+          "221111X211111",
+          "2211111X1X1X1",
           "2211111X1X121",
-          "X111X1111XX11",
-          "111111XX11111",
-          "2111211X1X211",
-          "X211111X12111",
+          "111121121X111",
+          "XX11211111121",
+          "XX112111111X1",
+          "221121111XX11",
+          "211121121X1X1",
+          "211121121X121",
+          "1111X11X11X11",
+          "X111X11211X11",
+          "211121X11X111",
+          "2211211212111",
+          "2111X11X11XX1",
           "2111X11X11X21",
-          "2X11X12111111",
-          "X11121111X121",
-          "211111X111211",
-          "2111112111121",
-          "X111111X1X1X1",
-          "1211111X11121",
-          "1111211X11211",
+          "1111X11111211",
+          "2121X11111111",
+          "21X1111111X11",
+          "2XX1X11111111",
+          "1111111X11211",
+          "2121111X11111",
+          "X111111211211",
+          "2XX1111X11111",
+          "X111X11X12111",
+          "2111X111112X1",
+          "2111X11111221",
+          "X111111111XX1",
+          "X111111111X21",
+          "2211212111111",
+          "1111X1121X111",
+          "2111111X112X1",
+          "2111111X11221",
+          "XX11X111111X1",
+          "XX11X11111121",
+          "2211X1111XX11",
+          "XX11111X11121",
+          "XX11111X111X1",
+          "2211111X1XX11",
+          "2111X1121X1X1",
           "2111X1121X121",
-          "X111X11212111",
-          "2211111111221",
-          "2X11X1111XX11",
-          "211111111XX21",
-          "1111X11211121",
+          "XX11211111X11",
+          "2X11211X11211",
+          "2111X1X11X111",
+          "211121121XX11",
+          "211111XX1X111",
+          "2211X11212111",
+          "221111111X211",
+          "111111111X1X1",
+          "111111111X121",
+          "1211111112111",
+          "1X1121111X111",
+          "2211X12111111",
+          "2211112X11111",
+          "X1X1211111111",
+          "2211111112121",
+          "22111111121X1",
           "2X1121111X121",
-          "211121X1111X1",
-          "X111111112X11",
-          "X1111111112X1",
-          "2X11111X1X1X1",
-          "X11111X211111",
-          "XX11211112111",
-          "2211X11111XX1",
-          "1X11X11111X11",
-          "1111111111X21",
-          "2X11X11212111",
-          "1X11211111121",
-          "21X121111X111",
-          "X211111211121",
-          "1X11111X111X1",
-          "X111211211211",
-          "2111111212121",
-          "2111X11X1X211",
-          "2X11111112X11",
-          "2X111111112X1",
-          "2X1111X211111",
-          "X111X1111X121",
-          "11X1211111111",
-          "1111X11X11211",
-          "2X11211211211",
-          "X111112X11111",
-          "2121111211111",
-          "XX111112111X1",
-          "2X11X1111X121",
+          "2X1121111X1X1",
+          "XX11X11111X11",
+          "2X11X11X11211",
+          "XX11111X11X11",
+          "2111212211111",
+          "2111X1121XX11",
+          "X211211X1X111",
+          "XX11111111211",
           "221121XX11111",
-          "2111X1X1111X1",
-          "X211111X11211",
-          "2111111X12211",
-          "22X1111211111",
-          "XX11X11112111",
-          "111111111X211",
-          "X111111X1XX11",
-          "X111111112121",
-          "2111211211XX1",
-          "XX11211X1X111",
-          "2X11112X11111",
-          "1X11X11111121",
-          "21X1X1111X111",
-          "X111X11211211",
-          "XX1111X111111",
-          "X211211X111X1",
-          "1211211112111",
-          "2111211X121X1",
-          "211121X111X11",
-          "11X1X11111111",
-          "111121111X1X1",
-          "2X11111X1XX11",
-          "XX11211111211",
-          "2X11111112121",
-          "X121111111111",
-          "2X11X11211211",
-          "2211211111X21",
-          "1X11111X11X11",
-          "2211111X11XX1",
-          "2111111211221",
-          "X2X1111111111",
-          "21X1111112111",
-          "2211X1XX11111",
-          "X111211111XX1",
-          "1X1111121X111",
-          "221111121X1X1",
-          "2X21111111111",
-          "2111X11211XX1",
-          "XX11X11X1X111",
-          "X111111X1X121",
-          "12111112111X1",
-          "221111X11X111",
-          "2X11211111XX1",
-          "X211X11X111X1",
-          "1211X11112111",
-          "2111X11X121X1",
-          "XX11111211X11",
-          "211121211X111",
-          "2111X1X111X11",
-          "1211211X1X111",
-          "1111X1111X1X1",
-          "XX11X11111211",
-          "211121X111121",
-          "X111111111221",
-          "121111X111111",
-          "221121111X211",
+          "111111111XX11",
+          "1X11X1111X111",
+          "211111121X211",
+          "1211211111121",
+          "12112111111X1",
+          "1X11111X1X111",
+          "XX1111121X111",
+          "X1X1X11111111",
+          "211111111XX21",
+          "211111111XXX1",
+          "2X11X1111X121",
+          "2X11X1111X1X1",
+          "X1X1111X11111",
+          "2X1111X211111",
+          "2X11111X1X1X1",
           "2X11111X1X121",
-          "211111XX111X1",
-          "1111212111111",
-          "2211X11111X21",
-          "XX11111X12111",
-          "X21111111X1X1",
-          "1211211111211",
-          "X211211X11X11",
-          "1X11111X11121",
-          "X111X11111XX1",
-          "2111211X112X1",
-          "2111211X12X11",
+          "1111111212111",
+          "2211111112X11",
+          "2111X12211111",
+          "2X1121111XX11",
+          "21111112121X1",
+          "2111111212121",
+          "X211X11X1X111",
+          "X111211X11211",
+          "211111X112111",
+          "1111112111111",
+          "2211X1XX11111",
+          "2X11211212111",
+          "22X1111211111",
+          "1211X11111121",
+          "1211X111111X1",
+          "21111121111X1",
+          "2111112111121",
+          "1211111X111X1",
+          "1211111X11121",
+          "X2111112111X1",
+          "X211111211121",
+          "1211211111X11",
+          "21X121111X111",
+          "2211211211211",
+          "X21111X111111",
+          "2X11212111111",
+          "11112112111X1",
+          "1111211211121",
+          "2X11X1111XX11",
+          "2211211111X21",
+          "2211211111XX1",
+          "2X11111X1XX11",
+          "111121X111111",
+          "X11121111X121",
+          "X11121111X1X1",
+          "X111X11X11211",
+          "2111111212X11",
+          "211121X1111X1",
+          "211121X111121",
+          "X211211112111",
+          "2X11X11212111",
+          "2X1111111X211",
+          "1211X11111X11",
+          "1X11111112111",
+          "21X1X1111X111",
+          "2111112111X11",
+          "2211X11211211",
+          "1211111X11X11",
+          "2X11X12111111",
+          "X211111211X11",
           "21X1111X1X111",
-          "111121111XX11",
-          "2X11111111221",
-          "11111111121X1",
-          "X21121121X111",
-          "2211112211111",
-          "11X1111X11111",
-          "2X11X11111XX1",
-          "21X1111111211",
-          "2111X1211X111",
-          "1111211212111",
-          "1211X11X1X111",
-          "221111121XX11",
-          "XX11111211121",
-          "2111X1X111121",
-          "2211X1111X211",
-          "1111X12111111",
-          "2111211211X21",
-          "X11121XX11111",
-          "1211111211X11",
-          "21X12111111X1",
-          "X1X1111211111",
-          "1211X11111211",
-          "X211X11X11X11",
-          "2111X11X12X11",
-          "2111X11X112X1",
-          "X211112111111",
-          "1111X1111XX11",
-          "2111112112111",
-          "X211211X11121",
-          "2111211X12121",
-          "1211111X12111",
-          "X211X1121X111",
-          "111121111X121",
-          "211111XX11X11",
-          "1111111X1X1X1",
-          "2X1121XX11111",
-          "2211111112211",
-          "XX11111X11211",
-          "2XX1111211111",
-          "X21111111XX11",
-          "211111111X2X1",
-          "211111X21X111",
-          "1111X11212111",
+          "1111X11211121",
+          "1111X112111X1",
+          "2X11112X11111",
+          "2211X11111X21",
+          "2211X11111XX1",
+          "2X11111112121",
+          "2X111111121X1",
+          "1111X1X111111",
+          "X111X1111X121",
+          "X111X1111X1X1",
+          "2211111X11XX1",
           "2211111X11X21",
-          "2121211X11111",
-          "X111211111X21",
-          "X111111X11XX1",
-          "1111111112X11",
-          "11111111112X1",
-          "221111121X121",
-          "111111X211111",
-          "211121121X211",
-          "1X11211112111",
-          "22112111121X1",
-          "XX11211X111X1",
-          "X211111212111",
-          "2111X11211X21",
-          "X111X1XX11111",
-          "22X1211X11111",
-          "21X1X111111X1",
-          "X11111121X1X1",
-          "1211111211121",
-          "1111211211211",
-          "2X11211111X21",
-          "X211X11X11121",
-          "2111X11X12121",
-          "2X11111X11XX1",
-          "XXX1111111111",
-          "2111112X1X111",
-          "1111X1111X121",
-          "2X11X1XX11111",
-          "X11111X11X111",
-          "2X1111121X1X1",
+          "1111211211X11",
+          "111111XX11111",
+          "X11111X211111",
+          "X111111X1X1X1",
+          "X111111X1X121",
+          "1211111111211",
+          "2221111111111",
+          "2111X1X1111X1",
+          "2111X1X111121",
+          "X11121111XX11",
+          "2111211X1X211",
+          "X211X11112111",
+          "2111211211XX1",
+          "2111211211X21",
+          "211111XX111X1",
           "211111XX11121",
-          "21X1211111X11",
-          "2211111X1X211",
-          "1111112X11111",
-          "X21111111X121",
-          "X11121111X211",
-          "2111112111211",
-          "2121X11X11111",
-          "X111X11111X21",
-          "1X111112111X1",
-          "2111211X11221",
-          "1211111X11211",
-          "2111X1121X211",
-          "2X1111X11X111",
-          "2211X111121X1",
-          "XX11X11X111X1",
-          "1X11X11112111",
-          "1111111X1XX11",
-          "1111111112121",
+          "X211111X12111",
+          "22111111112X1",
+          "2211111111221",
+          "XX11211X1X111",
+          "211121X111X11",
+          "121111121X111",
+          "2X1121XX11111",
+          "1111211X12111",
+          "X111211212111",
+          "221111121X1X1",
+          "221111121X121",
+          "1X112111111X1",
+          "1X11211111121",
+          "2111211X121X1",
+          "2111211X12121",
+          "221111X11X111",
+          "1111X11211X11",
+          "22X1211X11111",
+          "X111212111111",
+          "2X11111112X11",
+          "X111X1111XX11",
+          "2111X11X1X211",
+          "2111X11211XX1",
+          "2111X11211X21",
+          "X111111X1XX11",
+          "XX11X11X1X111",
+          "2111X1X111X11",
+          "X211211X111X1",
+          "X211211X11121",
+          "1111111211211",
+          "211111XX11X11",
+          "2121111211111",
+          "2X11X1XX11111",
+          "1111X11X12111",
+          "2XX1111211111",
+          "X111X11212111",
+          "X11111111X211",
+          "1111111111X21",
+          "1111111111XX1",
+          "1X11X11111121",
+          "1X11X111111X1",
+          "21111112112X1",
+          "2111111211221",
+          "2111X11X121X1",
+          "2111X11X12121",
+          "1X11111X11121",
+          "1X11111X111X1",
+          "211111X111211",
+          "XX111112111X1",
+          "XX11111211121",
+          "221111121XX11",
+          "1X11211111X11",
+          "21X1111112111",
+          "2X11211211211",
+          "XX1111X111111",
+          "2111211X12X11",
           "22X1X11X11111",
-          "1X11211X1X111",
-          "2211211X1X1X1",
-          "1111X11211211",
-          "1X1111X111111",
-          "221111X1111X1",
-          "2X1121111X211",
-          "21112121111X1",
-          "2X11X11111X21",
-          "212111111X111",
-          "X111112211111",
-          "1211211X111X1",
-          "XX1111111X1X1",
-          "1X11211111211",
-          "22112111112X1",
-          "2211211112X11",
-          "XX11211X11X11",
-          "22X111111X111",
-          "221121X211111",
-          "X211111211211",
-          "2111111212211",
-          "1121111111111",
-          "21X1X11111X11",
-          "211121111XXX1",
-          "X11111121XX11",
-          "XX1121121X111",
+          "X111X12111111",
+          "2X11211111XX1",
+          "2X11211111X21",
+          "X111112X11111",
+          "211111X21X111",
+          "X111111112121",
+          "X1111111121X1",
+          "2111211112211",
+          "X211X11X11121",
+          "X211X11X111X1",
+          "XX11211112111",
+          "X2X1111111111",
+          "X211211X11X11",
+          "11X1211111111",
+          "2211112211111",
+          "1X11X11111X11",
+          "X11121XX11111",
+          "X211211111211",
+          "2X11X11211211",
+          "2111X11X12X11",
+          "21X12111111X1",
           "21X1211111121",
-          "2X11112211111",
-          "X111X1111X211",
-          "12X1111111111",
-          "21X1111X111X1",
-          "2111X11X11221",
-          "1111211111XX1",
-          "X2112112111X1",
-          "21112112121X1",
-          "2211X11X1X1X1",
-          "1X11X11X1X111",
-          "2X1111121XX11",
-          "1111111X1X121",
-          "2X11X1111X211",
-          "2211212X11111",
-          "2111X121111X1",
-          "211111111X221",
-          "1211X11X111X1",
-          "X21121X111111",
-          "211121X112111",
-          "1X11111211X11",
-          "2211111211XX1",
-          "X111111112211",
-          "2211X111112X1",
-          "2211X11112X11",
-          "XX11X11X11X11",
-          "1X11X11111211",
-          "2211X1X211111",
-          "X111111X11X21",
-          "1111111111221",
-          "2211211X1XX11",
-          "XX11112111111",
-          "2111X1111XXX1",
-          "2211211112121",
-          "XX11211X11121",
-          "2211111X121X1",
-          "1X11111X12111",
-          "XX11X1121X111",
+          "1X11111X11X11",
+          "XX11111211X11",
+          "2X11X11111XX1",
+          "2X11X11111X21",
+          "211121211X111",
+          "2X11111X11X21",
+          "2X11111X11XX1",
+          "1211211X1X111",
+          "X21121121X111",
+          "2111X11112211",
+          "1X11111111211",
+          "2X21111111111",
+          "X111111112X11",
+          "2111111X12211",
+          "XX11X11112111",
+          "221121X211111",
+          "2211211X1X121",
+          "2211211X1X1X1",
+          "X211X11X11X11",
+          "XX11111X12111",
+          "2X11111111221",
+          "2X111111112X1",
+          "1X1111121X111",
+          "11X1X11111111",
+          "11X1111X11111",
+          "X111X1XX11111",
+          "X1X1111211111",
+          "X211X11111211",
+          "2X1111121X1X1",
+          "2X1111121X121",
+          "21X1X111111X1",
           "21X1X11111121",
+          "X211111X11211",
+          "21X1111X11121",
+          "21X1111X111X1",
+          "2X1111X11X111",
+          "2111X1211X111",
+          "21X1211111X11",
+          "1211X11X1X111",
+          "1111211X11211",
+          "X211X1121X111",
+          "2111112X1X111",
+          "2121211X11111",
+          "X111211211211",
+          "2XX1211X11111",
+          "2211X1X211111",
+          "2211X11X1X1X1",
+          "2211X11X1X121",
+          "X111211111XX1",
+          "X111211111X21",
+          "2111211X112X1",
+          "2111211X11221",
+          "22X111111X111",
+          "XX11211X11121",
+          "XX11211X111X1",
+          "2211211X1XX11",
+          "12111112111X1",
+          "1211111211121",
+          "121111X111111",
+          "X21111111X1X1",
+          "X21111111X121",
+          "211121XX1X111",
+          "221121111X211",
+          "221111X111121",
+          "221111X1111X1",
+          "2X1111121XX11",
+          "111121111X121",
+          "111121111X1X1",
+          "21X1X11111X11",
+          "1111X11X11211",
+          "2121X11X11111",
+          "21X1111X11X11",
+          "X111X11211211",
+          "2XX1X11X11111",
+          "1211211112111",
+          "X111X11111X21",
+          "X111X11111XX1",
+          "2111X11X112X1",
+          "2111X11X11221",
+          "X111111X11XX1",
+          "X111111X11X21",
+          "2211212X11111",
+          "21X1111111211",
+          "XX11X11X11121",
+          "XX11X11X111X1",
+          "22112111121X1",
+          "2211211112121",
+          "2211X11X1XX11",
+          "X121111111111",
+          "XXX1111111111",
+          "XX11211X11X11",
+          "1211111211X11",
+          "X1111111112X1",
+          "X111111111221",
+          "2111X1XX1X111",
+          "21X111121X111",
+          "2211X1111X211",
+          "2X11112211111",
+          "X21111111XX11",
+          "1111X1111X121",
+          "1111X1111X1X1",
+          "2211111X1X211",
+          "2211111211X21",
+          "2211111211XX1",
+          "XX11211111211",
+          "111111X211111",
+          "1111111X1X1X1",
+          "1111111X1X121",
+          "X11111121X1X1",
+          "X11111121X121",
           "221111X111X11",
-          "121111111X1X1"
+          "111121111XX11",
+          "1211X11112111",
+          "211121121X211",
+          "X11111X11X111",
+          "2111112112111",
+          "211111X211121",
+          "211111X2111X1",
+          "1211111X12111",
+          "1X11211X1X111",
+          "X211111212111",
+          "XX1121121X111",
+          "2211X12X11111",
+          "211121111XX21",
+          "211121111XXX1",
+          "2211X111121X1",
+          "2211X11112121",
+          "X1X1211X11111",
+          "2211111X121X1",
+          "2211111X12121",
+          "2X1121X211111",
+          "2X11211X1X1X1",
+          "2X11211X1X121",
+          "1111211212111",
+          "XX11X11X11X11",
+          "2211211112X11",
+          "21112112121X1",
+          "2111211212121",
+          "X211112111111",
+          "211121X112111",
+          "XX11X11111211",
+          "1111212111111",
+          "22X1211211111",
+          "XX11111X11211",
+          "1111X1111XX11",
+          "2111X1121X211",
+          "1111111X1XX11",
+          "X11111121XX11",
+          "21112121111X1",
+          "2111212111121",
+          "1X11X11X1X111",
+          "XX11X1121X111",
+          "1211211X11121",
+          "1211211X111X1",
+          "2111X1111XXX1",
+          "2111X1111XX21",
+          "X2112112111X1",
+          "X211211211121",
+          "X1X1X11X11111",
+          "211111X211X11",
+          "2111111X1XXX1",
+          "2111111X1XX21",
+          "X21121X111111",
+          "2X11X1X211111",
+          "2X11X11X1X1X1",
+          "2X11X11X1X121",
+          "1111X11212111",
+          "111111111X211",
+          "212111111X111",
+          "2211X11112X11",
+          "2XX111111X111",
+          "2211111X12X11",
+          "2X11211X1XX11",
+          "2111X112121X1",
+          "2111X11212121",
+          "1X111112111X1",
+          "1X11111211121",
+          "211111111X2X1",
+          "211111111X221",
+          "2111X1X112111",
+          "1X1111X111111",
+          "XX1111111X1X1",
+          "XX1111111X121",
+          "2111211212X11",
+          "1111X12111111",
+          "211111XX12111",
+          "22X1X11211111",
+          "2211111112211",
+          "2X1121111X211",
+          "1111112X11111",
+          "X111112211111",
+          "2X1111X1111X1",
+          "2X1111X111121",
+          "1111111112121",
+          "11111111121X1",
+          "2111X121111X1",
+          "2111X12111121",
+          "1211X11X11121",
+          "1211X11X111X1",
+          "X211X11211121",
+          "X211X112111X1",
+          "2111112X111X1",
+          "2111112X11121",
+          "1X11211112111",
+          "12X1111111111",
+          "2111212111X11",
+          "X211X1X111111",
+          "1211211X11X11",
+          "X211211211X11",
+          "21X1211X1X111",
+          "X21111XX11111",
+          "2X11212X11111",
+          "2X112111121X1",
+          "2X11211112121",
+          "22X1111111121",
+          "22X11111111X1",
+          "2X11X11X1XX11",
+          "2211211X11X21",
+          "2211211X11XX1",
+          "111121XX11111"
         ],
         "picks": [
           {
@@ -8603,7 +8629,7 @@
           }
         ],
         "relaxed": [],
-        "egnaRader": "Stryktipset\nE,X,X,1,1,1,1,1,1,1,2,1,1,1\nE,1,1,1,1,2,1,1,X,1,1,1,X,1\nE,X,2,1,1,2,1,1,1,1,1,X,1,1\nE,1,X,1,1,1,1,1,1,1,1,1,2,1\nE,2,1,1,1,2,1,1,1,1,1,2,X,1\nE,2,1,1,1,2,1,1,1,1,2,X,1,1\nE,2,1,X,1,1,1,1,1,1,X,1,1,1\nE,2,1,1,1,2,1,X,2,1,1,1,1,1\nE,X,1,1,1,1,1,1,2,1,1,2,1,1\nE,2,2,1,1,X,1,1,2,1,1,X,1,1\nE,2,2,1,1,2,1,1,2,1,1,1,2,1\nE,1,1,X,1,1,1,1,1,1,1,1,1,1\nE,2,2,1,1,X,1,1,X,1,2,1,1,1\nE,X,1,1,1,2,1,1,2,1,1,1,X,1\nE,2,X,1,1,1,1,1,2,1,1,2,1,1\nE,1,2,1,1,X,1,1,1,1,X,1,1,1\nE,2,1,1,1,X,1,1,X,1,X,1,X,1\nE,2,2,1,1,1,1,X,X,1,1,1,1,1\nE,2,1,1,1,2,1,2,X,1,1,1,1,1\nE,1,1,1,1,X,1,1,X,1,1,1,X,1\nE,X,1,1,1,2,1,X,1,1,1,1,1,1\nE,2,1,1,1,1,1,1,2,1,1,X,X,1\nE,X,X,1,1,1,1,1,X,1,X,1,1,1\nE,2,X,1,1,2,1,1,2,1,1,1,X,1\nE,X,2,1,1,X,1,1,1,1,1,X,1,1\nE,2,2,1,1,2,1,1,X,1,1,2,1,1\nE,2,1,1,1,X,1,1,1,1,1,2,X,1\nE,2,1,1,1,X,1,1,1,1,2,X,1,1\nE,2,1,1,1,X,1,X,2,1,1,1,1,1\nE,2,1,1,1,2,1,1,X,1,X,X,1,1\nE,X,2,1,1,2,1,1,1,1,1,1,2,1\nE,2,1,1,1,2,1,1,1,1,2,1,2,1\nE,1,2,1,1,1,1,1,1,1,2,1,1,1\nE,X,2,1,1,1,1,1,X,1,1,1,X,1\nE,2,1,1,1,1,1,1,X,1,2,1,X,1\nE,2,1,1,1,1,1,X,1,1,1,X,1,1\nE,2,2,1,1,X,1,1,2,1,1,1,2,1\nE,1,1,1,1,1,1,1,1,1,X,1,X,1\nE,2,X,1,1,2,1,X,1,1,1,1,1,1\nE,X,X,1,1,1,1,1,1,1,1,2,1,1\nE,1,1,1,1,2,1,1,X,1,1,X,1,1\nE,X,1,1,1,X,1,1,2,1,1,1,X,1\nE,2,2,1,1,1,1,1,1,1,1,X,2,1\nE,1,1,1,1,2,1,1,2,1,X,1,1,1\nE,2,1,2,1,2,1,1,1,1,1,1,1,1\nE,X,1,1,1,1,1,1,1,1,1,X,X,1\nE,2,1,1,1,X,1,2,X,1,1,1,1,1\nE,X,X,1,1,2,1,1,1,1,1,1,X,1\nE,X,1,1,1,X,1,X,1,1,1,1,1,1\nE,2,2,X,1,2,1,1,1,1,1,1,1,1\nE,2,X,1,1,X,1,1,2,1,1,1,X,1\nE,2,2,1,1,X,1,1,X,1,1,2,1,1\nE,X,1,1,1,2,1,1,2,1,1,X,1,1\nE,2,1,1,1,X,1,1,X,1,X,X,1,1\nE,X,2,1,1,X,1,1,1,1,1,1,2,1\nE,2,1,1,1,X,1,1,1,1,2,1,2,1\nE,2,X,1,1,1,1,1,1,1,1,X,X,1\nE,2,1,1,1,1,1,2,1,1,X,1,1,1\nE,2,1,1,1,2,1,1,X,1,X,1,2,1\nE,1,2,1,1,1,1,1,X,1,X,1,1,1\nE,2,X,1,1,X,1,X,1,1,1,1,1,1\nE,X,1,1,1,2,1,1,X,1,2,1,1,1\nE,1,1,1,1,X,1,1,X,1,1,X,1,1\nE,2,1,1,1,1,1,X,1,1,1,1,2,1\nE,2,2,1,1,1,1,1,1,1,X,2,1,1\nE,2,X,1,1,2,1,1,2,1,1,X,1,1\nE,1,1,1,1,1,1,2,1,1,1,1,1,1\nE,1,1,1,1,2,1,1,X,1,1,1,2,1\nE,1,1,1,1,X,1,1,2,1,X,1,1,1\nE,2,1,2,1,X,1,1,1,1,1,1,1,1\nE,2,1,1,1,2,1,1,1,1,1,2,2,1\nE,1,2,1,1,1,1,1,1,1,1,2,1,1\nE,X,2,1,1,1,1,1,X,1,1,X,1,1\nE,2,1,1,1,1,1,1,X,1,2,X,1,1\nE,2,1,1,1,1,1,1,X,1,1,2,X,1\nE,X,X,1,1,X,1,1,1,1,1,1,X,1\nE,2,X,1,1,2,1,1,X,1,2,1,1,1\nE,1,1,1,1,1,1,1,1,1,X,X,1,1\nE,2,2,X,1,X,1,1,1,1,1,1,1,1\nE,1,X,1,1,2,1,1,1,1,X,1,1,1\nE,2,2,1,1,2,1,1,1,1,X,1,X,1\nE,X,2,1,1,1,1,1,2,1,X,1,1,1\nE,X,1,1,1,X,1,1,2,1,1,X,1,1\nE,1,2,1,1,2,1,1,1,1,1,1,X,1\nE,X,1,1,1,2,1,1,2,1,1,1,2,1\nE,1,1,1,1,1,1,1,2,1,2,1,1,1\nE,2,1,1,1,X,1,1,X,1,X,1,2,1\nE,X,X,1,1,2,1,1,1,1,1,X,1,1\nE,X,1,1,1,X,1,1,X,1,2,1,1,1\nE,2,X,1,1,X,1,1,2,1,1,X,1,1\nE,1,1,1,1,X,1,1,X,1,1,1,2,1\nE,2,1,1,1,1,1,1,2,1,1,X,2,1\nE,X,1,1,1,1,1,X,X,1,1,1,1,1\nE,2,X,1,1,2,1,1,2,1,1,1,2,1\nE,2,1,X,1,1,1,1,1,1,1,1,X,1\nE,2,1,1,1,X,1,1,1,1,1,2,2,1\nE,2,X,1,1,X,1,1,X,1,2,1,1,1\nE,X,2,1,1,1,1,1,X,1,1,1,2,1\nE,X,1,1,1,2,1,1,X,1,1,2,1,1\nE,2,1,1,1,1,1,1,X,1,2,1,2,1\nE,2,2,1,1,X,1,1,1,1,X,1,X,1\nE,1,X,1,1,X,1,1,1,1,X,1,1,1\nE,2,1,X,1,2,1,1,2,1,1,1,1,1\nE,1,1,1,1,1,1,1,1,1,X,1,2,1\nE,2,X,1,1,1,1,X,X,1,1,1,1,1\nE,2,2,1,1,2,1,2,1,1,1,1,1,1\nE,1,2,1,1,X,1,1,1,1,1,1,X,1\nE,X,1,1,1,X,1,1,2,1,1,1,2,1\nE,X,X,1,1,X,1,1,1,1,1,X,1,1\nE,2,X,1,1,2,1,1,X,1,1,2,1,1\nE,2,1,2,1,1,1,1,X,1,1,1,1,1\nE,X,1,1,1,1,1,1,1,1,1,X,2,1\nE,2,2,1,1,2,1,1,1,1,X,X,1,1\nE,X,X,1,1,2,1,1,1,1,1,1,2,1\nE,2,1,1,1,1,1,1,2,1,X,2,1,1\nE,X,X,1,1,1,1,1,X,1,1,1,X,1\nE,1,X,1,1,1,1,1,1,1,2,1,1,1\nE,2,2,1,1,1,1,1,1,1,2,1,X,1\nE,2,2,X,1,1,1,1,X,1,1,1,1,1\nE,2,X,1,1,X,1,1,2,1,1,1,2,1\nE,1,2,1,1,2,1,1,1,1,1,X,1,1\nE,2,1,1,1,2,1,1,X,1,1,X,X,1\nE,X,1,X,1,2,1,1,1,1,1,1,1,1\nE,1,1,1,1,1,1,1,2,1,1,2,1,1\nE,2,2,1,1,2,1,1,2,1,2,1,1,1\nE,2,X,1,1,1,1,1,1,1,1,X,2,1\nE,X,1,1,1,X,1,1,X,1,1,2,1,1\nE,2,1,X,1,X,1,1,2,1,1,1,1,1\nE,2,1,1,1,2,1,1,2,1,X,1,X,1\nE,2,2,1,1,X,1,2,1,1,1,1,1,1\nE,2,1,X,1,1,1,1,1,1,1,X,1,1\nE,2,X,X,1,2,1,1,1,1,1,1,1,1\nE,1,1,1,1,2,1,1,2,1,1,1,X,1\nE,2,1,1,1,2,1,X,1,1,X,1,1,1\nE,2,X,1,1,X,1,1,X,1,1,2,1,1\nE,X,1,1,1,1,1,1,1,1,X,2,1,1\nE,2,1,1,1,1,1,1,X,1,1,2,2,1\nE,2,2,1,1,X,1,1,1,1,X,X,1,1\nE,X,X,1,1,X,1,1,1,1,1,1,2,1\nE,2,2,1,1,2,1,1,1,1,X,1,2,1\nE,1,1,1,1,2,1,X,1,1,1,1,1,1\nE,1,X,1,1,1,1,1,X,1,X,1,1,1\nE,2,2,1,1,1,1,1,X,1,X,1,X,1\nE,X,2,1,1,2,1,1,1,1,2,1,1,1\nE,1,2,1,1,X,1,1,1,1,1,X,1,1\nE,2,1,1,1,X,1,1,X,1,1,X,X,1\nE,X,1,X,1,X,1,1,1,1,1,1,1,1\nE,X,1,1,1,2,1,1,1,1,X,1,X,1\nE,2,X,1,1,1,1,1,1,1,X,2,1,1\nE,2,2,1,1,X,1,1,2,1,2,1,1,1\nE,2,1,1,1,1,1,2,1,1,1,1,X,1\nE,1,2,1,1,2,1,1,1,1,1,1,2,1\nE,1,2,1,1,1,1,1,X,1,1,1,X,1\nE,2,1,1,1,X,1,1,2,1,X,1,X,1\nE,1,X,1,1,1,1,1,1,1,1,2,1,1\nE,2,2,1,1,1,1,1,1,1,2,X,1,1\nE,X,X,1,1,1,1,1,X,1,1,X,1,1\nE,2,2,1,1,1,1,1,1,1,1,2,X,1\nE,2,2,1,1,1,1,X,2,1,1,1,1,1\nE,2,1,1,1,2,1,2,2,1,1,1,1,1\nE,2,1,1,1,1,1,1,1,1,X,X,X,1\nE,2,X,X,1,X,1,1,1,1,1,1,1,1\nE,1,1,1,1,X,1,1,2,1,1,1,X,1\nE,2,X,1,1,2,1,1,1,1,X,1,X,1\nE,X,X,1,1,1,1,1,2,1,X,1,1,1\nE,2,1,X,1,1,1,1,1,1,1,1,2,1\nE,2,1,1,1,X,1,X,1,1,X,1,1,1\nE,2,2,1,1,2,1,1,2,1,1,2,1,1\nE,1,1,1,1,1,1,1,1,1,1,X,X,1\nE,2,1,1,1,2,1,1,2,1,X,X,1,1\nE,1,X,1,1,2,1,1,1,1,1,1,X,1\nE,X,2,1,1,1,1,1,2,1,1,1,X,1\nE,2,2,1,1,X,1,1,1,1,X,1,2,1\nE,2,1,1,1,1,1,1,2,1,2,1,X,1\nE,1,1,1,1,X,1,X,1,1,1,1,1,1\nE,X,2,1,1,X,1,1,1,1,2,1,1,1\nE,1,1,1,1,2,1,1,2,1,1,X,1,1\nE,X,2,1,1,2,1,1,X,1,X,1,1,1\nE,X,1,1,1,X,1,1,1,1,X,1,X,1\nE,2,2,1,1,1,1,2,X,1,1,1,1,1\nE,1,2,1,1,X,1,1,1,1,1,1,2,1\nE,X,2,1,1,1,1,X,1,1,1,1,1,1\nE,2,1,1,1,1,1,X,1,1,2,1,1,1\nE,X,1,1,1,2,1,2,1,1,1,1,1,1\nE,1,1,1,1,2,1,1,X,1,2,1,1,1\nE,2,1,1,1,X,1,2,2,1,1,1,1,1\nE,2,2,1,1,1,1,1,X,1,X,X,1,1\nE,X,2,1,1,2,1,1,1,1,1,2,1,1\nE,2,2,1,1,1,1,1,1,1,2,1,2,1\nE,X,X,1,1,1,1,1,X,1,1,1,2,1\nE,2,1,1,1,2,1,1,1,1,2,2,1,1\nE,2,X,1,1,X,1,1,1,1,X,1,X,1\nE,X,1,1,1,2,1,1,1,1,X,X,1,1\nE,2,2,1,1,X,1,1,2,1,1,2,1,1\nE,2,1,1,1,1,1,2,1,1,1,X,1,1\nE,2,1,1,1,2,1,1,X,1,1,X,2,1\nE,X,1,1,1,1,1,1,1,1,2,1,X,1\nE,2,X,1,1,2,1,2,1,1,1,1,1,1\nE,1,2,1,1,1,1,1,X,1,1,X,1,1\nE,2,1,1,1,X,1,1,2,1,X,X,1,1\nE,1,X,1,1,X,1,1,1,1,1,1,X,1\nE,X,1,X,1,1,1,1,X,1,1,1,1,1\nE,2,1,1,1,2,1,1,2,1,X,1,2,1\nE,1,2,1,1,1,1,1,2,1,X,1,1,1\nE,X,1,1,1,2,1,1,2,1,2,1,1,1\nE,2,2,2,1,1,1,1,1,1,1,1,1,1\nE,1,1,1,1,X,1,1,2,1,1,X,1,1\nE,2,X,1,1,2,1,1,1,1,X,X,1,1\nE,X,2,1,1,X,1,1,X,1,X,1,1,1\nE,2,X,1,1,1,1,1,1,1,2,1,X,1\nE,1,1,1,1,2,1,1,2,1,1,1,2,1\nE,2,X,X,1,1,1,1,X,1,1,1,1,1\nE,X,1,1,1,X,1,2,1,1,1,1,1,1\nE,1,X,1,1,2,1,1,1,1,1,X,1,1\nE,2,2,1,1,2,1,1,1,1,1,X,X,1\nE,2,1,1,1,1,1,X,X,1,X,1,1,1\nE,1,1,1,1,X,1,1,X,1,2,1,1,1\nE,X,2,1,1,1,1,1,2,1,1,X,1,1\nE,2,1,1,1,1,1,1,2,1,1,2,X,1\nE,2,1,1,1,1,1,1,2,1,2,X,1,1\nE,2,X,1,1,2,1,1,2,1,2,1,1,1\nE,X,2,1,1,X,1,1,1,1,1,2,1,1\nE,2,1,1,1,X,1,1,1,1,2,2,1,1\nE,2,2,1,1,1,1,1,X,1,X,1,2,1\nE,X,1,1,1,X,1,1,1,1,X,X,1,1\nE,1,1,1,1,1,1,X,X,1,1,1,1,1\nE,2,1,1,1,2,1,1,X,1,X,2,1,1\nE,X,2,1,1,1,1,1,X,1,2,1,1,1\nE,2,1,1,1,X,1,1,X,1,1,X,2,1\nE,2,X,1,1,X,1,2,1,1,1,1,1,1\nE,X,1,1,1,2,1,1,1,1,X,1,2,1\nE,2,1,1,1,1,1,X,1,1,1,2,1,1\nE,2,1,1,1,1,1,2,1,1,1,1,2,1\nE,X,1,1,1,1,1,1,X,1,X,1,X,1\nE,1,2,1,1,1,1,1,X,1,1,1,2,1\nE,1,1,1,1,2,1,1,X,1,1,2,1,1\nE,2,1,1,1,X,1,1,2,1,X,1,2,1\nE,X,1,1,1,X,1,1,2,1,2,1,1,1\nE,2,2,1,1,1,1,1,1,1,1,2,2,1\nE,2,X,1,1,X,1,1,1,1,X,X,1,1\nE,2,1,1,1,1,1,1,1,1,X,X,2,1\nE,1,1,1,1,X,1,1,2,1,1,1,2,1\nE,2,X,1,1,2,1,1,1,1,X,1,2,1\nE,2,1,1,1,2,1,X,1,1,1,1,X,1\nE,X,1,1,1,1,1,1,1,1,2,X,1,1\nE,X,1,1,1,1,1,1,1,1,1,2,X,1\nE,2,X,1,1,1,1,1,X,1,X,1,X,1\nE,X,1,1,1,1,1,X,2,1,1,1,1,1\nE,X,X,1,1,2,1,1,1,1,2,1,1,1\nE,2,2,1,1,X,1,1,1,1,1,X,X,1\nE,1,X,1,1,X,1,1,1,1,1,X,1,1\nE,1,1,1,1,1,1,1,1,1,1,X,2,1\nE,2,X,1,1,X,1,1,2,1,2,1,1,1\nE,1,X,1,1,2,1,1,1,1,1,1,2,1\nE,2,1,X,1,2,1,1,1,1,X,1,1,1\nE,X,2,1,1,1,1,1,2,1,1,1,2,1\nE,1,X,1,1,1,1,1,X,1,1,1,X,1\nE,X,1,1,1,2,1,1,2,1,1,2,1,1\nE,2,1,1,1,1,1,1,2,1,2,1,2,1\nE,2,1,1,1,X,1,1,X,1,X,2,1,1\nE,2,X,1,1,1,1,1,1,1,2,X,1,1\nE,2,X,1,1,1,1,1,1,1,1,2,X,1\nE,2,X,1,1,1,1,X,2,1,1,1,1,1\nE,X,1,1,1,X,1,1,1,1,X,1,2,1\nE,1,1,X,1,2,1,1,1,1,1,1,1,1\nE,1,1,1,1,X,1,1,X,1,1,2,1,1\nE,2,X,1,1,2,1,1,2,1,1,2,1,1\nE,X,1,1,1,1,1,2,X,1,1,1,1,1\nE,2,1,2,1,1,1,1,2,1,1,1,1,1\nE,X,X,1,1,1,1,1,2,1,1,1,X,1\nE,2,X,1,1,X,1,1,1,1,X,1,2,1\nE,2,2,1,1,2,1,X,X,1,1,1,1,1\nE,2,1,1,1,X,1,X,1,1,1,1,X,1\nE,X,2,1,1,1,1,1,X,1,1,2,1,1\nE,2,1,1,1,1,1,1,X,1,2,2,1,1\nE,2,2,X,1,1,1,1,2,1,1,1,1,1\nE,X,X,1,1,X,1,1,1,1,2,1,1,1\nE,1,1,1,1,1,1,1,1,1,X,2,1,1\nE,X,1,1,1,1,1,1,X,1,X,X,1,1\nE,X,1,1,1,1,1,1,1,1,2,1,2,1\nE,2,1,1,1,2,1,1,2,1,1,X,X,1\nE,X,X,1,1,2,1,1,X,1,X,1,1,1\nE,2,X,1,1,1,1,2,X,1,1,1,1,1\nE,1,X,1,1,X,1,1,1,1,1,1,2,1\nE,2,1,X,1,X,1,1,1,1,X,1,1,1\nE,X,1,1,1,X,1,1,2,1,1,2,1,1\nE,X,X,1,1,1,1,X,1,1,1,1,1,1\nE,X,2,1,1,2,1,1,X,1,1,1,X,1\nE,1,2,1,1,2,1,1,1,1,2,1,1,1\nE,2,1,1,1,2,1,1,X,1,2,1,X,1\nE,2,1,1,1,2,1,X,1,1,1,X,1,1\nE,1,1,X,1,X,1,1,1,1,1,1,1,1\nE,1,1,1,1,2,1,1,1,1,X,1,X,1\nE,2,X,1,1,1,1,1,X,1,X,X,1,1\nE,X,X,1,1,2,1,1,1,1,1,2,1,1\nE,2,X,1,1,1,1,1,1,1,2,1,2,1\nE,X,1,2,1,1,1,1,1,1,1,1,1,1\nE,2,X,1,1,X,1,1,2,1,1,2,1,1\nE,2,2,1,1,2,1,1,1,1,1,X,2,1\nE,1,X,1,1,1,1,1,X,1,1,X,1,1\nE,2,2,1,1,1,1,1,X,1,1,X,X,1\nE,2,1,1,1,1,1,1,2,1,1,2,2,1\nE,X,2,X,1,1,1,1,1,1,1,1,1,1\nE,2,1,X,1,1,1,1,1,1,2,1,1,1\nE,2,2,1,1,X,1,X,X,1,1,1,1,1\nE,X,1,1,1,2,1,1,1,1,1,X,X,1\nE,1,X,1,1,1,1,1,2,1,X,1,1,1\nE,2,2,1,1,1,1,1,2,1,X,1,X,1\nE,2,X,2,1,1,1,1,1,1,1,1,1,1\nE,2,1,1,1,X,1,1,2,1,1,X,X,1\nE,X,X,1,1,X,1,1,X,1,X,1,1,1\nE,X,1,1,1,1,1,1,X,1,X,1,2,1\nE,1,2,1,1,1,1,1,2,1,1,1,X,1\nE,2,2,1,1,1,1,X,1,1,X,1,1,1\nE,2,X,1,1,2,1,1,1,1,1,X,X,1\nE,X,2,1,1,X,1,1,X,1,1,1,X,1\nE,1,2,1,1,X,1,1,1,1,2,1,1,1\nE,2,1,1,1,X,1,1,X,1,2,1,X,1\nE,X,X,1,1,1,1,1,2,1,1,X,1,1\nE,2,1,1,1,2,1,2,1,1,X,1,1,1\nE,2,1,1,1,X,1,X,1,1,1,X,1,1\nE,1,2,1,1,2,1,1,X,1,X,1,1,1\nE,1,1,1,1,X,1,1,1,1,X,1,X,1\nE,X,X,1,1,X,1,1,1,1,1,2,1,1\nE,2,1,1,1,2,1,X,1,1,1,1,2,1\nE,X,1,1,1,1,1,1,1,1,1,2,2,1\nE,1,2,1,1,1,1,X,1,1,1,1,1,1\nE,2,2,1,1,2,1,1,1,1,X,2,1,1\nE,2,X,1,1,1,1,1,X,1,X,1,2,1\nE,2,1,1,1,1,1,X,X,1,1,1,X,1\nE,1,1,1,1,2,1,2,1,1,1,1,1,1\nE,2,2,1,1,X,1,1,1,1,1,X,2,1\nE,X,X,1,1,1,1,1,X,1,2,1,1,1\nE,X,2,1,1,1,1,1,1,1,X,1,X,1\nE,1,2,1,1,2,1,1,1,1,1,2,1,1\nE,X,2,1,1,2,1,1,X,1,1,X,1,1\nE,1,X,1,1,1,1,1,X,1,1,1,2,1\nE,X,1,1,1,X,1,1,1,1,1,X,X,1\nE,2,1,1,1,2,1,1,X,1,1,2,X,1\nE,2,1,1,1,2,1,1,X,1,2,X,1,1\nE,2,1,X,1,1,1,1,X,1,X,1,1,1\nE,1,1,1,1,2,1,1,1,1,X,X,1,1\nE,2,X,1,1,1,1,1,1,1,1,2,2,1\nE,1,1,1,1,1,1,1,1,1,2,1,X,1\nE,X,2,1,1,2,1,1,2,1,X,1,1,1\nE,2,2,1,1,1,1,2,2,1,1,1,1,1\nE,1,1,X,1,1,1,1,X,1,1,1,1,1\nE,2,X,1,1,X,1,1,1,1,1,X,X,1\nE,2,1,X,1,1,1,1,1,1,1,2,1,1\nE,2,1,1,1,X,1,2,1,1,X,1,1,1\nE,1,1,1,1,2,1,1,2,1,2,1,1,1\nE,1,2,1,1,X,1,1,X,1,X,1,1,1\nE,2,2,1,1,1,1,1,2,1,X,X,1,1\nE,X,X,1,1,1,1,1,2,1,1,1,2,1\nE,2,1,1,1,X,1,X,1,1,1,1,2,1\nE,2,2,1,1,X,1,1,1,1,X,2,1,1\nE,1,1,1,1,X,1,2,1,1,1,1,1,1\nE,2,1,1,1,2,1,1,2,1,1,X,2,1\nE,X,1,1,1,2,1,X,X,1,1,1,1,1\nE,1,2,1,1,1,1,1,2,1,1,X,1,1\nE,2,1,X,1,2,1,1,1,1,1,1,X,1\nE,X,1,X,1,1,1,1,2,1,1,1,1,1\nE,1,2,1,1,X,1,1,1,1,1,2,1,1\nE,X,2,1,1,X,1,1,X,1,1,X,1,1\nE,2,1,1,1,X,1,1,X,1,2,X,1,1\nE,2,1,1,1,X,1,1,X,1,1,2,X,1\nE,X,2,1,1,1,1,2,1,1,1,1,1,1\nE,1,1,1,1,X,1,1,1,1,X,X,1,1\nE,2,1,1,1,1,1,2,1,1,2,1,1,1\nE,X,2,1,1,2,1,1,X,1,1,1,2,1\nE,2,1,1,1,2,1,1,X,1,2,1,2,1\nE,1,2,1,1,1,1,1,X,1,2,1,1,1\nE,X,2,1,1,X,1,1,2,1,X,1,1,1\nE,1,1,1,1,2,1,1,1,1,X,1,2,1\nE,2,1,1,1,1,1,X,X,1,1,X,1,1\nE,1,1,1,1,1,1,1,X,1,X,1,X,1\nE,2,X,1,1,2,1,X,X,1,1,1,1,1\nE,2,2,1,1,1,1,1,1,1,2,2,1,1\nE,X,X,1,1,1,1,1,X,1,1,2,1,1\nE,2,X,X,1,1,1,1,2,1,1,1,1,1\nE,X,2,1,1,1,1,1,1,1,X,X,1,1\nE,2,1,1,1,1,1,1,1,1,X,2,X,1\nE,2,1,1,1,1,1,X,2,1,X,1,1,1\nE,1,1,1,1,X,1,1,2,1,2,1,1,1\nE,2,2,1,1,1,1,1,X,1,1,X,2,1\nE,2,1,2,1,2,1,1,X,1,1,1,1,1\nE,X,1,1,1,2,1,1,1,1,1,X,2,1\nE,X,1,1,1,1,1,1,X,1,1,X,X,1\nE,1,1,1,1,1,1,1,1,1,2,X,1,1\nE,1,1,1,1,1,1,1,1,1,1,2,X,1\nE,2,2,1,1,1,1,1,2,1,X,1,2,1\nE,1,1,1,1,1,1,X,2,1,1,1,1,1\nE,2,1,1,1,2,1,1,2,1,X,2,1,1\nE,1,X,1,1,2,1,1,1,1,2,1,1,1\nE,2,2,1,1,2,1,1,1,1,2,1,X,1\nE,X,X,1,1,2,1,1,X,1,1,1,X,1\nE,X,2,1,1,1,1,1,2,1,2,1,1,1\nE,2,1,1,1,X,1,1,2,1,1,X,2,1\nE,X,1,1,1,X,1,X,X,1,1,1,1,1\nE,2,2,X,1,2,1,1,X,1,1,1,1,1\nE,2,1,X,1,X,1,1,1,1,1,1,X,1\nE,X,1,1,1,1,1,1,2,1,X,1,X,1\nE,1,2,1,1,1,1,1,2,1,1,1,2,1\nE,1,1,1,1,2,1,1,2,1,1,2,1,1\nE,2,X,1,1,2,1,1,1,1,1,X,2,1\nE,X,2,1,1,X,1,1,X,1,1,1,2,1\nE,2,1,1,1,X,1,1,X,1,2,1,2,1\nE,2,X,1,1,1,1,1,X,1,1,X,X,1\nE,X,X,X,1,1,1,1,1,1,1,1,1,1\nE,2,1,1,1,1,1,2,X,1,X,1,1,1\nE,1,1,1,1,X,1,1,1,1,X,1,2,1\nE,2,X,1,1,X,1,X,X,1,1,1,1,1\nE,X,1,1,1,1,1,X,1,1,X,1,1,1\nE,2,X,1,1,1,1,1,2,1,X,1,X,1\nE,2,1,1,1,1,1,X,X,1,1,1,2,1\nE,2,1,X,1,2,1,1,1,1,1,X,1,1\nE,2,2,1,1,1,1,1,X,1,X,2,1,1\nE,1,1,1,1,1,1,2,X,1,1,1,1,1\nE,X,2,1,1,1,1,1,1,1,X,1,2,1\nE,X,1,1,1,2,1,1,1,1,X,2,1,1\nE,2,1,1,1,1,1,2,1,1,1,2,1,1\nE,2,1,2,1,X,1,1,X,1,1,1,1,1\nE,X,1,1,1,X,1,1,1,1,1,X,2,1\nE,1,X,1,1,1,1,1,2,1,1,1,X,1\nE,2,1,1,1,2,1,1,X,1,1,2,2,1\nE,1,2,1,1,1,1,1,X,1,1,2,1,1\nE,2,1,1,1,X,1,1,2,1,X,2,1,1\nE,2,X,1,1,1,1,X,1,1,X,1,1,1\nE,2,2,1,1,X,1,1,1,1,2,1,X,1\nE,X,X,1,1,X,1,1,X,1,1,1,X,1\nE,1,X,1,1,X,1,1,1,1,2,1,1,1\nE,1,1,1,1,1,1,1,X,1,X,X,1,1\nE,1,1,1,1,1,1,1,1,1,2,1,2,1\nE,2,2,X,1,X,1,1,X,1,1,1,1,1\nE,1,X,1,1,2,1,1,X,1,X,1,1,1\nE,2,2,1,1,2,1,1,X,1,X,1,X,1\nE,1,1,1,1,X,1,1,2,1,1,2,1,1\nE,1,X,1,1,1,1,X,1,1,1,1,1,1\nE,2,2,1,1,1,1,X,1,1,1,1,X,1\nE,2,X,1,1,2,1,1,1,1,X,2,1,1\nE,2,1,1,1,2,1,2,1,1,1,1,X,1\nE,2,X,1,1,X,1,1,1,1,1,X,2,1\nE,2,1,2,1,1,1,1,1,1,X,1,1,1\nE,X,1,1,1,1,1,2,2,1,1,1,1,1\nE,1,2,1,1,2,1,1,X,1,1,1,X,1\nE,X,X,1,1,1,1,1,1,1,X,1,X,1\nE,1,X,1,1,2,1,1,1,1,1,2,1,1\nE,2,2,1,1,2,1,1,1,1,1,2,X,1\nE,2,2,1,1,2,1,1,1,1,2,X,1,1\nE,X,X,1,1,2,1,1,X,1,1,X,1,1\nE,2,2,X,1,1,1,1,1,1,X,1,1,1\nE,2,2,1,1,2,1,X,2,1,1,1,1,1\nE,X,2,1,1,1,1,1,2,1,1,2,1,1\nE,2,1,1,1,1,1,1,2,1,2,2,1,1\nE,1,1,2,1,1,1,1,1,1,1,1,1,1\nE,2,1,X,1,X,1,1,1,1,1,X,1,1\nE,2,1,1,1,2,1,1,1,1,X,X,X,1\nE,X,1,1,1,1,1,1,2,1,X,X,1,1\nE,X,X,1,1,2,1,1,2,1,X,1,1,1\nE,2,1,X,1,2,1,1,1,1,1,1,2,1\nE,2,X,1,1,1,1,2,2,1,1,1,1,1\nE,X,1,1,1,X,1,1,1,1,X,2,1,1\nE,1,2,X,1,1,1,1,1,1,1,1,1,1\nE,2,1,X,1,1,1,1,X,1,1,1,X,1\nE,2,1,1,1,X,1,1,X,1,1,2,2,1\nE,1,1,1,1,2,1,1,1,1,1,X,X,1\nE,X,2,1,1,2,1,1,2,1,1,1,X,1\nE,2,1,1,1,2,1,1,2,1,2,1,X,1\nE,2,2,1,1,X,1,1,X,1,X,1,X,1\nE,1,X,1,1,X,1,1,X,1,X,1,1,1\nE,2,X,1,1,1,1,1,2,1,X,X,1,1\nE,1,1,1,1,1,1,1,X,1,X,1,2,1\nE,2,X,1,1,X,1,1,1,1,X,2,1,1\nE,2,2,1,1,2,1,2,X,1,1,1,1,1\nE,2,1,1,1,X,1,2,1,1,1,1,X,1\nE,2,1,1,1,1,1,1,1,1,X,2,2,1\nE,1,2,1,1,X,1,1,X,1,1,1,X,1\nE,X,2,1,1,2,1,X,1,1,1,1,1,1\nE,2,1,1,1,2,1,X,1,1,2,1,1,1\nE,1,X,1,1,1,1,1,2,1,1,X,1,1\nE,2,2,1,1,1,1,1,2,1,1,X,X,1\nE,X,1,1,1,1,1,1,1,1,2,2,1,1\nE,2,2,1,1,X,1,1,1,1,1,2,X,1\nE,2,2,1,1,X,1,1,1,1,2,X,1,1\nE,X,X,1,1,X,1,1,X,1,1,X,1,1\nE,1,X,1,1,X,1,1,1,1,1,2,1,1\nE,2,2,1,1,X,1,X,2,1,1,1,1,1\nE,X,1,1,1,1,1,1,X,1,1,X,2,1\nE,1,1,1,1,1,1,1,1,1,1,2,2,1\nE,2,2,1,1,2,1,1,X,1,X,X,1,1\nE,X,X,1,1,1,1,2,1,1,1,1,1,1\nE,2,1,1,1,X,1,1,1,1,X,X,X,1\nE,2,2,1,1,2,1,1,1,1,2,1,2,1\nE,X,X,1,1,2,1,1,X,1,1,1,2,1\nE,2,2,1,1,1,1,1,X,1,2,1,X,1\nE,1,X,1,1,1,1,1,X,1,2,1,1,1\nE,X,X,1,1,X,1,1,2,1,X,1,1,1\nE,2,1,X,1,X,1,1,1,1,1,1,2,1\nE,2,2,1,1,1,1,X,1,1,1,X,1,1\nE,1,2,1,1,1,1,1,1,1,X,1,X,1\n",
+        "egnaRader": "Stryktipset\nE,2,X,1,1,1,1,1,2,1,1,2,1,1\nE,2,1,1,1,1,1,1,X,1,2,X,1,1\nE,2,X,1,1,X,1,1,X,1,2,1,1,1\nE,2,X,1,1,1,1,1,1,1,1,X,X,1\nE,2,X,1,1,1,1,1,1,1,1,X,2,1\nE,1,2,1,1,2,1,1,1,1,X,1,1,1\nE,2,1,X,1,X,1,1,2,1,1,1,1,1\nE,2,1,1,1,1,1,1,1,1,2,2,1,1\nE,2,2,1,1,2,1,1,1,1,X,1,X,1\nE,2,2,1,1,2,1,1,1,1,X,1,2,1\nE,X,2,1,1,X,1,1,1,1,1,X,1,1\nE,2,2,1,1,X,1,1,X,1,1,2,1,1\nE,X,X,1,1,1,1,1,1,1,2,1,1,1\nE,X,2,1,1,1,1,1,X,1,1,X,1,1\nE,1,1,1,1,X,1,1,X,1,1,1,2,1\nE,1,1,1,1,X,1,1,X,1,1,1,X,1\nE,X,1,1,1,X,1,1,2,1,1,1,X,1\nE,X,1,1,1,X,1,1,2,1,1,1,2,1\nE,1,1,X,1,1,1,1,1,1,1,1,1,1\nE,X,1,1,1,X,1,X,1,1,1,1,1,1\nE,1,1,1,1,2,1,1,X,1,1,X,1,1\nE,X,1,1,1,2,1,1,2,1,1,X,1,1\nE,X,1,1,1,1,1,X,X,1,1,1,1,1\nE,X,2,1,1,1,1,1,1,1,1,2,1,1\nE,2,1,X,1,1,1,1,1,1,1,1,X,1\nE,2,1,X,1,1,1,1,1,1,1,1,2,1\nE,2,1,1,1,2,1,1,X,1,1,X,X,1\nE,2,1,1,1,2,1,1,X,1,1,X,2,1\nE,1,2,1,1,X,1,1,1,1,X,1,1,1\nE,1,1,1,1,2,1,1,1,1,1,2,1,1\nE,2,1,1,1,1,1,2,1,1,X,1,1,1\nE,2,1,2,1,2,1,1,1,1,1,1,1,1\nE,1,2,1,1,1,1,1,X,1,X,1,1,1\nE,2,X,X,1,2,1,1,1,1,1,1,1,1\nE,X,2,1,1,1,1,1,2,1,X,1,1,1\nE,2,2,1,1,X,1,1,1,1,X,1,X,1\nE,2,2,1,1,X,1,1,1,1,X,1,2,1\nE,X,1,1,1,2,1,1,X,1,2,1,1,1\nE,2,1,1,1,2,1,1,1,1,1,2,X,1\nE,2,1,1,1,2,1,1,1,1,1,2,2,1\nE,2,2,1,1,1,1,X,2,1,1,1,1,1\nE,2,2,1,1,1,1,1,X,1,X,1,X,1\nE,2,2,1,1,1,1,1,X,1,X,1,2,1\nE,1,1,1,1,2,1,1,2,1,X,1,1,1\nE,X,X,1,1,2,1,1,1,1,1,1,2,1\nE,X,X,1,1,2,1,1,1,1,1,1,X,1\nE,2,2,1,1,2,1,1,1,1,X,X,1,1\nE,2,1,1,1,2,1,1,2,1,X,1,X,1\nE,2,1,1,1,2,1,1,2,1,X,1,2,1\nE,1,1,1,1,X,1,1,X,1,1,X,1,1\nE,X,1,1,1,X,1,1,2,1,1,X,1,1\nE,2,1,1,1,2,1,X,1,1,X,1,1,1\nE,2,2,1,1,2,1,1,2,1,2,1,1,1\nE,2,1,1,1,X,1,1,X,1,1,X,X,1\nE,2,1,1,1,X,1,1,X,1,1,X,2,1\nE,1,1,1,1,X,1,1,1,1,1,2,1,1\nE,2,1,2,1,X,1,1,1,1,1,1,1,1\nE,2,1,X,1,1,1,1,1,1,1,X,1,1\nE,2,X,X,1,X,1,1,1,1,1,1,1,1\nE,1,1,1,1,1,1,1,X,1,1,2,1,1\nE,2,1,2,1,1,1,1,X,1,1,1,1,1\nE,X,1,1,1,1,1,1,2,1,1,2,1,1\nE,2,X,X,1,1,1,1,X,1,1,1,1,1\nE,X,1,1,1,X,1,1,X,1,2,1,1,1\nE,2,1,1,1,X,1,1,1,1,1,2,X,1\nE,2,1,1,1,X,1,1,1,1,1,2,2,1\nE,X,1,1,1,1,1,1,1,1,1,X,X,1\nE,X,1,1,1,1,1,1,1,1,1,X,2,1\nE,2,2,1,1,2,1,2,1,1,1,1,1,1\nE,1,1,1,1,X,1,1,2,1,X,1,1,1\nE,2,1,1,1,1,1,1,X,1,1,2,X,1\nE,2,1,1,1,1,1,1,X,1,1,2,2,1\nE,X,X,1,1,X,1,1,1,1,1,1,X,1\nE,X,X,1,1,X,1,1,1,1,1,1,2,1\nE,2,2,1,1,X,1,1,1,1,X,X,1,1\nE,X,X,1,1,1,1,1,X,1,1,1,2,1\nE,X,X,1,1,1,1,1,X,1,1,1,X,1\nE,2,2,1,1,1,1,1,X,1,X,X,1,1\nE,2,1,1,1,X,1,1,2,1,X,1,X,1\nE,2,1,1,1,X,1,1,2,1,X,1,2,1\nE,X,X,1,1,2,1,1,1,1,1,X,1,1\nE,2,X,1,1,2,1,1,X,1,1,2,1,1\nE,2,1,1,1,X,1,X,1,1,X,1,1,1\nE,2,1,1,1,2,1,1,2,1,X,X,1,1\nE,2,1,1,1,1,1,X,X,1,X,1,1,1\nE,2,2,1,1,X,1,1,2,1,2,1,1,1\nE,2,2,1,1,1,1,1,1,1,X,2,1,1\nE,1,1,1,1,1,1,1,1,1,X,1,X,1\nE,1,1,1,1,1,1,1,1,1,X,1,2,1\nE,1,2,1,1,1,1,1,1,1,2,1,1,1\nE,1,X,1,1,2,1,1,1,1,X,1,1,1\nE,2,2,1,1,X,1,2,1,1,1,1,1,1\nE,2,2,1,1,1,1,2,X,1,1,1,1,1\nE,X,1,X,1,2,1,1,1,1,1,1,1,1\nE,2,2,1,1,1,1,1,1,1,2,1,2,1\nE,2,2,1,1,1,1,1,1,1,2,1,X,1\nE,2,X,1,1,2,1,1,1,1,X,1,2,1\nE,2,X,1,1,2,1,1,1,1,X,1,X,1\nE,X,X,1,1,X,1,1,1,1,1,X,1,1\nE,2,X,1,1,X,1,1,X,1,1,2,1,1\nE,X,X,1,1,1,1,1,X,1,1,X,1,1\nE,2,1,1,1,2,1,2,2,1,1,1,1,1\nE,2,1,1,1,X,1,1,2,1,X,X,1,1\nE,X,2,1,1,2,1,1,X,1,X,1,1,1\nE,X,X,1,1,1,1,1,1,1,1,2,1,1\nE,2,2,1,1,2,1,X,X,1,1,1,1,1\nE,1,1,1,1,1,1,1,1,1,X,X,1,1\nE,1,X,1,1,X,1,1,1,1,X,1,1,1\nE,2,1,1,1,1,1,1,2,1,X,2,1,1\nE,1,2,1,1,2,1,1,1,1,1,1,2,1\nE,1,2,1,1,2,1,1,1,1,1,1,X,1\nE,1,X,1,1,1,1,1,X,1,X,1,1,1\nE,X,X,1,1,1,1,1,2,1,X,1,1,1\nE,X,1,X,1,X,1,1,1,1,1,1,1,1\nE,2,1,1,1,1,1,1,1,1,X,X,2,1\nE,2,1,1,1,1,1,1,1,1,X,X,X,1\nE,2,X,1,1,X,1,1,1,1,X,1,2,1\nE,2,X,1,1,X,1,1,1,1,X,1,X,1\nE,X,1,X,1,1,1,1,X,1,1,1,1,1\nE,2,X,1,1,1,1,X,2,1,1,1,1,1\nE,2,X,1,1,1,1,1,X,1,X,1,X,1\nE,2,X,1,1,1,1,1,X,1,X,1,2,1\nE,1,1,1,1,1,1,1,2,1,2,1,1,1\nE,2,2,1,1,1,1,1,1,1,2,X,1,1\nE,2,1,1,1,X,1,2,2,1,1,1,1,1\nE,2,X,1,1,2,1,1,1,1,X,X,1,1\nE,2,1,1,1,1,1,1,2,1,2,1,X,1\nE,2,1,1,1,1,1,1,2,1,2,1,2,1\nE,X,2,1,1,X,1,1,X,1,X,1,1,1\nE,X,1,1,1,2,1,1,X,1,1,2,1,1\nE,2,1,1,1,1,1,X,1,1,2,1,1,1\nE,1,1,1,1,1,1,2,1,1,1,1,1,1\nE,2,2,1,1,X,1,X,X,1,1,1,1,1\nE,2,X,1,1,2,1,1,2,1,2,1,1,1\nE,2,2,X,1,1,1,1,2,1,1,1,1,1\nE,1,2,1,1,X,1,1,1,1,1,1,2,1\nE,1,2,1,1,X,1,1,1,1,1,1,X,1\nE,2,1,1,1,1,1,2,1,1,1,1,X,1\nE,2,1,1,1,1,1,2,1,1,1,1,2,1\nE,1,2,1,1,1,1,1,X,1,1,1,X,1\nE,1,2,1,1,1,1,1,X,1,1,1,2,1\nE,X,2,1,1,1,1,1,2,1,1,1,X,1\nE,X,2,1,1,1,1,1,2,1,1,1,2,1\nE,1,2,1,1,2,1,1,1,1,1,X,1,1\nE,2,1,X,1,2,1,1,1,1,X,1,1,1\nE,2,2,1,1,2,1,1,2,1,1,2,1,1\nE,X,2,1,1,1,1,X,1,1,1,1,1,1\nE,2,X,1,1,2,1,2,1,1,1,1,1,1\nE,1,1,1,1,2,1,1,2,1,1,1,X,1\nE,1,1,1,1,2,1,1,2,1,1,1,2,1\nE,2,X,1,1,X,1,1,1,1,X,X,1,1\nE,2,2,1,1,2,1,1,1,1,1,X,2,1\nE,2,2,1,1,2,1,1,1,1,1,X,X,1\nE,2,X,1,1,1,1,1,X,1,X,X,1,1\nE,1,1,1,1,2,1,X,1,1,1,1,1,1\nE,X,1,1,1,2,1,1,1,1,X,1,2,1\nE,X,1,1,1,2,1,1,1,1,X,1,X,1\nE,X,1,1,1,X,1,1,X,1,1,2,1,1\nE,2,1,1,1,1,1,1,2,1,2,X,1,1\nE,2,1,1,1,2,1,X,1,1,1,1,X,1\nE,2,1,1,1,2,1,X,1,1,1,1,2,1\nE,X,2,1,1,2,1,1,1,1,2,1,1,1\nE,2,X,1,1,X,1,1,2,1,2,1,1,1\nE,2,X,1,1,1,1,1,1,1,X,2,1,1\nE,1,2,1,1,X,1,1,1,1,1,X,1,1\nE,1,X,1,1,1,1,1,1,1,2,1,1,1\nE,2,1,X,1,X,1,1,1,1,X,1,1,1\nE,2,1,1,1,1,1,2,1,1,1,X,1,1\nE,2,2,1,1,X,1,1,2,1,1,2,1,1\nE,1,2,1,1,1,1,1,X,1,1,X,1,1\nE,2,X,1,1,X,1,2,1,1,1,1,1,1\nE,X,2,1,1,1,1,1,2,1,1,X,1,1\nE,2,1,X,1,1,1,1,X,1,X,1,1,1\nE,1,1,1,1,X,1,1,2,1,1,1,2,1\nE,1,1,1,1,X,1,1,2,1,1,1,X,1\nE,2,X,1,1,1,1,2,X,1,1,1,1,1\nE,2,2,1,1,X,1,1,1,1,1,X,2,1\nE,2,2,1,1,X,1,1,1,1,1,X,X,1\nE,2,X,1,1,1,1,1,1,1,2,1,2,1\nE,2,X,1,1,1,1,1,1,1,2,1,X,1\nE,1,1,1,1,X,1,X,1,1,1,1,1,1\nE,X,1,1,1,X,1,1,1,1,X,1,2,1\nE,X,1,1,1,X,1,1,1,1,X,1,X,1\nE,2,2,1,1,1,1,1,X,1,1,X,X,1\nE,2,2,1,1,1,1,1,X,1,1,X,2,1\nE,1,1,1,1,2,1,1,2,1,1,X,1,1\nE,1,1,1,1,1,1,X,X,1,1,1,1,1\nE,X,1,1,1,1,1,X,2,1,1,1,1,1\nE,X,1,1,1,1,1,1,X,1,X,1,X,1\nE,X,1,1,1,1,1,1,X,1,X,1,2,1\nE,1,2,1,1,1,1,1,1,1,1,2,1,1\nE,2,2,2,1,1,1,1,1,1,1,1,1,1\nE,2,1,1,1,X,1,X,1,1,1,1,X,1\nE,2,1,1,1,X,1,X,1,1,1,1,2,1\nE,X,1,1,1,2,1,1,1,1,X,X,1,1\nE,2,1,1,1,2,1,1,X,1,X,2,1,1\nE,X,2,1,1,X,1,1,1,1,2,1,1,1\nE,2,1,1,1,2,1,1,2,1,1,X,X,1\nE,2,1,1,1,2,1,1,2,1,1,X,2,1\nE,2,1,1,1,1,1,X,X,1,1,1,X,1\nE,2,1,1,1,1,1,X,X,1,1,1,2,1\nE,X,2,1,1,1,1,1,X,1,2,1,1,1\nE,2,2,1,1,1,1,1,1,1,1,2,X,1\nE,2,2,1,1,1,1,1,1,1,1,2,2,1\nE,X,X,1,1,2,1,1,X,1,X,1,1,1\nE,2,1,1,1,2,1,X,1,1,1,X,1,1\nE,1,2,1,1,1,1,1,2,1,X,1,1,1\nE,2,X,1,1,2,1,X,X,1,1,1,1,1\nE,1,1,1,1,2,1,1,X,1,2,1,1,1\nE,X,1,1,1,2,1,1,2,1,2,1,1,1\nE,2,2,1,1,1,1,1,2,1,X,1,X,1\nE,2,2,1,1,1,1,1,2,1,X,1,2,1\nE,1,X,1,1,2,1,1,1,1,1,1,X,1\nE,1,X,1,1,2,1,1,1,1,1,1,2,1\nE,2,1,1,1,2,1,1,X,1,2,1,X,1\nE,2,1,1,1,2,1,1,X,1,2,1,2,1\nE,2,2,1,1,1,1,X,1,1,X,1,1,1\nE,1,1,1,1,X,1,1,2,1,1,X,1,1\nE,2,2,X,1,2,1,1,X,1,1,1,1,1\nE,X,1,1,1,2,1,2,1,1,1,1,1,1\nE,2,X,1,1,1,1,1,1,1,2,X,1,1\nE,X,1,1,1,X,1,1,1,1,X,X,1,1\nE,2,1,1,1,X,1,1,X,1,X,2,1,1\nE,2,1,1,1,X,1,1,2,1,1,X,X,1\nE,2,1,1,1,X,1,1,2,1,1,X,2,1\nE,X,1,1,1,1,1,1,X,1,X,X,1,1\nE,X,X,1,1,X,1,1,X,1,X,1,1,1\nE,2,1,1,1,X,1,X,1,1,1,X,1,1\nE,X,2,1,1,2,1,1,X,1,1,1,X,1\nE,X,2,1,1,2,1,1,X,1,1,1,2,1\nE,1,1,1,1,1,1,1,2,1,1,2,1,1\nE,2,1,1,1,1,1,X,X,1,1,X,1,1\nE,2,1,2,1,1,1,1,2,1,1,1,1,1\nE,2,X,1,1,X,1,X,X,1,1,1,1,1\nE,1,1,1,1,X,1,1,X,1,2,1,1,1\nE,2,X,X,1,1,1,1,2,1,1,1,1,1\nE,X,1,1,1,X,1,1,2,1,2,1,1,1\nE,X,1,1,1,1,1,1,1,1,X,2,1,1\nE,1,1,1,1,1,1,1,1,1,1,X,2,1\nE,1,1,1,1,1,1,1,1,1,1,X,X,1\nE,1,X,1,1,X,1,1,1,1,1,1,2,1\nE,1,X,1,1,X,1,1,1,1,1,1,X,1\nE,2,1,1,1,1,1,1,2,1,1,2,X,1\nE,2,1,1,1,1,1,1,2,1,1,2,2,1\nE,2,1,1,1,X,1,1,X,1,2,1,X,1\nE,2,1,1,1,X,1,1,X,1,2,1,2,1\nE,1,X,1,1,1,1,1,X,1,1,1,2,1\nE,1,X,1,1,1,1,1,X,1,1,1,X,1\nE,2,1,1,1,1,1,X,1,1,1,2,1,1\nE,X,X,1,1,1,1,1,2,1,1,1,X,1\nE,X,X,1,1,1,1,1,2,1,1,1,2,1\nE,2,2,1,1,1,1,1,2,1,X,X,1,1\nE,1,X,1,1,2,1,1,1,1,1,X,1,1\nE,2,1,X,1,1,1,1,1,1,2,1,1,1\nE,2,X,1,1,2,1,1,2,1,1,2,1,1\nE,X,X,1,1,1,1,X,1,1,1,1,1,1\nE,2,1,1,1,2,1,1,X,1,2,X,1,1\nE,2,2,X,1,X,1,1,X,1,1,1,1,1\nE,X,1,1,1,X,1,2,1,1,1,1,1,1\nE,2,X,1,1,2,1,1,1,1,1,X,X,1\nE,2,X,1,1,2,1,1,1,1,1,X,2,1\nE,X,1,1,1,1,1,2,X,1,1,1,1,1\nE,2,1,1,1,1,1,X,2,1,X,1,1,1\nE,X,1,1,1,1,1,1,1,1,2,1,2,1\nE,X,1,1,1,1,1,1,1,1,2,1,X,1\nE,2,1,1,1,2,1,1,1,1,2,2,1,1\nE,X,2,1,1,X,1,1,X,1,1,1,2,1\nE,X,2,1,1,X,1,1,X,1,1,1,X,1\nE,X,X,1,1,2,1,1,1,1,2,1,1,1\nE,X,2,X,1,1,1,1,1,1,1,1,1,1\nE,X,2,1,1,2,1,1,X,1,1,X,1,1\nE,1,1,X,1,2,1,1,1,1,1,1,1,1\nE,2,2,1,1,1,1,2,2,1,1,1,1,1\nE,1,X,1,1,X,1,1,1,1,1,X,1,1\nE,X,1,1,1,2,1,X,X,1,1,1,1,1\nE,X,2,1,1,2,1,1,1,1,1,2,1,1\nE,2,X,1,1,X,1,1,2,1,1,2,1,1\nE,2,1,1,1,X,1,1,X,1,2,X,1,1\nE,2,1,X,1,2,1,1,1,1,1,1,X,1\nE,2,1,X,1,2,1,1,1,1,1,1,2,1\nE,1,X,1,1,1,1,1,X,1,1,X,1,1\nE,X,X,1,1,1,1,1,2,1,1,X,1,1\nE,2,X,1,1,X,1,1,1,1,1,X,X,1\nE,2,X,1,1,X,1,1,1,1,1,X,2,1\nE,2,1,1,1,2,1,2,1,1,X,1,1,1\nE,2,X,1,1,1,1,1,X,1,1,X,2,1\nE,2,X,1,1,1,1,1,X,1,1,X,X,1\nE,1,2,1,1,2,1,1,X,1,X,1,1,1\nE,X,2,1,1,2,1,1,2,1,X,1,1,1\nE,2,1,1,1,X,1,1,1,1,2,2,1,1\nE,1,X,1,1,1,1,1,1,1,1,2,1,1\nE,2,X,2,1,1,1,1,1,1,1,1,1,1\nE,X,1,1,1,1,1,1,1,1,2,X,1,1\nE,2,1,1,1,1,1,1,X,1,2,2,1,1\nE,X,X,1,1,X,1,1,1,1,2,1,1,1\nE,2,2,1,1,2,1,X,2,1,1,1,1,1\nE,2,2,1,1,2,1,1,X,1,X,1,2,1\nE,2,2,1,1,2,1,1,X,1,X,1,X,1\nE,X,2,1,1,X,1,1,X,1,1,X,1,1\nE,X,X,1,1,1,1,1,X,1,2,1,1,1\nE,2,X,1,1,1,1,1,1,1,1,2,2,1\nE,2,X,1,1,1,1,1,1,1,1,2,X,1\nE,1,X,1,1,1,1,1,2,1,X,1,1,1\nE,1,1,X,1,X,1,1,1,1,1,1,1,1\nE,1,1,X,1,1,1,1,X,1,1,1,1,1\nE,X,1,1,1,X,1,X,X,1,1,1,1,1\nE,X,1,X,1,1,1,1,2,1,1,1,1,1\nE,X,2,1,1,X,1,1,1,1,1,2,1,1\nE,2,X,1,1,1,1,1,2,1,X,1,X,1\nE,2,X,1,1,1,1,1,2,1,X,1,2,1\nE,2,1,X,1,X,1,1,1,1,1,1,X,1\nE,2,1,X,1,X,1,1,1,1,1,1,2,1\nE,X,2,1,1,1,1,1,X,1,1,2,1,1\nE,2,1,X,1,1,1,1,X,1,1,1,2,1\nE,2,1,X,1,1,1,1,X,1,1,1,X,1\nE,2,X,1,1,1,1,X,1,1,X,1,1,1\nE,2,1,1,1,X,1,2,1,1,X,1,1,1\nE,2,1,X,1,2,1,1,1,1,1,X,1,1\nE,1,2,1,1,X,1,1,X,1,X,1,1,1\nE,1,1,1,1,2,1,1,X,1,1,2,1,1\nE,X,2,1,1,X,1,1,2,1,X,1,1,1\nE,2,1,1,1,1,1,2,X,1,X,1,1,1\nE,2,1,2,1,2,1,1,X,1,1,1,1,1\nE,X,1,1,1,2,1,1,2,1,1,2,1,1\nE,2,X,X,1,2,1,1,X,1,1,1,1,1\nE,2,2,1,1,X,1,X,2,1,1,1,1,1\nE,2,2,1,1,X,1,1,X,1,X,1,X,1\nE,2,2,1,1,X,1,1,X,1,X,1,2,1\nE,X,1,1,1,2,1,1,1,1,1,X,X,1\nE,X,1,1,1,2,1,1,1,1,1,X,2,1\nE,2,1,1,1,2,1,1,X,1,1,2,X,1\nE,2,1,1,1,2,1,1,X,1,1,2,2,1\nE,2,2,X,1,1,1,1,1,1,X,1,1,1\nE,X,X,1,1,2,1,1,X,1,1,1,2,1\nE,X,X,1,1,2,1,1,X,1,1,1,X,1\nE,2,2,1,1,2,1,1,X,1,X,X,1,1\nE,1,2,1,1,1,1,1,2,1,1,1,X,1\nE,1,2,1,1,1,1,1,2,1,1,1,2,1\nE,1,2,1,1,1,1,X,1,1,1,1,1,1\nE,X,2,1,1,1,1,1,1,1,X,1,X,1\nE,X,2,1,1,1,1,1,1,1,X,1,2,1\nE,2,1,1,1,2,1,X,X,1,X,1,1,1\nE,2,2,1,1,2,1,1,1,1,X,2,1,1\nE,2,2,1,1,1,1,X,1,1,1,1,2,1\nE,2,2,1,1,1,1,X,1,1,1,1,X,1\nE,2,X,1,1,1,1,1,2,1,X,X,1,1\nE,1,1,1,1,2,1,1,1,1,X,1,2,1\nE,1,1,1,1,2,1,1,1,1,X,1,X,1\nE,2,1,X,1,X,1,1,1,1,1,X,1,1\nE,1,1,1,1,X,1,1,X,1,1,2,1,1\nE,2,1,2,1,X,1,1,X,1,1,1,1,1\nE,2,1,X,1,1,1,1,X,1,1,X,1,1\nE,X,1,1,1,X,1,1,2,1,1,2,1,1\nE,2,X,X,1,X,1,1,X,1,1,1,1,1\nE,1,2,1,1,2,1,1,1,1,2,1,1,1\nE,X,1,1,1,X,1,1,1,1,1,X,2,1\nE,X,1,1,1,X,1,1,1,1,1,X,X,1\nE,2,1,1,1,X,1,1,X,1,1,2,X,1\nE,2,1,1,1,X,1,1,X,1,1,2,2,1\nE,X,1,1,1,1,1,1,X,1,1,X,X,1\nE,X,1,1,1,1,1,1,X,1,1,X,2,1\nE,2,2,1,1,2,1,2,X,1,1,1,1,1\nE,2,1,X,1,1,1,1,1,1,1,2,1,1\nE,X,X,1,1,X,1,1,X,1,1,1,2,1\nE,X,X,1,1,X,1,1,X,1,1,1,X,1\nE,2,2,1,1,2,1,1,1,1,2,1,X,1\nE,2,2,1,1,2,1,1,1,1,2,1,2,1\nE,2,2,1,1,X,1,1,X,1,X,X,1,1\nE,X,1,2,1,1,1,1,1,1,1,1,1,1\nE,X,X,X,1,1,1,1,1,1,1,1,1,1\nE,X,X,1,1,2,1,1,X,1,1,X,1,1\nE,1,2,1,1,1,1,1,2,1,1,X,1,1\nE,X,1,1,1,1,1,1,1,1,1,2,X,1\nE,X,1,1,1,1,1,1,1,1,1,2,2,1\nE,2,1,1,1,X,1,X,X,1,X,1,1,1\nE,2,1,X,1,1,1,1,2,1,X,1,1,1\nE,2,2,1,1,X,1,1,1,1,X,2,1,1\nE,2,X,1,1,1,1,2,2,1,1,1,1,1\nE,X,2,1,1,1,1,1,1,1,X,X,1,1\nE,1,1,1,1,X,1,1,1,1,X,1,2,1\nE,1,1,1,1,X,1,1,1,1,X,1,X,1\nE,2,2,1,1,1,1,1,X,1,X,2,1,1\nE,2,2,1,1,1,1,1,2,1,1,X,2,1\nE,2,2,1,1,1,1,1,2,1,1,X,X,1\nE,X,X,1,1,2,1,1,1,1,1,2,1,1\nE,1,1,1,1,1,1,X,2,1,1,1,1,1\nE,1,1,1,1,1,1,1,X,1,X,1,X,1\nE,1,1,1,1,1,1,1,X,1,X,1,2,1\nE,X,1,1,1,1,1,1,2,1,X,1,X,1\nE,X,1,1,1,1,1,1,2,1,X,1,2,1\nE,2,2,1,1,1,1,X,1,1,1,X,1,1\nE,1,1,1,1,2,1,1,1,1,X,X,1,1\nE,1,2,1,1,X,1,1,1,1,2,1,1,1\nE,2,1,1,1,2,1,1,2,1,X,2,1,1\nE,X,1,1,1,1,1,X,1,1,X,1,1,1\nE,2,1,1,1,1,1,2,1,1,2,1,1,1\nE,2,1,1,1,1,1,X,2,1,1,1,2,1\nE,2,1,1,1,1,1,X,2,1,1,1,X,1\nE,1,2,1,1,1,1,1,X,1,2,1,1,1\nE,1,X,1,1,2,1,1,X,1,X,1,1,1\nE,X,2,1,1,1,1,1,2,1,2,1,1,1\nE,X,X,1,1,2,1,1,2,1,X,1,1,1\nE,2,2,1,1,X,1,2,X,1,1,1,1,1\nE,2,1,1,1,2,1,1,1,1,X,X,2,1\nE,2,1,1,1,2,1,1,1,1,X,X,X,1\nE,2,2,1,1,X,1,1,1,1,2,1,X,1\nE,2,2,1,1,X,1,1,1,1,2,1,2,1\nE,X,1,X,1,2,1,1,X,1,1,1,1,1\nE,2,2,1,1,1,1,1,X,1,2,1,X,1\nE,2,2,1,1,1,1,1,X,1,2,1,2,1\nE,2,X,1,1,2,1,X,2,1,1,1,1,1\nE,2,X,1,1,2,1,1,X,1,X,1,X,1\nE,2,X,1,1,2,1,1,X,1,X,1,2,1\nE,1,1,1,1,2,1,1,2,1,2,1,1,1\nE,X,X,1,1,X,1,1,X,1,1,X,1,1\nE,2,2,1,1,2,1,1,1,1,2,X,1,1\nE,2,1,1,1,2,1,1,2,1,2,1,X,1\nE,2,1,1,1,2,1,1,2,1,2,1,2,1\nE,X,2,1,1,1,1,2,1,1,1,1,1,1\nE,2,1,1,1,2,1,X,1,1,2,1,1,1\nE,X,X,1,1,X,1,1,1,1,1,2,1,1\nE,1,1,1,1,2,1,2,1,1,1,1,1,1\nE,2,2,X,1,2,1,1,2,1,1,1,1,1\nE,X,X,1,1,1,1,1,X,1,1,2,1,1\nE,1,1,1,1,X,1,1,1,1,X,X,1,1\nE,2,1,1,1,X,1,1,2,1,X,2,1,1\nE,1,1,1,1,1,1,1,X,1,X,X,1,1\nE,X,1,1,1,1,1,1,2,1,X,X,1,1\nE,2,1,1,1,2,1,2,1,1,1,1,X,1\nE,2,1,1,1,2,1,2,1,1,1,1,2,1\nE,1,X,1,1,X,1,1,X,1,X,1,1,1\nE,X,X,1,1,X,1,1,2,1,X,1,1,1\nE,1,2,1,1,2,1,1,X,1,1,1,2,1\nE,1,2,1,1,2,1,1,X,1,1,1,X,1\nE,2,1,1,1,X,1,1,1,1,X,X,X,1\nE,2,1,1,1,X,1,1,1,1,X,X,2,1\nE,X,2,1,1,2,1,1,2,1,1,1,X,1\nE,X,2,1,1,2,1,1,2,1,1,1,2,1\nE,X,1,X,1,X,1,1,X,1,1,1,1,1\nE,2,1,1,1,1,1,X,2,1,1,X,1,1\nE,2,1,1,1,1,1,1,X,1,X,X,X,1\nE,2,1,1,1,1,1,1,X,1,X,X,2,1\nE,X,2,1,1,2,1,X,1,1,1,1,1,1\nE,2,X,1,1,X,1,X,2,1,1,1,1,1\nE,2,X,1,1,X,1,1,X,1,X,1,X,1\nE,2,X,1,1,X,1,1,X,1,X,1,2,1\nE,1,1,1,1,X,1,1,2,1,2,1,1,1\nE,1,1,1,1,1,1,1,1,1,X,2,1,1\nE,2,1,2,1,1,1,1,1,1,X,1,1,1\nE,2,2,1,1,X,1,1,1,1,2,X,1,1\nE,2,X,X,1,1,1,1,1,1,X,1,1,1\nE,2,2,1,1,1,1,1,X,1,2,X,1,1\nE,2,X,1,1,2,1,1,X,1,X,X,1,1\nE,2,1,1,1,X,1,1,2,1,2,1,X,1\nE,2,1,1,1,X,1,1,2,1,2,1,2,1\nE,1,X,1,1,1,1,1,2,1,1,1,X,1\nE,1,X,1,1,1,1,1,2,1,1,1,2,1\nE,2,1,1,1,1,1,1,1,1,X,2,X,1\nE,2,1,1,1,1,1,1,1,1,X,2,2,1\nE,2,1,1,1,X,1,X,1,1,2,1,1,1\nE,1,X,1,1,1,1,X,1,1,1,1,1,1\nE,X,X,1,1,1,1,1,1,1,X,1,X,1\nE,X,X,1,1,1,1,1,1,1,X,1,2,1\nE,2,1,1,1,2,1,1,2,1,2,X,1,1\nE,1,1,1,1,X,1,2,1,1,1,1,1,1\nE,2,1,1,1,1,1,X,X,1,2,1,1,1\nE,2,2,X,1,X,1,1,2,1,1,1,1,1\nE,2,2,1,1,1,1,1,1,1,2,2,1,1\nE,2,X,1,1,2,1,1,1,1,X,2,1,1\nE,1,1,1,1,1,1,2,X,1,1,1,1,1\nE,X,1,1,1,1,1,2,2,1,1,1,1,1\nE,2,X,1,1,1,1,X,1,1,1,1,X,1\nE,2,X,1,1,1,1,X,1,1,1,1,2,1\nE,1,1,1,1,1,1,1,1,1,2,1,2,1\nE,1,1,1,1,1,1,1,1,1,2,1,X,1\nE,2,1,1,1,X,1,2,1,1,1,1,X,1\nE,2,1,1,1,X,1,2,1,1,1,1,2,1\nE,1,2,1,1,X,1,1,X,1,1,1,2,1\nE,1,2,1,1,X,1,1,X,1,1,1,X,1\nE,X,2,1,1,X,1,1,2,1,1,1,2,1\nE,X,2,1,1,X,1,1,2,1,1,1,X,1\nE,2,1,1,1,1,1,2,X,1,1,1,X,1\nE,2,1,1,1,1,1,2,X,1,1,1,2,1\nE,1,X,1,1,2,1,1,1,1,2,1,1,1\nE,1,2,X,1,1,1,1,1,1,1,1,1,1\nE,2,1,1,1,2,1,2,1,1,1,X,1,1\nE,X,2,1,1,X,1,X,1,1,1,1,1,1\nE,1,2,1,1,2,1,1,X,1,1,X,1,1\nE,X,2,1,1,2,1,1,2,1,1,X,1,1\nE,2,1,X,1,2,1,1,X,1,X,1,1,1\nE,X,2,1,1,1,1,X,X,1,1,1,1,1\nE,2,X,1,1,2,1,2,X,1,1,1,1,1\nE,2,X,1,1,2,1,1,1,1,2,1,X,1\nE,2,X,1,1,2,1,1,1,1,2,1,2,1\nE,2,2,X,1,1,1,1,1,1,1,1,2,1\nE,2,2,X,1,1,1,1,1,1,1,1,X,1\nE,2,X,1,1,X,1,1,X,1,X,X,1,1\nE,2,2,1,1,2,1,1,X,1,1,X,2,1\nE,2,2,1,1,2,1,1,X,1,1,X,X,1\nE,1,1,1,1,2,1,X,X,1,1,1,1,1\n",
         "system": "A"
       },
       "result": null
@@ -8616,7 +8642,7 @@
       "open": true,
       "closeDescription": "Europatipset v 48, stänger 2026-11-29 14:59",
       "regCloseTime": "2026-11-29T14:59:00+01:00",
-      "turnover": "452099,00",
+      "turnover": "554655,00",
       "comment": "Europatipset v. 2026-48",
       "modelCutoff": "2026-11-29",
       "events": [
@@ -8639,9 +8665,9 @@
             0.258
           ],
           "folk": [
-            0.54,
+            0.55,
             0.27,
-            0.19
+            0.18
           ],
           "model": [
             0.492,
@@ -8954,9 +8980,9 @@
             "value": false
           },
           "streckvarde": [
-            0.91,
+            0.89,
             1.02,
-            1.22
+            1.29
           ],
           "experts": [
             {
@@ -9038,11 +9064,11 @@
                 "Abdukodir Khusanov",
                 "Rúben Dias",
                 "Marc Guéhi",
-                "Nico O'Reilly",
+                "Joško Gvardiol",
                 "Elliot Anderson",
                 "Ayyoub Bouaddi",
                 "Iliman Ndiaye",
-                "Phil Foden",
+                "Enzo Fernández",
                 "Jérémy Doku",
                 "Erling Haaland"
               ],
@@ -9054,8 +9080,8 @@
                   "marketValue": 73829945
                 }
               ],
-              "missingValueShare": 0.074,
-              "starterValue": 928249019,
+              "missingValueShare": 0.071,
+              "starterValue": 970761940,
               "restDays": 4.9,
               "prevMatch": {
                 "date": "2026-11-24T20:00:00.000Z",
@@ -9088,7 +9114,7 @@
               "draws": 10,
               "awayWins": 23
             },
-            "fetchedAt": "2026-11-27T20:50:46.186Z"
+            "fetchedAt": "2026-11-28T08:50:42.273Z"
           },
           "refereeStreak": {
             "referee": "John Brooks",
@@ -9264,7 +9290,7 @@
             "Förväntade poäng (xP, ur xG): Arsenal 20,9 mot 28 verkliga (förväntad plats 2, verklig 1) · Manchester City 21,0 mot 22 verkliga (förväntad plats 1, verklig 3).",
             "Arsenal har fått 7,1 poäng mer än spelet motiverar (tur – kan vända).",
             "Förväntade mål 1,54 – 0,98; troligast 1-1, 1-0, 2-0.",
-            "Streckvärde på 2: vi 23 %, folket bara 19 %.",
+            "Streckvärde på 2: vi 23 %, folket bara 18 %.",
             "Inbördes (senaste 2): Man City 2-1 Arsenal · Arsenal 1-1 Man City.",
             "Streckfavorit utan seger: Manchester City har varit streckat som favorit 4 gånger denna säsong (i snitt 76 %) men inte vunnit 2 av dem (0 kryss, 2 förluster, 50 %). Förra säsongen: 4 av 16 (25 %).",
             "Elvorna är inte bekräftade än (FotMob visar senaste elvan).",
@@ -9289,9 +9315,9 @@
           "country": "England",
           "kickoff": "2026-11-29T15:05:00+01:00",
           "odds": [
-            3.85,
-            3.5,
-            2.1
+            3.95,
+            3.55,
+            2.04
           ],
           "marketSource": "Pinnacle",
           "market": [
@@ -9611,7 +9637,7 @@
           "verdict": {
             "sign": "1",
             "minOdds": 2.85,
-            "odds": 3.85,
+            "odds": 3.95,
             "value": true
           },
           "streckvarde": [
@@ -9710,7 +9736,7 @@
                 "Antonín Kinský",
                 "Pedro Porro",
                 "Jan Paul van Hecke",
-                "Marcos Senesi",
+                "Micky van de Ven",
                 "Destiny Udogie",
                 "Conor Gallagher",
                 "Mateus Fernandes",
@@ -9720,6 +9746,12 @@
                 "Dominic Solanke"
               ],
               "unavailable": [
+                {
+                  "name": "Lucas Bergvall",
+                  "type": "injury",
+                  "expectedReturn": "Doubtful",
+                  "marketValue": 55277923
+                },
                 {
                   "name": "Tosin Adarabioyo",
                   "type": "injury",
@@ -9757,8 +9789,8 @@
                   "marketValue": 23329241
                 }
               ],
-              "missingValueShare": 0.361,
-              "starterValue": 368922251,
+              "missingValueShare": 0.395,
+              "starterValue": 404180275,
               "restDays": 8,
               "prevMatch": {
                 "date": "2026-11-21T15:00:00.000Z",
@@ -9791,7 +9823,7 @@
               "draws": 5,
               "awayWins": 10
             },
-            "fetchedAt": "2026-11-27T20:50:46.222Z"
+            "fetchedAt": "2026-11-28T08:50:42.294Z"
           },
           "refereeStreak": {
             "referee": "Peter Bankes",
@@ -9921,7 +9953,7 @@
             "Elvorna är inte bekräftade än (FotMob visar senaste elvan).",
             "Sunderland saknar 5 spelare (Brian Brobbey, Habib Diarra, Daniel Ballard, Granit Xhaka), 41 % av startelvans + frånvarandes marknadsvärde.",
             "Sunderland har 2.8 dagars vila mot 8 för motståndaren (senast Europa League).",
-            "Tottenham saknar 6 spelare (Sávio, Xavi Simons, Mathys Tel, Wilson Odobert), 36 % av startelvans + frånvarandes marknadsvärde.",
+            "Tottenham saknar 7 spelare (Sávio, Lucas Bergvall, Xavi Simons, Mathys Tel), 40 % av startelvans + frånvarandes marknadsvärde.",
             "Domare: Peter Bankes."
           ],
           "systemPick": {
@@ -9952,9 +9984,9 @@
             0.177
           ],
           "folk": [
-            0.75,
+            0.74,
             0.15,
-            0.1
+            0.11
           ],
           "model": [
             0.604,
@@ -10267,9 +10299,9 @@
             "value": false
           },
           "streckvarde": [
-            0.81,
+            0.82,
             1.47,
-            1.75
+            1.59
           ],
           "experts": [
             {
@@ -10296,12 +10328,12 @@
               "formation": "4-2-3-1",
               "starters": [
                 "Bart Verbruggen",
-                "Jack Hinshelwood",
+                "Ferdi Kadıoğlu",
                 "Luka Vušković",
                 "Lewis Dunk",
                 "Olivier Boscagli",
-                "Pascal Groß",
                 "Chema Andrés",
+                "Pascal Groß",
                 "Diego Gómez",
                 "Yasin Ayari",
                 "Maxim De Cuyper",
@@ -10313,6 +10345,12 @@
                   "type": "suspension",
                   "expectedReturn": "Late November 2026",
                   "marketValue": 13114407
+                },
+                {
+                  "name": "Malick Junior Yalcouyé",
+                  "type": "injury",
+                  "expectedReturn": "Early January 2027",
+                  "marketValue": 17786963
                 },
                 {
                   "name": "Evan Ferguson",
@@ -10329,7 +10367,7 @@
                 {
                   "name": "Stefanos Tzimas",
                   "type": "injury",
-                  "expectedReturn": "Late November 2026",
+                  "expectedReturn": "Doubtful",
                   "marketValue": 24447115
                 },
                 {
@@ -10339,8 +10377,8 @@
                   "marketValue": 30899391
                 }
               ],
-              "missingValueShare": 0.217,
-              "starterValue": 384233800,
+              "missingValueShare": 0.247,
+              "starterValue": 378271711,
               "restDays": 2.8,
               "prevMatch": {
                 "date": "2026-11-26T17:45:00.000Z",
@@ -10364,9 +10402,9 @@
                 "Malick Thiaw",
                 "Daniel Burn",
                 "Lewis Hall",
-                "Sean Steur",
+                "Jacob Ramsey",
                 "Lewis Miley",
-                "Jacob Murphy",
+                "Anthony Elanga",
                 "Joseph Willock",
                 "Harvey Barnes",
                 "William Osula"
@@ -10385,8 +10423,8 @@
                   "marketValue": 17949602
                 }
               ],
-              "missingValueShare": 0.106,
-              "starterValue": 350841404,
+              "missingValueShare": 0.093,
+              "starterValue": 405670325,
               "restDays": 7.9,
               "prevMatch": {
                 "date": "2026-11-21T17:30:00.000Z",
@@ -10419,7 +10457,7 @@
               "draws": 8,
               "awayWins": 6
             },
-            "fetchedAt": "2026-11-27T20:50:46.172Z"
+            "fetchedAt": "2026-11-28T08:50:41.990Z"
           },
           "refereeStreak": {
             "referee": "Simon Hooper",
@@ -10579,14 +10617,14 @@
             "Förväntade poäng (xP, ur xG): Brighton 18,6 mot 22 verkliga (förväntad plats 4, verklig 2) · Newcastle 12,4 mot 13 verkliga (förväntad plats 16, verklig 13).",
             "Brighton har fått 3,4 poäng mer än spelet motiverar (tur – kan vända).",
             "Förväntade mål 2,08 – 1,05; troligast 1-1, 2-1, 2-0.",
-            "Svenska folket överstreckar 1 (75 % mot vår 60 %).",
-            "Streckvärde på 2: vi 18 %, folket bara 10 %.",
+            "Svenska folket överstreckar 1 (74 % mot vår 60 %).",
+            "Streckvärde på 2: vi 18 %, folket bara 11 %.",
             "Inbördes (senaste 2): Newcastle 3-1 Brighton · Brighton 2-1 Newcastle.",
             "Streckfavorit utan seger: Brighton har varit streckat som favorit 2 gånger denna säsong (i snitt 58 %) men inte vunnit 1 av dem (1 kryss, 0 förluster, 50 %). Förra säsongen: 5 av 9 (56 %).",
             "Elvorna är inte bekräftade än (FotMob visar senaste elvan).",
-            "Brighton saknar 5 spelare (Zadok Yohanna, Stefanos Tzimas, Evan Ferguson, Kaoru Mitoma), 22 % av startelvans + frånvarandes marknadsvärde.",
+            "Brighton saknar 6 spelare (Zadok Yohanna, Stefanos Tzimas, Evan Ferguson, Malick Junior Yalcouyé), 25 % av startelvans + frånvarandes marknadsvärde.",
             "Brighton har 2.8 dagars vila mot 7.9 för motståndaren (senast Conference League).",
-            "Newcastle saknar 2 spelare (Ewen Jaouen, Joelinton), 11 % av startelvans + frånvarandes marknadsvärde.",
+            "Newcastle saknar 2 spelare (Ewen Jaouen, Joelinton).",
             "Domare: Simon Hooper."
           ],
           "systemPick": {
@@ -10617,9 +10655,9 @@
             0.249
           ],
           "folk": [
-            0.52,
+            0.53,
             0.24,
-            0.24
+            0.23
           ],
           "model": [
             0.429,
@@ -10933,9 +10971,9 @@
             "value": false
           },
           "streckvarde": [
-            0.75,
+            0.73,
             1.08,
-            1.46
+            1.53
           ],
           "experts": [
             {
@@ -10962,15 +11000,15 @@
               "formation": "4-2-3-1",
               "starters": [
                 "Dean Henderson",
-                "Anan Khalaili",
+                "Jaydee Canvot",
                 "Axel Disasi",
                 "Chris Richards",
                 "Tyrick Mitchell",
                 "Quinten Timber",
                 "Adam Wharton",
-                "Dwight McNeil",
+                "Anan Khalaili",
                 "Daichi Kamada",
-                "Darío Osorio",
+                "Dwight McNeil",
                 "Jørgen Strand Larsen"
               ],
               "unavailable": [
@@ -11005,8 +11043,8 @@
                   "marketValue": 26666197
                 }
               ],
-              "missingValueShare": 0.289,
-              "starterValue": 335667222,
+              "missingValueShare": 0.275,
+              "starterValue": 361057297,
               "restDays": 2.8,
               "prevMatch": {
                 "date": "2026-11-26T20:00:00.000Z",
@@ -11031,10 +11069,10 @@
                 "Nobel Mendy",
                 "Elliot Stroud",
                 "Regan Slater",
-                "Sorba Thomas",
+                "Lucas Gourna-Douath",
                 "Mohamed Belloumi",
                 "Matt Crooks",
-                "Mohamed-Ali Cho",
+                "Sorba Thomas",
                 "Oli McBurnie"
               ],
               "unavailable": [
@@ -11069,14 +11107,20 @@
                   "marketValue": 20457698
                 },
                 {
+                  "name": "Joe Gelhardt",
+                  "type": "injury",
+                  "expectedReturn": "Mid December 2026",
+                  "marketValue": 17660800
+                },
+                {
                   "name": "Tim Iroegbunam",
                   "type": "injury",
                   "expectedReturn": "Late February 2027",
                   "marketValue": 19461895
                 }
               ],
-              "missingValueShare": 0.299,
-              "starterValue": 147955313,
+              "missingValueShare": 0.366,
+              "starterValue": 139899298,
               "restDays": 7,
               "prevMatch": {
                 "date": "2026-11-22T14:00:00.000Z",
@@ -11109,7 +11153,7 @@
               "draws": 5,
               "awayWins": 2
             },
-            "fetchedAt": "2026-11-27T20:50:46.579Z"
+            "fetchedAt": "2026-11-28T08:50:42.741Z"
           },
           "refereeStreak": {
             "referee": "Jarred Gillett",
@@ -11204,14 +11248,14 @@
             "Crystal Palace har fått 4,1 poäng mindre än spelet motiverar (otur – kan vända).",
             "Hull har fått 2,8 poäng mer än spelet motiverar (tur – kan vända).",
             "Förväntade mål 1,62 – 1,35; troligast 1-1, 2-1, 1-2.",
-            "Svenska folket överstreckar 1 (52 % mot vår 39 %).",
-            "Streckvärde på 2: vi 35 %, folket bara 24 %.",
+            "Svenska folket överstreckar 1 (53 % mot vår 39 %).",
+            "Streckvärde på 2: vi 35 %, folket bara 23 %.",
             "Domare Jarred Gillett: hemmalaget har vunnit bara 34 % av domarens 168 engelska ligamatcher – i sådana matcher har bortalaget vunnit oftare än oddsen sagt. Hull +3 procentenheter, Crystal Palace −2.",
             "Ny tränare: Crystal Palace spelar match 2 under Thomas Frank. Lag med ny tränare har vunnit mindre än oddsen sagt de fem första matcherna – Crystal Palace −2 procentenheter, krysset +1.",
             "Elvorna är inte bekräftade än (FotMob visar senaste elvan).",
-            "Crystal Palace saknar 5 spelare (Ismaïla Sarr, Yéremi Pino, Jean-Philippe Mateta, Chadi Riad), 29 % av startelvans + frånvarandes marknadsvärde.",
+            "Crystal Palace saknar 5 spelare (Ismaïla Sarr, Yéremi Pino, Jean-Philippe Mateta, Chadi Riad), 28 % av startelvans + frånvarandes marknadsvärde.",
             "Crystal Palace har 2.8 dagars vila mot 7 för motståndaren (senast Europa League).",
-            "Hull saknar 6 spelare (Ilyas Ansah, Tim Iroegbunam, Charlie Hughes, Hidemasa Morita), 30 % av startelvans + frånvarandes marknadsvärde.",
+            "Hull saknar 7 spelare (Ilyas Ansah, Tim Iroegbunam, Joe Gelhardt, Charlie Hughes), 37 % av startelvans + frånvarandes marknadsvärde.",
             "Domare: Jarred Gillett."
           ],
           "systemPick": {
@@ -11581,7 +11625,7 @@
             "lineupConfirmed": false,
             "home": {
               "fotmobTeam": "Fulham",
-              "formation": "4-3-3",
+              "formation": "4-2-3-1",
               "starters": [
                 "Bernd Leno",
                 "Kenny Tete",
@@ -11590,9 +11634,9 @@
                 "Ryan Sessegnon",
                 "Sander Berge",
                 "Shea Charles",
-                "Alex Iwobi",
                 "Oscar Bobb",
                 "Joshua King",
+                "Alex Iwobi",
                 "Rodrigo Muniz"
               ],
               "unavailable": [
@@ -11713,7 +11757,7 @@
               "draws": 5,
               "awayWins": 8
             },
-            "fetchedAt": "2026-11-27T20:50:46.662Z"
+            "fetchedAt": "2026-11-28T08:50:43.523Z"
           },
           "refereeStreak": {
             "referee": "Stuart Attwell",
@@ -11911,9 +11955,9 @@
             0.249
           ],
           "folk": [
-            0.48,
+            0.49,
             0.29,
-            0.23
+            0.22
           ],
           "model": [
             0.406,
@@ -12216,9 +12260,9 @@
             "value": false
           },
           "streckvarde": [
-            0.85,
+            0.83,
             1.05,
-            1.25
+            1.31
           ],
           "experts": [
             {
@@ -12410,7 +12454,7 @@
               "draws": 0,
               "awayWins": 2
             },
-            "fetchedAt": "2026-11-27T20:50:46.640Z"
+            "fetchedAt": "2026-11-28T08:50:43.266Z"
           },
           "refereeStreak": {
             "referee": "Maurizio Mariani",
@@ -12512,7 +12556,8 @@
             "Förväntade poäng (xP, ur xG): Como 19,4 mot 26 verkliga (förväntad plats 5, verklig 5) · Juventus 22,8 mot 21 verkliga (förväntad plats 3, verklig 6).",
             "Como har fått 6,6 poäng mer än spelet motiverar (tur – kan vända).",
             "Förväntade mål 1,24 – 1,01; troligast 1-1, 1-0, 0-0.",
-            "Streckvärde på 2: vi 29 %, folket bara 23 %.",
+            "Svenska folket överstreckar 1 (49 % mot vår 41 %).",
+            "Streckvärde på 2: vi 29 %, folket bara 22 %.",
             "Inbördes (senaste 2): Juventus 0-2 Como · Como 2-0 Juventus.",
             "Elvorna är inte bekräftade än (FotMob visar senaste elvan).",
             "Como saknar 7 spelare (Jesús Rodríguez, Assane Diao, Moise Kean, Jayden Addai), 39 % av startelvans + frånvarandes marknadsvärde.",
@@ -12538,7 +12583,7 @@
           "country": "Spanien",
           "kickoff": "2026-11-29T21:00:00+01:00",
           "odds": [
-            2.16,
+            2.15,
             3.75,
             3.4
           ],
@@ -12549,9 +12594,9 @@
             0.295
           ],
           "folk": [
-            0.65,
+            0.64,
             0.21,
-            0.14
+            0.15
           ],
           "model": [
             0.504,
@@ -12850,13 +12895,13 @@
           "verdict": {
             "sign": "1",
             "minOdds": 2.04,
-            "odds": 2.16,
+            "odds": 2.15,
             "value": true
           },
           "streckvarde": [
-            0.78,
+            0.79,
             1.15,
-            1.82
+            1.7
           ],
           "experts": [
             {
@@ -12880,26 +12925,26 @@
             "lineupConfirmed": false,
             "home": {
               "fotmobTeam": "Real Sociedad",
-              "formation": "4-4-2",
+              "formation": "4-2-3-1",
               "starters": [
                 "Alex Remiro",
                 "Héctor Fort",
                 "Igor Zubeldia",
-                "Mamadou Sarr",
+                "Jon Martín",
                 "Sergio Gómez",
-                "Luka Sučić",
-                "Jon Gorrotxategi",
+                "Beñat Turrientes",
                 "Carlos Soler",
-                "Gonçalo Guedes",
+                "Takefusa Kubo",
+                "Luka Sučić",
                 "Mikel Oyarzabal",
                 "Orri Óskarsson"
               ],
               "unavailable": [
                 {
-                  "name": "Ander Barrenetxea",
+                  "name": "Jon Aramburu",
                   "type": "injury",
-                  "expectedReturn": "Out for season",
-                  "marketValue": 19247675
+                  "expectedReturn": "Early December 2026",
+                  "marketValue": 18179262
                 },
                 {
                   "name": "Álvaro Odriozola",
@@ -12908,20 +12953,20 @@
                   "marketValue": 706883
                 },
                 {
-                  "name": "Jon Aramburu",
-                  "type": "injury",
-                  "expectedReturn": "Doubtful",
-                  "marketValue": 18179262
-                },
-                {
                   "name": "Yangel Herrera",
                   "type": "injury",
                   "expectedReturn": "Early December 2026",
                   "marketValue": 5068086
+                },
+                {
+                  "name": "Ander Barrenetxea",
+                  "type": "injury",
+                  "expectedReturn": "Out for season",
+                  "marketValue": 19247675
                 }
               ],
-              "missingValueShare": 0.203,
-              "starterValue": 169100690,
+              "missingValueShare": 0.196,
+              "starterValue": 177032061,
               "restDays": 3,
               "prevMatch": {
                 "date": "2026-11-26T20:00:00.000Z",
@@ -12954,12 +12999,6 @@
               ],
               "unavailable": [
                 {
-                  "name": "Miguel Sierra",
-                  "type": "injury",
-                  "expectedReturn": "Back in training",
-                  "marketValue": 9028669
-                },
-                {
                   "name": "José Ángel Carmona",
                   "type": "injury",
                   "expectedReturn": "Out for season",
@@ -12976,6 +13015,12 @@
                   "type": "injury",
                   "expectedReturn": "Out for season",
                   "marketValue": 2008865
+                },
+                {
+                  "name": "Miguel Sierra",
+                  "type": "injury",
+                  "expectedReturn": "Back in training",
+                  "marketValue": 9028669
                 }
               ],
               "missingValueShare": 0.182,
@@ -13012,7 +13057,7 @@
               "draws": 6,
               "awayWins": 14
             },
-            "fetchedAt": "2026-11-27T20:50:46.670Z"
+            "fetchedAt": "2026-11-28T08:50:43.431Z"
           },
           "refereeStreak": null,
           "streckFlop": null,
@@ -13027,8 +13072,8 @@
             "Förväntade poäng (xP, ur xG): Real Sociedad 17,5 mot 22 verkliga (förväntad plats 8, verklig 5) · Sevilla 17,7 mot 19 verkliga (förväntad plats 7, verklig 6).",
             "Real Sociedad har fått 4,5 poäng mer än spelet motiverar (tur – kan vända).",
             "Förväntade mål 1,88 – 1,30; troligast 1-1, 2-1, 2-0.",
-            "Svenska folket överstreckar 1 (65 % mot vår 50 %).",
-            "Streckvärde på 2: vi 26 %, folket bara 14 %.",
+            "Svenska folket överstreckar 1 (64 % mot vår 50 %).",
+            "Streckvärde på 2: vi 26 %, folket bara 15 %.",
             "Inbördes (senaste 2): Sevilla 1-0 Sociedad · Sociedad 2-1 Sevilla.",
             "Elvorna är inte bekräftade än (FotMob visar senaste elvan).",
             "Real Sociedad saknar 4 spelare (Ander Barrenetxea, Jon Aramburu, Yangel Herrera, Álvaro Odriozola), 20 % av startelvans + frånvarandes marknadsvärde.",
@@ -13064,9 +13109,9 @@
             0.308
           ],
           "folk": [
-            0.72,
+            0.71,
             0.15,
-            0.13
+            0.14
           ],
           "model": [
             0.522,
@@ -13369,9 +13414,9 @@
             "value": true
           },
           "streckvarde": [
-            0.73,
+            0.74,
             1.6,
-            1.83
+            1.7
           ],
           "experts": [
             {
@@ -13469,16 +13514,16 @@
               ],
               "unavailable": [
                 {
-                  "name": "Lucas Vázquez",
-                  "type": "injury",
-                  "expectedReturn": "About a week",
-                  "marketValue": 922146
-                },
-                {
                   "name": "Kennet Eichhorn",
                   "type": "injury",
                   "expectedReturn": "Late November 2026",
                   "marketValue": 27823734
+                },
+                {
+                  "name": "Lucas Vázquez",
+                  "type": "injury",
+                  "expectedReturn": "About a week",
+                  "marketValue": 922146
                 },
                 {
                   "name": "Martin Terrier",
@@ -13521,7 +13566,7 @@
               "draws": 6,
               "awayWins": 10
             },
-            "fetchedAt": "2026-11-27T20:50:46.668Z"
+            "fetchedAt": "2026-11-28T08:50:42.819Z"
           },
           "refereeStreak": {
             "referee": "Daniel Schlager",
@@ -13645,8 +13690,8 @@
             "Bayer Leverkusen har fått 2,0 poäng mer än spelet motiverar (tur – kan vända).",
             "Förväntade mål 1,90 – 1,23; troligast 1-1, 2-1, 2-0.",
             "Modellen tror mindre på 2 än oddsen (24 % mot 31 %).",
-            "Svenska folket överstreckar 1 (72 % mot vår 52 %).",
-            "Streckvärde på 2: vi 24 %, folket bara 13 %.",
+            "Svenska folket överstreckar 1 (71 % mot vår 52 %).",
+            "Streckvärde på 2: vi 24 %, folket bara 14 %.",
             "Inbördes (senaste 2): Dortmund 0-1 Leverkusen · Leverkusen 1-2 Dortmund.",
             "Elvorna är inte bekräftade än (FotMob visar senaste elvan).",
             "Dortmund saknar 4 spelare (Samuele Inácio, Giannis Konstantelias, Emre Can, Justin Lerma), 12 % av startelvans + frånvarandes marknadsvärde.",
@@ -13685,8 +13730,8 @@
           ],
           "folk": [
             0.53,
-            0.26,
-            0.21
+            0.25,
+            0.22
           ],
           "model": null,
           "basis": "none",
@@ -13716,8 +13761,8 @@
           },
           "streckvarde": [
             0.63,
-            1.28,
-            1.59
+            1.33,
+            1.52
           ],
           "experts": [
             {
@@ -13740,7 +13785,7 @@
             "Jämnt mellan lagen – FC Köpenhamn 33 % mot Midtjylland 33 %.",
             "Krysset ligger högt (33 %) – oavgjort är ett rimligt utfall.",
             "Svenska folket överstreckar 1 (53 % mot vår 33 %).",
-            "Streckvärde på 2: vi 33 %, folket bara 21 %."
+            "Streckvärde på 2: vi 33 %, folket bara 22 %."
           ],
           "systemPick": {
             "signs": "1X2",
@@ -13759,20 +13804,20 @@
           "country": "Sverige",
           "kickoff": "2026-11-29T15:00:00+01:00",
           "odds": [
-            11.5,
-            6.5,
-            1.27
+            9.5,
+            5.8,
+            1.33
           ],
           "marketSource": "Svenska Spel",
           "market": [
-            0.085,
-            0.15,
-            0.766
+            0.102,
+            0.167,
+            0.73
           ],
           "folk": [
             0.07,
-            0.12,
-            0.81
+            0.11,
+            0.82
           ],
           "model": [
             0.265,
@@ -13837,13 +13882,13 @@
           "verdict": {
             "sign": "2",
             "minOdds": 2.28,
-            "odds": 1.27,
+            "odds": 1.33,
             "value": false
           },
           "streckvarde": [
             3.79,
-            2.36,
-            0.56
+            2.58,
+            0.55
           ],
           "experts": [
             {
@@ -13954,7 +13999,7 @@
               "draws": 0,
               "awayWins": 4
             },
-            "fetchedAt": "2026-11-27T20:50:47.149Z"
+            "fetchedAt": "2026-11-28T08:50:44.761Z"
           },
           "refereeStreak": {
             "referee": "Fredrik Klitte",
@@ -14030,8 +14075,8 @@
             "Data utan odds: Hammarby 45 % – under spikkravet 55 %.",
             "Hammarby har ett övertag (45 %), men det är långt ifrån säkert.",
             "Förväntade mål 1,05 – 1,45; troligast 1-1, 0-1, 0-0.",
-            "Modellen tror mindre på 2 än oddsen (45 % mot 77 %).",
-            "Svenska folket överstreckar 2 (81 % mot vår 45 %).",
+            "Modellen tror mindre på 2 än oddsen (45 % mot 73 %).",
+            "Svenska folket överstreckar 2 (82 % mot vår 45 %).",
             "Streckvärde på 1: vi 27 %, folket bara 7 %.",
             "Elvorna är inte bekräftade än (FotMob visar senaste elvan).",
             "Hammarby saknar 2 spelare (Amin Boudri, Oliver Hagen), 12 % av startelvans + frånvarandes marknadsvärde.",
@@ -14054,15 +14099,15 @@
           "country": "Sverige",
           "kickoff": "2026-11-29T15:00:00+01:00",
           "odds": [
-            3.85,
-            4.1,
-            1.89
+            4.2,
+            4.25,
+            1.81
           ],
           "marketSource": "Svenska Spel",
           "market": [
-            0.252,
-            0.236,
-            0.512
+            0.232,
+            0.229,
+            0.539
           ],
           "folk": [
             0.22,
@@ -14132,7 +14177,7 @@
           "verdict": {
             "sign": "2",
             "minOdds": 2.87,
-            "odds": 1.89,
+            "odds": 1.81,
             "value": false
           },
           "streckvarde": [
@@ -14280,7 +14325,7 @@
               "draws": 8,
               "awayWins": 7
             },
-            "fetchedAt": "2026-11-27T20:50:47.140Z"
+            "fetchedAt": "2026-11-28T08:50:44.168Z"
           },
           "refereeStreak": {
             "referee": "Kristoffer Karlsson",
@@ -14396,7 +14441,7 @@
             "Jämnt mellan lagen – IFK Göteborg 35 % mot Sirius 36 %.",
             "Krysset ligger högt (29 %) – oavgjort är ett rimligt utfall.",
             "Förväntade mål 1,24 – 1,26; troligast 1-1, 0-1, 0-0.",
-            "Modellen tror mindre på 2 än oddsen (36 % mot 51 %).",
+            "Modellen tror mindre på 2 än oddsen (36 % mot 54 %).",
             "Svenska folket överstreckar 2 (56 % mot vår 36 %).",
             "Streckvärde på 1: vi 35 %, folket bara 22 %.",
             "Elvorna är inte bekräftade än (FotMob visar senaste elvan).",
@@ -14421,15 +14466,15 @@
           "country": "Sverige",
           "kickoff": "2026-11-29T15:00:00+01:00",
           "odds": [
-            2.04,
-            4,
-            3.5
+            1.94,
+            4.1,
+            3.75
           ],
           "marketSource": "Svenska Spel",
           "market": [
-            0.478,
-            0.244,
-            0.278
+            0.502,
+            0.238,
+            0.26
           ],
           "folk": [
             0.53,
@@ -14499,7 +14544,7 @@
           "verdict": {
             "sign": "1",
             "minOdds": 2.13,
-            "odds": 2.04,
+            "odds": 1.94,
             "value": false
           },
           "streckvarde": [
@@ -14616,7 +14661,7 @@
               "draws": 7,
               "awayWins": 12
             },
-            "fetchedAt": "2026-11-27T20:50:47.846Z"
+            "fetchedAt": "2026-11-28T08:50:44.045Z"
           },
           "refereeStreak": {
             "referee": "Glenn Nyberg",
@@ -14763,8 +14808,8 @@
             0.27
           ],
           "folk": [
-            0.42,
-            0.26,
+            0.43,
+            0.25,
             0.32
           ],
           "model": [
@@ -14834,8 +14879,8 @@
             "value": false
           },
           "streckvarde": [
-            0.98,
-            1.11,
+            0.96,
+            1.15,
             0.94
           ],
           "experts": [
@@ -14972,7 +15017,7 @@
               "draws": 4,
               "awayWins": 7
             },
-            "fetchedAt": "2026-11-27T20:50:48.401Z"
+            "fetchedAt": "2026-11-28T08:50:45.302Z"
           },
           "refereeStreak": {
             "referee": "Granit Maqedonci",
@@ -15090,23 +15135,23 @@
       ],
       "system": {
         "rows": 177147,
-        "hitAll": 0.004290039485429927,
+        "hitAll": 0.004286842954879955,
         "hitSingle": 0.000018787579105131234
       },
       "value": {
-        "ratio": 0.911,
+        "ratio": 0.932,
         "level": "high",
-        "text": "Omgången har högt värde: förväntad återbetalning från 13 rätt ≈ 91 % av insatsen (normalt 26–40 %) – jackpot ingår."
+        "text": "Omgången har högt värde: förväntad återbetalning från 13 rätt ≈ 93 % av insatsen (normalt 26–40 %) – jackpot ingår."
       },
       "reduced": {
         "gc": null,
         "rows": 500,
         "cost": 500,
         "rowPrice": 1,
-        "hitAll": 0.004290039485429927,
-        "expectedPayout": 106216.15864480096,
-        "expectedReturn": 455.6715145768854,
-        "minPayout": 30198.27237292089,
+        "hitAll": 0.004286842954879955,
+        "expectedPayout": 108741.5864798325,
+        "expectedReturn": 466.15810390353937,
+        "minPayout": 30041.110919213264,
         "grundRows": 177147,
         "rules": {
           "free": true,
@@ -15122,31 +15167,29 @@
           "utdVikt": 0
         },
         "rowList": [
-          "1112211122111",
           "11122111X2111",
+          "1112211122111",
           "1111111122111",
           "11111111X2111",
-          "11112X1122111",
           "11121111X2111",
           "1112111122111",
           "1112111112111",
           "1111X111X2111",
           "1111X11122111",
-          "1111221122111",
           "11112211X2111",
-          "111121112211X",
+          "1111221122111",
           "11122X1122111",
           "11122X11X2111",
           "111X2111X2111",
           "111X211122111",
           "11122111X2112",
           "1112211122112",
-          "1112X11122111",
           "1112X111X2111",
+          "1112X11122111",
           "1112X11112111",
-          "1112221112111",
           "1112221122111",
           "11122211X2111",
+          "1112221112111",
           "11122111X211X",
           "111221112211X",
           "111121111X111",
@@ -15156,32 +15199,33 @@
           "1X12111122111",
           "11111X11X2111",
           "11111X1122111",
-          "1111111122112",
           "11111111X2112",
+          "1111111122112",
           "11112111X1111",
           "1111211111111",
           "1111211121111",
+          "1111121112111",
           "1111121122111",
           "11111211X2111",
-          "1111121112111",
-          "1X122X1122111",
           "1X122X11X2111",
+          "1X122X1122111",
           "11112111X21X1",
           "11112111221X1",
-          "11111111X211X",
           "111111112211X",
+          "11111111X211X",
           "121121112X111",
-          "111221111X111",
+          "12112111XX111",
           "11122111XX111",
+          "111221111X111",
           "111221112X111",
           "X111211122111",
           "X1112111X2111",
           "1X12211122112",
+          "11121X11X2111",
           "11121X1112111",
           "11121X1122111",
-          "11121X11X2111",
-          "1X12X111X2111",
           "1X12X11122111",
+          "1X12X111X2111",
           "11112X1122112",
           "11112X11X2112",
           "111X111122111",
@@ -15189,21 +15233,21 @@
           "111X111112111",
           "1111XX1122111",
           "1111XX11X2111",
-          "11121111X2112",
-          "1112111122112",
           "1112111112112",
-          "1X122211X2111",
+          "1112111122112",
+          "11121111X2112",
           "1X12221122111",
-          "1211211121111",
+          "1X122211X2111",
           "12112111X1111",
-          "1X122111X211X",
+          "1211211121111",
           "1X1221112211X",
+          "1X122111X211X",
           "1X1121111X111",
-          "1X1121112X111",
           "1X112111XX111",
-          "1112211111111",
-          "11122111X1111",
+          "1X1121112X111",
           "1112211121111",
+          "11122111X1111",
+          "1112211111111",
           "1111X11122112",
           "1111X111X2112",
           "11112X112211X",
@@ -15211,26 +15255,27 @@
           "11121211X2111",
           "1112121122111",
           "1112121112111",
-          "1X111X1122111",
           "1X111X11X2111",
+          "1X111X1122111",
           "11122111X21X1",
           "11122111221X1",
           "11122111121X1",
           "111211111211X",
-          "11121111X211X",
           "111211112211X",
-          "12122111XX111",
+          "11121111X211X",
           "121221112X111",
+          "121221111X111",
+          "12122111XX111",
           "11112211X2112",
           "1111221122112",
+          "11111111XX111",
           "111111111X111",
           "111111112X111",
-          "11111111XX111",
           "1111X211X2111",
-          "1111X21122111",
           "1111X21112111",
-          "12121X1122111",
+          "1111X21122111",
           "12121X11X2111",
+          "12121X1122111",
           "1X11111122112",
           "1111X111X211X",
           "1111X1112211X",
@@ -15245,32 +15290,32 @@
           "1X11211121111",
           "1X11211111111",
           "1X112111X1111",
-          "11122X11X2112",
-          "11122X1112112",
           "11122X1122112",
+          "11122X1112112",
+          "11122X11X2112",
           "11112211X211X",
           "111122112211X",
           "1212111122112",
-          "1X111211X2111",
           "1X11121122111",
+          "1X111211X2111",
           "11112111X2121",
           "1111211122121",
-          "1112XX11X2111",
-          "1112XX1112111",
           "1112XX1122111",
+          "1112XX1112111",
+          "1112XX11X2111",
           "111X2111X2112",
           "111X211122112",
           "1X111111X211X",
           "1X1111112211X",
           "12122111X1111",
-          "1212211111111",
           "1212211121111",
-          "111XX111X2111",
+          "1212211111111",
           "111XX11122111",
           "111XX11112111",
+          "111XX111X2111",
+          "1111111121111",
           "1111111111111",
           "11111111X1111",
-          "1111111121111",
           "1X1221111X111",
           "1X1221112X111",
           "1X122111XX111",
@@ -15278,277 +15323,281 @@
           "12121211X2111",
           "111121X122111",
           "111121X1X2111",
-          "1112X11112112",
-          "1112X11122112",
           "1112X111X2112",
-          "11122X11X211X",
-          "11122X111211X",
+          "1112X11122112",
+          "1112X11112112",
           "11122X112211X",
-          "12121111X211X",
+          "11122X111211X",
+          "11122X11X211X",
           "121211112211X",
-          "11112X111X111",
+          "12121111X211X",
           "11112X11XX111",
+          "11112X111X111",
           "11112X112X111",
+          "111X221112111",
           "111X221122111",
           "111X2211X2111",
-          "111X221112111",
-          "1X121X11X2111",
           "1X121X1112111",
           "1X121X1122111",
+          "1X121X11X2111",
+          "11111111221X1",
           "11111111X21X1",
           "11111111121X1",
-          "11111111221X1",
-          "121111112X111",
           "12111111XX111",
+          "121111111X111",
+          "121111112X111",
           "2111211122111",
           "21112111X2111",
-          "1112221122112",
           "11122211X2112",
           "1112221112112",
+          "1112221122112",
           "111X21112211X",
           "111X2111X211X",
           "111211111X111",
           "111211112X111",
           "11121111XX111",
-          "1X1X1111X2111",
           "1X1X111122111",
+          "1X1X1111X2111",
           "1112X21122111",
           "1112X21112111",
           "1112X211X2111",
           "1X11XX1122111",
           "1X11XX11X2111",
-          "111121111X112",
           "111121112X112",
           "11112111XX112",
-          "X111111112111",
-          "X111111122111",
+          "111121111X112",
           "X1111111X2111",
+          "X111111122111",
+          "X111111112111",
           "1X12111122112",
           "1X121111X2112",
+          "1111211X22111",
           "1111211X12111",
           "1111211XX2111",
-          "1111211X22111",
-          "1112X111X211X",
           "1112X1111211X",
+          "1112X111X211X",
           "1112X1112211X",
-          "1112212112111",
           "1112212122111",
+          "1112212112111",
           "11122121X2111",
-          "1111211222111",
-          "1111211212111",
           "11112112X2111",
+          "1111211212111",
+          "1111211222111",
           "1111X1112X111",
           "1111X1111X111",
           "1111X111XX111",
-          "11111X1112112",
-          "11111X1122112",
           "11111X11X2112",
-          "1X12211121111",
+          "11111X1122112",
+          "11111X1112112",
           "1X122111X1111",
+          "1X12211121111",
           "1X12211111111",
           "1212XX1122111",
           "1212XX11X2111",
           "1X11X11122112",
           "11122211X211X",
-          "111222112211X",
           "111222111211X",
+          "111222112211X",
           "1X112X112211X",
+          "111122112X111",
           "11112211XX111",
           "111122111X111",
-          "111122112X111",
-          "1X12121112111",
           "1X121211X2111",
           "1X12121122111",
+          "1X12121112111",
           "1112211112121",
-          "11122111X2121",
           "1112211122121",
+          "11122111X2121",
           "11112X1121111",
-          "11112X1111111",
           "11112X11X1111",
-          "1211111111111",
+          "11112X1111111",
           "12111111X1111",
           "1211111121111",
+          "1211111111111",
+          "111121111X11X",
           "111121112X11X",
           "11112111XX11X",
-          "111121111X11X",
-          "1X122111X21X1",
           "1X122111221X1",
+          "1X122111X21X1",
           "1X121111X211X",
-          "1X1211111211X",
           "1X1211112211X",
+          "1X1211111211X",
           "1X11221122112",
           "1X111111XX111",
           "1X1111111X111",
           "1X1111112X111",
-          "1112111121111",
           "1112111111111",
+          "1112111121111",
           "11121111X1111",
-          "1X11X21122111",
+          "12122X112211X",
           "1X11X211X2111",
-          "11112X11X21X1",
+          "1X11X21122111",
           "11112X11221X1",
+          "11112X11X21X1",
           "11111X11X211X",
-          "11111X111211X",
           "11111X112211X",
+          "11111X111211X",
           "12112X112X111",
           "12112X11XX111",
-          "111221X112111",
           "111221X122111",
+          "111221X112111",
           "111221X1X2111",
           "11112111X1112",
-          "1111211111112",
           "1111211121112",
-          "1X11X1112211X",
+          "1111211111112",
           "1X11X111X211X",
+          "1X11X1112211X",
           "XX12211122111",
           "XX122111X2111",
           "1X112121X2111",
           "1X11212122111",
           "1212221122112",
+          "11122X112X111",
           "11122X111X111",
           "11122X11XX111",
-          "11122X112X111",
-          "11121111121X1",
           "11121111X21X1",
+          "11121111121X1",
           "11121111221X1",
           "1X1X2X1122111",
           "1X1X2X11X2111",
-          "121211112X111",
           "12121111XX111",
           "121211111X111",
-          "1111121122112",
+          "121211112X111",
           "11111211X2112",
+          "1111121122112",
           "1111121112112",
           "21122111X2111",
           "2112211112111",
           "2112211122111",
-          "1111X111X1111",
           "1111X11111111",
           "1111X11121111",
+          "1111X111X1111",
           "1212X211X2111",
           "1212X21122111",
-          "X1112X11X2111",
           "X1112X1122111",
-          "1X122X11X2112",
+          "X1112X11X2111",
           "1X122X1122112",
-          "11112111X21X2",
+          "1X122X11X2112",
           "11112111221X2",
-          "121121112X112",
+          "11112111X21X2",
           "12112111XX112",
-          "1X112211X211X",
+          "121121112X112",
           "1X1122112211X",
-          "111X21111X111",
+          "1X112211X211X",
           "111X2111XX111",
+          "111X21111X111",
           "111X21112X111",
           "1212X1112211X",
-          "12122121X2111",
+          "1212X111X211X",
           "1212212122111",
+          "12122121X2111",
           "1111221121111",
           "1111221111111",
           "11112211X1111",
-          "1X12XX11X2111",
-          "1X12XX1112111",
           "1X12XX1122111",
-          "1111X111221X1",
+          "1X12XX1112111",
+          "1X12XX11X2111",
           "1111X111121X1",
           "1111X111X21X1",
+          "1111X111221X1",
           "11122111XX112",
-          "111221112X112",
           "111221111X112",
-          "1211X1112X111",
+          "111221112X112",
           "1211X111XX111",
+          "1211X1112X111",
+          "X1121111X2111",
           "X112111112111",
           "X112111122111",
-          "X1121111X2111",
+          "11111121X2111",
           "1111112112111",
           "1111112122111",
-          "11111121X2111",
           "1X1X211122112",
+          "1112211XX2111",
           "1112211X12111",
           "1112211X22111",
-          "1112211XX2111",
-          "111X1X11X2111",
           "111X1X1112111",
           "111X1X1122111",
+          "111X1X11X2111",
           "11112111X111X",
           "111121112111X",
           "111121111111X",
-          "1112211222111",
-          "1112211212111",
           "11122112X2111",
-          "X1112111X2112",
+          "1112211212111",
+          "1112211222111",
           "X111211122112",
-          "1112X111XX111",
+          "X1112111X2112",
           "1112X1112X111",
           "1112X1111X111",
-          "121222112211X",
+          "1112X111XX111",
           "12122211X211X",
+          "121222112211X",
           "1X1XX111X2111",
           "1X1XX11122111",
-          "1X11111111111",
-          "1X111111X1111",
           "1X11111121111",
+          "1X111111X1111",
+          "1X11111111111",
           "11121X1112112",
           "11121X11X2112",
           "11121X1122112",
-          "11112211121X1",
-          "11112211221X1",
           "11112211X21X1",
-          "111112112211X",
+          "11112211221X1",
+          "11112211121X1",
           "111112111211X",
+          "111112112211X",
           "11111211X211X",
-          "121122112X111",
           "12112211XX111",
-          "1X1121X1X2111",
+          "121122111X111",
+          "121122112X111",
           "1X1121X122111",
-          "X111X11112111",
           "X111X11122111",
           "X111X111X2111",
-          "1X12X111X2112",
           "1X12X11122112",
+          "1X12X111X2112",
           "12112X1121111",
-          "12112X1111111",
           "12112X11X1111",
-          "1111111112121",
-          "1111111122121",
+          "12112X1111111",
           "11111111X2121",
-          "1X122X112211X",
+          "1111111122121",
+          "1111111112121",
           "1X122X11X211X",
+          "1X122X111211X",
+          "1X122X112211X",
           "11112111X21XX",
           "11112111221XX",
-          "121121112X11X",
           "12112111XX11X",
-          "11122211XX111",
+          "121121112X11X",
           "111222112X111",
+          "11122211XX111",
           "111222111X111",
-          "1X112X111X111",
           "1X112X11XX111",
+          "1X112X111X111",
           "1X112X112X111",
+          "111X111112112",
           "111X1111X2112",
           "111X111122112",
-          "111X111112112",
           "1X1X2211X2111",
           "1X1X221122111",
           "1X111111X21X1",
           "1X111111221X1",
           "2X11211122111",
-          "11122X1121111",
           "11122X11X1111",
+          "11122X1121111",
           "11122X1111111",
-          "1111XX1122112",
           "1111XX1112112",
           "1111XX11X2112",
-          "1212111121111",
+          "1111XX1122112",
           "12121111X1111",
+          "1212111121111",
           "1212111111111",
+          "111221111X11X",
           "11122111XX11X",
           "111221112X11X",
-          "111221111X11X",
           "X111221122111",
           "X111221112111",
           "X1112211X2111",
           "1X12221122112",
           "1X122211X2112",
+          "1X12221112112",
           "1X1X2111X211X",
           "1X1X21112211X",
           "1X1211112X111",
@@ -15556,72 +15605,68 @@
           "1X121111XX111",
           "121221X122111",
           "1211211121112",
-          "12112111X1112",
           "1211211111112",
+          "12112111X1112",
           "X11121112211X",
           "X1112111X211X",
-          "111111X112111",
           "111111X1X2111",
           "111111X122111",
+          "111111X112111",
           "111X2111X1111",
-          "111X211121111",
           "111X211111111",
+          "111X211121111",
           "1X12X21122111",
           "1X12X211X2111",
           "1X12X21112111",
-          "11122X11121X1",
           "11122X11X21X1",
           "11122X11221X1",
+          "11122X11121X1",
           "11121X11X211X",
-          "11121X112211X",
           "11121X111211X",
+          "11121X112211X",
           "12122X111X111",
           "12122X11XX111",
           "12122X112X111",
+          "1X1121112X112",
           "1X1121111X112",
           "1X112111XX112",
-          "1X1121112X112",
-          "XX11111122111",
           "XX111111X2111",
-          "12121111X21X1",
+          "XX11111122111",
           "12121111221X1",
+          "12121111X21X1",
           "11111X112X111",
           "11111X11XX111",
           "11111X111X111",
-          "1X11211XX2111",
           "1X11211X22111",
+          "1X11211XX2111",
+          "111X1211X2111",
           "111X121122111",
           "111X121112111",
-          "111X1211X2111",
           "2212211122111",
-          "1112211111112",
           "1112211121112",
           "11122111X1112",
-          "1211X11111111",
-          "1211X111X1111",
+          "1112211111112",
           "1211X11121111",
-          "2111111112111",
+          "1211X111X1111",
+          "1211X11111111",
           "2111111122111",
           "21111111X2111",
-          "1X12X111X211X",
+          "2111111112111",
           "1X12X1111211X",
+          "1X12X111X211X",
           "1X12X1112211X",
-          "1X12212112111",
           "1X122121X2111",
           "1X12212122111",
-          "1X11211222111",
+          "1X12212112111",
           "1X112112X2111",
-          "1X11X1111X111",
-          "1X11X1112X111",
+          "1X11211222111",
           "1X11X111XX111",
-          "111X2111121X1",
+          "1X11X1112X111",
+          "1X11X1111X111",
           "111X2111X21X1",
+          "111X2111121X1",
           "111X2111221X1",
-          "1112121122112",
-          "11121211X2112",
-          "1112121112112",
-          "111X11112211X",
-          "111X1111X211X"
+          "1112121122112"
         ],
         "picks": [
           {
@@ -15730,7 +15775,7 @@
           }
         ],
         "relaxed": [],
-        "egnaRader": "Europatipset\nE,1,1,1,2,2,1,1,1,2,2,1,1,1\nE,1,1,1,2,2,1,1,1,X,2,1,1,1\nE,1,1,1,1,1,1,1,1,2,2,1,1,1\nE,1,1,1,1,1,1,1,1,X,2,1,1,1\nE,1,1,1,1,2,X,1,1,2,2,1,1,1\nE,1,1,1,2,1,1,1,1,X,2,1,1,1\nE,1,1,1,2,1,1,1,1,2,2,1,1,1\nE,1,1,1,2,1,1,1,1,1,2,1,1,1\nE,1,1,1,1,X,1,1,1,X,2,1,1,1\nE,1,1,1,1,X,1,1,1,2,2,1,1,1\nE,1,1,1,1,2,2,1,1,2,2,1,1,1\nE,1,1,1,1,2,2,1,1,X,2,1,1,1\nE,1,1,1,1,2,1,1,1,2,2,1,1,X\nE,1,1,1,2,2,X,1,1,2,2,1,1,1\nE,1,1,1,2,2,X,1,1,X,2,1,1,1\nE,1,1,1,X,2,1,1,1,X,2,1,1,1\nE,1,1,1,X,2,1,1,1,2,2,1,1,1\nE,1,1,1,2,2,1,1,1,X,2,1,1,2\nE,1,1,1,2,2,1,1,1,2,2,1,1,2\nE,1,1,1,2,X,1,1,1,2,2,1,1,1\nE,1,1,1,2,X,1,1,1,X,2,1,1,1\nE,1,1,1,2,X,1,1,1,1,2,1,1,1\nE,1,1,1,2,2,2,1,1,1,2,1,1,1\nE,1,1,1,2,2,2,1,1,2,2,1,1,1\nE,1,1,1,2,2,2,1,1,X,2,1,1,1\nE,1,1,1,2,2,1,1,1,X,2,1,1,X\nE,1,1,1,2,2,1,1,1,2,2,1,1,X\nE,1,1,1,1,2,1,1,1,1,X,1,1,1\nE,1,1,1,1,2,1,1,1,2,X,1,1,1\nE,1,1,1,1,2,1,1,1,X,X,1,1,1\nE,1,X,1,2,1,1,1,1,X,2,1,1,1\nE,1,X,1,2,1,1,1,1,2,2,1,1,1\nE,1,1,1,1,1,X,1,1,X,2,1,1,1\nE,1,1,1,1,1,X,1,1,2,2,1,1,1\nE,1,1,1,1,1,1,1,1,2,2,1,1,2\nE,1,1,1,1,1,1,1,1,X,2,1,1,2\nE,1,1,1,1,2,1,1,1,X,1,1,1,1\nE,1,1,1,1,2,1,1,1,1,1,1,1,1\nE,1,1,1,1,2,1,1,1,2,1,1,1,1\nE,1,1,1,1,1,2,1,1,2,2,1,1,1\nE,1,1,1,1,1,2,1,1,X,2,1,1,1\nE,1,1,1,1,1,2,1,1,1,2,1,1,1\nE,1,X,1,2,2,X,1,1,2,2,1,1,1\nE,1,X,1,2,2,X,1,1,X,2,1,1,1\nE,1,1,1,1,2,1,1,1,X,2,1,X,1\nE,1,1,1,1,2,1,1,1,2,2,1,X,1\nE,1,1,1,1,1,1,1,1,X,2,1,1,X\nE,1,1,1,1,1,1,1,1,2,2,1,1,X\nE,1,2,1,1,2,1,1,1,2,X,1,1,1\nE,1,1,1,2,2,1,1,1,1,X,1,1,1\nE,1,1,1,2,2,1,1,1,X,X,1,1,1\nE,1,1,1,2,2,1,1,1,2,X,1,1,1\nE,X,1,1,1,2,1,1,1,2,2,1,1,1\nE,X,1,1,1,2,1,1,1,X,2,1,1,1\nE,1,X,1,2,2,1,1,1,2,2,1,1,2\nE,1,1,1,2,1,X,1,1,1,2,1,1,1\nE,1,1,1,2,1,X,1,1,2,2,1,1,1\nE,1,1,1,2,1,X,1,1,X,2,1,1,1\nE,1,X,1,2,X,1,1,1,X,2,1,1,1\nE,1,X,1,2,X,1,1,1,2,2,1,1,1\nE,1,1,1,1,2,X,1,1,2,2,1,1,2\nE,1,1,1,1,2,X,1,1,X,2,1,1,2\nE,1,1,1,X,1,1,1,1,2,2,1,1,1\nE,1,1,1,X,1,1,1,1,X,2,1,1,1\nE,1,1,1,X,1,1,1,1,1,2,1,1,1\nE,1,1,1,1,X,X,1,1,2,2,1,1,1\nE,1,1,1,1,X,X,1,1,X,2,1,1,1\nE,1,1,1,2,1,1,1,1,X,2,1,1,2\nE,1,1,1,2,1,1,1,1,2,2,1,1,2\nE,1,1,1,2,1,1,1,1,1,2,1,1,2\nE,1,X,1,2,2,2,1,1,X,2,1,1,1\nE,1,X,1,2,2,2,1,1,2,2,1,1,1\nE,1,2,1,1,2,1,1,1,2,1,1,1,1\nE,1,2,1,1,2,1,1,1,X,1,1,1,1\nE,1,X,1,2,2,1,1,1,X,2,1,1,X\nE,1,X,1,2,2,1,1,1,2,2,1,1,X\nE,1,X,1,1,2,1,1,1,1,X,1,1,1\nE,1,X,1,1,2,1,1,1,2,X,1,1,1\nE,1,X,1,1,2,1,1,1,X,X,1,1,1\nE,1,1,1,2,2,1,1,1,1,1,1,1,1\nE,1,1,1,2,2,1,1,1,X,1,1,1,1\nE,1,1,1,2,2,1,1,1,2,1,1,1,1\nE,1,1,1,1,X,1,1,1,2,2,1,1,2\nE,1,1,1,1,X,1,1,1,X,2,1,1,2\nE,1,1,1,1,2,X,1,1,2,2,1,1,X\nE,1,1,1,1,2,X,1,1,X,2,1,1,X\nE,1,1,1,2,1,2,1,1,X,2,1,1,1\nE,1,1,1,2,1,2,1,1,2,2,1,1,1\nE,1,1,1,2,1,2,1,1,1,2,1,1,1\nE,1,X,1,1,1,X,1,1,2,2,1,1,1\nE,1,X,1,1,1,X,1,1,X,2,1,1,1\nE,1,1,1,2,2,1,1,1,X,2,1,X,1\nE,1,1,1,2,2,1,1,1,2,2,1,X,1\nE,1,1,1,2,2,1,1,1,1,2,1,X,1\nE,1,1,1,2,1,1,1,1,1,2,1,1,X\nE,1,1,1,2,1,1,1,1,X,2,1,1,X\nE,1,1,1,2,1,1,1,1,2,2,1,1,X\nE,1,2,1,2,2,1,1,1,X,X,1,1,1\nE,1,2,1,2,2,1,1,1,2,X,1,1,1\nE,1,1,1,1,2,2,1,1,X,2,1,1,2\nE,1,1,1,1,2,2,1,1,2,2,1,1,2\nE,1,1,1,1,1,1,1,1,1,X,1,1,1\nE,1,1,1,1,1,1,1,1,2,X,1,1,1\nE,1,1,1,1,1,1,1,1,X,X,1,1,1\nE,1,1,1,1,X,2,1,1,X,2,1,1,1\nE,1,1,1,1,X,2,1,1,2,2,1,1,1\nE,1,1,1,1,X,2,1,1,1,2,1,1,1\nE,1,2,1,2,1,X,1,1,2,2,1,1,1\nE,1,2,1,2,1,X,1,1,X,2,1,1,1\nE,1,X,1,1,1,1,1,1,2,2,1,1,2\nE,1,1,1,1,X,1,1,1,X,2,1,1,X\nE,1,1,1,1,X,1,1,1,2,2,1,1,X\nE,X,1,1,2,2,1,1,1,1,2,1,1,1\nE,X,1,1,2,2,1,1,1,2,2,1,1,1\nE,X,1,1,2,2,1,1,1,X,2,1,1,1\nE,1,1,1,1,2,1,2,1,X,2,1,1,1\nE,1,1,1,1,2,1,2,1,2,2,1,1,1\nE,1,1,1,1,2,1,2,1,1,2,1,1,1\nE,1,1,1,X,2,X,1,1,2,2,1,1,1\nE,1,1,1,X,2,X,1,1,X,2,1,1,1\nE,1,X,1,1,2,1,1,1,2,1,1,1,1\nE,1,X,1,1,2,1,1,1,1,1,1,1,1\nE,1,X,1,1,2,1,1,1,X,1,1,1,1\nE,1,1,1,2,2,X,1,1,X,2,1,1,2\nE,1,1,1,2,2,X,1,1,1,2,1,1,2\nE,1,1,1,2,2,X,1,1,2,2,1,1,2\nE,1,1,1,1,2,2,1,1,X,2,1,1,X\nE,1,1,1,1,2,2,1,1,2,2,1,1,X\nE,1,2,1,2,1,1,1,1,2,2,1,1,2\nE,1,X,1,1,1,2,1,1,X,2,1,1,1\nE,1,X,1,1,1,2,1,1,2,2,1,1,1\nE,1,1,1,1,2,1,1,1,X,2,1,2,1\nE,1,1,1,1,2,1,1,1,2,2,1,2,1\nE,1,1,1,2,X,X,1,1,X,2,1,1,1\nE,1,1,1,2,X,X,1,1,1,2,1,1,1\nE,1,1,1,2,X,X,1,1,2,2,1,1,1\nE,1,1,1,X,2,1,1,1,X,2,1,1,2\nE,1,1,1,X,2,1,1,1,2,2,1,1,2\nE,1,X,1,1,1,1,1,1,X,2,1,1,X\nE,1,X,1,1,1,1,1,1,2,2,1,1,X\nE,1,2,1,2,2,1,1,1,X,1,1,1,1\nE,1,2,1,2,2,1,1,1,1,1,1,1,1\nE,1,2,1,2,2,1,1,1,2,1,1,1,1\nE,1,1,1,X,X,1,1,1,X,2,1,1,1\nE,1,1,1,X,X,1,1,1,2,2,1,1,1\nE,1,1,1,X,X,1,1,1,1,2,1,1,1\nE,1,1,1,1,1,1,1,1,1,1,1,1,1\nE,1,1,1,1,1,1,1,1,X,1,1,1,1\nE,1,1,1,1,1,1,1,1,2,1,1,1,1\nE,1,X,1,2,2,1,1,1,1,X,1,1,1\nE,1,X,1,2,2,1,1,1,2,X,1,1,1\nE,1,X,1,2,2,1,1,1,X,X,1,1,1\nE,1,2,1,2,1,2,1,1,2,2,1,1,1\nE,1,2,1,2,1,2,1,1,X,2,1,1,1\nE,1,1,1,1,2,1,X,1,2,2,1,1,1\nE,1,1,1,1,2,1,X,1,X,2,1,1,1\nE,1,1,1,2,X,1,1,1,1,2,1,1,2\nE,1,1,1,2,X,1,1,1,2,2,1,1,2\nE,1,1,1,2,X,1,1,1,X,2,1,1,2\nE,1,1,1,2,2,X,1,1,X,2,1,1,X\nE,1,1,1,2,2,X,1,1,1,2,1,1,X\nE,1,1,1,2,2,X,1,1,2,2,1,1,X\nE,1,2,1,2,1,1,1,1,X,2,1,1,X\nE,1,2,1,2,1,1,1,1,2,2,1,1,X\nE,1,1,1,1,2,X,1,1,1,X,1,1,1\nE,1,1,1,1,2,X,1,1,X,X,1,1,1\nE,1,1,1,1,2,X,1,1,2,X,1,1,1\nE,1,1,1,X,2,2,1,1,2,2,1,1,1\nE,1,1,1,X,2,2,1,1,X,2,1,1,1\nE,1,1,1,X,2,2,1,1,1,2,1,1,1\nE,1,X,1,2,1,X,1,1,X,2,1,1,1\nE,1,X,1,2,1,X,1,1,1,2,1,1,1\nE,1,X,1,2,1,X,1,1,2,2,1,1,1\nE,1,1,1,1,1,1,1,1,X,2,1,X,1\nE,1,1,1,1,1,1,1,1,1,2,1,X,1\nE,1,1,1,1,1,1,1,1,2,2,1,X,1\nE,1,2,1,1,1,1,1,1,2,X,1,1,1\nE,1,2,1,1,1,1,1,1,X,X,1,1,1\nE,2,1,1,1,2,1,1,1,2,2,1,1,1\nE,2,1,1,1,2,1,1,1,X,2,1,1,1\nE,1,1,1,2,2,2,1,1,2,2,1,1,2\nE,1,1,1,2,2,2,1,1,X,2,1,1,2\nE,1,1,1,2,2,2,1,1,1,2,1,1,2\nE,1,1,1,X,2,1,1,1,2,2,1,1,X\nE,1,1,1,X,2,1,1,1,X,2,1,1,X\nE,1,1,1,2,1,1,1,1,1,X,1,1,1\nE,1,1,1,2,1,1,1,1,2,X,1,1,1\nE,1,1,1,2,1,1,1,1,X,X,1,1,1\nE,1,X,1,X,1,1,1,1,X,2,1,1,1\nE,1,X,1,X,1,1,1,1,2,2,1,1,1\nE,1,1,1,2,X,2,1,1,2,2,1,1,1\nE,1,1,1,2,X,2,1,1,1,2,1,1,1\nE,1,1,1,2,X,2,1,1,X,2,1,1,1\nE,1,X,1,1,X,X,1,1,2,2,1,1,1\nE,1,X,1,1,X,X,1,1,X,2,1,1,1\nE,1,1,1,1,2,1,1,1,1,X,1,1,2\nE,1,1,1,1,2,1,1,1,2,X,1,1,2\nE,1,1,1,1,2,1,1,1,X,X,1,1,2\nE,X,1,1,1,1,1,1,1,1,2,1,1,1\nE,X,1,1,1,1,1,1,1,2,2,1,1,1\nE,X,1,1,1,1,1,1,1,X,2,1,1,1\nE,1,X,1,2,1,1,1,1,2,2,1,1,2\nE,1,X,1,2,1,1,1,1,X,2,1,1,2\nE,1,1,1,1,2,1,1,X,1,2,1,1,1\nE,1,1,1,1,2,1,1,X,X,2,1,1,1\nE,1,1,1,1,2,1,1,X,2,2,1,1,1\nE,1,1,1,2,X,1,1,1,X,2,1,1,X\nE,1,1,1,2,X,1,1,1,1,2,1,1,X\nE,1,1,1,2,X,1,1,1,2,2,1,1,X\nE,1,1,1,2,2,1,2,1,1,2,1,1,1\nE,1,1,1,2,2,1,2,1,2,2,1,1,1\nE,1,1,1,2,2,1,2,1,X,2,1,1,1\nE,1,1,1,1,2,1,1,2,2,2,1,1,1\nE,1,1,1,1,2,1,1,2,1,2,1,1,1\nE,1,1,1,1,2,1,1,2,X,2,1,1,1\nE,1,1,1,1,X,1,1,1,2,X,1,1,1\nE,1,1,1,1,X,1,1,1,1,X,1,1,1\nE,1,1,1,1,X,1,1,1,X,X,1,1,1\nE,1,1,1,1,1,X,1,1,1,2,1,1,2\nE,1,1,1,1,1,X,1,1,2,2,1,1,2\nE,1,1,1,1,1,X,1,1,X,2,1,1,2\nE,1,X,1,2,2,1,1,1,2,1,1,1,1\nE,1,X,1,2,2,1,1,1,X,1,1,1,1\nE,1,X,1,2,2,1,1,1,1,1,1,1,1\nE,1,2,1,2,X,X,1,1,2,2,1,1,1\nE,1,2,1,2,X,X,1,1,X,2,1,1,1\nE,1,X,1,1,X,1,1,1,2,2,1,1,2\nE,1,1,1,2,2,2,1,1,X,2,1,1,X\nE,1,1,1,2,2,2,1,1,2,2,1,1,X\nE,1,1,1,2,2,2,1,1,1,2,1,1,X\nE,1,X,1,1,2,X,1,1,2,2,1,1,X\nE,1,1,1,1,2,2,1,1,X,X,1,1,1\nE,1,1,1,1,2,2,1,1,1,X,1,1,1\nE,1,1,1,1,2,2,1,1,2,X,1,1,1\nE,1,X,1,2,1,2,1,1,1,2,1,1,1\nE,1,X,1,2,1,2,1,1,X,2,1,1,1\nE,1,X,1,2,1,2,1,1,2,2,1,1,1\nE,1,1,1,2,2,1,1,1,1,2,1,2,1\nE,1,1,1,2,2,1,1,1,X,2,1,2,1\nE,1,1,1,2,2,1,1,1,2,2,1,2,1\nE,1,1,1,1,2,X,1,1,2,1,1,1,1\nE,1,1,1,1,2,X,1,1,1,1,1,1,1\nE,1,1,1,1,2,X,1,1,X,1,1,1,1\nE,1,2,1,1,1,1,1,1,1,1,1,1,1\nE,1,2,1,1,1,1,1,1,X,1,1,1,1\nE,1,2,1,1,1,1,1,1,2,1,1,1,1\nE,1,1,1,1,2,1,1,1,2,X,1,1,X\nE,1,1,1,1,2,1,1,1,X,X,1,1,X\nE,1,1,1,1,2,1,1,1,1,X,1,1,X\nE,1,X,1,2,2,1,1,1,X,2,1,X,1\nE,1,X,1,2,2,1,1,1,2,2,1,X,1\nE,1,X,1,2,1,1,1,1,X,2,1,1,X\nE,1,X,1,2,1,1,1,1,1,2,1,1,X\nE,1,X,1,2,1,1,1,1,2,2,1,1,X\nE,1,X,1,1,2,2,1,1,2,2,1,1,2\nE,1,X,1,1,1,1,1,1,X,X,1,1,1\nE,1,X,1,1,1,1,1,1,1,X,1,1,1\nE,1,X,1,1,1,1,1,1,2,X,1,1,1\nE,1,1,1,2,1,1,1,1,2,1,1,1,1\nE,1,1,1,2,1,1,1,1,1,1,1,1,1\nE,1,1,1,2,1,1,1,1,X,1,1,1,1\nE,1,X,1,1,X,2,1,1,2,2,1,1,1\nE,1,X,1,1,X,2,1,1,X,2,1,1,1\nE,1,1,1,1,2,X,1,1,X,2,1,X,1\nE,1,1,1,1,2,X,1,1,2,2,1,X,1\nE,1,1,1,1,1,X,1,1,X,2,1,1,X\nE,1,1,1,1,1,X,1,1,1,2,1,1,X\nE,1,1,1,1,1,X,1,1,2,2,1,1,X\nE,1,2,1,1,2,X,1,1,2,X,1,1,1\nE,1,2,1,1,2,X,1,1,X,X,1,1,1\nE,1,1,1,2,2,1,X,1,1,2,1,1,1\nE,1,1,1,2,2,1,X,1,2,2,1,1,1\nE,1,1,1,2,2,1,X,1,X,2,1,1,1\nE,1,1,1,1,2,1,1,1,X,1,1,1,2\nE,1,1,1,1,2,1,1,1,1,1,1,1,2\nE,1,1,1,1,2,1,1,1,2,1,1,1,2\nE,1,X,1,1,X,1,1,1,2,2,1,1,X\nE,1,X,1,1,X,1,1,1,X,2,1,1,X\nE,X,X,1,2,2,1,1,1,2,2,1,1,1\nE,X,X,1,2,2,1,1,1,X,2,1,1,1\nE,1,X,1,1,2,1,2,1,X,2,1,1,1\nE,1,X,1,1,2,1,2,1,2,2,1,1,1\nE,1,2,1,2,2,2,1,1,2,2,1,1,2\nE,1,1,1,2,2,X,1,1,1,X,1,1,1\nE,1,1,1,2,2,X,1,1,X,X,1,1,1\nE,1,1,1,2,2,X,1,1,2,X,1,1,1\nE,1,1,1,2,1,1,1,1,1,2,1,X,1\nE,1,1,1,2,1,1,1,1,X,2,1,X,1\nE,1,1,1,2,1,1,1,1,2,2,1,X,1\nE,1,X,1,X,2,X,1,1,2,2,1,1,1\nE,1,X,1,X,2,X,1,1,X,2,1,1,1\nE,1,2,1,2,1,1,1,1,2,X,1,1,1\nE,1,2,1,2,1,1,1,1,X,X,1,1,1\nE,1,2,1,2,1,1,1,1,1,X,1,1,1\nE,1,1,1,1,1,2,1,1,2,2,1,1,2\nE,1,1,1,1,1,2,1,1,X,2,1,1,2\nE,1,1,1,1,1,2,1,1,1,2,1,1,2\nE,2,1,1,2,2,1,1,1,X,2,1,1,1\nE,2,1,1,2,2,1,1,1,1,2,1,1,1\nE,2,1,1,2,2,1,1,1,2,2,1,1,1\nE,1,1,1,1,X,1,1,1,X,1,1,1,1\nE,1,1,1,1,X,1,1,1,1,1,1,1,1\nE,1,1,1,1,X,1,1,1,2,1,1,1,1\nE,1,2,1,2,X,2,1,1,X,2,1,1,1\nE,1,2,1,2,X,2,1,1,2,2,1,1,1\nE,X,1,1,1,2,X,1,1,X,2,1,1,1\nE,X,1,1,1,2,X,1,1,2,2,1,1,1\nE,1,X,1,2,2,X,1,1,X,2,1,1,2\nE,1,X,1,2,2,X,1,1,2,2,1,1,2\nE,1,1,1,1,2,1,1,1,X,2,1,X,2\nE,1,1,1,1,2,1,1,1,2,2,1,X,2\nE,1,2,1,1,2,1,1,1,2,X,1,1,2\nE,1,2,1,1,2,1,1,1,X,X,1,1,2\nE,1,X,1,1,2,2,1,1,X,2,1,1,X\nE,1,X,1,1,2,2,1,1,2,2,1,1,X\nE,1,1,1,X,2,1,1,1,1,X,1,1,1\nE,1,1,1,X,2,1,1,1,X,X,1,1,1\nE,1,1,1,X,2,1,1,1,2,X,1,1,1\nE,1,2,1,2,X,1,1,1,2,2,1,1,X\nE,1,2,1,2,2,1,2,1,X,2,1,1,1\nE,1,2,1,2,2,1,2,1,2,2,1,1,1\nE,1,1,1,1,2,2,1,1,2,1,1,1,1\nE,1,1,1,1,2,2,1,1,1,1,1,1,1\nE,1,1,1,1,2,2,1,1,X,1,1,1,1\nE,1,X,1,2,X,X,1,1,X,2,1,1,1\nE,1,X,1,2,X,X,1,1,1,2,1,1,1\nE,1,X,1,2,X,X,1,1,2,2,1,1,1\nE,1,1,1,1,X,1,1,1,2,2,1,X,1\nE,1,1,1,1,X,1,1,1,1,2,1,X,1\nE,1,1,1,1,X,1,1,1,X,2,1,X,1\nE,1,1,1,2,2,1,1,1,X,X,1,1,2\nE,1,1,1,2,2,1,1,1,2,X,1,1,2\nE,1,1,1,2,2,1,1,1,1,X,1,1,2\nE,1,2,1,1,X,1,1,1,2,X,1,1,1\nE,1,2,1,1,X,1,1,1,X,X,1,1,1\nE,X,1,1,2,1,1,1,1,1,2,1,1,1\nE,X,1,1,2,1,1,1,1,2,2,1,1,1\nE,X,1,1,2,1,1,1,1,X,2,1,1,1\nE,1,1,1,1,1,1,2,1,1,2,1,1,1\nE,1,1,1,1,1,1,2,1,2,2,1,1,1\nE,1,1,1,1,1,1,2,1,X,2,1,1,1\nE,1,X,1,X,2,1,1,1,2,2,1,1,2\nE,1,1,1,2,2,1,1,X,1,2,1,1,1\nE,1,1,1,2,2,1,1,X,2,2,1,1,1\nE,1,1,1,2,2,1,1,X,X,2,1,1,1\nE,1,1,1,X,1,X,1,1,X,2,1,1,1\nE,1,1,1,X,1,X,1,1,1,2,1,1,1\nE,1,1,1,X,1,X,1,1,2,2,1,1,1\nE,1,1,1,1,2,1,1,1,X,1,1,1,X\nE,1,1,1,1,2,1,1,1,2,1,1,1,X\nE,1,1,1,1,2,1,1,1,1,1,1,1,X\nE,1,1,1,2,2,1,1,2,2,2,1,1,1\nE,1,1,1,2,2,1,1,2,1,2,1,1,1\nE,1,1,1,2,2,1,1,2,X,2,1,1,1\nE,X,1,1,1,2,1,1,1,X,2,1,1,2\nE,X,1,1,1,2,1,1,1,2,2,1,1,2\nE,1,1,1,2,X,1,1,1,X,X,1,1,1\nE,1,1,1,2,X,1,1,1,2,X,1,1,1\nE,1,1,1,2,X,1,1,1,1,X,1,1,1\nE,1,2,1,2,2,2,1,1,2,2,1,1,X\nE,1,2,1,2,2,2,1,1,X,2,1,1,X\nE,1,X,1,X,X,1,1,1,X,2,1,1,1\nE,1,X,1,X,X,1,1,1,2,2,1,1,1\nE,1,X,1,1,1,1,1,1,1,1,1,1,1\nE,1,X,1,1,1,1,1,1,X,1,1,1,1\nE,1,X,1,1,1,1,1,1,2,1,1,1,1\nE,1,1,1,2,1,X,1,1,1,2,1,1,2\nE,1,1,1,2,1,X,1,1,X,2,1,1,2\nE,1,1,1,2,1,X,1,1,2,2,1,1,2\nE,1,1,1,1,2,2,1,1,1,2,1,X,1\nE,1,1,1,1,2,2,1,1,2,2,1,X,1\nE,1,1,1,1,2,2,1,1,X,2,1,X,1\nE,1,1,1,1,1,2,1,1,2,2,1,1,X\nE,1,1,1,1,1,2,1,1,1,2,1,1,X\nE,1,1,1,1,1,2,1,1,X,2,1,1,X\nE,1,2,1,1,2,2,1,1,2,X,1,1,1\nE,1,2,1,1,2,2,1,1,X,X,1,1,1\nE,1,X,1,1,2,1,X,1,X,2,1,1,1\nE,1,X,1,1,2,1,X,1,2,2,1,1,1\nE,X,1,1,1,X,1,1,1,1,2,1,1,1\nE,X,1,1,1,X,1,1,1,2,2,1,1,1\nE,X,1,1,1,X,1,1,1,X,2,1,1,1\nE,1,X,1,2,X,1,1,1,X,2,1,1,2\nE,1,X,1,2,X,1,1,1,2,2,1,1,2\nE,1,2,1,1,2,X,1,1,2,1,1,1,1\nE,1,2,1,1,2,X,1,1,1,1,1,1,1\nE,1,2,1,1,2,X,1,1,X,1,1,1,1\nE,1,1,1,1,1,1,1,1,1,2,1,2,1\nE,1,1,1,1,1,1,1,1,2,2,1,2,1\nE,1,1,1,1,1,1,1,1,X,2,1,2,1\nE,1,X,1,2,2,X,1,1,2,2,1,1,X\nE,1,X,1,2,2,X,1,1,X,2,1,1,X\nE,1,1,1,1,2,1,1,1,X,2,1,X,X\nE,1,1,1,1,2,1,1,1,2,2,1,X,X\nE,1,2,1,1,2,1,1,1,2,X,1,1,X\nE,1,2,1,1,2,1,1,1,X,X,1,1,X\nE,1,1,1,2,2,2,1,1,X,X,1,1,1\nE,1,1,1,2,2,2,1,1,2,X,1,1,1\nE,1,1,1,2,2,2,1,1,1,X,1,1,1\nE,1,X,1,1,2,X,1,1,1,X,1,1,1\nE,1,X,1,1,2,X,1,1,X,X,1,1,1\nE,1,X,1,1,2,X,1,1,2,X,1,1,1\nE,1,1,1,X,1,1,1,1,X,2,1,1,2\nE,1,1,1,X,1,1,1,1,2,2,1,1,2\nE,1,1,1,X,1,1,1,1,1,2,1,1,2\nE,1,X,1,X,2,2,1,1,X,2,1,1,1\nE,1,X,1,X,2,2,1,1,2,2,1,1,1\nE,1,X,1,1,1,1,1,1,X,2,1,X,1\nE,1,X,1,1,1,1,1,1,2,2,1,X,1\nE,2,X,1,1,2,1,1,1,2,2,1,1,1\nE,1,1,1,2,2,X,1,1,2,1,1,1,1\nE,1,1,1,2,2,X,1,1,X,1,1,1,1\nE,1,1,1,2,2,X,1,1,1,1,1,1,1\nE,1,1,1,1,X,X,1,1,2,2,1,1,2\nE,1,1,1,1,X,X,1,1,1,2,1,1,2\nE,1,1,1,1,X,X,1,1,X,2,1,1,2\nE,1,2,1,2,1,1,1,1,2,1,1,1,1\nE,1,2,1,2,1,1,1,1,X,1,1,1,1\nE,1,2,1,2,1,1,1,1,1,1,1,1,1\nE,1,1,1,2,2,1,1,1,X,X,1,1,X\nE,1,1,1,2,2,1,1,1,2,X,1,1,X\nE,1,1,1,2,2,1,1,1,1,X,1,1,X\nE,X,1,1,1,2,2,1,1,2,2,1,1,1\nE,X,1,1,1,2,2,1,1,1,2,1,1,1\nE,X,1,1,1,2,2,1,1,X,2,1,1,1\nE,1,X,1,2,2,2,1,1,2,2,1,1,2\nE,1,X,1,2,2,2,1,1,X,2,1,1,2\nE,1,X,1,X,2,1,1,1,X,2,1,1,X\nE,1,X,1,X,2,1,1,1,2,2,1,1,X\nE,1,X,1,2,1,1,1,1,2,X,1,1,1\nE,1,X,1,2,1,1,1,1,1,X,1,1,1\nE,1,X,1,2,1,1,1,1,X,X,1,1,1\nE,1,2,1,2,2,1,X,1,2,2,1,1,1\nE,1,2,1,1,2,1,1,1,2,1,1,1,2\nE,1,2,1,1,2,1,1,1,X,1,1,1,2\nE,1,2,1,1,2,1,1,1,1,1,1,1,2\nE,X,1,1,1,2,1,1,1,2,2,1,1,X\nE,X,1,1,1,2,1,1,1,X,2,1,1,X\nE,1,1,1,1,1,1,X,1,1,2,1,1,1\nE,1,1,1,1,1,1,X,1,X,2,1,1,1\nE,1,1,1,1,1,1,X,1,2,2,1,1,1\nE,1,1,1,X,2,1,1,1,X,1,1,1,1\nE,1,1,1,X,2,1,1,1,2,1,1,1,1\nE,1,1,1,X,2,1,1,1,1,1,1,1,1\nE,1,X,1,2,X,2,1,1,2,2,1,1,1\nE,1,X,1,2,X,2,1,1,X,2,1,1,1\nE,1,X,1,2,X,2,1,1,1,2,1,1,1\nE,1,1,1,2,2,X,1,1,1,2,1,X,1\nE,1,1,1,2,2,X,1,1,X,2,1,X,1\nE,1,1,1,2,2,X,1,1,2,2,1,X,1\nE,1,1,1,2,1,X,1,1,X,2,1,1,X\nE,1,1,1,2,1,X,1,1,2,2,1,1,X\nE,1,1,1,2,1,X,1,1,1,2,1,1,X\nE,1,2,1,2,2,X,1,1,1,X,1,1,1\nE,1,2,1,2,2,X,1,1,X,X,1,1,1\nE,1,2,1,2,2,X,1,1,2,X,1,1,1\nE,1,X,1,1,2,1,1,1,1,X,1,1,2\nE,1,X,1,1,2,1,1,1,X,X,1,1,2\nE,1,X,1,1,2,1,1,1,2,X,1,1,2\nE,X,X,1,1,1,1,1,1,2,2,1,1,1\nE,X,X,1,1,1,1,1,1,X,2,1,1,1\nE,1,2,1,2,1,1,1,1,X,2,1,X,1\nE,1,2,1,2,1,1,1,1,2,2,1,X,1\nE,1,1,1,1,1,X,1,1,2,X,1,1,1\nE,1,1,1,1,1,X,1,1,X,X,1,1,1\nE,1,1,1,1,1,X,1,1,1,X,1,1,1\nE,1,X,1,1,2,1,1,X,X,2,1,1,1\nE,1,X,1,1,2,1,1,X,2,2,1,1,1\nE,1,1,1,X,1,2,1,1,2,2,1,1,1\nE,1,1,1,X,1,2,1,1,1,2,1,1,1\nE,1,1,1,X,1,2,1,1,X,2,1,1,1\nE,2,2,1,2,2,1,1,1,2,2,1,1,1\nE,1,1,1,2,2,1,1,1,1,1,1,1,2\nE,1,1,1,2,2,1,1,1,2,1,1,1,2\nE,1,1,1,2,2,1,1,1,X,1,1,1,2\nE,1,2,1,1,X,1,1,1,1,1,1,1,1\nE,1,2,1,1,X,1,1,1,X,1,1,1,1\nE,1,2,1,1,X,1,1,1,2,1,1,1,1\nE,2,1,1,1,1,1,1,1,1,2,1,1,1\nE,2,1,1,1,1,1,1,1,2,2,1,1,1\nE,2,1,1,1,1,1,1,1,X,2,1,1,1\nE,1,X,1,2,X,1,1,1,X,2,1,1,X\nE,1,X,1,2,X,1,1,1,1,2,1,1,X\nE,1,X,1,2,X,1,1,1,2,2,1,1,X\nE,1,X,1,2,2,1,2,1,1,2,1,1,1\nE,1,X,1,2,2,1,2,1,X,2,1,1,1\nE,1,X,1,2,2,1,2,1,2,2,1,1,1\nE,1,X,1,1,2,1,1,2,2,2,1,1,1\nE,1,X,1,1,2,1,1,2,X,2,1,1,1\nE,1,X,1,1,X,1,1,1,1,X,1,1,1\nE,1,X,1,1,X,1,1,1,2,X,1,1,1\nE,1,X,1,1,X,1,1,1,X,X,1,1,1\nE,1,1,1,X,2,1,1,1,1,2,1,X,1\nE,1,1,1,X,2,1,1,1,X,2,1,X,1\nE,1,1,1,X,2,1,1,1,2,2,1,X,1\nE,1,1,1,2,1,2,1,1,2,2,1,1,2\nE,1,1,1,2,1,2,1,1,X,2,1,1,2\nE,1,1,1,2,1,2,1,1,1,2,1,1,2\nE,1,1,1,X,1,1,1,1,2,2,1,1,X\nE,1,1,1,X,1,1,1,1,X,2,1,1,X\n",
+        "egnaRader": "Europatipset\nE,1,1,1,2,2,1,1,1,X,2,1,1,1\nE,1,1,1,2,2,1,1,1,2,2,1,1,1\nE,1,1,1,1,1,1,1,1,2,2,1,1,1\nE,1,1,1,1,1,1,1,1,X,2,1,1,1\nE,1,1,1,2,1,1,1,1,X,2,1,1,1\nE,1,1,1,2,1,1,1,1,2,2,1,1,1\nE,1,1,1,2,1,1,1,1,1,2,1,1,1\nE,1,1,1,1,X,1,1,1,X,2,1,1,1\nE,1,1,1,1,X,1,1,1,2,2,1,1,1\nE,1,1,1,1,2,2,1,1,X,2,1,1,1\nE,1,1,1,1,2,2,1,1,2,2,1,1,1\nE,1,1,1,2,2,X,1,1,2,2,1,1,1\nE,1,1,1,2,2,X,1,1,X,2,1,1,1\nE,1,1,1,X,2,1,1,1,X,2,1,1,1\nE,1,1,1,X,2,1,1,1,2,2,1,1,1\nE,1,1,1,2,2,1,1,1,X,2,1,1,2\nE,1,1,1,2,2,1,1,1,2,2,1,1,2\nE,1,1,1,2,X,1,1,1,X,2,1,1,1\nE,1,1,1,2,X,1,1,1,2,2,1,1,1\nE,1,1,1,2,X,1,1,1,1,2,1,1,1\nE,1,1,1,2,2,2,1,1,2,2,1,1,1\nE,1,1,1,2,2,2,1,1,X,2,1,1,1\nE,1,1,1,2,2,2,1,1,1,2,1,1,1\nE,1,1,1,2,2,1,1,1,X,2,1,1,X\nE,1,1,1,2,2,1,1,1,2,2,1,1,X\nE,1,1,1,1,2,1,1,1,1,X,1,1,1\nE,1,1,1,1,2,1,1,1,2,X,1,1,1\nE,1,1,1,1,2,1,1,1,X,X,1,1,1\nE,1,X,1,2,1,1,1,1,X,2,1,1,1\nE,1,X,1,2,1,1,1,1,2,2,1,1,1\nE,1,1,1,1,1,X,1,1,X,2,1,1,1\nE,1,1,1,1,1,X,1,1,2,2,1,1,1\nE,1,1,1,1,1,1,1,1,X,2,1,1,2\nE,1,1,1,1,1,1,1,1,2,2,1,1,2\nE,1,1,1,1,2,1,1,1,X,1,1,1,1\nE,1,1,1,1,2,1,1,1,1,1,1,1,1\nE,1,1,1,1,2,1,1,1,2,1,1,1,1\nE,1,1,1,1,1,2,1,1,1,2,1,1,1\nE,1,1,1,1,1,2,1,1,2,2,1,1,1\nE,1,1,1,1,1,2,1,1,X,2,1,1,1\nE,1,X,1,2,2,X,1,1,X,2,1,1,1\nE,1,X,1,2,2,X,1,1,2,2,1,1,1\nE,1,1,1,1,2,1,1,1,X,2,1,X,1\nE,1,1,1,1,2,1,1,1,2,2,1,X,1\nE,1,1,1,1,1,1,1,1,2,2,1,1,X\nE,1,1,1,1,1,1,1,1,X,2,1,1,X\nE,1,2,1,1,2,1,1,1,2,X,1,1,1\nE,1,2,1,1,2,1,1,1,X,X,1,1,1\nE,1,1,1,2,2,1,1,1,X,X,1,1,1\nE,1,1,1,2,2,1,1,1,1,X,1,1,1\nE,1,1,1,2,2,1,1,1,2,X,1,1,1\nE,X,1,1,1,2,1,1,1,2,2,1,1,1\nE,X,1,1,1,2,1,1,1,X,2,1,1,1\nE,1,X,1,2,2,1,1,1,2,2,1,1,2\nE,1,1,1,2,1,X,1,1,X,2,1,1,1\nE,1,1,1,2,1,X,1,1,1,2,1,1,1\nE,1,1,1,2,1,X,1,1,2,2,1,1,1\nE,1,X,1,2,X,1,1,1,2,2,1,1,1\nE,1,X,1,2,X,1,1,1,X,2,1,1,1\nE,1,1,1,1,2,X,1,1,2,2,1,1,2\nE,1,1,1,1,2,X,1,1,X,2,1,1,2\nE,1,1,1,X,1,1,1,1,2,2,1,1,1\nE,1,1,1,X,1,1,1,1,X,2,1,1,1\nE,1,1,1,X,1,1,1,1,1,2,1,1,1\nE,1,1,1,1,X,X,1,1,2,2,1,1,1\nE,1,1,1,1,X,X,1,1,X,2,1,1,1\nE,1,1,1,2,1,1,1,1,1,2,1,1,2\nE,1,1,1,2,1,1,1,1,2,2,1,1,2\nE,1,1,1,2,1,1,1,1,X,2,1,1,2\nE,1,X,1,2,2,2,1,1,2,2,1,1,1\nE,1,X,1,2,2,2,1,1,X,2,1,1,1\nE,1,2,1,1,2,1,1,1,X,1,1,1,1\nE,1,2,1,1,2,1,1,1,2,1,1,1,1\nE,1,X,1,2,2,1,1,1,2,2,1,1,X\nE,1,X,1,2,2,1,1,1,X,2,1,1,X\nE,1,X,1,1,2,1,1,1,1,X,1,1,1\nE,1,X,1,1,2,1,1,1,X,X,1,1,1\nE,1,X,1,1,2,1,1,1,2,X,1,1,1\nE,1,1,1,2,2,1,1,1,2,1,1,1,1\nE,1,1,1,2,2,1,1,1,X,1,1,1,1\nE,1,1,1,2,2,1,1,1,1,1,1,1,1\nE,1,1,1,1,X,1,1,1,2,2,1,1,2\nE,1,1,1,1,X,1,1,1,X,2,1,1,2\nE,1,1,1,1,2,X,1,1,2,2,1,1,X\nE,1,1,1,1,2,X,1,1,X,2,1,1,X\nE,1,1,1,2,1,2,1,1,X,2,1,1,1\nE,1,1,1,2,1,2,1,1,2,2,1,1,1\nE,1,1,1,2,1,2,1,1,1,2,1,1,1\nE,1,X,1,1,1,X,1,1,X,2,1,1,1\nE,1,X,1,1,1,X,1,1,2,2,1,1,1\nE,1,1,1,2,2,1,1,1,X,2,1,X,1\nE,1,1,1,2,2,1,1,1,2,2,1,X,1\nE,1,1,1,2,2,1,1,1,1,2,1,X,1\nE,1,1,1,2,1,1,1,1,1,2,1,1,X\nE,1,1,1,2,1,1,1,1,2,2,1,1,X\nE,1,1,1,2,1,1,1,1,X,2,1,1,X\nE,1,2,1,2,2,1,1,1,2,X,1,1,1\nE,1,2,1,2,2,1,1,1,1,X,1,1,1\nE,1,2,1,2,2,1,1,1,X,X,1,1,1\nE,1,1,1,1,2,2,1,1,X,2,1,1,2\nE,1,1,1,1,2,2,1,1,2,2,1,1,2\nE,1,1,1,1,1,1,1,1,X,X,1,1,1\nE,1,1,1,1,1,1,1,1,1,X,1,1,1\nE,1,1,1,1,1,1,1,1,2,X,1,1,1\nE,1,1,1,1,X,2,1,1,X,2,1,1,1\nE,1,1,1,1,X,2,1,1,1,2,1,1,1\nE,1,1,1,1,X,2,1,1,2,2,1,1,1\nE,1,2,1,2,1,X,1,1,X,2,1,1,1\nE,1,2,1,2,1,X,1,1,2,2,1,1,1\nE,1,X,1,1,1,1,1,1,2,2,1,1,2\nE,1,1,1,1,X,1,1,1,X,2,1,1,X\nE,1,1,1,1,X,1,1,1,2,2,1,1,X\nE,X,1,1,2,2,1,1,1,1,2,1,1,1\nE,X,1,1,2,2,1,1,1,2,2,1,1,1\nE,X,1,1,2,2,1,1,1,X,2,1,1,1\nE,1,1,1,1,2,1,2,1,X,2,1,1,1\nE,1,1,1,1,2,1,2,1,2,2,1,1,1\nE,1,1,1,1,2,1,2,1,1,2,1,1,1\nE,1,1,1,X,2,X,1,1,2,2,1,1,1\nE,1,1,1,X,2,X,1,1,X,2,1,1,1\nE,1,X,1,1,2,1,1,1,2,1,1,1,1\nE,1,X,1,1,2,1,1,1,1,1,1,1,1\nE,1,X,1,1,2,1,1,1,X,1,1,1,1\nE,1,1,1,2,2,X,1,1,2,2,1,1,2\nE,1,1,1,2,2,X,1,1,1,2,1,1,2\nE,1,1,1,2,2,X,1,1,X,2,1,1,2\nE,1,1,1,1,2,2,1,1,X,2,1,1,X\nE,1,1,1,1,2,2,1,1,2,2,1,1,X\nE,1,2,1,2,1,1,1,1,2,2,1,1,2\nE,1,X,1,1,1,2,1,1,2,2,1,1,1\nE,1,X,1,1,1,2,1,1,X,2,1,1,1\nE,1,1,1,1,2,1,1,1,X,2,1,2,1\nE,1,1,1,1,2,1,1,1,2,2,1,2,1\nE,1,1,1,2,X,X,1,1,2,2,1,1,1\nE,1,1,1,2,X,X,1,1,1,2,1,1,1\nE,1,1,1,2,X,X,1,1,X,2,1,1,1\nE,1,1,1,X,2,1,1,1,X,2,1,1,2\nE,1,1,1,X,2,1,1,1,2,2,1,1,2\nE,1,X,1,1,1,1,1,1,X,2,1,1,X\nE,1,X,1,1,1,1,1,1,2,2,1,1,X\nE,1,2,1,2,2,1,1,1,X,1,1,1,1\nE,1,2,1,2,2,1,1,1,2,1,1,1,1\nE,1,2,1,2,2,1,1,1,1,1,1,1,1\nE,1,1,1,X,X,1,1,1,2,2,1,1,1\nE,1,1,1,X,X,1,1,1,1,2,1,1,1\nE,1,1,1,X,X,1,1,1,X,2,1,1,1\nE,1,1,1,1,1,1,1,1,2,1,1,1,1\nE,1,1,1,1,1,1,1,1,1,1,1,1,1\nE,1,1,1,1,1,1,1,1,X,1,1,1,1\nE,1,X,1,2,2,1,1,1,1,X,1,1,1\nE,1,X,1,2,2,1,1,1,2,X,1,1,1\nE,1,X,1,2,2,1,1,1,X,X,1,1,1\nE,1,2,1,2,1,2,1,1,2,2,1,1,1\nE,1,2,1,2,1,2,1,1,X,2,1,1,1\nE,1,1,1,1,2,1,X,1,2,2,1,1,1\nE,1,1,1,1,2,1,X,1,X,2,1,1,1\nE,1,1,1,2,X,1,1,1,X,2,1,1,2\nE,1,1,1,2,X,1,1,1,2,2,1,1,2\nE,1,1,1,2,X,1,1,1,1,2,1,1,2\nE,1,1,1,2,2,X,1,1,2,2,1,1,X\nE,1,1,1,2,2,X,1,1,1,2,1,1,X\nE,1,1,1,2,2,X,1,1,X,2,1,1,X\nE,1,2,1,2,1,1,1,1,2,2,1,1,X\nE,1,2,1,2,1,1,1,1,X,2,1,1,X\nE,1,1,1,1,2,X,1,1,X,X,1,1,1\nE,1,1,1,1,2,X,1,1,1,X,1,1,1\nE,1,1,1,1,2,X,1,1,2,X,1,1,1\nE,1,1,1,X,2,2,1,1,1,2,1,1,1\nE,1,1,1,X,2,2,1,1,2,2,1,1,1\nE,1,1,1,X,2,2,1,1,X,2,1,1,1\nE,1,X,1,2,1,X,1,1,1,2,1,1,1\nE,1,X,1,2,1,X,1,1,2,2,1,1,1\nE,1,X,1,2,1,X,1,1,X,2,1,1,1\nE,1,1,1,1,1,1,1,1,2,2,1,X,1\nE,1,1,1,1,1,1,1,1,X,2,1,X,1\nE,1,1,1,1,1,1,1,1,1,2,1,X,1\nE,1,2,1,1,1,1,1,1,X,X,1,1,1\nE,1,2,1,1,1,1,1,1,1,X,1,1,1\nE,1,2,1,1,1,1,1,1,2,X,1,1,1\nE,2,1,1,1,2,1,1,1,2,2,1,1,1\nE,2,1,1,1,2,1,1,1,X,2,1,1,1\nE,1,1,1,2,2,2,1,1,X,2,1,1,2\nE,1,1,1,2,2,2,1,1,1,2,1,1,2\nE,1,1,1,2,2,2,1,1,2,2,1,1,2\nE,1,1,1,X,2,1,1,1,2,2,1,1,X\nE,1,1,1,X,2,1,1,1,X,2,1,1,X\nE,1,1,1,2,1,1,1,1,1,X,1,1,1\nE,1,1,1,2,1,1,1,1,2,X,1,1,1\nE,1,1,1,2,1,1,1,1,X,X,1,1,1\nE,1,X,1,X,1,1,1,1,2,2,1,1,1\nE,1,X,1,X,1,1,1,1,X,2,1,1,1\nE,1,1,1,2,X,2,1,1,2,2,1,1,1\nE,1,1,1,2,X,2,1,1,1,2,1,1,1\nE,1,1,1,2,X,2,1,1,X,2,1,1,1\nE,1,X,1,1,X,X,1,1,2,2,1,1,1\nE,1,X,1,1,X,X,1,1,X,2,1,1,1\nE,1,1,1,1,2,1,1,1,2,X,1,1,2\nE,1,1,1,1,2,1,1,1,X,X,1,1,2\nE,1,1,1,1,2,1,1,1,1,X,1,1,2\nE,X,1,1,1,1,1,1,1,X,2,1,1,1\nE,X,1,1,1,1,1,1,1,2,2,1,1,1\nE,X,1,1,1,1,1,1,1,1,2,1,1,1\nE,1,X,1,2,1,1,1,1,2,2,1,1,2\nE,1,X,1,2,1,1,1,1,X,2,1,1,2\nE,1,1,1,1,2,1,1,X,2,2,1,1,1\nE,1,1,1,1,2,1,1,X,1,2,1,1,1\nE,1,1,1,1,2,1,1,X,X,2,1,1,1\nE,1,1,1,2,X,1,1,1,1,2,1,1,X\nE,1,1,1,2,X,1,1,1,X,2,1,1,X\nE,1,1,1,2,X,1,1,1,2,2,1,1,X\nE,1,1,1,2,2,1,2,1,2,2,1,1,1\nE,1,1,1,2,2,1,2,1,1,2,1,1,1\nE,1,1,1,2,2,1,2,1,X,2,1,1,1\nE,1,1,1,1,2,1,1,2,X,2,1,1,1\nE,1,1,1,1,2,1,1,2,1,2,1,1,1\nE,1,1,1,1,2,1,1,2,2,2,1,1,1\nE,1,1,1,1,X,1,1,1,2,X,1,1,1\nE,1,1,1,1,X,1,1,1,1,X,1,1,1\nE,1,1,1,1,X,1,1,1,X,X,1,1,1\nE,1,1,1,1,1,X,1,1,X,2,1,1,2\nE,1,1,1,1,1,X,1,1,2,2,1,1,2\nE,1,1,1,1,1,X,1,1,1,2,1,1,2\nE,1,X,1,2,2,1,1,1,X,1,1,1,1\nE,1,X,1,2,2,1,1,1,2,1,1,1,1\nE,1,X,1,2,2,1,1,1,1,1,1,1,1\nE,1,2,1,2,X,X,1,1,2,2,1,1,1\nE,1,2,1,2,X,X,1,1,X,2,1,1,1\nE,1,X,1,1,X,1,1,1,2,2,1,1,2\nE,1,1,1,2,2,2,1,1,X,2,1,1,X\nE,1,1,1,2,2,2,1,1,1,2,1,1,X\nE,1,1,1,2,2,2,1,1,2,2,1,1,X\nE,1,X,1,1,2,X,1,1,2,2,1,1,X\nE,1,1,1,1,2,2,1,1,2,X,1,1,1\nE,1,1,1,1,2,2,1,1,X,X,1,1,1\nE,1,1,1,1,2,2,1,1,1,X,1,1,1\nE,1,X,1,2,1,2,1,1,X,2,1,1,1\nE,1,X,1,2,1,2,1,1,2,2,1,1,1\nE,1,X,1,2,1,2,1,1,1,2,1,1,1\nE,1,1,1,2,2,1,1,1,1,2,1,2,1\nE,1,1,1,2,2,1,1,1,2,2,1,2,1\nE,1,1,1,2,2,1,1,1,X,2,1,2,1\nE,1,1,1,1,2,X,1,1,2,1,1,1,1\nE,1,1,1,1,2,X,1,1,X,1,1,1,1\nE,1,1,1,1,2,X,1,1,1,1,1,1,1\nE,1,2,1,1,1,1,1,1,X,1,1,1,1\nE,1,2,1,1,1,1,1,1,2,1,1,1,1\nE,1,2,1,1,1,1,1,1,1,1,1,1,1\nE,1,1,1,1,2,1,1,1,1,X,1,1,X\nE,1,1,1,1,2,1,1,1,2,X,1,1,X\nE,1,1,1,1,2,1,1,1,X,X,1,1,X\nE,1,X,1,2,2,1,1,1,2,2,1,X,1\nE,1,X,1,2,2,1,1,1,X,2,1,X,1\nE,1,X,1,2,1,1,1,1,X,2,1,1,X\nE,1,X,1,2,1,1,1,1,2,2,1,1,X\nE,1,X,1,2,1,1,1,1,1,2,1,1,X\nE,1,X,1,1,2,2,1,1,2,2,1,1,2\nE,1,X,1,1,1,1,1,1,X,X,1,1,1\nE,1,X,1,1,1,1,1,1,1,X,1,1,1\nE,1,X,1,1,1,1,1,1,2,X,1,1,1\nE,1,1,1,2,1,1,1,1,1,1,1,1,1\nE,1,1,1,2,1,1,1,1,2,1,1,1,1\nE,1,1,1,2,1,1,1,1,X,1,1,1,1\nE,1,2,1,2,2,X,1,1,2,2,1,1,X\nE,1,X,1,1,X,2,1,1,X,2,1,1,1\nE,1,X,1,1,X,2,1,1,2,2,1,1,1\nE,1,1,1,1,2,X,1,1,2,2,1,X,1\nE,1,1,1,1,2,X,1,1,X,2,1,X,1\nE,1,1,1,1,1,X,1,1,X,2,1,1,X\nE,1,1,1,1,1,X,1,1,2,2,1,1,X\nE,1,1,1,1,1,X,1,1,1,2,1,1,X\nE,1,2,1,1,2,X,1,1,2,X,1,1,1\nE,1,2,1,1,2,X,1,1,X,X,1,1,1\nE,1,1,1,2,2,1,X,1,2,2,1,1,1\nE,1,1,1,2,2,1,X,1,1,2,1,1,1\nE,1,1,1,2,2,1,X,1,X,2,1,1,1\nE,1,1,1,1,2,1,1,1,X,1,1,1,2\nE,1,1,1,1,2,1,1,1,2,1,1,1,2\nE,1,1,1,1,2,1,1,1,1,1,1,1,2\nE,1,X,1,1,X,1,1,1,X,2,1,1,X\nE,1,X,1,1,X,1,1,1,2,2,1,1,X\nE,X,X,1,2,2,1,1,1,2,2,1,1,1\nE,X,X,1,2,2,1,1,1,X,2,1,1,1\nE,1,X,1,1,2,1,2,1,X,2,1,1,1\nE,1,X,1,1,2,1,2,1,2,2,1,1,1\nE,1,2,1,2,2,2,1,1,2,2,1,1,2\nE,1,1,1,2,2,X,1,1,2,X,1,1,1\nE,1,1,1,2,2,X,1,1,1,X,1,1,1\nE,1,1,1,2,2,X,1,1,X,X,1,1,1\nE,1,1,1,2,1,1,1,1,X,2,1,X,1\nE,1,1,1,2,1,1,1,1,1,2,1,X,1\nE,1,1,1,2,1,1,1,1,2,2,1,X,1\nE,1,X,1,X,2,X,1,1,2,2,1,1,1\nE,1,X,1,X,2,X,1,1,X,2,1,1,1\nE,1,2,1,2,1,1,1,1,X,X,1,1,1\nE,1,2,1,2,1,1,1,1,1,X,1,1,1\nE,1,2,1,2,1,1,1,1,2,X,1,1,1\nE,1,1,1,1,1,2,1,1,X,2,1,1,2\nE,1,1,1,1,1,2,1,1,2,2,1,1,2\nE,1,1,1,1,1,2,1,1,1,2,1,1,2\nE,2,1,1,2,2,1,1,1,X,2,1,1,1\nE,2,1,1,2,2,1,1,1,1,2,1,1,1\nE,2,1,1,2,2,1,1,1,2,2,1,1,1\nE,1,1,1,1,X,1,1,1,1,1,1,1,1\nE,1,1,1,1,X,1,1,1,2,1,1,1,1\nE,1,1,1,1,X,1,1,1,X,1,1,1,1\nE,1,2,1,2,X,2,1,1,X,2,1,1,1\nE,1,2,1,2,X,2,1,1,2,2,1,1,1\nE,X,1,1,1,2,X,1,1,2,2,1,1,1\nE,X,1,1,1,2,X,1,1,X,2,1,1,1\nE,1,X,1,2,2,X,1,1,2,2,1,1,2\nE,1,X,1,2,2,X,1,1,X,2,1,1,2\nE,1,1,1,1,2,1,1,1,2,2,1,X,2\nE,1,1,1,1,2,1,1,1,X,2,1,X,2\nE,1,2,1,1,2,1,1,1,X,X,1,1,2\nE,1,2,1,1,2,1,1,1,2,X,1,1,2\nE,1,X,1,1,2,2,1,1,2,2,1,1,X\nE,1,X,1,1,2,2,1,1,X,2,1,1,X\nE,1,1,1,X,2,1,1,1,X,X,1,1,1\nE,1,1,1,X,2,1,1,1,1,X,1,1,1\nE,1,1,1,X,2,1,1,1,2,X,1,1,1\nE,1,2,1,2,X,1,1,1,2,2,1,1,X\nE,1,2,1,2,X,1,1,1,X,2,1,1,X\nE,1,2,1,2,2,1,2,1,2,2,1,1,1\nE,1,2,1,2,2,1,2,1,X,2,1,1,1\nE,1,1,1,1,2,2,1,1,2,1,1,1,1\nE,1,1,1,1,2,2,1,1,1,1,1,1,1\nE,1,1,1,1,2,2,1,1,X,1,1,1,1\nE,1,X,1,2,X,X,1,1,2,2,1,1,1\nE,1,X,1,2,X,X,1,1,1,2,1,1,1\nE,1,X,1,2,X,X,1,1,X,2,1,1,1\nE,1,1,1,1,X,1,1,1,1,2,1,X,1\nE,1,1,1,1,X,1,1,1,X,2,1,X,1\nE,1,1,1,1,X,1,1,1,2,2,1,X,1\nE,1,1,1,2,2,1,1,1,X,X,1,1,2\nE,1,1,1,2,2,1,1,1,1,X,1,1,2\nE,1,1,1,2,2,1,1,1,2,X,1,1,2\nE,1,2,1,1,X,1,1,1,X,X,1,1,1\nE,1,2,1,1,X,1,1,1,2,X,1,1,1\nE,X,1,1,2,1,1,1,1,X,2,1,1,1\nE,X,1,1,2,1,1,1,1,1,2,1,1,1\nE,X,1,1,2,1,1,1,1,2,2,1,1,1\nE,1,1,1,1,1,1,2,1,X,2,1,1,1\nE,1,1,1,1,1,1,2,1,1,2,1,1,1\nE,1,1,1,1,1,1,2,1,2,2,1,1,1\nE,1,X,1,X,2,1,1,1,2,2,1,1,2\nE,1,1,1,2,2,1,1,X,X,2,1,1,1\nE,1,1,1,2,2,1,1,X,1,2,1,1,1\nE,1,1,1,2,2,1,1,X,2,2,1,1,1\nE,1,1,1,X,1,X,1,1,1,2,1,1,1\nE,1,1,1,X,1,X,1,1,2,2,1,1,1\nE,1,1,1,X,1,X,1,1,X,2,1,1,1\nE,1,1,1,1,2,1,1,1,X,1,1,1,X\nE,1,1,1,1,2,1,1,1,2,1,1,1,X\nE,1,1,1,1,2,1,1,1,1,1,1,1,X\nE,1,1,1,2,2,1,1,2,X,2,1,1,1\nE,1,1,1,2,2,1,1,2,1,2,1,1,1\nE,1,1,1,2,2,1,1,2,2,2,1,1,1\nE,X,1,1,1,2,1,1,1,2,2,1,1,2\nE,X,1,1,1,2,1,1,1,X,2,1,1,2\nE,1,1,1,2,X,1,1,1,2,X,1,1,1\nE,1,1,1,2,X,1,1,1,1,X,1,1,1\nE,1,1,1,2,X,1,1,1,X,X,1,1,1\nE,1,2,1,2,2,2,1,1,X,2,1,1,X\nE,1,2,1,2,2,2,1,1,2,2,1,1,X\nE,1,X,1,X,X,1,1,1,X,2,1,1,1\nE,1,X,1,X,X,1,1,1,2,2,1,1,1\nE,1,X,1,1,1,1,1,1,2,1,1,1,1\nE,1,X,1,1,1,1,1,1,X,1,1,1,1\nE,1,X,1,1,1,1,1,1,1,1,1,1,1\nE,1,1,1,2,1,X,1,1,1,2,1,1,2\nE,1,1,1,2,1,X,1,1,X,2,1,1,2\nE,1,1,1,2,1,X,1,1,2,2,1,1,2\nE,1,1,1,1,2,2,1,1,X,2,1,X,1\nE,1,1,1,1,2,2,1,1,2,2,1,X,1\nE,1,1,1,1,2,2,1,1,1,2,1,X,1\nE,1,1,1,1,1,2,1,1,1,2,1,1,X\nE,1,1,1,1,1,2,1,1,2,2,1,1,X\nE,1,1,1,1,1,2,1,1,X,2,1,1,X\nE,1,2,1,1,2,2,1,1,X,X,1,1,1\nE,1,2,1,1,2,2,1,1,1,X,1,1,1\nE,1,2,1,1,2,2,1,1,2,X,1,1,1\nE,1,X,1,1,2,1,X,1,2,2,1,1,1\nE,X,1,1,1,X,1,1,1,2,2,1,1,1\nE,X,1,1,1,X,1,1,1,X,2,1,1,1\nE,1,X,1,2,X,1,1,1,2,2,1,1,2\nE,1,X,1,2,X,1,1,1,X,2,1,1,2\nE,1,2,1,1,2,X,1,1,2,1,1,1,1\nE,1,2,1,1,2,X,1,1,X,1,1,1,1\nE,1,2,1,1,2,X,1,1,1,1,1,1,1\nE,1,1,1,1,1,1,1,1,X,2,1,2,1\nE,1,1,1,1,1,1,1,1,2,2,1,2,1\nE,1,1,1,1,1,1,1,1,1,2,1,2,1\nE,1,X,1,2,2,X,1,1,X,2,1,1,X\nE,1,X,1,2,2,X,1,1,1,2,1,1,X\nE,1,X,1,2,2,X,1,1,2,2,1,1,X\nE,1,1,1,1,2,1,1,1,X,2,1,X,X\nE,1,1,1,1,2,1,1,1,2,2,1,X,X\nE,1,2,1,1,2,1,1,1,X,X,1,1,X\nE,1,2,1,1,2,1,1,1,2,X,1,1,X\nE,1,1,1,2,2,2,1,1,2,X,1,1,1\nE,1,1,1,2,2,2,1,1,X,X,1,1,1\nE,1,1,1,2,2,2,1,1,1,X,1,1,1\nE,1,X,1,1,2,X,1,1,X,X,1,1,1\nE,1,X,1,1,2,X,1,1,1,X,1,1,1\nE,1,X,1,1,2,X,1,1,2,X,1,1,1\nE,1,1,1,X,1,1,1,1,1,2,1,1,2\nE,1,1,1,X,1,1,1,1,X,2,1,1,2\nE,1,1,1,X,1,1,1,1,2,2,1,1,2\nE,1,X,1,X,2,2,1,1,X,2,1,1,1\nE,1,X,1,X,2,2,1,1,2,2,1,1,1\nE,1,X,1,1,1,1,1,1,X,2,1,X,1\nE,1,X,1,1,1,1,1,1,2,2,1,X,1\nE,2,X,1,1,2,1,1,1,2,2,1,1,1\nE,1,1,1,2,2,X,1,1,X,1,1,1,1\nE,1,1,1,2,2,X,1,1,2,1,1,1,1\nE,1,1,1,2,2,X,1,1,1,1,1,1,1\nE,1,1,1,1,X,X,1,1,1,2,1,1,2\nE,1,1,1,1,X,X,1,1,X,2,1,1,2\nE,1,1,1,1,X,X,1,1,2,2,1,1,2\nE,1,2,1,2,1,1,1,1,X,1,1,1,1\nE,1,2,1,2,1,1,1,1,2,1,1,1,1\nE,1,2,1,2,1,1,1,1,1,1,1,1,1\nE,1,1,1,2,2,1,1,1,1,X,1,1,X\nE,1,1,1,2,2,1,1,1,X,X,1,1,X\nE,1,1,1,2,2,1,1,1,2,X,1,1,X\nE,X,1,1,1,2,2,1,1,2,2,1,1,1\nE,X,1,1,1,2,2,1,1,1,2,1,1,1\nE,X,1,1,1,2,2,1,1,X,2,1,1,1\nE,1,X,1,2,2,2,1,1,2,2,1,1,2\nE,1,X,1,2,2,2,1,1,X,2,1,1,2\nE,1,X,1,2,2,2,1,1,1,2,1,1,2\nE,1,X,1,X,2,1,1,1,X,2,1,1,X\nE,1,X,1,X,2,1,1,1,2,2,1,1,X\nE,1,X,1,2,1,1,1,1,2,X,1,1,1\nE,1,X,1,2,1,1,1,1,1,X,1,1,1\nE,1,X,1,2,1,1,1,1,X,X,1,1,1\nE,1,2,1,2,2,1,X,1,2,2,1,1,1\nE,1,2,1,1,2,1,1,1,2,1,1,1,2\nE,1,2,1,1,2,1,1,1,1,1,1,1,2\nE,1,2,1,1,2,1,1,1,X,1,1,1,2\nE,X,1,1,1,2,1,1,1,2,2,1,1,X\nE,X,1,1,1,2,1,1,1,X,2,1,1,X\nE,1,1,1,1,1,1,X,1,X,2,1,1,1\nE,1,1,1,1,1,1,X,1,2,2,1,1,1\nE,1,1,1,1,1,1,X,1,1,2,1,1,1\nE,1,1,1,X,2,1,1,1,X,1,1,1,1\nE,1,1,1,X,2,1,1,1,1,1,1,1,1\nE,1,1,1,X,2,1,1,1,2,1,1,1,1\nE,1,X,1,2,X,2,1,1,2,2,1,1,1\nE,1,X,1,2,X,2,1,1,X,2,1,1,1\nE,1,X,1,2,X,2,1,1,1,2,1,1,1\nE,1,1,1,2,2,X,1,1,X,2,1,X,1\nE,1,1,1,2,2,X,1,1,2,2,1,X,1\nE,1,1,1,2,2,X,1,1,1,2,1,X,1\nE,1,1,1,2,1,X,1,1,X,2,1,1,X\nE,1,1,1,2,1,X,1,1,1,2,1,1,X\nE,1,1,1,2,1,X,1,1,2,2,1,1,X\nE,1,2,1,2,2,X,1,1,1,X,1,1,1\nE,1,2,1,2,2,X,1,1,X,X,1,1,1\nE,1,2,1,2,2,X,1,1,2,X,1,1,1\nE,1,X,1,1,2,1,1,1,2,X,1,1,2\nE,1,X,1,1,2,1,1,1,1,X,1,1,2\nE,1,X,1,1,2,1,1,1,X,X,1,1,2\nE,X,X,1,1,1,1,1,1,X,2,1,1,1\nE,X,X,1,1,1,1,1,1,2,2,1,1,1\nE,1,2,1,2,1,1,1,1,2,2,1,X,1\nE,1,2,1,2,1,1,1,1,X,2,1,X,1\nE,1,1,1,1,1,X,1,1,2,X,1,1,1\nE,1,1,1,1,1,X,1,1,X,X,1,1,1\nE,1,1,1,1,1,X,1,1,1,X,1,1,1\nE,1,X,1,1,2,1,1,X,2,2,1,1,1\nE,1,X,1,1,2,1,1,X,X,2,1,1,1\nE,1,1,1,X,1,2,1,1,X,2,1,1,1\nE,1,1,1,X,1,2,1,1,2,2,1,1,1\nE,1,1,1,X,1,2,1,1,1,2,1,1,1\nE,2,2,1,2,2,1,1,1,2,2,1,1,1\nE,1,1,1,2,2,1,1,1,2,1,1,1,2\nE,1,1,1,2,2,1,1,1,X,1,1,1,2\nE,1,1,1,2,2,1,1,1,1,1,1,1,2\nE,1,2,1,1,X,1,1,1,2,1,1,1,1\nE,1,2,1,1,X,1,1,1,X,1,1,1,1\nE,1,2,1,1,X,1,1,1,1,1,1,1,1\nE,2,1,1,1,1,1,1,1,2,2,1,1,1\nE,2,1,1,1,1,1,1,1,X,2,1,1,1\nE,2,1,1,1,1,1,1,1,1,2,1,1,1\nE,1,X,1,2,X,1,1,1,1,2,1,1,X\nE,1,X,1,2,X,1,1,1,X,2,1,1,X\nE,1,X,1,2,X,1,1,1,2,2,1,1,X\nE,1,X,1,2,2,1,2,1,X,2,1,1,1\nE,1,X,1,2,2,1,2,1,2,2,1,1,1\nE,1,X,1,2,2,1,2,1,1,2,1,1,1\nE,1,X,1,1,2,1,1,2,X,2,1,1,1\nE,1,X,1,1,2,1,1,2,2,2,1,1,1\nE,1,X,1,1,X,1,1,1,X,X,1,1,1\nE,1,X,1,1,X,1,1,1,2,X,1,1,1\nE,1,X,1,1,X,1,1,1,1,X,1,1,1\nE,1,1,1,X,2,1,1,1,X,2,1,X,1\nE,1,1,1,X,2,1,1,1,1,2,1,X,1\nE,1,1,1,X,2,1,1,1,2,2,1,X,1\nE,1,1,1,2,1,2,1,1,2,2,1,1,2\n",
         "system": "A"
       },
       "result": null
@@ -16475,10 +16520,10 @@
         ]
       },
       "latest": {
-        "at": "2026-11-27T20:50:48.782Z",
+        "at": "2026-11-28T08:50:45.717Z",
         "rows": 500,
         "cost": 500,
-        "hitAll": 0.004290039485429927,
+        "hitAll": 0.004286842954879955,
         "rules": {
           "free": true,
           "rowsTarget": 500,
@@ -16534,9 +16579,9 @@
               3.76
             ],
             "folk": [
-              0.54,
+              0.55,
               0.27,
-              0.19
+              0.18
             ],
             "lineupStatus": "pending",
             "context": {
@@ -16550,7 +16595,7 @@
               },
               "away": {
                 "missing": 1,
-                "missingValueShare": 0.074,
+                "missingValueShare": 0.071,
                 "restDays": 4.9,
                 "daysToNext": 3.1,
                 "nextTournament": "Premier League"
@@ -16578,9 +16623,9 @@
             ],
             "marketSource": "Pinnacle",
             "svsOdds": [
-              3.85,
-              3.5,
-              2.1
+              3.95,
+              3.55,
+              2.04
             ],
             "sharpOdds": [
               4.17,
@@ -16603,8 +16648,8 @@
                 "nextTournament": "Premier League"
               },
               "away": {
-                "missing": 6,
-                "missingValueShare": 0.361,
+                "missing": 7,
+                "missingValueShare": 0.395,
                 "restDays": 8,
                 "daysToNext": 4.2,
                 "nextTournament": "Premier League"
@@ -16642,23 +16687,23 @@
               5.47
             ],
             "folk": [
-              0.75,
+              0.74,
               0.15,
-              0.1
+              0.11
             ],
             "lineupStatus": "pending",
             "context": {
               "lineupConfirmed": false,
               "home": {
-                "missing": 5,
-                "missingValueShare": 0.217,
+                "missing": 6,
+                "missingValueShare": 0.247,
                 "restDays": 2.8,
                 "daysToNext": 3.3,
                 "nextTournament": "Premier League"
               },
               "away": {
                 "missing": 2,
-                "missingValueShare": 0.106,
+                "missingValueShare": 0.093,
                 "restDays": 7.9,
                 "daysToNext": 3.3,
                 "nextTournament": "Premier League"
@@ -16696,23 +16741,23 @@
               3.88
             ],
             "folk": [
-              0.52,
+              0.53,
               0.24,
-              0.24
+              0.23
             ],
             "lineupStatus": "pending",
             "context": {
               "lineupConfirmed": false,
               "home": {
                 "missing": 5,
-                "missingValueShare": 0.289,
+                "missingValueShare": 0.275,
                 "restDays": 2.8,
                 "daysToNext": 3.2,
                 "nextTournament": "Premier League"
               },
               "away": {
-                "missing": 6,
-                "missingValueShare": 0.299,
+                "missing": 7,
+                "missingValueShare": 0.366,
                 "restDays": 7,
                 "daysToNext": 3.2,
                 "nextTournament": "Premier League"
@@ -16820,9 +16865,9 @@
               3.89
             ],
             "folk": [
-              0.48,
+              0.49,
               0.29,
-              0.23
+              0.22
             ],
             "lineupStatus": "none",
             "context": {
@@ -16864,7 +16909,7 @@
             ],
             "marketSource": "Pinnacle",
             "svsOdds": [
-              2.16,
+              2.15,
               3.75,
               3.4
             ],
@@ -16874,16 +16919,16 @@
               3.29
             ],
             "folk": [
-              0.65,
+              0.64,
               0.21,
-              0.14
+              0.15
             ],
             "lineupStatus": "none",
             "context": {
               "lineupConfirmed": false,
               "home": {
                 "missing": 4,
-                "missingValueShare": 0.203,
+                "missingValueShare": 0.196,
                 "restDays": 3,
                 "daysToNext": 2.9,
                 "nextTournament": "LaLiga"
@@ -16928,9 +16973,9 @@
               3.15
             ],
             "folk": [
-              0.72,
+              0.71,
               0.15,
-              0.13
+              0.14
             ],
             "lineupStatus": "none",
             "context": {
@@ -16979,8 +17024,8 @@
             "sharpOdds": null,
             "folk": [
               0.53,
-              0.26,
-              0.21
+              0.25,
+              0.22
             ],
             "lineupStatus": null,
             "context": null,
@@ -16998,21 +17043,21 @@
               0.451
             ],
             "market": [
-              0.085,
-              0.15,
-              0.766
+              0.102,
+              0.167,
+              0.73
             ],
             "marketSource": "Svenska Spel",
             "svsOdds": [
-              11.5,
-              6.5,
-              1.27
+              9.5,
+              5.8,
+              1.33
             ],
             "sharpOdds": null,
             "folk": [
               0.07,
-              0.12,
-              0.81
+              0.11,
+              0.82
             ],
             "lineupStatus": null,
             "context": {
@@ -17048,15 +17093,15 @@
               0.358
             ],
             "market": [
-              0.252,
-              0.236,
-              0.512
+              0.232,
+              0.229,
+              0.539
             ],
             "marketSource": "Svenska Spel",
             "svsOdds": [
-              3.85,
-              4.1,
-              1.89
+              4.2,
+              4.25,
+              1.81
             ],
             "sharpOdds": null,
             "folk": [
@@ -17098,15 +17143,15 @@
               0.238
             ],
             "market": [
-              0.478,
-              0.244,
-              0.278
+              0.502,
+              0.238,
+              0.26
             ],
             "marketSource": "Svenska Spel",
             "svsOdds": [
-              2.04,
-              4,
-              3.5
+              1.94,
+              4.1,
+              3.75
             ],
             "sharpOdds": null,
             "folk": [
@@ -17160,8 +17205,8 @@
             ],
             "sharpOdds": null,
             "folk": [
-              0.42,
-              0.26,
+              0.43,
+              0.25,
               0.32
             ],
             "lineupStatus": null,
@@ -17190,7 +17235,7 @@
           }
         ]
       },
-      "changed": false,
+      "changed": true,
       "changedB": false
     },
     {
@@ -18018,10 +18063,10 @@
         ]
       },
       "latest": {
-        "at": "2026-11-27T20:50:45.132Z",
+        "at": "2026-11-28T08:50:41.484Z",
         "rows": 500,
         "cost": 500,
-        "hitAll": 0.009656669657221367,
+        "hitAll": 0.00970475276245382,
         "rules": {
           "free": true,
           "rowsTarget": 500,
@@ -18056,9 +18101,9 @@
             "match": "Ipswich - Aston Villa",
             "kickoff": "2026-11-28T18:30:00+01:00",
             "final": [
-              0.23,
-              0.27,
-              0.5
+              0.21,
+              0.26,
+              0.53
             ],
             "market": [
               0.269,
@@ -18067,7 +18112,7 @@
             ],
             "marketSource": "Pinnacle",
             "svsOdds": [
-              3.6,
+              3.55,
               4,
               2.02
             ],
@@ -18077,9 +18122,9 @@
               2.03
             ],
             "folk": [
-              0.23,
-              0.27,
-              0.5
+              0.21,
+              0.26,
+              0.53
             ],
             "lineupStatus": "pending",
             "context": {
@@ -18121,9 +18166,9 @@
             ],
             "marketSource": "Pinnacle",
             "svsOdds": [
-              2.18,
-              3.9,
-              3.25
+              2.25,
+              3.85,
+              3.1
             ],
             "sharpOdds": [
               2.29,
@@ -18177,9 +18222,9 @@
             "match": "Leeds - Coventry",
             "kickoff": "2026-11-28T16:00:00+01:00",
             "final": [
-              0.76,
+              0.77,
               0.15,
-              0.09
+              0.08
             ],
             "market": [
               0.645,
@@ -18188,8 +18233,8 @@
             ],
             "marketSource": "Pinnacle",
             "svsOdds": [
-              1.5,
-              4.6,
+              1.49,
+              4.7,
               7
             ],
             "sharpOdds": [
@@ -18198,9 +18243,9 @@
               6.49
             ],
             "folk": [
-              0.76,
+              0.77,
               0.15,
-              0.09
+              0.08
             ],
             "lineupStatus": "pending",
             "context": {
@@ -18260,8 +18305,8 @@
             "context": {
               "lineupConfirmed": false,
               "home": {
-                "missing": 0,
-                "missingValueShare": 0,
+                "missing": 1,
+                "missingValueShare": 0.028,
                 "restDays": 2.8,
                 "daysToNext": 7,
                 "nextTournament": "Championship"
@@ -18321,8 +18366,8 @@
                 "nextTournament": "Championship"
               },
               "away": {
-                "missing": 5,
-                "missingValueShare": 0.223,
+                "missing": 6,
+                "missingValueShare": 0.249,
                 "restDays": 2.8,
                 "daysToNext": 6.9,
                 "nextTournament": "Championship"
@@ -18352,9 +18397,9 @@
             "match": "Millwall - Burnley",
             "kickoff": "2026-11-28T16:00:00+01:00",
             "final": [
-              0.51,
+              0.52,
               0.29,
-              0.2
+              0.19
             ],
             "market": [
               0.447,
@@ -18373,16 +18418,16 @@
               3.29
             ],
             "folk": [
-              0.51,
+              0.52,
               0.29,
-              0.2
+              0.19
             ],
             "lineupStatus": "pending",
             "context": {
               "lineupConfirmed": false,
               "home": {
-                "missing": 5,
-                "missingValueShare": 0.495,
+                "missing": 6,
+                "missingValueShare": 0.533,
                 "restDays": 2.8,
                 "daysToNext": 6.9,
                 "nextTournament": "Championship"
@@ -18419,9 +18464,9 @@
             "match": "West Bromwich - Bristol City",
             "kickoff": "2026-11-28T16:00:00+01:00",
             "final": [
-              0.71,
+              0.72,
               0.16,
-              0.13
+              0.12
             ],
             "market": [
               0.558,
@@ -18431,8 +18476,8 @@
             "marketSource": "Pinnacle",
             "svsOdds": [
               1.76,
-              3.9,
-              4.8
+              3.85,
+              4.9
             ],
             "sharpOdds": [
               1.72,
@@ -18440,16 +18485,16 @@
               4.97
             ],
             "folk": [
-              0.71,
+              0.72,
               0.16,
-              0.13
+              0.12
             ],
             "lineupStatus": "pending",
             "context": {
               "lineupConfirmed": false,
               "home": {
-                "missing": 5,
-                "missingValueShare": 0.454,
+                "missing": 6,
+                "missingValueShare": 0.493,
                 "restDays": 2.8,
                 "daysToNext": 7,
                 "nextTournament": "Championship"
@@ -18473,8 +18518,8 @@
             "match": "Queens Park Rangers - Sheffield U",
             "kickoff": "2026-11-28T16:00:00+01:00",
             "final": [
-              0.45,
-              0.3,
+              0.44,
+              0.31,
               0.25
             ],
             "market": [
@@ -18494,8 +18539,8 @@
               3.82
             ],
             "folk": [
-              0.45,
-              0.3,
+              0.44,
+              0.31,
               0.25
             ],
             "lineupStatus": "pending",
@@ -18527,9 +18572,9 @@
             "match": "West Ham - Stoke",
             "kickoff": "2026-11-28T16:00:00+01:00",
             "final": [
-              0.51,
+              0.52,
               0.22,
-              0.27
+              0.26
             ],
             "market": [
               0.586,
@@ -18538,9 +18583,9 @@
             ],
             "marketSource": "Pinnacle",
             "svsOdds": [
-              1.71,
-              4.1,
-              4.9
+              1.76,
+              4,
+              4.7
             ],
             "sharpOdds": [
               1.64,
@@ -18548,9 +18593,9 @@
               4.76
             ],
             "folk": [
-              0.51,
+              0.52,
               0.22,
-              0.27
+              0.26
             ],
             "lineupStatus": "pending",
             "context": {
@@ -18594,9 +18639,9 @@
             "match": "Wrexham - Portsmouth",
             "kickoff": "2026-11-28T16:00:00+01:00",
             "final": [
-              0.56,
+              0.57,
               0.26,
-              0.18
+              0.17
             ],
             "market": [
               0.427,
@@ -18615,9 +18660,9 @@
               3.49
             ],
             "folk": [
-              0.56,
+              0.57,
               0.26,
-              0.18
+              0.17
             ],
             "lineupStatus": "pending",
             "context": {
@@ -18648,9 +18693,9 @@
             "match": "Luton - Oxford",
             "kickoff": "2026-11-28T16:00:00+01:00",
             "final": [
-              0.59,
+              0.61,
               0.23,
-              0.18
+              0.16
             ],
             "market": [
               0.544,
@@ -18669,9 +18714,9 @@
               4.35
             ],
             "folk": [
-              0.59,
+              0.61,
               0.23,
-              0.18
+              0.16
             ],
             "lineupStatus": "none",
             "context": {
@@ -18703,8 +18748,8 @@
             "kickoff": "2026-11-28T16:00:00+01:00",
             "final": [
               0.56,
-              0.23,
-              0.21
+              0.22,
+              0.22
             ],
             "market": [
               0.428,
@@ -18713,9 +18758,9 @@
             ],
             "marketSource": "Pinnacle",
             "svsOdds": [
-              2.32,
+              2.43,
               3.6,
-              2.8
+              2.65
             ],
             "sharpOdds": [
               2.24,
@@ -18724,8 +18769,8 @@
             ],
             "folk": [
               0.56,
-              0.23,
-              0.21
+              0.22,
+              0.22
             ],
             "lineupStatus": "none",
             "context": {
@@ -18770,8 +18815,8 @@
             "kickoff": "2026-11-28T16:00:00+01:00",
             "final": [
               0.32,
-              0.33,
-              0.35
+              0.34,
+              0.34
             ],
             "market": [
               0.427,
@@ -18780,8 +18825,8 @@
             ],
             "marketSource": "Pinnacle",
             "svsOdds": [
-              2.28,
-              3.3,
+              2.3,
+              3.35,
               3
             ],
             "sharpOdds": [
@@ -18791,8 +18836,8 @@
             ],
             "folk": [
               0.32,
-              0.33,
-              0.35
+              0.34,
+              0.34
             ],
             "lineupStatus": "none",
             "context": {
@@ -18820,7 +18865,7 @@
           }
         ]
       },
-      "changed": false,
+      "changed": true,
       "changedB": false
     },
     {
@@ -52756,7 +52801,7 @@
     }
   ],
   "missProfile": {
-    "builtAt": "2026-11-27T20:50:49.814Z",
+    "builtAt": "2026-11-28T08:50:45.773Z",
     "from": "2023-08-05",
     "to": "2026-11-25",
     "draws": 372,
@@ -56046,7 +56091,7 @@
     }
   },
   "missProfileStryk": {
-    "builtAt": "2026-11-27T20:50:49.828Z",
+    "builtAt": "2026-11-28T08:50:45.789Z",
     "from": "2023-08-05",
     "to": "2026-11-21",
     "draws": 175,
@@ -56510,7 +56555,7 @@
     }
   },
   "missProfileSystems": {
-    "builtAt": "2026-11-27T20:50:49.836Z",
+    "builtAt": "2026-11-28T08:50:45.797Z",
     "source": [
       "stryktips-backtest-2324-riskC.json",
       "stryktips-backtest-2425-riskC.json",

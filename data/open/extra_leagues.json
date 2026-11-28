@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T20:22:53.118Z",
+  "updatedAt": "2026-11-28T08:50:46.892Z",
   "leagues": {
     "PL": {
       "name": "Premier League",
@@ -12,7 +12,7 @@
     "EL1": {
       "name": "League One",
       "history": "fd-main",
-      "upcoming": 40
+      "upcoming": 51
     },
     "LL": {
       "name": "La Liga",
@@ -21,7 +21,7 @@
     "LL2": {
       "name": "LaLiga 2",
       "history": "fd-main",
-      "upcoming": 36
+      "upcoming": 35
     },
     "SA": {
       "name": "Serie A",
@@ -30,7 +30,7 @@
     "SB": {
       "name": "Serie B",
       "history": "fd-main",
-      "upcoming": 41
+      "upcoming": 48
     },
     "BL": {
       "name": "Bundesliga",
@@ -39,7 +39,7 @@
     "BL2": {
       "name": "2. Bundesliga",
       "history": "fd-main",
-      "upcoming": 27
+      "upcoming": 31
     },
     "L1": {
       "name": "Ligue 1",
@@ -65,26 +65,26 @@
       "name": "Div 1 Norra",
       "history": "tsdb",
       "historyMatches": 480,
-      "callsNow": 1
+      "callsNow": 0
     },
     "SE3S": {
       "name": "Div 1 Södra",
       "history": "tsdb",
       "historyMatches": 480,
-      "callsNow": 1
+      "callsNow": 0
     },
     "BR": {
       "name": "Brasileirão Série A",
       "history": "fd-new",
       "historyMatches": 5682,
-      "upcoming": 18
+      "upcoming": 17
     },
     "BR2": {
       "name": "Brasileirão Série B",
       "history": "espn",
-      "historyMatches": 761,
-      "daysFetchedNow": 8,
-      "upcoming": 2
+      "historyMatches": 762,
+      "daysFetchedNow": 3,
+      "upcoming": 1
     },
     "CL": {
       "name": "Champions League",
@@ -131,13 +131,13 @@
       "name": "OBOS-ligaen",
       "history": "tsdb",
       "historyMatches": 480,
-      "callsNow": 1
+      "callsNow": 0
     },
     "EK": {
       "name": "Ekstraklasa",
       "history": "fd-new",
       "historyMatches": 4215,
-      "upcoming": 28
+      "upcoming": 27
     },
     "DK": {
       "name": "Superligaen",
@@ -148,25 +148,25 @@
     "PT": {
       "name": "Primeira Liga",
       "history": "fd-main",
-      "upcoming": 27
+      "upcoming": 28
     },
     "GR": {
       "name": "Super League",
       "history": "fd-main",
-      "upcoming": 22
+      "upcoming": 25
     },
     "HR": {
       "name": "HNL",
       "history": "tsdb",
       "historyMatches": 258,
-      "callsNow": 25,
-      "upcoming": 15
+      "callsNow": 23,
+      "upcoming": 20
     },
     "JP1": {
       "name": "J1 League",
       "history": "fd-new",
       "historyMatches": 4680,
-      "upcoming": 34
+      "upcoming": 37
     },
     "MX": {
       "name": "Liga MX",
@@ -178,21 +178,21 @@
       "name": "MLS",
       "history": "fd-new",
       "historyMatches": 6336,
-      "upcoming": 16
+      "upcoming": 14
     },
     "CZ": {
       "name": "Chance Liga",
       "history": "tsdb",
       "historyMatches": 390,
-      "callsNow": 28,
+      "callsNow": 26,
       "upcoming": 23
     },
     "COL": {
       "name": "Primera A",
       "history": "espn",
-      "historyMatches": 849,
-      "daysFetchedNow": 12,
-      "upcoming": 8
+      "historyMatches": 851,
+      "daysFetchedNow": 4,
+      "upcoming": 6
     },
     "AR": {
       "name": "Liga Profesional",
@@ -203,12 +203,12 @@
     "BE": {
       "name": "Pro League",
       "history": "fd-main",
-      "upcoming": 19
+      "upcoming": 22
     },
     "SC": {
       "name": "Premiership",
       "history": "fd-main",
-      "upcoming": 22
+      "upcoming": 26
     },
     "SAU": {
       "name": "Saudi Pro League",
@@ -221,14 +221,14 @@
       "name": "A-League",
       "history": "espn",
       "historyMatches": 192,
-      "daysFetchedNow": 6,
-      "upcoming": 13
+      "daysFetchedNow": 2,
+      "upcoming": 15
     },
     "KR": {
       "name": "K League 1",
       "history": "fotmob",
-      "historyMatches": 444,
-      "upcoming": 12
+      "historyMatches": 446,
+      "upcoming": 10
     },
     "CAN": {
       "name": "Canadian Premier League",
@@ -239,13 +239,9 @@
     "URU": {
       "name": "Primera División",
       "history": "espn",
-      "historyMatches": 597,
-      "daysFetchedNow": 9,
-      "upcoming": 1,
-      "unmapped": [
-        "TBD Home",
-        "TBD Away"
-      ]
+      "historyMatches": 598,
+      "daysFetchedNow": 2,
+      "upcoming": 2
     }
   }
 }

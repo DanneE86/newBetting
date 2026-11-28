@@ -1,7 +1,7 @@
 {
  "product": "oddset",
  "month": "2026-11",
- "updatedAt": "2026-11-27T20:50:31.127Z",
+ "updatedAt": "2026-11-28T09:13:13.306Z",
  "items": {
   "2026-11-01|AS|Malmo FF|Hammarby": {
    "id": "2026-11-01|AS|Malmo FF|Hammarby",
@@ -79346,7 +79346,15 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "1X2": "1",
+    "BTTS": "NEJ",
+    "OU25": "UNDER 2.5",
+    "cards": 5,
+    "BOTH_CARDS": "JA",
+    "score": "2-0"
+   },
+   "settledAt": "2026-11-28T09:13:13.306Z"
   },
   "2026-11-27|COL|Deportivo Cali|Atlético Bucaramanga": {
    "id": "2026-11-27|COL|Deportivo Cali|Atlético Bucaramanga",
@@ -79440,7 +79448,15 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "1X2": "X",
+    "BTTS": "JA",
+    "OU25": "UNDER 2.5",
+    "cards": 8,
+    "BOTH_CARDS": "JA",
+    "score": "1-1"
+   },
+   "settledAt": "2026-11-28T09:13:13.306Z"
   },
   "2026-11-27|URU|Liverpool|Racing (Montevideo)": {
    "id": "2026-11-27|URU|Liverpool|Racing (Montevideo)",
@@ -79512,7 +79528,13 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "1X2": "X",
+    "BTTS": "JA",
+    "OU25": "OVER 2.5",
+    "score": "2-2"
+   },
+   "settledAt": "2026-11-28T09:13:13.306Z"
   },
   "2026-11-28|EL1|Bromley|Burton": {
    "id": "2026-11-28|EL1|Bromley|Burton",
@@ -79564,24 +79586,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
-      "pick": "1",
-      "p": 0.371,
-      "odds": 2.28,
+      "pick": "2",
+      "p": 0.395,
+      "odds": 2.95,
       "value": "Ej värde",
       "probs": {
-       "home": 0.371,
-       "draw": 0.278,
-       "away": 0.351
+       "home": 0.314,
+       "draw": 0.291,
+       "away": 0.395
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.523,
-      "odds": 1.78,
+      "p": 0.509,
+      "odds": 1.82,
       "value": "Ej värde",
       "expGoals": 2.3
      },
@@ -79592,13 +79614,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.598,
-      "expCards": 3.23,
+      "p": 0.538,
+      "expCards": 3.4,
       "referee": "Martin Woods"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.69
+      "p": 0.715
      }
     },
     "tipScore": 0.505,
@@ -79658,24 +79680,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.449,
+      "p": 0.45,
       "odds": 1.55,
       "value": "Ej värde",
       "probs": {
-       "home": 0.449,
-       "draw": 0.265,
-       "away": 0.286
+       "home": 0.45,
+       "draw": 0.263,
+       "away": 0.287
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.649,
-      "odds": 1.44,
+      "p": 0.674,
+      "odds": 1.41,
       "value": "Ej värde",
       "expGoals": 2.64
      },
@@ -79686,13 +79708,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.571,
-      "expCards": 3.36,
+      "p": 0.538,
+      "expCards": 3.4,
       "referee": "Edward Duckworth"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.705
+      "p": 0.711
      }
     },
     "tipScore": 0.524,
@@ -79752,24 +79774,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
-      "pick": "1",
-      "p": 0.398,
-      "odds": 2.72,
+      "pick": "2",
+      "p": 0.403,
+      "odds": 2.43,
       "value": "Ej värde",
       "probs": {
-       "home": 0.398,
-       "draw": 0.267,
-       "away": 0.335
+       "home": 0.324,
+       "draw": 0.272,
+       "away": 0.403
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.599,
-      "odds": 1.56,
+      "p": 0.595,
+      "odds": 1.58,
       "value": "Ej värde",
       "expGoals": 2.01
      },
@@ -79780,13 +79802,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.547,
-      "expCards": 3.47,
+      "p": 0.513,
+      "expCards": 3.53,
       "referee": "Abigail Byrne"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.699
+      "p": 0.713
      }
     },
     "tipScore": 0.554,
@@ -79846,24 +79868,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.442,
+      "p": 0.454,
       "odds": 2.28,
       "value": "Ej värde",
       "probs": {
-       "home": 0.442,
-       "draw": 0.257,
-       "away": 0.301
+       "home": 0.454,
+       "draw": 0.263,
+       "away": 0.283
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.597,
-      "odds": 1.6,
+      "p": 0.586,
+      "odds": 1.65,
       "value": "Ej värde",
       "expGoals": 2.28
      },
@@ -79872,15 +79894,15 @@
       "p": 0.528
      },
      "CARDS": {
-      "pick": "UNDER 3.5",
+      "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.516,
-      "expCards": 3.62,
+      "p": 0.5,
+      "expCards": 3.6,
       "referee": "Richard Eley"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.725
+      "p": 0.728
      }
     },
     "tipScore": 0.496,
@@ -79982,7 +80004,13 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "1X2": "1",
+    "BTTS": "JA",
+    "OU25": "OVER 2.5",
+    "score": "4-1"
+   },
+   "settledAt": "2026-11-28T09:13:13.306Z"
   },
   "2026-11-28|KR|FC Anyang|Jeju SK": {
    "id": "2026-11-28|KR|FC Anyang|Jeju SK",
@@ -80076,7 +80104,13 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "1X2": "1",
+    "BTTS": "NEJ",
+    "OU25": "UNDER 2.5",
+    "score": "1-0"
+   },
+   "settledAt": "2026-11-28T09:13:13.306Z"
   },
   "2026-11-28|KR|Bucheon FC 1995|Gimcheon Sangmu": {
    "id": "2026-11-28|KR|Bucheon FC 1995|Gimcheon Sangmu",
@@ -80222,23 +80256,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.504,
-      "odds": 1.88,
+      "p": 0.515,
+      "odds": 1.83,
       "value": "Ej värde",
       "probs": {
-       "home": 0.504,
-       "draw": 0.247,
-       "away": 0.249
+       "home": 0.515,
+       "draw": 0.253,
+       "away": 0.233
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.543,
+      "p": 0.542,
       "odds": 1.72,
       "value": "Ej värde",
       "expGoals": 2.59
@@ -80250,13 +80284,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.544,
-      "expCards": 3.93,
+      "p": 0.548,
+      "expCards": 3.87,
       "referee": "Harrison Blair"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.777
+      "p": 0.77
      }
     },
     "tipScore": 0.53,
@@ -80410,24 +80444,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.441,
+      "p": 0.444,
       "odds": 1.75,
       "value": "Ej värde",
       "probs": {
-       "home": 0.441,
-       "draw": 0.251,
-       "away": 0.308
+       "home": 0.444,
+       "draw": 0.256,
+       "away": 0.3
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.592,
-      "odds": 1.58,
+      "p": 0.591,
+      "odds": 1.6,
       "value": "Ej värde",
       "expGoals": 2.95
      },
@@ -80436,15 +80470,15 @@
       "p": 0.624
      },
      "CARDS": {
-      "pick": "UNDER 5.5",
-      "line": 5.5,
-      "p": 0.551,
-      "expCards": 5.4,
+      "pick": "OVER 4.5",
+      "line": 4.5,
+      "p": 0.544,
+      "expCards": 4.99,
       "referee": "Seb Stockbridge"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.893
+      "p": 0.867
      }
     },
     "tipScore": 0.546,
@@ -80504,24 +80538,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.454,
+      "p": 0.453,
       "odds": 2.12,
       "value": "Ej värde",
       "probs": {
-       "home": 0.454,
-       "draw": 0.262,
-       "away": 0.285
+       "home": 0.453,
+       "draw": 0.27,
+       "away": 0.277
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
-      "p": 0.535,
-      "odds": 1.73,
+      "p": 0.542,
+      "odds": 1.71,
       "value": "Ej värde",
       "expGoals": 2.06
      },
@@ -80532,13 +80566,13 @@
      "CARDS": {
       "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.577,
-      "expCards": 5.22,
+      "p": 0.553,
+      "expCards": 5.44,
       "referee": "Pablo Morales Moreno"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.889
+      "p": 0.9
      }
     },
     "tipScore": 0.503,
@@ -80598,24 +80632,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.481,
+      "p": 0.419,
       "odds": 2.16,
       "value": "Ej värde",
       "probs": {
-       "home": 0.481,
-       "draw": 0.247,
-       "away": 0.273
+       "home": 0.419,
+       "draw": 0.254,
+       "away": 0.327
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.554,
-      "odds": 1.71,
+      "p": 0.555,
+      "odds": 1.7,
       "value": "Ej värde",
       "expGoals": 2.35
      },
@@ -80626,13 +80660,13 @@
      "CARDS": {
       "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.571,
-      "expCards": 5.26,
+      "p": 0.569,
+      "expCards": 5.34,
       "referee": "Iosu Galech Apezteguía"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.877
+      "p": 0.887
      }
     },
     "tipScore": 0.53,
@@ -80692,24 +80726,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.394,
+      "p": 0.378,
       "odds": 2.33,
       "value": "Ej värde",
       "probs": {
-       "home": 0.355,
-       "draw": 0.251,
-       "away": 0.394
+       "home": 0.357,
+       "draw": 0.265,
+       "away": 0.378
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
-      "p": 0.524,
-      "odds": 1.78,
+      "p": 0.527,
+      "odds": 1.77,
       "value": "Ej värde",
       "expGoals": 2.35
      },
@@ -80720,13 +80754,13 @@
      "CARDS": {
       "pick": "OVER 5.5",
       "line": 5.5,
-      "p": 0.614,
-      "expCards": 6.39,
+      "p": 0.578,
+      "expCards": 6.26,
       "referee": "Daniel Miranda Bolaño"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.941
+      "p": 0.937
      }
     },
     "tipScore": 0.515,
@@ -80775,24 +80809,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.483,
-      "odds": 1.75,
+      "p": 0.465,
+      "odds": 1.78,
       "value": "Ej värde",
       "probs": {
-       "home": 0.483,
-       "draw": 0.245,
-       "away": 0.272
+       "home": 0.465,
+       "draw": 0.25,
+       "away": 0.285
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.573,
-      "odds": 1.66,
+      "p": 0.553,
+      "odds": 1.71,
       "value": "Ej värde",
       "expGoals": 2.4
      },
@@ -80858,23 +80892,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.417,
-      "odds": 1.85,
+      "p": 0.413,
+      "odds": 1.87,
       "value": "Ej värde",
       "probs": {
-       "home": 0.417,
-       "draw": 0.269,
-       "away": 0.315
+       "home": 0.413,
+       "draw": 0.3,
+       "away": 0.287
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
-      "p": 0.54,
+      "p": 0.539,
       "odds": 1.71,
       "value": "Ej värde",
       "expGoals": 2.62
@@ -80886,13 +80920,13 @@
      "CARDS": {
       "pick": "OVER 5.5",
       "line": 5.5,
-      "p": 0.571,
-      "expCards": 6.1,
+      "p": 0.561,
+      "expCards": 6.15,
       "referee": "Andrés Fuentes Molina"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.925
+      "p": 0.929
      }
     },
     "tipScore": 0.502,
@@ -80941,18 +80975,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.586,
+      "p": 0.734,
       "odds": 1.22,
       "value": "Ej värde",
       "probs": {
-       "home": 0.198,
-       "draw": 0.216,
-       "away": 0.586
+       "home": 0.093,
+       "draw": 0.173,
+       "away": 0.734
       }
      },
      "OU25": {
@@ -81024,23 +81058,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.461,
+      "p": 0.438,
       "odds": 1.87,
       "value": "Ej värde",
       "probs": {
-       "home": 0.461,
-       "draw": 0.286,
-       "away": 0.253
+       "home": 0.438,
+       "draw": 0.302,
+       "away": 0.26
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.527,
+      "p": 0.528,
       "odds": 1.85,
       "value": "Ej värde",
       "expGoals": 2.35
@@ -81052,13 +81086,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.6,
-      "expCards": 3.22,
+      "p": 0.559,
+      "expCards": 3.3,
       "referee": "Elliot Bell"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.675
+      "p": 0.689
      }
     },
     "tipScore": 0.542,
@@ -81118,23 +81152,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.442,
-      "odds": 2.32,
+      "p": 0.378,
+      "odds": 2.55,
       "value": "Ej värde",
       "probs": {
-       "home": 0.442,
-       "draw": 0.262,
-       "away": 0.296
+       "home": 0.378,
+       "draw": 0.269,
+       "away": 0.353
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.578,
+      "p": 0.574,
       "odds": 1.56,
       "value": "Ej värde",
       "expGoals": 2.72
@@ -81144,20 +81178,27 @@
       "p": 0.529
      },
      "CARDS": {
-      "pick": "UNDER 3.5",
+      "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.506,
-      "expCards": 3.67,
+      "p": 0.518,
+      "expCards": 3.7,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.743
+      "p": 0.745
      }
     },
     "tipScore": 0.513,
     "topTip": false,
-    "valueBets": [],
+    "valueBets": [
+     {
+      "market": "1X2",
+      "pick": "2",
+      "odds": 2.65,
+      "p": 0.3941
+     }
+    ],
     "lineupStatus": "none"
    },
    "result": null
@@ -81212,24 +81253,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.544,
-      "odds": 1.38,
+      "p": 0.567,
+      "odds": 1.33,
       "value": "Ej värde",
       "probs": {
-       "home": 0.544,
-       "draw": 0.239,
-       "away": 0.216
+       "home": 0.567,
+       "draw": 0.238,
+       "away": 0.195
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.64,
-      "odds": 1.49,
+      "p": 0.643,
+      "odds": 1.46,
       "value": "Ej värde",
       "expGoals": 2.89
      },
@@ -81240,13 +81281,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.578,
-      "expCards": 4.11,
+      "p": 0.594,
+      "expCards": 4.14,
       "referee": "Jamie O'Connor"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.79
+      "p": 0.794
      }
     },
     "tipScore": 0.534,
@@ -81306,24 +81347,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.378,
-      "odds": 2.28,
+      "p": 0.361,
+      "odds": 2.35,
       "value": "Ej värde",
       "probs": {
-       "home": 0.378,
-       "draw": 0.273,
-       "away": 0.349
+       "home": 0.361,
+       "draw": 0.296,
+       "away": 0.343
       }
      },
      "OU25": {
-      "pick": "OVER 2.5",
-      "p": 0.514,
-      "odds": 1.88,
+      "pick": "UNDER 2.5",
+      "p": 0.504,
+      "odds": 1.87,
       "value": "Ej värde",
       "expGoals": 2.34
      },
@@ -81334,13 +81375,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.502,
-      "expCards": 4.7,
+      "p": 0.523,
+      "expCards": 4.57,
       "referee": "Ollie Yates"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.835
+      "p": 0.829
      }
     },
     "tipScore": 0.528,
@@ -81400,23 +81441,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.377,
-      "odds": 2.62,
+      "p": 0.416,
+      "odds": 2.65,
       "value": "Ej värde",
       "probs": {
-       "home": 0.358,
-       "draw": 0.265,
-       "away": 0.377
+       "home": 0.31,
+       "draw": 0.274,
+       "away": 0.416
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.56,
+      "p": 0.559,
       "odds": 1.7,
       "value": "Ej värde",
       "expGoals": 2.23
@@ -81428,13 +81469,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.503,
-      "expCards": 4.69,
+      "p": 0.537,
+      "expCards": 4.49,
       "referee": "Ben Toner"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.85
+      "p": 0.833
      }
     },
     "tipScore": 0.524,
@@ -81448,7 +81489,7 @@
    "id": "2026-11-28|EK|Wisla|Motor Lublin",
    "product": "oddset",
    "date": "2026-11-28",
-   "kickoff": "2026-11-28T19:15:00Z",
+   "kickoff": "2026-11-28T19:15:00.000Z",
    "league": "EK",
    "home": "Wisla",
    "away": "Motor Lublin",
@@ -81490,24 +81531,24 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.528,
-      "odds": 1.83,
+      "p": 0.544,
+      "odds": 1.85,
       "value": "Ej värde",
       "probs": {
-       "home": 0.528,
+       "home": 0.544,
        "draw": 0.243,
-       "away": 0.229
+       "away": 0.213
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.608,
-      "odds": 1.49,
+      "odds": 1.52,
       "value": "Ej värde",
       "expGoals": 2.87
      },
@@ -81523,7 +81564,7 @@
       "market": "1X2",
       "pick": "2",
       "odds": 4.1,
-      "p": 0.2564
+      "p": 0.2558
      }
     ],
     "lineupStatus": "none"
@@ -81580,23 +81621,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.438,
+      "p": 0.423,
       "odds": 2.1,
       "value": "Ej värde",
       "probs": {
-       "home": 0.301,
-       "draw": 0.262,
-       "away": 0.438
+       "home": 0.294,
+       "draw": 0.284,
+       "away": 0.423
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
-      "p": 0.539,
+      "p": 0.54,
       "odds": 1.79,
       "value": "Ej värde",
       "expGoals": 2.31
@@ -81608,13 +81649,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.553,
-      "expCards": 4.4,
+      "p": 0.574,
+      "expCards": 4.26,
       "referee": "Mathieu Vernice"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.83
+      "p": 0.815
      }
     },
     "tipScore": 0.512,
@@ -81674,18 +81715,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.518,
+      "p": 0.608,
       "odds": 1.72,
       "value": "Ej värde",
       "probs": {
-       "home": 0.244,
-       "draw": 0.238,
-       "away": 0.518
+       "home": 0.168,
+       "draw": 0.224,
+       "away": 0.608
       }
      },
      "OU25": {
@@ -81702,13 +81743,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.602,
-      "expCards": 3.21,
+      "p": 0.541,
+      "expCards": 3.38,
       "referee": "Romain Lissorgue"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.687
+      "p": 0.712
      }
     },
     "tipScore": 0.49,
@@ -81775,24 +81816,24 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.465,
-      "odds": 1.7,
+      "p": 0.471,
+      "odds": 1.82,
       "value": "Ej värde",
       "probs": {
-       "home": 0.465,
-       "draw": 0.254,
-       "away": 0.281
+       "home": 0.471,
+       "draw": 0.266,
+       "away": 0.263
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.563,
-      "odds": 1.73,
+      "p": 0.542,
+      "odds": 1.8,
       "value": "Ej värde",
       "expGoals": 2.29
      },
@@ -81803,13 +81844,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.521,
-      "expCards": 3.59,
+      "p": 0.512,
+      "expCards": 3.53,
       "referee": "Aurélien Petit"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.741
+      "p": 0.733
      }
     },
     "tipScore": 0.533,
@@ -81818,8 +81859,8 @@
      {
       "market": "1X2",
       "pick": "X",
-      "odds": 4.25,
-      "p": 0.2442
+      "odds": 4.1,
+      "p": 0.2516
      }
     ],
     "lineupStatus": "none"
@@ -81876,24 +81917,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.597,
-      "odds": 1.22,
+      "p": 0.67,
+      "odds": 1.21,
       "value": "Ej värde",
       "probs": {
-       "home": 0.597,
-       "draw": 0.226,
-       "away": 0.177
+       "home": 0.67,
+       "draw": 0.208,
+       "away": 0.122
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.662,
-      "odds": 1.44,
+      "p": 0.665,
+      "odds": 1.43,
       "value": "Ej värde",
       "expGoals": 2.68
      },
@@ -81904,13 +81945,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.556,
-      "expCards": 3.98,
+      "p": 0.586,
+      "expCards": 4.06,
       "referee": "Bastien Dechepy"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.777
+      "p": 0.794
      }
     },
     "tipScore": 0.568,
@@ -81970,24 +82011,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.428,
-      "odds": 2.32,
+      "p": 0.443,
+      "odds": 2.28,
       "value": "Ej värde",
       "probs": {
-       "home": 0.317,
+       "home": 0.301,
        "draw": 0.256,
-       "away": 0.428
+       "away": 0.443
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.56,
-      "odds": 1.76,
+      "p": 0.553,
+      "odds": 1.78,
       "value": "Ej värde",
       "expGoals": 2.43
      },
@@ -81998,13 +82039,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.57,
-      "expCards": 4.05,
+      "p": 0.587,
+      "expCards": 4.07,
       "referee": "Geoffrey Kubler"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.794
+      "p": 0.795
      }
     },
     "tipScore": 0.543,
@@ -82060,18 +82101,18 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.518,
-      "odds": 1.8,
+      "p": 0.563,
+      "odds": 1.82,
       "value": "Ej värde",
       "probs": {
-       "home": 0.518,
-       "draw": 0.22,
-       "away": 0.262
+       "home": 0.563,
+       "draw": 0.196,
+       "away": 0.241
       }
      },
      "OU25": {
@@ -82088,14 +82129,7 @@
     },
     "tipScore": 0.536,
     "topTip": false,
-    "valueBets": [
-     {
-      "market": "1X2",
-      "pick": "2",
-      "odds": 3.95,
-      "p": 0.2685
-     }
-    ],
+    "valueBets": [],
     "lineupStatus": "none"
    },
    "result": null
@@ -82150,23 +82184,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.46,
+      "p": 0.502,
       "odds": 2.05,
       "value": "Ej värde",
       "probs": {
-       "home": 0.46,
-       "draw": 0.234,
-       "away": 0.306
+       "home": 0.502,
+       "draw": 0.229,
+       "away": 0.269
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.59,
+      "p": 0.592,
       "odds": 1.62,
       "value": "Ej värde",
       "expGoals": 2.5
@@ -82178,13 +82212,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.521,
-      "expCards": 4.57,
+      "p": 0.536,
+      "expCards": 4.47,
       "referee": "Sören Storks"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.845
+      "p": 0.835
      }
     },
     "tipScore": 0.488,
@@ -82244,24 +82278,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.433,
-      "odds": 2.75,
+      "p": 0.416,
+      "odds": 2.9,
       "value": "Ej värde",
       "probs": {
-       "home": 0.433,
-       "draw": 0.253,
-       "away": 0.314
+       "home": 0.416,
+       "draw": 0.255,
+       "away": 0.329
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.564,
-      "odds": 1.68,
+      "p": 0.566,
+      "odds": 1.65,
       "value": "Ej värde",
       "expGoals": 2.49
      },
@@ -82272,13 +82306,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.509,
-      "expCards": 3.72,
+      "p": 0.513,
+      "expCards": 3.64,
       "referee": "Robert Schröder"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.717
+      "p": 0.722
      }
     },
     "tipScore": 0.506,
@@ -82338,24 +82372,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.544,
+      "p": 0.619,
       "odds": 1.5,
       "value": "Ej värde",
       "probs": {
-       "home": 0.544,
-       "draw": 0.222,
-       "away": 0.234
+       "home": 0.619,
+       "draw": 0.198,
+       "away": 0.184
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.619,
-      "odds": 1.55,
+      "p": 0.638,
+      "odds": 1.51,
       "value": "Ej värde",
       "expGoals": 2.6
      },
@@ -82366,13 +82400,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.541,
-      "expCards": 4.47,
+      "p": 0.56,
+      "expCards": 4.33,
       "referee": "Timo Gerach"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.828
+      "p": 0.817
      }
     },
     "tipScore": 0.505,
@@ -82421,24 +82455,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.625,
-      "odds": 1.3,
+      "p": 0.773,
+      "odds": 1.33,
       "value": "Ej värde",
       "probs": {
-       "home": 0.194,
-       "draw": 0.181,
-       "away": 0.625
+       "home": 0.095,
+       "draw": 0.132,
+       "away": 0.773
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.715,
-      "odds": 1.34,
+      "p": 0.698,
+      "odds": 1.38,
       "value": "Ej värde",
       "expGoals": 3.09
      },
@@ -82504,24 +82538,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.449,
-      "odds": 2.6,
+      "p": 0.424,
+      "odds": 2.65,
       "value": "Ej värde",
       "probs": {
-       "home": 0.449,
-       "draw": 0.255,
-       "away": 0.296
+       "home": 0.424,
+       "draw": 0.257,
+       "away": 0.319
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.54,
-      "odds": 1.78,
+      "p": 0.57,
+      "odds": 1.68,
       "value": "Ej värde",
       "expGoals": 1.85
      },
@@ -82530,15 +82564,15 @@
       "p": 0.59
      },
      "CARDS": {
-      "pick": "UNDER 3.5",
+      "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.614,
-      "expCards": 3.15,
+      "p": 0.519,
+      "expCards": 3.69,
       "referee": "Florian Exner"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.673
+      "p": 0.749
      }
     },
     "tipScore": 0.532,
@@ -82692,18 +82726,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.433,
+      "p": 0.407,
       "odds": null,
       "value": null,
       "probs": {
-       "home": 0.433,
-       "draw": 0.28,
-       "away": 0.287
+       "home": 0.407,
+       "draw": 0.319,
+       "away": 0.274
       }
      },
      "OU25": {
@@ -82720,13 +82754,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.56,
-      "expCards": 3.41,
+      "p": 0.503,
+      "expCards": 3.58,
       "referee": "Daniel Lovětínský"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.696
+      "p": 0.722
      }
     },
     "tipScore": 0.545,
@@ -82786,18 +82820,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.398,
+      "p": 0.389,
       "odds": null,
       "value": null,
       "probs": {
-       "home": 0.326,
-       "draw": 0.276,
-       "away": 0.398
+       "home": 0.292,
+       "draw": 0.319,
+       "away": 0.389
       }
      },
      "OU25": {
@@ -82812,15 +82846,15 @@
       "p": 0.51
      },
      "CARDS": {
-      "pick": "UNDER 5.5",
-      "line": 5.5,
-      "p": 0.556,
-      "expCards": 5.36,
+      "pick": "OVER 4.5",
+      "line": 4.5,
+      "p": 0.55,
+      "expCards": 5,
       "referee": "Antonín Bohata"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.892
+      "p": 0.868
      }
     },
     "tipScore": 0.478,
@@ -82869,18 +82903,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.638,
+      "p": 0.698,
       "odds": 1.4,
       "value": "Ej värde",
       "probs": {
-       "home": 0.638,
-       "draw": 0.217,
-       "away": 0.145
+       "home": 0.698,
+       "draw": 0.186,
+       "away": 0.116
       }
      },
      "OU25": {
@@ -82906,7 +82940,7 @@
    "id": "2026-11-28|EK|Slask Wroclaw|GKS Katowice",
    "product": "oddset",
    "date": "2026-11-28",
-   "kickoff": "2026-11-28T16:30:00Z",
+   "kickoff": "2026-11-28T16:30:00.000Z",
    "league": "EK",
    "home": "Slask Wroclaw",
    "away": "GKS Katowice",
@@ -82952,18 +82986,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.387,
+      "p": 0.394,
       "odds": 2.3,
       "value": "Ej värde",
       "probs": {
-       "home": 0.346,
-       "draw": 0.267,
-       "away": 0.387
+       "home": 0.332,
+       "draw": 0.275,
+       "away": 0.394
       }
      },
      "OU25": {
@@ -82980,13 +83014,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.528,
-      "expCards": 3.87,
+      "p": 0.571,
+      "expCards": 4.01,
       "referee": "Tomasz Marciniak"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.775
+      "p": 0.789
      }
     },
     "tipScore": 0.481,
@@ -83000,7 +83034,7 @@
    "id": "2026-11-28|EK|Widzew Lodz|Zaglebie",
    "product": "oddset",
    "date": "2026-11-28",
-   "kickoff": "2026-11-28T13:45:00Z",
+   "kickoff": "2026-11-28T13:45:00.000Z",
    "league": "EK",
    "home": "Widzew Lodz",
    "away": "Zaglebie",
@@ -83035,18 +83069,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.382,
-      "odds": 1.88,
+      "p": 0.403,
+      "odds": 1.95,
       "value": "Ej värde",
       "probs": {
-       "home": 0.382,
-       "draw": 0.289,
-       "away": 0.33
+       "home": 0.403,
+       "draw": 0.319,
+       "away": 0.279
       }
      },
      "OU25": {
@@ -83118,18 +83152,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.458,
+      "p": 0.438,
       "odds": null,
       "value": null,
       "probs": {
-       "home": 0.458,
-       "draw": 0.26,
-       "away": 0.282
+       "home": 0.438,
+       "draw": 0.287,
+       "away": 0.276
       }
      },
      "OU25": {
@@ -83146,13 +83180,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.55,
-      "expCards": 3.45,
+      "p": 0.51,
+      "expCards": 3.54,
       "referee": "Matěj Kubečka"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.695
+      "p": 0.711
      }
     },
     "tipScore": 0.505,
@@ -83212,24 +83246,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.649,
+      "p": 0.735,
       "odds": 1.22,
       "value": "Ej värde",
       "probs": {
-       "home": 0.649,
-       "draw": 0.202,
-       "away": 0.149
+       "home": 0.735,
+       "draw": 0.153,
+       "away": 0.112
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.79,
-      "odds": 1.19,
+      "p": 0.774,
+      "odds": 1.22,
       "value": "Ej värde",
       "expGoals": 3.77
      },
@@ -83240,13 +83274,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.682,
-      "expCards": 2.84,
+      "p": 0.637,
+      "expCards": 2.91,
       "referee": "Dennis Higler"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.611
+      "p": 0.622
      }
     },
     "tipScore": 0.586,
@@ -83306,24 +83340,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.409,
-      "odds": 2.02,
+      "p": 0.384,
+      "odds": 2.08,
       "value": "Ej värde",
       "probs": {
-       "home": 0.409,
-       "draw": 0.265,
-       "away": 0.327
+       "home": 0.384,
+       "draw": 0.27,
+       "away": 0.346
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.565,
-      "odds": 1.68,
+      "p": 0.543,
+      "odds": 1.76,
       "value": "Ej värde",
       "expGoals": 2.66
      },
@@ -83334,13 +83368,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.737,
-      "expCards": 2.57,
+      "p": 0.679,
+      "expCards": 2.7,
       "referee": "Danny Makkelie"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.573
+      "p": 0.598
      }
     },
     "tipScore": 0.51,
@@ -83400,24 +83434,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.459,
-      "odds": 2.12,
+      "p": 0.438,
+      "odds": 1.93,
       "value": "Ej värde",
       "probs": {
-       "home": 0.459,
-       "draw": 0.252,
-       "away": 0.29
+       "home": 0.438,
+       "draw": 0.259,
+       "away": 0.303
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.667,
-      "odds": 1.4,
+      "p": 0.703,
+      "odds": 1.34,
       "value": "Ej värde",
       "expGoals": 3.12
      },
@@ -83428,13 +83462,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.563,
-      "expCards": 3.41,
+      "p": 0.587,
+      "expCards": 3.16,
       "referee": "Martin van den Kerkhof"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.699
+      "p": 0.661
      }
     },
     "tipScore": 0.572,
@@ -83483,18 +83517,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.409,
+      "p": 0.417,
       "odds": null,
       "value": null,
       "probs": {
-       "home": 0.409,
-       "draw": 0.253,
-       "away": 0.338
+       "home": 0.417,
+       "draw": 0.259,
+       "away": 0.324
       }
      },
      "OU25": {
@@ -83566,18 +83600,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.389,
+      "p": 0.427,
       "odds": null,
       "value": null,
       "probs": {
-       "home": 0.338,
-       "draw": 0.272,
-       "away": 0.389
+       "home": 0.272,
+       "draw": 0.301,
+       "away": 0.427
       }
      },
      "OU25": {
@@ -83594,13 +83628,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.542,
-      "expCards": 4.45,
+      "p": 0.545,
+      "expCards": 4.42,
       "referee": "Ante Čulina"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.832
+      "p": 0.829
      }
     },
     "tipScore": 0.483,
@@ -83920,24 +83954,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.442,
-      "odds": 2.65,
+      "p": 0.417,
+      "odds": 2.72,
       "value": "Ej värde",
       "probs": {
-       "home": 0.442,
-       "draw": 0.236,
-       "away": 0.322
+       "home": 0.417,
+       "draw": 0.233,
+       "away": 0.35
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.629,
-      "odds": 1.37,
+      "odds": 1.39,
       "value": "Ej värde",
       "expGoals": 3.12
      },
@@ -83948,13 +83982,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.543,
-      "expCards": 4.44,
+      "p": 0.551,
+      "expCards": 4.38,
       "referee": "Joe Dickerson"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.825
+      "p": 0.823
      }
     },
     "tipScore": 0.565,
@@ -84108,24 +84142,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
-      "pick": "1",
-      "p": 0.363,
-      "odds": 2.65,
+      "pick": "X",
+      "p": 0.329,
+      "odds": 3.15,
       "value": "Ej värde",
       "probs": {
-       "home": 0.363,
-       "draw": 0.3,
-       "away": 0.337
+       "home": 0.35,
+       "draw": 0.329,
+       "away": 0.321
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
       "p": 0.54,
-      "odds": 1.68,
+      "odds": 1.62,
       "value": "Ej värde",
       "expGoals": 1.6
      },
@@ -84137,12 +84171,12 @@
       "pick": "OVER 4.5",
       "line": 4.5,
       "p": 0.523,
-      "expCards": 4.83,
+      "expCards": 4.84,
       "referee": "Spyros Zampalas"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.865
+      "p": 0.866
      }
     },
     "tipScore": 0.535,
@@ -84202,24 +84236,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.492,
+      "p": 0.493,
       "odds": 1.67,
       "value": "Ej värde",
       "probs": {
-       "home": 0.492,
-       "draw": 0.254,
-       "away": 0.255
+       "home": 0.493,
+       "draw": 0.258,
+       "away": 0.249
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.634,
-      "odds": 1.49,
+      "p": 0.621,
+      "odds": 1.53,
       "value": "Ej värde",
       "expGoals": 2.66
      },
@@ -84228,15 +84262,15 @@
       "p": 0.529
      },
      "CARDS": {
-      "pick": "UNDER 3.5",
+      "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.531,
-      "expCards": 3.53,
+      "p": 0.537,
+      "expCards": 3.77,
       "referee": "Matthew MacDermid"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.732
+      "p": 0.762
      }
     },
     "tipScore": 0.548,
@@ -84296,24 +84330,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.435,
-      "odds": 1.85,
+      "p": 0.451,
+      "odds": 1.9,
       "value": "Ej värde",
       "probs": {
-       "home": 0.435,
-       "draw": 0.269,
-       "away": 0.296
+       "home": 0.451,
+       "draw": 0.277,
+       "away": 0.271
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
       "p": 0.554,
-      "odds": 1.92,
+      "odds": 1.8,
       "value": "Ej värde",
       "expGoals": 2.32
      },
@@ -84324,13 +84358,13 @@
      "CARDS": {
       "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.527,
-      "expCards": 5.54,
+      "p": 0.578,
+      "expCards": 5.3,
       "referee": "Meletios Gioumatzidis"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.905
+      "p": 0.894
      }
     },
     "tipScore": 0.507,
@@ -84556,24 +84590,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.459,
-      "odds": 2.02,
+      "p": 0.487,
+      "odds": 1.98,
       "value": "Ej värde",
       "probs": {
-       "home": 0.459,
-       "draw": 0.232,
-       "away": 0.309
+       "home": 0.487,
+       "draw": 0.22,
+       "away": 0.293
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.559,
-      "odds": 1.7,
+      "p": 0.556,
+      "odds": 1.72,
       "value": "Ej värde",
       "expGoals": 2.37
      },
@@ -84584,13 +84618,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.584,
-      "expCards": 4.23,
+      "p": 0.589,
+      "expCards": 4.17,
       "referee": "Massimiliano Ledda"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.812
+      "p": 0.805
      }
     },
     "tipScore": 0.505,
@@ -84650,24 +84684,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.551,
-      "odds": 1.95,
+      "p": 0.599,
+      "odds": 1.92,
       "value": "Ej värde",
       "probs": {
-       "home": 0.551,
-       "draw": 0.218,
-       "away": 0.232
+       "home": 0.599,
+       "draw": 0.189,
+       "away": 0.212
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.559,
-      "odds": 1.68,
+      "p": 0.55,
+      "odds": 1.76,
       "value": "Ej värde",
       "expGoals": 2.87
      },
@@ -84678,13 +84712,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.543,
-      "expCards": 4.44,
+      "p": 0.539,
+      "expCards": 4.45,
       "referee": "Wesli De Cremer"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.801
+      "p": 0.813
      }
     },
     "tipScore": 0.578,
@@ -84744,23 +84778,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.472,
-      "odds": 2.75,
+      "p": 0.483,
+      "odds": 2.92,
       "value": "Ej värde",
       "probs": {
-       "home": 0.472,
-       "draw": 0.235,
-       "away": 0.293
+       "home": 0.483,
+       "draw": 0.227,
+       "away": 0.29
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.594,
+      "p": 0.588,
       "odds": 1.63,
       "value": "Ej värde",
       "expGoals": 2.46
@@ -84770,15 +84804,15 @@
       "p": 0.566
      },
      "CARDS": {
-      "pick": "UNDER 3.5",
+      "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.574,
-      "expCards": 3.33,
+      "p": 0.513,
+      "expCards": 3.64,
       "referee": "Wim Smet"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.701
+      "p": 0.746
      }
     },
     "tipScore": 0.526,
@@ -84838,23 +84872,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.432,
+      "p": 0.437,
       "odds": 1.89,
       "value": "Ej värde",
       "probs": {
-       "home": 0.432,
-       "draw": 0.253,
-       "away": 0.315
+       "home": 0.437,
+       "draw": 0.265,
+       "away": 0.298
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.572,
+      "p": 0.573,
       "odds": 1.66,
       "value": "Ej värde",
       "expGoals": 2.53
@@ -84864,15 +84898,15 @@
       "p": 0.51
      },
      "CARDS": {
-      "pick": "OVER 3.5",
-      "line": 3.5,
-      "p": 0.576,
-      "expCards": 4.05,
+      "pick": "UNDER 4.5",
+      "line": 4.5,
+      "p": 0.596,
+      "expCards": 4.13,
       "referee": "Ross Hardie"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.795
+      "p": 0.804
      }
     },
     "tipScore": 0.486,
@@ -84932,23 +84966,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.585,
-      "odds": 1.53,
+      "p": 0.641,
+      "odds": 1.6,
       "value": "Ej värde",
       "probs": {
-       "home": 0.585,
-       "draw": 0.21,
-       "away": 0.205
+       "home": 0.641,
+       "draw": 0.186,
+       "away": 0.174
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.58,
+      "p": 0.583,
       "odds": 1.63,
       "value": "Ej värde",
       "expGoals": 2.87
@@ -84960,13 +84994,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.505,
-      "expCards": 3.7,
+      "p": 0.544,
+      "expCards": 3.81,
       "referee": "Jasper Vergoote"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.734
+      "p": 0.758
      }
     },
     "tipScore": 0.561,
@@ -85026,18 +85060,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.591,
+      "p": 0.684,
       "odds": 1.24,
       "value": "Ej värde",
       "probs": {
-       "home": 0.591,
-       "draw": 0.215,
-       "away": 0.194
+       "home": 0.684,
+       "draw": 0.183,
+       "away": 0.134
       }
      },
      "OU25": {
@@ -85054,13 +85088,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.517,
-      "expCards": 3.76,
+      "p": 0.525,
+      "expCards": 3.71,
       "referee": "Ryan Lee"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.742
+      "p": 0.74
      }
     },
     "tipScore": 0.554,
@@ -85120,24 +85154,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.388,
+      "p": 0.42,
       "odds": 2.2,
-      "value": "Ej värde",
+      "value": "Värde",
       "probs": {
-       "home": 0.365,
-       "draw": 0.247,
-       "away": 0.388
+       "home": 0.331,
+       "draw": 0.249,
+       "away": 0.42
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.507,
-      "odds": 1.47,
+      "odds": 1.5,
       "value": "Ej värde",
       "expGoals": 2.96
      },
@@ -85148,18 +85182,25 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.613,
-      "expCards": 3.16,
+      "p": 0.566,
+      "expCards": 3.25,
       "referee": "Pierre-Luc Lauzière"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.663
+      "p": 0.686
      }
     },
     "tipScore": 0.467,
     "topTip": false,
-    "valueBets": [],
+    "valueBets": [
+     {
+      "market": "1X2",
+      "pick": "2",
+      "odds": 2.2,
+      "p": 0.4684
+     }
+    ],
     "lineupStatus": "none"
    },
    "result": null
@@ -85214,24 +85255,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.492,
-      "odds": 1.52,
+      "p": 0.556,
+      "odds": 1.55,
       "value": "Ej värde",
       "probs": {
-       "home": 0.492,
-       "draw": 0.234,
-       "away": 0.274
+       "home": 0.556,
+       "draw": 0.227,
+       "away": 0.217
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.614,
-      "odds": 1.44,
+      "odds": 1.49,
       "value": "Ej värde",
       "expGoals": 2.9
      },
@@ -85240,15 +85281,15 @@
       "p": 0.626
      },
      "CARDS": {
-      "pick": "UNDER 3.5",
+      "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.501,
-      "expCards": 3.67,
+      "p": 0.521,
+      "expCards": 3.68,
       "referee": "Rubiel Vazquez"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.752
+      "p": 0.754
      }
     },
     "tipScore": 0.56,
@@ -85308,24 +85349,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.425,
-      "odds": 2.2,
+      "p": 0.416,
+      "odds": 2.22,
       "value": "Ej värde",
       "probs": {
-       "home": 0.425,
-       "draw": 0.263,
-       "away": 0.312
+       "home": 0.416,
+       "draw": 0.269,
+       "away": 0.315
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.586,
-      "odds": 1.62,
+      "p": 0.591,
+      "odds": 1.6,
       "value": "Ej värde",
       "expGoals": 2.14
      },
@@ -85336,13 +85377,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.502,
-      "expCards": 3.68,
+      "p": 0.538,
+      "expCards": 3.78,
       "referee": "Don Robertson"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.753
+      "p": 0.763
      }
     },
     "tipScore": 0.512,
@@ -85402,18 +85443,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.429,
+      "p": 0.435,
       "odds": 2.12,
       "value": "Ej värde",
       "probs": {
-       "home": 0.429,
-       "draw": 0.288,
-       "away": 0.282
+       "home": 0.435,
+       "draw": 0.295,
+       "away": 0.269
       }
      },
      "OU25": {
@@ -85428,15 +85469,15 @@
       "p": 0.564
      },
      "CARDS": {
-      "pick": "OVER 5.5",
+      "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.514,
-      "expCards": 6.17,
+      "p": 0.532,
+      "expCards": 5.89,
       "referee": "Facundo Tello"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.934
+      "p": 0.923
      }
     },
     "tipScore": 0.522,
@@ -85538,7 +85579,15 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "1X2": "X",
+    "BTTS": "NEJ",
+    "OU25": "UNDER 2.5",
+    "cards": 13,
+    "BOTH_CARDS": "JA",
+    "score": "0-0"
+   },
+   "settledAt": "2026-11-28T09:13:13.306Z"
   },
   "2026-11-28|BL2|Hertha|Karlsruhe": {
    "id": "2026-11-28|BL2|Hertha|Karlsruhe",
@@ -85590,24 +85639,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.589,
-      "odds": 1.43,
+      "p": 0.607,
+      "odds": 1.45,
       "value": "Ej värde",
       "probs": {
-       "home": 0.589,
-       "draw": 0.223,
-       "away": 0.188
+       "home": 0.607,
+       "draw": 0.208,
+       "away": 0.185
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.695,
-      "odds": 1.34,
+      "p": 0.651,
+      "odds": 1.44,
       "value": "Ej värde",
       "expGoals": 3.05
      },
@@ -85618,13 +85667,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.551,
-      "expCards": 3.43,
+      "p": 0.532,
+      "expCards": 3.42,
       "referee": "Konrad Oldhafer"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.712
+      "p": 0.71
      }
     },
     "tipScore": 0.576,
@@ -85673,18 +85722,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.593,
+      "p": 0.701,
       "odds": 1.19,
       "value": "Ej värde",
       "probs": {
-       "home": 0.195,
-       "draw": 0.212,
-       "away": 0.593
+       "home": 0.111,
+       "draw": 0.189,
+       "away": 0.701
       }
      },
      "OU25": {
@@ -85756,24 +85805,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.392,
-      "odds": 3.1,
+      "p": 0.36,
+      "odds": 2.9,
       "value": "Ej värde",
       "probs": {
-       "home": 0.337,
-       "draw": 0.271,
-       "away": 0.392
+       "home": 0.346,
+       "draw": 0.294,
+       "away": 0.36
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.559,
-      "odds": 1.73,
+      "p": 0.561,
+      "odds": 1.71,
       "value": "Ej värde",
       "expGoals": 2.15
      },
@@ -85784,13 +85833,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.52,
-      "expCards": 4.56,
+      "p": 0.572,
+      "expCards": 4.27,
       "referee": "Timo Gansloweit"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.834
+      "p": 0.808
      }
     },
     "tipScore": 0.518,
@@ -85850,23 +85899,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.579,
+      "p": 0.588,
       "odds": 1.54,
       "value": "Ej värde",
       "probs": {
-       "home": 0.579,
-       "draw": 0.226,
-       "away": 0.196
+       "home": 0.588,
+       "draw": 0.211,
+       "away": 0.201
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.602,
+      "p": 0.605,
       "odds": 1.56,
       "value": "Ej värde",
       "expGoals": 2.61
@@ -85878,13 +85927,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.548,
-      "expCards": 4.01,
+      "p": 0.586,
+      "expCards": 4.16,
       "referee": "Thomas Kirk"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.791
+      "p": 0.807
      }
     },
     "tipScore": 0.539,
@@ -85944,24 +85993,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.371,
+      "p": 0.384,
       "odds": 2.25,
       "value": "Ej värde",
       "probs": {
-       "home": 0.363,
-       "draw": 0.266,
-       "away": 0.371
+       "home": 0.334,
+       "draw": 0.282,
+       "away": 0.384
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.576,
-      "odds": 1.6,
+      "p": 0.55,
+      "odds": 1.7,
       "value": "Ej värde",
       "expGoals": 2.39
      },
@@ -85972,13 +86021,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.519,
-      "expCards": 3.77,
+      "p": 0.541,
+      "expCards": 3.79,
       "referee": "Michael Bacher"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.752
+      "p": 0.757
      }
     },
     "tipScore": 0.491,
@@ -86038,24 +86087,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.54,
-      "odds": 1.88,
+      "p": 0.561,
+      "odds": 1.92,
       "value": "Ej värde",
       "probs": {
-       "home": 0.54,
-       "draw": 0.252,
-       "away": 0.207
+       "home": 0.561,
+       "draw": 0.24,
+       "away": 0.2
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.574,
-      "odds": 1.64,
+      "p": 0.569,
+      "odds": 1.65,
       "value": "Ej värde",
       "expGoals": 3.08
      },
@@ -86066,13 +86115,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.529,
-      "expCards": 3.81,
+      "p": 0.564,
+      "expCards": 3.92,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.743
+      "p": 0.769
      }
     },
     "tipScore": 0.547,
@@ -86132,23 +86181,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "X",
-      "p": 0.291,
-      "odds": 3.5,
+      "p": 0.296,
+      "odds": 3.6,
       "value": "Ej värde",
       "probs": {
-       "home": 0.451,
-       "draw": 0.291,
-       "away": 0.257
+       "home": 0.477,
+       "draw": 0.296,
+       "away": 0.227
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
-      "p": 0.522,
+      "p": 0.518,
       "odds": 1.85,
       "value": "Ej värde",
       "expGoals": 2.39
@@ -86160,13 +86209,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.564,
-      "expCards": 3.99,
+      "p": 0.588,
+      "expCards": 4.05,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.774
+      "p": 0.788
      }
     },
     "tipScore": 0.52,
@@ -86226,24 +86275,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.458,
+      "p": 0.464,
       "odds": 1.88,
       "value": "Ej värde",
       "probs": {
-       "home": 0.458,
-       "draw": 0.286,
-       "away": 0.256
+       "home": 0.464,
+       "draw": 0.312,
+       "away": 0.224
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
       "p": 0.525,
-      "odds": 1.75,
+      "odds": 1.78,
       "value": "Ej värde",
       "expGoals": 2.18
      },
@@ -86252,15 +86301,15 @@
       "p": 0.605
      },
      "CARDS": {
-      "pick": "UNDER 4.5",
+      "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.521,
-      "expCards": 4.58,
+      "p": 0.504,
+      "expCards": 4.73,
       "referee": "Konstantinos Katikos"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.843
+      "p": 0.855
      }
     },
     "tipScore": 0.55,
@@ -86320,24 +86369,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "X",
-      "p": 0.306,
-      "odds": 3.3,
+      "p": 0.326,
+      "odds": 3.25,
       "value": "Ej värde",
       "probs": {
-       "home": 0.395,
-       "draw": 0.306,
-       "away": 0.3
+       "home": 0.396,
+       "draw": 0.326,
+       "away": 0.278
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
-      "p": 0.528,
-      "odds": 1.82,
+      "p": 0.524,
+      "odds": 1.78,
       "value": "Ej värde",
       "expGoals": 2.01
      },
@@ -86348,13 +86397,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.58,
-      "expCards": 4.25,
+      "p": 0.579,
+      "expCards": 4.22,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.815
+      "p": 0.812
      }
     },
     "tipScore": 0.512,
@@ -86403,23 +86452,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.377,
+      "p": 0.38,
       "odds": 2.65,
       "value": "Ej värde",
       "probs": {
-       "home": 0.342,
-       "draw": 0.282,
-       "away": 0.377
+       "home": 0.339,
+       "draw": 0.281,
+       "away": 0.38
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
-      "p": 0.523,
+      "p": 0.531,
       "odds": 1.88,
       "value": "Ej värde",
       "expGoals": 2.59
@@ -86486,23 +86535,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.392,
+      "p": 0.435,
       "odds": 1.85,
       "value": "Ej värde",
       "probs": {
-       "home": 0.322,
-       "draw": 0.286,
-       "away": 0.392
+       "home": 0.286,
+       "draw": 0.279,
+       "away": 0.435
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.523,
+      "p": 0.526,
       "odds": 1.85,
       "value": "Ej värde",
       "expGoals": 2.3
@@ -86514,13 +86563,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.528,
-      "expCards": 3.81,
+      "p": 0.569,
+      "expCards": 3.95,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.769
+      "p": 0.784
      }
     },
     "tipScore": 0.487,
@@ -86674,24 +86723,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.531,
-      "odds": 1.68,
+      "p": 0.537,
+      "odds": 1.73,
       "value": "Ej värde",
       "probs": {
-       "home": 0.531,
-       "draw": 0.241,
-       "away": 0.229
+       "home": 0.537,
+       "draw": 0.235,
+       "away": 0.228
       }
      },
      "OU25": {
-      "pick": "UNDER 2.5",
-      "p": 0.506,
-      "odds": 1.94,
+      "pick": "OVER 2.5",
+      "p": 0.513,
+      "odds": 1.82,
       "value": "Ej värde",
       "expGoals": 1.93
      },
@@ -86702,13 +86751,13 @@
      "CARDS": {
       "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.508,
-      "expCards": 4.8,
+      "p": 0.535,
+      "expCards": 5,
       "referee": "Diogo Rosa"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.861
+      "p": 0.876
      }
     },
     "tipScore": 0.568,
@@ -86768,24 +86817,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.513,
-      "odds": 1.9,
+      "p": 0.521,
+      "odds": 1.88,
       "value": "Ej värde",
       "probs": {
-       "home": 0.513,
+       "home": 0.521,
        "draw": 0.2,
-       "away": 0.287
+       "away": 0.279
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.655,
-      "odds": 1.25,
+      "odds": 1.27,
       "value": "Ej värde",
       "expGoals": 3.53
      },
@@ -86794,15 +86843,15 @@
       "p": 0.65
      },
      "CARDS": {
-      "pick": "OVER 4.5",
+      "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.516,
-      "expCards": 4.76,
+      "p": 0.521,
+      "expCards": 4.55,
       "referee": "Tore Hansen"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.846
+      "p": 0.833
      }
     },
     "tipScore": 0.602,
@@ -86862,24 +86911,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.385,
-      "odds": 2.45,
+      "p": 0.384,
+      "odds": 2.65,
       "value": "Ej värde",
       "probs": {
-       "home": 0.342,
-       "draw": 0.273,
-       "away": 0.385
+       "home": 0.314,
+       "draw": 0.303,
+       "away": 0.384
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
-      "p": 0.595,
-      "odds": 1.57,
+      "p": 0.594,
+      "odds": 1.56,
       "value": "Ej värde",
       "expGoals": 2.27
      },
@@ -86890,13 +86939,13 @@
      "CARDS": {
       "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.548,
-      "expCards": 5.05,
+      "p": 0.545,
+      "expCards": 5.08,
       "referee": "Luís Carlos Mateus Filipe"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.879
+      "p": 0.881
      }
     },
     "tipScore": 0.519,
@@ -86956,24 +87005,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.489,
-      "odds": 1.7,
+      "p": 0.514,
+      "odds": 1.72,
       "value": "Ej värde",
       "probs": {
-       "home": 0.489,
-       "draw": 0.254,
-       "away": 0.257
+       "home": 0.514,
+       "draw": 0.252,
+       "away": 0.235
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.527,
-      "odds": 1.78,
+      "p": 0.541,
+      "odds": 1.77,
       "value": "Ej värde",
       "expGoals": 2.36
      },
@@ -86984,13 +87033,13 @@
      "CARDS": {
       "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.527,
-      "expCards": 4.91,
+      "p": 0.533,
+      "expCards": 4.99,
       "referee": "Cláudio Pereira"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.869
+      "p": 0.874
      }
     },
     "tipScore": 0.527,
@@ -87050,18 +87099,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.464,
-      "odds": 2.6,
+      "p": 0.45,
+      "odds": 2.65,
       "value": "Ej värde",
       "probs": {
-       "home": 0.464,
-       "draw": 0.257,
-       "away": 0.278
+       "home": 0.45,
+       "draw": 0.27,
+       "away": 0.281
       }
      },
      "OU25": {
@@ -87078,13 +87127,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.552,
-      "expCards": 4.44,
+      "p": 0.516,
+      "expCards": 4.66,
       "referee": "Vitor Ferreira"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.831
+      "p": 0.851
      }
     },
     "tipScore": 0.517,
@@ -87133,24 +87182,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.731,
-      "odds": 1.08,
+      "p": 0.822,
+      "odds": 1.1,
       "value": "Ej värde",
       "probs": {
-       "home": 0.731,
-       "draw": 0.159,
-       "away": 0.111
+       "home": 0.822,
+       "draw": 0.115,
+       "away": 0.063
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.655,
-      "odds": 1.19,
+      "odds": 1.18,
       "value": "Ej värde",
       "expGoals": 3.24
      },
@@ -87216,24 +87265,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.408,
-      "odds": 1.98,
+      "p": 0.388,
+      "odds": 2.05,
       "value": "Ej värde",
       "probs": {
-       "home": 0.408,
-       "draw": 0.297,
-       "away": 0.295
+       "home": 0.388,
+       "draw": 0.328,
+       "away": 0.284
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
       "p": 0.603,
-      "odds": 1.55,
+      "odds": 1.43,
       "value": "Ej värde",
       "expGoals": 2.18
      },
@@ -87244,13 +87293,13 @@
      "CARDS": {
       "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.585,
-      "expCards": 5.15,
+      "p": 0.569,
+      "expCards": 5.09,
       "referee": "Raphael Claus"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.885
+      "p": 0.882
      }
     },
     "tipScore": 0.522,
@@ -87404,24 +87453,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.399,
+      "p": 0.392,
       "odds": 2.6,
       "value": "Ej värde",
       "probs": {
-       "home": 0.399,
-       "draw": 0.263,
-       "away": 0.339
+       "home": 0.392,
+       "draw": 0.277,
+       "away": 0.331
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.566,
-      "odds": 1.68,
+      "p": 0.571,
+      "odds": 1.65,
       "value": "Ej värde",
       "expGoals": 2.43
      },
@@ -87432,13 +87481,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.546,
-      "expCards": 4.43,
+      "p": 0.552,
+      "expCards": 4.37,
       "referee": "David Dickinson"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.804
+      "p": 0.806
      }
     },
     "tipScore": 0.502,
@@ -87498,24 +87547,24 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.45,
-      "odds": 2,
+      "p": 0.419,
+      "odds": 2.05,
       "value": "Ej värde",
       "probs": {
-       "home": 0.45,
-       "draw": 0.274,
-       "away": 0.277
+       "home": 0.419,
+       "draw": 0.291,
+       "away": 0.291
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
-      "p": 0.517,
-      "odds": 1.86,
+      "p": 0.503,
+      "odds": 1.89,
       "value": "Ej värde",
       "expGoals": 2.34
      },
@@ -87526,18 +87575,25 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.549,
-      "expCards": 4.47,
+      "p": 0.548,
+      "expCards": 4.45,
       "referee": "Anthony Backhouse"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.833
+      "p": 0.832
      }
     },
     "tipScore": 0.532,
     "topTip": false,
-    "valueBets": [],
+    "valueBets": [
+     {
+      "market": "1X2",
+      "pick": "2",
+      "odds": 3.95,
+      "p": 0.2616
+     }
+    ],
     "lineupStatus": "pending"
    },
    "result": null
@@ -87592,24 +87648,24 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.423,
-      "odds": 1.73,
+      "p": 0.441,
+      "odds": 1.82,
       "value": "Ej värde",
       "probs": {
-       "home": 0.323,
-       "draw": 0.254,
-       "away": 0.423
+       "home": 0.307,
+       "draw": 0.252,
+       "away": 0.441
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.604,
-      "odds": 1.6,
+      "p": 0.594,
+      "odds": 1.62,
       "value": "Ej värde",
       "expGoals": 2.68
      },
@@ -87620,13 +87676,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.515,
-      "expCards": 3.83,
+      "p": 0.542,
+      "expCards": 3.88,
       "referee": "Tom Reeves"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.733
+      "p": 0.754
      }
     },
     "tipScore": 0.509,
@@ -87686,24 +87742,24 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.513,
-      "odds": 1.51,
+      "p": 0.52,
+      "odds": 1.5,
       "value": "Ej värde",
       "probs": {
-       "home": 0.513,
-       "draw": 0.264,
-       "away": 0.223
+       "home": 0.52,
+       "draw": 0.272,
+       "away": 0.208
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
       "p": 0.538,
-      "odds": 2.2,
+      "odds": 2.27,
       "value": "Ej värde",
       "expGoals": 2.53
      },
@@ -87712,15 +87768,15 @@
       "p": 0.504
      },
      "CARDS": {
-      "pick": "UNDER 3.5",
+      "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.552,
-      "expCards": 3.43,
+      "p": 0.548,
+      "expCards": 3.83,
       "referee": "Paul Tierney"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.715
+      "p": 0.764
      }
     },
     "tipScore": 0.551,
@@ -87780,23 +87836,23 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.447,
-      "odds": 2.2,
+      "p": 0.461,
+      "odds": 2.25,
       "value": "Ej värde",
       "probs": {
-       "home": 0.447,
-       "draw": 0.266,
-       "away": 0.287
+       "home": 0.461,
+       "draw": 0.272,
+       "away": 0.267
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
-      "p": 0.575,
+      "p": 0.582,
       "odds": 1.66,
       "value": "Ej värde",
       "expGoals": 2.27
@@ -87808,13 +87864,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.54,
-      "expCards": 3.97,
+      "p": 0.572,
+      "expCards": 4.07,
       "referee": "Robert Madley"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.786
+      "p": 0.798
      }
     },
     "tipScore": 0.526,
@@ -87881,24 +87937,24 @@
     ],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.407,
-      "odds": 2.3,
+      "p": 0.4,
+      "odds": 2.36,
       "value": "Ej värde",
       "probs": {
-       "home": 0.407,
-       "draw": 0.266,
-       "away": 0.327
+       "home": 0.4,
+       "draw": 0.262,
+       "away": 0.338
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
       "p": 0.538,
-      "odds": 2.4,
+      "odds": 2.45,
       "value": "Ej värde",
       "expGoals": 3.36
      },
@@ -87909,7 +87965,7 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.558,
+      "p": 0.556,
       "expCards": 4.36,
       "referee": "Robert Jones"
      },
@@ -87920,14 +87976,7 @@
     },
     "tipScore": 0.518,
     "topTip": false,
-    "valueBets": [
-     {
-      "market": "1X2",
-      "pick": "2",
-      "odds": 3.25,
-      "p": 0.3191
-     }
-    ],
+    "valueBets": [],
     "lineupStatus": "pending"
    },
    "result": null
@@ -87982,23 +88031,23 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.467,
+      "p": 0.528,
       "odds": 2.17,
       "value": "Ej värde",
       "probs": {
-       "home": 0.467,
-       "draw": 0.25,
-       "away": 0.284
+       "home": 0.528,
+       "draw": 0.23,
+       "away": 0.243
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.557,
+      "p": 0.562,
       "odds": 1.71,
       "value": "Ej värde",
       "expGoals": 2.59
@@ -88010,13 +88059,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.562,
-      "expCards": 4.39,
+      "p": 0.561,
+      "expCards": 4.37,
       "referee": "Matt Donohue"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.828
+      "p": 0.826
      }
     },
     "tipScore": 0.519,
@@ -88076,24 +88125,24 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.414,
+      "p": 0.42,
       "odds": 2.08,
       "value": "Ej värde",
       "probs": {
-       "home": 0.414,
-       "draw": 0.253,
-       "away": 0.333
+       "home": 0.42,
+       "draw": 0.258,
+       "away": 0.323
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.522,
-      "odds": 1.82,
+      "p": 0.512,
+      "odds": 1.85,
       "value": "Ej värde",
       "expGoals": 2.54
      },
@@ -88104,13 +88153,13 @@
      "CARDS": {
       "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.521,
-      "expCards": 4.89,
+      "p": 0.5,
+      "expCards": 4.77,
       "referee": "Thomas Parsons"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.857
+      "p": 0.851
      }
     },
     "tipScore": 0.513,
@@ -88170,24 +88219,24 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.5,
-      "odds": 1.71,
+      "p": 0.6,
+      "odds": 1.76,
       "value": "Ej värde",
       "probs": {
-       "home": 0.5,
-       "draw": 0.241,
-       "away": 0.259
+       "home": 0.6,
+       "draw": 0.213,
+       "away": 0.186
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.55,
-      "odds": 1.74,
+      "p": 0.519,
+      "odds": 1.82,
       "value": "Ej värde",
       "expGoals": 2.97
      },
@@ -88198,13 +88247,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.528,
-      "expCards": 3.9,
+      "p": 0.542,
+      "expCards": 3.88,
       "referee": "Tom Nield"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.773
+      "p": 0.775
      }
     },
     "tipScore": 0.557,
@@ -88264,18 +88313,18 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.455,
+      "p": 0.466,
       "odds": 2.28,
       "value": "Ej värde",
       "probs": {
-       "home": 0.455,
-       "draw": 0.267,
-       "away": 0.277
+       "home": 0.466,
+       "draw": 0.261,
+       "away": 0.273
       }
      },
      "OU25": {
@@ -88290,20 +88339,27 @@
       "p": 0.595
      },
      "CARDS": {
-      "pick": "UNDER 5.5",
-      "line": 5.5,
-      "p": 0.566,
-      "expCards": 5.33,
+      "pick": "OVER 4.5",
+      "line": 4.5,
+      "p": 0.546,
+      "expCards": 5.08,
       "referee": "Matthew Corlett"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.886
+      "p": 0.874
      }
     },
     "tipScore": 0.542,
     "topTip": false,
-    "valueBets": [],
+    "valueBets": [
+     {
+      "market": "1X2",
+      "pick": "X",
+      "odds": 3.55,
+      "p": 0.2905
+     }
+    ],
     "lineupStatus": "pending"
    },
    "result": null
@@ -88358,23 +88414,23 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.493,
+      "p": 0.499,
       "odds": 1.76,
       "value": "Ej värde",
       "probs": {
-       "home": 0.493,
-       "draw": 0.253,
-       "away": 0.254
+       "home": 0.499,
+       "draw": 0.256,
+       "away": 0.245
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.514,
+      "p": 0.506,
       "odds": 1.88,
       "value": "Ej värde",
       "expGoals": 2.32
@@ -88386,13 +88442,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.501,
-      "expCards": 3.75,
+      "p": 0.533,
+      "expCards": 3.83,
       "referee": "Adam Herczeg"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.758
+      "p": 0.768
      }
     },
     "tipScore": 0.539,
@@ -88452,24 +88508,24 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.446,
+      "p": 0.46,
       "odds": 2.04,
       "value": "Ej värde",
       "probs": {
-       "home": 0.288,
-       "draw": 0.267,
-       "away": 0.446
+       "home": 0.271,
+       "draw": 0.27,
+       "away": 0.46
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.532,
-      "odds": 1.56,
+      "odds": 1.61,
       "value": "Ej värde",
       "expGoals": 2.74
      },
@@ -88480,13 +88536,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.53,
-      "expCards": 4.51,
+      "p": 0.544,
+      "expCards": 4.42,
       "referee": "Michael Salisbury"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.839
+      "p": 0.83
      }
     },
     "tipScore": 0.552,
@@ -88546,18 +88602,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.559,
+      "p": 0.594,
       "odds": 1.57,
       "value": "Ej värde",
       "probs": {
-       "home": 0.559,
-       "draw": 0.236,
-       "away": 0.205
+       "home": 0.594,
+       "draw": 0.233,
+       "away": 0.173
       }
      },
      "OU25": {
@@ -88574,13 +88630,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.648,
-      "expCards": 3,
+      "p": 0.587,
+      "expCards": 3.16,
       "referee": "Piotr Lasyk"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.63
+      "p": 0.663
      }
     },
     "tipScore": 0.524,
@@ -88640,18 +88696,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
-      "pick": "1",
-      "p": 0.374,
-      "odds": 2.75,
+      "pick": "2",
+      "p": 0.409,
+      "odds": 2.6,
       "value": "Ej värde",
       "probs": {
-       "home": 0.374,
-       "draw": 0.274,
-       "away": 0.352
+       "home": 0.303,
+       "draw": 0.288,
+       "away": 0.409
       }
      },
      "OU25": {
@@ -88668,13 +88724,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.811,
-      "expCards": 2.24,
+      "p": 0.735,
+      "expCards": 2.46,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.501
+      "p": 0.548
      }
     },
     "tipScore": 0.511,
@@ -88734,18 +88790,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
-      "pick": "1",
-      "p": 0.379,
+      "pick": "2",
+      "p": 0.382,
       "odds": null,
       "value": null,
       "probs": {
-       "home": 0.379,
-       "draw": 0.264,
-       "away": 0.357
+       "home": 0.33,
+       "draw": 0.288,
+       "away": 0.382
       }
      },
      "OU25": {
@@ -88763,12 +88819,12 @@
       "pick": "UNDER 4.5",
       "line": 4.5,
       "p": 0.506,
-      "expCards": 4.67,
+      "expCards": 4.65,
       "referee": "Jan Beneš"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.791
+      "p": 0.808
      }
     },
     "tipScore": 0.525,
@@ -88828,18 +88884,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.579,
+      "p": 0.662,
       "odds": null,
       "value": null,
       "probs": {
-       "home": 0.188,
-       "draw": 0.233,
-       "away": 0.579
+       "home": 0.123,
+       "draw": 0.215,
+       "away": 0.662
       }
      },
      "OU25": {
@@ -88856,13 +88912,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.537,
-      "expCards": 3.88,
+      "p": 0.555,
+      "expCards": 3.89,
       "referee": "Jan Machálek"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.777
+      "p": 0.778
      }
     },
     "tipScore": 0.537,
@@ -88922,18 +88978,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.463,
+      "p": 0.54,
       "odds": null,
       "value": null,
       "probs": {
-       "home": 0.299,
-       "draw": 0.239,
-       "away": 0.463
+       "home": 0.216,
+       "draw": 0.244,
+       "away": 0.54
       }
      },
      "OU25": {
@@ -88948,15 +89004,15 @@
       "p": 0.558
      },
      "CARDS": {
-      "pick": "OVER 3.5",
-      "line": 3.5,
-      "p": 0.568,
-      "expCards": 4.05,
+      "pick": "UNDER 4.5",
+      "line": 4.5,
+      "p": 0.564,
+      "expCards": 4.32,
       "referee": "Ondřej Pechanec"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.795
+      "p": 0.82
      }
     },
     "tipScore": 0.516,
@@ -89016,18 +89072,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.452,
+      "p": 0.508,
       "odds": 1.73,
       "value": "Ej värde",
       "probs": {
-       "home": 0.299,
-       "draw": 0.25,
-       "away": 0.452
+       "home": 0.234,
+       "draw": 0.258,
+       "away": 0.508
       }
      },
      "OU25": {
@@ -89044,13 +89100,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.639,
-      "expCards": 3.04,
+      "p": 0.618,
+      "expCards": 3.01,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.657
+      "p": 0.652
      }
     },
     "tipScore": 0.484,
@@ -89110,18 +89166,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.546,
+      "p": 0.583,
       "odds": 1.92,
       "value": "Ej värde",
       "probs": {
-       "home": 0.546,
-       "draw": 0.225,
-       "away": 0.229
+       "home": 0.583,
+       "draw": 0.2,
+       "away": 0.217
       }
      },
      "OU25": {
@@ -89138,13 +89194,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.646,
-      "expCards": 3.01,
+      "p": 0.622,
+      "expCards": 2.98,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.653
+      "p": 0.648
      }
     },
     "tipScore": 0.576,
@@ -89193,23 +89249,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.448,
-      "odds": 1.92,
+      "p": 0.42,
+      "odds": 1.93,
       "value": "Ej värde",
       "probs": {
-       "home": 0.448,
-       "draw": 0.254,
-       "away": 0.298
+       "home": 0.42,
+       "draw": 0.266,
+       "away": 0.314
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.518,
+      "p": 0.506,
       "odds": 1.89,
       "value": "Ej värde",
       "expGoals": 3.16
@@ -89276,18 +89332,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.47,
+      "p": 0.458,
       "odds": 1.43,
       "value": "Ej värde",
       "probs": {
-       "home": 0.249,
-       "draw": 0.281,
-       "away": 0.47
+       "home": 0.227,
+       "draw": 0.314,
+       "away": 0.458
       }
      },
      "OU25": {
@@ -89304,13 +89360,13 @@
      "CARDS": {
       "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.537,
-      "expCards": 5.48,
+      "p": 0.566,
+      "expCards": 5.38,
       "referee": "Konstantinos Tsetsilas"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.904
+      "p": 0.899
      }
     },
     "tipScore": 0.511,
@@ -89370,18 +89426,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
-      "pick": "1",
-      "p": 0.385,
-      "odds": 2.17,
+      "pick": "2",
+      "p": 0.373,
+      "odds": 3.25,
       "value": "Ej värde",
       "probs": {
-       "home": 0.385,
-       "draw": 0.281,
-       "away": 0.334
+       "home": 0.343,
+       "draw": 0.284,
+       "away": 0.373
       }
      },
      "OU25": {
@@ -89398,13 +89454,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.601,
-      "expCards": 3.21,
+      "p": 0.549,
+      "expCards": 3.33,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.669
+      "p": 0.684
      }
     },
     "tipScore": 0.518,
@@ -89464,18 +89520,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.5,
+      "p": 0.488,
       "odds": 1.82,
       "value": "Ej värde",
       "probs": {
-       "home": 0.5,
-       "draw": 0.256,
-       "away": 0.244
+       "home": 0.488,
+       "draw": 0.255,
+       "away": 0.258
       }
      },
      "OU25": {
@@ -89490,15 +89546,15 @@
       "p": 0.619
      },
      "CARDS": {
-      "pick": "UNDER 3.5",
+      "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.535,
-      "expCards": 3.55,
+      "p": 0.534,
+      "expCards": 3.84,
       "referee": "Anzhony Rodrigues"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.733
+      "p": 0.77
      }
     },
     "tipScore": 0.61,
@@ -89547,18 +89603,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.434,
-      "odds": 2.05,
+      "p": 0.397,
+      "odds": 2.08,
       "value": "Ej värde",
       "probs": {
-       "home": 0.434,
-       "draw": 0.267,
-       "away": 0.298
+       "home": 0.397,
+       "draw": 0.276,
+       "away": 0.328
       }
      },
      "OU25": {
@@ -89619,18 +89675,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.455,
+      "p": 0.516,
       "odds": 1.85,
       "value": "Ej värde",
       "probs": {
-       "home": 0.261,
-       "draw": 0.285,
-       "away": 0.455
+       "home": 0.163,
+       "draw": 0.321,
+       "away": 0.516
       }
      },
      "OU25": {
@@ -89702,18 +89758,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.49,
+      "p": 0.504,
       "odds": 1.75,
       "value": "Ej värde",
       "probs": {
-       "home": 0.49,
-       "draw": 0.268,
-       "away": 0.242
+       "home": 0.504,
+       "draw": 0.289,
+       "away": 0.208
       }
      },
      "OU25": {
@@ -89730,13 +89786,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.558,
-      "expCards": 4.38,
+      "p": 0.532,
+      "expCards": 4.51,
       "referee": "Irfan Peljto"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.828
+      "p": 0.839
      }
     },
     "tipScore": 0.568,
@@ -89785,18 +89841,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.5,
+      "p": 0.518,
       "odds": 1.62,
       "value": "Ej värde",
       "probs": {
-       "home": 0.5,
-       "draw": 0.255,
-       "away": 0.246
+       "home": 0.518,
+       "draw": 0.252,
+       "away": 0.23
       }
      },
      "OU25": {
@@ -89868,18 +89924,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.531,
-      "odds": 1.64,
+      "p": 0.571,
+      "odds": 1.62,
       "value": "Ej värde",
       "probs": {
-       "home": 0.531,
-       "draw": 0.25,
-       "away": 0.219
+       "home": 0.571,
+       "draw": 0.237,
+       "away": 0.192
       }
      },
      "OU25": {
@@ -89896,13 +89952,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.595,
-      "expCards": 3.25,
+      "p": 0.502,
+      "expCards": 3.6,
       "referee": "Bartosz Frankowski"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.676
+      "p": 0.732
      }
     },
     "tipScore": 0.564,
@@ -89951,18 +90007,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.413,
-      "odds": 1.96,
+      "p": 0.432,
+      "odds": 1.95,
       "value": "Ej värde",
       "probs": {
-       "home": 0.329,
-       "draw": 0.258,
-       "away": 0.413
+       "home": 0.292,
+       "draw": 0.276,
+       "away": 0.432
       }
      },
      "OU25": {
@@ -90034,24 +90090,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.396,
+      "p": 0.441,
       "odds": 2.48,
       "value": "Ej värde",
       "probs": {
-       "home": 0.339,
-       "draw": 0.265,
-       "away": 0.396
+       "home": 0.286,
+       "draw": 0.273,
+       "away": 0.441
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.586,
-      "odds": 1.63,
+      "p": 0.585,
+      "odds": 1.64,
       "value": "Ej värde",
       "expGoals": 2.83
      },
@@ -90062,8 +90118,8 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.534,
-      "expCards": 3.56,
+      "p": 0.505,
+      "expCards": 3.59,
       "referee": "Serdar Gözübüyük"
      },
      "BOTH_CARDS": {
@@ -90128,18 +90184,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.482,
+      "p": 0.542,
       "odds": 1.55,
       "value": "Ej värde",
       "probs": {
-       "home": 0.272,
-       "draw": 0.246,
-       "away": 0.482
+       "home": 0.21,
+       "draw": 0.249,
+       "away": 0.542
       }
      },
      "OU25": {
@@ -90156,13 +90212,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.668,
-      "expCards": 2.9,
+      "p": 0.634,
+      "expCards": 2.93,
       "referee": "Marc Nagtegaal"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.635
+      "p": 0.637
      }
     },
     "tipScore": 0.495,
@@ -90222,18 +90278,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.399,
-      "odds": 2.3,
+      "p": 0.445,
+      "odds": 2.25,
       "value": "Ej värde",
       "probs": {
-       "home": 0.399,
-       "draw": 0.251,
-       "away": 0.35
+       "home": 0.445,
+       "draw": 0.26,
+       "away": 0.296
       }
      },
      "OU25": {
@@ -90250,13 +90306,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.631,
-      "expCards": 3.08,
+      "p": 0.613,
+      "expCards": 3.03,
       "referee": "Allard Lindhout"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.644
+      "p": 0.636
      }
     },
     "tipScore": 0.557,
@@ -90316,24 +90372,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.387,
-      "odds": 2.65,
+      "p": 0.393,
+      "odds": 2.63,
       "value": "Ej värde",
       "probs": {
-       "home": 0.363,
-       "draw": 0.25,
-       "away": 0.387
+       "home": 0.359,
+       "draw": 0.248,
+       "away": 0.393
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.543,
-      "odds": 1.87,
+      "odds": 1.82,
       "value": "Ej värde",
       "expGoals": 2.14
      },
@@ -90344,13 +90400,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.545,
-      "expCards": 4.43,
+      "p": 0.52,
+      "expCards": 4.56,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.833
+      "p": 0.843
      }
     },
     "tipScore": 0.479,
@@ -90410,18 +90466,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.371,
+      "p": 0.368,
       "odds": null,
       "value": null,
       "probs": {
-       "home": 0.371,
-       "draw": 0.28,
-       "away": 0.35
+       "home": 0.368,
+       "draw": 0.294,
+       "away": 0.338
       }
      },
      "OU25": {
@@ -90438,13 +90494,13 @@
      "CARDS": {
       "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.507,
-      "expCards": 5.63,
+      "p": 0.512,
+      "expCards": 5.68,
       "referee": "Bismarks Elias Santiago Pitalua"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.911
+      "p": 0.914
      }
     },
     "tipScore": 0.498,
@@ -90504,18 +90560,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.479,
+      "p": 0.487,
       "odds": null,
       "value": null,
       "probs": {
-       "home": 0.479,
-       "draw": 0.275,
-       "away": 0.246
+       "home": 0.487,
+       "draw": 0.28,
+       "away": 0.234
       }
      },
      "OU25": {
@@ -90532,13 +90588,13 @@
      "CARDS": {
       "pick": "OVER 5.5",
       "line": 5.5,
-      "p": 0.579,
-      "expCards": 6.16,
+      "p": 0.556,
+      "expCards": 6.11,
       "referee": "Diego Ulloa"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.933
+      "p": 0.932
      }
     },
     "tipScore": 0.52,
@@ -90598,24 +90654,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.514,
-      "odds": 1.52,
+      "p": 0.518,
+      "odds": 1.48,
       "value": "Ej värde",
       "probs": {
-       "home": 0.25,
-       "draw": 0.236,
-       "away": 0.514
+       "home": 0.248,
+       "draw": 0.234,
+       "away": 0.518
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.598,
-      "odds": 1.6,
+      "p": 0.608,
+      "odds": 1.56,
       "value": "Ej värde",
       "expGoals": 2.54
      },
@@ -90624,15 +90680,15 @@
       "p": 0.523
      },
      "CARDS": {
-      "pick": "UNDER 4.5",
+      "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.511,
-      "expCards": 4.61,
-      "referee": null
+      "p": 0.564,
+      "expCards": 5.05,
+      "referee": "Alejandro Quintero González"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.848
+      "p": 0.88
      }
     },
     "tipScore": 0.535,
@@ -90692,23 +90748,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.549,
+      "p": 0.536,
       "odds": 1.64,
       "value": "Ej värde",
       "probs": {
-       "home": 0.549,
-       "draw": 0.236,
-       "away": 0.215
+       "home": 0.536,
+       "draw": 0.232,
+       "away": 0.232
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.609,
+      "p": 0.608,
       "odds": 1.58,
       "value": "Ej värde",
       "expGoals": 2.67
@@ -90720,13 +90776,13 @@
      "CARDS": {
       "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.56,
-      "expCards": 5.32,
-      "referee": null
+      "p": 0.581,
+      "expCards": 5.27,
+      "referee": "Luis Bestard Servera"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.881
+      "p": 0.885
      }
     },
     "tipScore": 0.536,
@@ -90786,18 +90842,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.433,
-      "odds": 1.85,
+      "p": 0.449,
+      "odds": 1.8,
       "value": "Ej värde",
       "probs": {
-       "home": 0.312,
-       "draw": 0.255,
-       "away": 0.433
+       "home": 0.295,
+       "draw": 0.256,
+       "away": 0.449
       }
      },
      "OU25": {
@@ -90814,13 +90870,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.588,
-      "expCards": 4.22,
+      "p": 0.579,
+      "expCards": 4.08,
       "referee": "Sander van der Eijk"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.814
+      "p": 0.797
      }
     },
     "tipScore": 0.555,
@@ -90880,18 +90936,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.601,
-      "odds": 1.58,
+      "p": 0.694,
+      "odds": 1.57,
       "value": "Ej värde",
       "probs": {
-       "home": 0.601,
-       "draw": 0.237,
-       "away": 0.163
+       "home": 0.694,
+       "draw": 0.223,
+       "away": 0.083
       }
      },
      "OU25": {
@@ -90908,13 +90964,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.757,
-      "expCards": 2.5,
+      "p": 0.703,
+      "expCards": 2.61,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.545
+      "p": 0.571
      }
     },
     "tipScore": 0.516,
@@ -90974,18 +91030,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.587,
+      "p": 0.671,
       "odds": null,
       "value": null,
       "probs": {
-       "home": 0.192,
-       "draw": 0.221,
-       "away": 0.587
+       "home": 0.137,
+       "draw": 0.192,
+       "away": 0.671
       }
      },
      "OU25": {
@@ -91002,13 +91058,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.528,
-      "expCards": 3.81,
+      "p": 0.571,
+      "expCards": 3.95,
       "referee": "Duje Strukan"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.766
+      "p": 0.785
      }
     },
     "tipScore": 0.562,
@@ -91068,18 +91124,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.689,
+      "p": 0.802,
       "odds": null,
       "value": null,
       "probs": {
-       "home": 0.689,
-       "draw": 0.19,
-       "away": 0.121
+       "home": 0.802,
+       "draw": 0.146,
+       "away": 0.052
       }
      },
      "OU25": {
@@ -91097,12 +91153,12 @@
       "pick": "UNDER 4.5",
       "line": 4.5,
       "p": 0.587,
-      "expCards": 4.23,
+      "expCards": 4.19,
       "referee": "Marek Radina"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.793
+      "p": 0.792
      }
     },
     "tipScore": 0.576,
@@ -91162,18 +91218,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.48,
-      "odds": 1.88,
+      "p": 0.479,
+      "odds": 1.85,
       "value": "Ej värde",
       "probs": {
-       "home": 0.48,
-       "draw": 0.272,
-       "away": 0.247
+       "home": 0.479,
+       "draw": 0.285,
+       "away": 0.237
       }
      },
      "OU25": {
@@ -91188,15 +91244,15 @@
       "p": 0.544
      },
      "CARDS": {
-      "pick": "OVER 3.5",
+      "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.501,
-      "expCards": 3.68,
+      "p": 0.525,
+      "expCards": 3.45,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.711
+      "p": 0.703
      }
     },
     "tipScore": 0.517,
@@ -91256,18 +91312,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.614,
+      "p": 0.702,
       "odds": null,
       "value": null,
       "probs": {
-       "home": 0.614,
-       "draw": 0.209,
-       "away": 0.178
+       "home": 0.702,
+       "draw": 0.18,
+       "away": 0.118
       }
      },
      "OU25": {
@@ -91284,13 +91340,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.555,
-      "expCards": 3.94,
+      "p": 0.586,
+      "expCards": 4.04,
       "referee": "Marko Crnojević"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.725
+      "p": 0.771
      }
     },
     "tipScore": 0.537,
@@ -91350,24 +91406,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.465,
-      "odds": 2.17,
+      "p": 0.526,
+      "odds": 2.22,
       "value": "Ej värde",
       "probs": {
-       "home": 0.291,
-       "draw": 0.244,
-       "away": 0.465
+       "home": 0.232,
+       "draw": 0.242,
+       "away": 0.526
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.523,
-      "odds": 1.44,
+      "odds": 1.46,
       "value": "Ej värde",
       "expGoals": 3.01
      },
@@ -91378,13 +91434,13 @@
      "CARDS": {
       "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.546,
-      "expCards": 5.4,
+      "p": 0.587,
+      "expCards": 5.23,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.9
+      "p": 0.89
      }
     },
     "tipScore": 0.513,
@@ -91444,24 +91500,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.481,
-      "odds": 2.28,
-      "value": "Ej värde",
+      "p": 0.521,
+      "odds": 2.23,
+      "value": "Värde",
       "probs": {
-       "home": 0.481,
+       "home": 0.521,
        "draw": 0.249,
-       "away": 0.27
+       "away": 0.23
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.522,
-      "odds": 1.8,
+      "odds": 1.82,
       "value": "Ej värde",
       "expGoals": 2.82
      },
@@ -91472,18 +91528,25 @@
      "CARDS": {
       "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.587,
-      "expCards": 5.16,
+      "p": 0.571,
+      "expCards": 5.1,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.885
+      "p": 0.881
      }
     },
     "tipScore": 0.498,
     "topTip": false,
-    "valueBets": [],
+    "valueBets": [
+     {
+      "market": "1X2",
+      "pick": "1",
+      "odds": 2.23,
+      "p": 0.4973
+     }
+    ],
     "lineupStatus": "none"
    },
    "result": null
@@ -91538,18 +91601,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
-      "pick": "1",
-      "p": 0.394,
-      "odds": 2.55,
+      "pick": "X",
+      "p": 0.338,
+      "odds": 3.15,
       "value": "Ej värde",
       "probs": {
-       "home": 0.394,
-       "draw": 0.308,
-       "away": 0.298
+       "home": 0.362,
+       "draw": 0.338,
+       "away": 0.3
       }
      },
      "OU25": {
@@ -91566,16 +91629,16 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.522,
-      "expCards": 3.57,
+      "p": 0.511,
+      "expCards": 3.52,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.677
+      "p": 0.689
      }
     },
-    "tipScore": 0.488,
+    "tipScore": 0.489,
     "topTip": false,
     "valueBets": [],
     "lineupStatus": "none"
@@ -91632,18 +91695,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.431,
-      "odds": 1.88,
+      "p": 0.46,
+      "odds": 1.85,
       "value": "Ej värde",
       "probs": {
-       "home": 0.329,
-       "draw": 0.241,
-       "away": 0.431
+       "home": 0.295,
+       "draw": 0.245,
+       "away": 0.46
       }
      },
      "OU25": {
@@ -91660,13 +91723,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.565,
-      "expCards": 3.4,
+      "p": 0.533,
+      "expCards": 3.45,
       "referee": "Kristoffer Karlsson"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.715
+      "p": 0.722
      }
     },
     "tipScore": 0.481,
@@ -91733,18 +91796,18 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.383,
+      "p": 0.413,
       "odds": 1.89,
       "value": "Ej värde",
       "probs": {
-       "home": 0.383,
-       "draw": 0.249,
-       "away": 0.368
+       "home": 0.413,
+       "draw": 0.261,
+       "away": 0.326
       }
      },
      "OU25": {
@@ -91761,13 +91824,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.557,
-      "expCards": 3.44,
+      "p": 0.541,
+      "expCards": 3.41,
       "referee": "Victor Wolf"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.585
+      "p": 0.649
      }
     },
     "tipScore": 0.518,
@@ -91777,7 +91840,7 @@
       "market": "1X2",
       "pick": "2",
       "odds": 4.2,
-      "p": 0.2499
+      "p": 0.246
      }
     ],
     "lineupStatus": "none"
@@ -91834,18 +91897,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.392,
+      "p": 0.408,
       "odds": 6.1,
       "value": "Ej värde",
       "probs": {
-       "home": 0.345,
-       "draw": 0.263,
-       "away": 0.392
+       "home": 0.321,
+       "draw": 0.271,
+       "away": 0.408
       }
      },
      "OU25": {
@@ -91860,15 +91923,15 @@
       "p": 0.53
      },
      "CARDS": {
-      "pick": "UNDER 3.5",
+      "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.528,
-      "expCards": 3.59,
+      "p": 0.506,
+      "expCards": 3.66,
       "referee": "Oscar Johnson"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.733
+      "p": 0.743
      }
     },
     "tipScore": 0.479,
@@ -91928,24 +91991,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.41,
-      "odds": 2.01,
+      "p": 0.417,
+      "odds": 1.99,
       "value": "Ej värde",
       "probs": {
-       "home": 0.41,
-       "draw": 0.247,
-       "away": 0.344
+       "home": 0.417,
+       "draw": 0.27,
+       "away": 0.312
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
       "p": 0.522,
-      "odds": 2.28,
+      "odds": 2.32,
       "value": "Ej värde",
       "expGoals": 2.6
      },
@@ -91956,13 +92019,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.536,
-      "expCards": 3.93,
+      "p": 0.554,
+      "expCards": 3.95,
       "referee": "Joakim Sars"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.755
+      "p": 0.767
      }
     },
     "tipScore": 0.489,
@@ -92022,18 +92085,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.407,
+      "p": 0.434,
       "odds": 2.07,
       "value": "Ej värde",
       "probs": {
-       "home": 0.407,
-       "draw": 0.262,
-       "away": 0.331
+       "home": 0.434,
+       "draw": 0.261,
+       "away": 0.305
       }
      },
      "OU25": {
@@ -92050,13 +92113,13 @@
      "CARDS": {
       "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.55,
-      "expCards": 5.38,
+      "p": 0.553,
+      "expCards": 5.44,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.898
+      "p": 0.902
      }
     },
     "tipScore": 0.514,
@@ -92116,24 +92179,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.533,
+      "p": 0.603,
       "odds": 1.72,
       "value": "Ej värde",
       "probs": {
-       "home": 0.222,
-       "draw": 0.245,
-       "away": 0.533
+       "home": 0.166,
+       "draw": 0.231,
+       "away": 0.603
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.517,
-      "odds": 1.7,
+      "odds": 1.68,
       "value": "Ej värde",
       "expGoals": 2.72
      },
@@ -92144,13 +92207,13 @@
      "CARDS": {
       "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.557,
-      "expCards": 5.34,
+      "p": 0.56,
+      "expCards": 5.39,
       "referee": "Fernando Antonio Mendes de Salles Nascimento Fill"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.892
+      "p": 0.898
      }
     },
     "tipScore": 0.523,
@@ -92210,18 +92273,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.488,
+      "p": 0.459,
       "odds": 1.62,
       "value": "Ej värde",
       "probs": {
-       "home": 0.488,
-       "draw": 0.251,
-       "away": 0.261
+       "home": 0.459,
+       "draw": 0.262,
+       "away": 0.279
       }
      },
      "OU25": {
@@ -92238,13 +92301,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.605,
-      "expCards": 3.21,
+      "p": 0.588,
+      "expCards": 3.16,
       "referee": "Adam Ladebäck"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.686
+      "p": 0.679
      }
     },
     "tipScore": 0.589,
@@ -92304,18 +92367,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.532,
-      "odds": 1.31,
+      "p": 0.572,
+      "odds": 1.33,
       "value": "Ej värde",
       "probs": {
-       "home": 0.245,
-       "draw": 0.223,
-       "away": 0.532
+       "home": 0.197,
+       "draw": 0.231,
+       "away": 0.572
       }
      },
      "OU25": {
@@ -92332,13 +92395,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.644,
-      "expCards": 3.01,
+      "p": 0.574,
+      "expCards": 3.23,
       "referee": "Fredrik Klitte"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.655
+      "p": 0.691
      }
     },
     "tipScore": 0.525,
@@ -92398,24 +92461,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.457,
+      "p": 0.456,
       "odds": 2.1,
       "value": "Ej värde",
       "probs": {
-       "home": 0.457,
-       "draw": 0.24,
-       "away": 0.303
+       "home": 0.456,
+       "draw": 0.252,
+       "away": 0.292
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.573,
-      "odds": 1.55,
+      "odds": 1.52,
       "value": "Ej värde",
       "expGoals": 3.03
      },
@@ -92426,18 +92489,25 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.53,
-      "expCards": 3.9,
+      "p": 0.518,
+      "expCards": 3.73,
       "referee": "Glenn Nyberg"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.749
+      "p": 0.74
      }
     },
     "tipScore": 0.514,
     "topTip": false,
-    "valueBets": [],
+    "valueBets": [
+     {
+      "market": "1X2",
+      "pick": "2",
+      "odds": 3.75,
+      "p": 0.2887
+     }
+    ],
     "lineupStatus": "none"
    },
    "result": null
@@ -92492,18 +92562,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.453,
+      "p": 0.523,
       "odds": 1.83,
       "value": "Ej värde",
       "probs": {
-       "home": 0.308,
-       "draw": 0.239,
-       "away": 0.453
+       "home": 0.245,
+       "draw": 0.232,
+       "away": 0.523
       }
      },
      "OU25": {
@@ -92520,13 +92590,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.554,
-      "expCards": 3.94,
+      "p": 0.564,
+      "expCards": 3.91,
       "referee": "Sven Jablonski"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.756
+      "p": 0.762
      }
     },
     "tipScore": 0.531,
@@ -92586,18 +92656,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.469,
+      "p": 0.508,
       "odds": 1.95,
       "value": "Ej värde",
       "probs": {
-       "home": 0.256,
-       "draw": 0.275,
-       "away": 0.469
+       "home": 0.226,
+       "draw": 0.265,
+       "away": 0.508
       }
      },
      "OU25": {
@@ -92614,13 +92684,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.526,
-      "expCards": 3.8,
+      "p": 0.569,
+      "expCards": 3.95,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.753
+      "p": 0.777
      }
     },
     "tipScore": 0.509,
@@ -92680,18 +92750,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.558,
+      "p": 0.606,
       "odds": 1.62,
       "value": "Ej värde",
       "probs": {
-       "home": 0.558,
-       "draw": 0.22,
-       "away": 0.222
+       "home": 0.606,
+       "draw": 0.199,
+       "away": 0.195
       }
      },
      "OU25": {
@@ -92708,13 +92778,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.53,
-      "expCards": 3.82,
+      "p": 0.539,
+      "expCards": 3.78,
       "referee": "Jarno Wienefeld"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.76
+      "p": 0.756
      }
     },
     "tipScore": 0.548,
@@ -92774,18 +92844,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.378,
+      "p": 0.406,
       "odds": 2.18,
       "value": "Ej värde",
       "probs": {
-       "home": 0.376,
-       "draw": 0.245,
-       "away": 0.378
+       "home": 0.35,
+       "draw": 0.244,
+       "away": 0.406
       }
      },
      "OU25": {
@@ -92802,13 +92872,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.587,
-      "expCards": 3.27,
+      "p": 0.554,
+      "expCards": 3.31,
       "referee": "Felix Bickel"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.664
+      "p": 0.679
      }
     },
     "tipScore": 0.514,
@@ -92868,18 +92938,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.54,
+      "p": 0.593,
       "odds": 1.5,
       "value": "Ej värde",
       "probs": {
-       "home": 0.54,
-       "draw": 0.265,
-       "away": 0.195
+       "home": 0.593,
+       "draw": 0.262,
+       "away": 0.146
       }
      },
      "OU25": {
@@ -92894,15 +92964,15 @@
       "p": 0.518
      },
      "CARDS": {
-      "pick": "OVER 3.5",
-      "line": 3.5,
-      "p": 0.593,
+      "pick": "UNDER 4.5",
+      "line": 4.5,
+      "p": 0.595,
       "expCards": 4.14,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.771
+      "p": 0.785
      }
     },
     "tipScore": 0.506,
@@ -92962,18 +93032,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.398,
+      "p": 0.43,
       "odds": 2.12,
       "value": "Ej värde",
       "probs": {
-       "home": 0.398,
-       "draw": 0.26,
-       "away": 0.342
+       "home": 0.43,
+       "draw": 0.259,
+       "away": 0.312
       }
      },
      "OU25": {
@@ -92990,13 +93060,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.701,
-      "expCards": 2.75,
+      "p": 0.648,
+      "expCards": 2.85,
       "referee": "Granit Maqedonci"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.607
+      "p": 0.627
      }
     },
     "tipScore": 0.51,
@@ -93063,23 +93133,23 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "X",
-      "p": 0.296,
-      "odds": 3.2,
+      "p": 0.314,
+      "odds": 3.15,
       "value": "Värde",
       "probs": {
-       "home": 0.386,
-       "draw": 0.296,
-       "away": 0.318
+       "home": 0.335,
+       "draw": 0.314,
+       "away": 0.351
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
-      "p": 0.548,
+      "p": 0.549,
       "odds": 1.71,
       "value": "Ej värde",
       "expGoals": 2.17
@@ -93091,7 +93161,7 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.584,
+      "p": 0.578,
       "expCards": 4.23,
       "referee": null
      },
@@ -93106,7 +93176,7 @@
      {
       "market": "1X2",
       "pick": "X",
-      "odds": 3.2,
+      "odds": 3.15,
       "p": 0.349
      }
     ],
@@ -93171,18 +93241,18 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
-      "pick": "1",
-      "p": 0.378,
-      "odds": 2.95,
-      "value": "Ej värde",
+      "pick": "X",
+      "p": 0.292,
+      "odds": 3.35,
+      "value": "Värde",
       "probs": {
        "home": 0.378,
-       "draw": 0.284,
-       "away": 0.338
+       "draw": 0.292,
+       "away": 0.33
       }
      },
      "OU25": {
@@ -93199,13 +93269,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.575,
-      "expCards": 4.28,
+      "p": 0.576,
+      "expCards": 4.24,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.813
+      "p": 0.814
      }
     },
     "tipScore": 0.523,
@@ -93272,18 +93342,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
-      "pick": "1",
-      "p": 0.4,
-      "odds": 3.15,
+      "pick": "2",
+      "p": 0.373,
+      "odds": 2.28,
       "value": "Ej värde",
       "probs": {
-       "home": 0.4,
-       "draw": 0.26,
-       "away": 0.341
+       "home": 0.354,
+       "draw": 0.274,
+       "away": 0.373
       }
      },
      "OU25": {
@@ -93300,13 +93370,13 @@
      "CARDS": {
       "pick": "OVER 5.5",
       "line": 5.5,
-      "p": 0.531,
+      "p": 0.515,
       "expCards": 5.85,
       "referee": "Wilton Pereira Sampaio"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.915
+      "p": 0.919
      }
     },
     "tipScore": 0.495,
@@ -93366,18 +93436,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.67,
+      "p": 0.718,
       "odds": 1.32,
       "value": "Ej värde",
       "probs": {
-       "home": 0.67,
-       "draw": 0.179,
-       "away": 0.151
+       "home": 0.718,
+       "draw": 0.152,
+       "away": 0.13
       }
      },
      "OU25": {
@@ -93394,13 +93464,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.526,
-      "expCards": 4.53,
+      "p": 0.566,
+      "expCards": 4.3,
       "referee": "Marius Hansen Grøtta"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.821
+      "p": 0.807
      }
     },
     "tipScore": 0.62,
@@ -93467,18 +93537,18 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.474,
-      "odds": 2.12,
+      "p": 0.454,
+      "odds": 2.18,
       "value": "Ej värde",
       "probs": {
-       "home": 0.474,
-       "draw": 0.251,
-       "away": 0.275
+       "home": 0.454,
+       "draw": 0.254,
+       "away": 0.292
       }
      },
      "OU25": {
@@ -93495,25 +93565,18 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.506,
-      "expCards": 3.78,
+      "p": 0.536,
+      "expCards": 3.85,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.764
+      "p": 0.772
      }
     },
     "tipScore": 0.506,
     "topTip": false,
-    "valueBets": [
-     {
-      "market": "1X2",
-      "pick": "2",
-      "odds": 3.45,
-      "p": 0.3201
-     }
-    ],
+    "valueBets": [],
     "lineupStatus": "none"
    },
    "result": null
@@ -93568,18 +93631,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.385,
+      "p": 0.386,
       "odds": 2.77,
       "value": "Ej värde",
       "probs": {
-       "home": 0.384,
-       "draw": 0.23,
-       "away": 0.385
+       "home": 0.364,
+       "draw": 0.25,
+       "away": 0.386
       }
      },
      "OU25": {
@@ -93596,13 +93659,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.514,
-      "expCards": 3.74,
+      "p": 0.53,
+      "expCards": 3.73,
       "referee": "Mathias Støfringshaug"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.76
+      "p": 0.759
      }
     },
     "tipScore": 0.473,
@@ -93669,18 +93732,18 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.602,
+      "p": 0.643,
       "odds": 1.58,
       "value": "Ej värde",
       "probs": {
-       "home": 0.602,
-       "draw": 0.194,
-       "away": 0.204
+       "home": 0.643,
+       "draw": 0.18,
+       "away": 0.176
       }
      },
      "OU25": {
@@ -93697,13 +93760,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.55,
-      "expCards": 4.41,
+      "p": 0.585,
+      "expCards": 4.19,
       "referee": "Stian Røvig Sletner"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.806
+      "p": 0.794
      }
     },
     "tipScore": 0.599,
@@ -93713,7 +93776,7 @@
       "market": "1X2",
       "pick": "2",
       "odds": 5,
-      "p": 0.2115
+      "p": 0.2169
      }
     ],
     "lineupStatus": "none"
@@ -93759,18 +93822,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.412,
-      "odds": 2.15,
+      "p": 0.44,
+      "odds": 2.18,
       "value": "Ej värde",
       "probs": {
-       "home": 0.412,
-       "draw": 0.247,
-       "away": 0.341
+       "home": 0.44,
+       "draw": 0.259,
+       "away": 0.301
       }
      },
      "OU25": {
@@ -93831,18 +93894,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.441,
-      "odds": 1.98,
+      "p": 0.516,
+      "odds": 2,
       "value": "Ej värde",
       "probs": {
-       "home": 0.304,
-       "draw": 0.255,
-       "away": 0.441
+       "home": 0.231,
+       "draw": 0.253,
+       "away": 0.516
       }
      },
      "OU25": {
@@ -93914,18 +93977,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.443,
+      "p": 0.442,
       "odds": 2,
       "value": "Ej värde",
       "probs": {
-       "home": 0.298,
-       "draw": 0.258,
-       "away": 0.443
+       "home": 0.292,
+       "draw": 0.267,
+       "away": 0.442
       }
      },
      "OU25": {
@@ -93942,13 +94005,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.577,
-      "expCards": 4.05,
+      "p": 0.552,
+      "expCards": 3.85,
       "referee": "Mads Kristoffersen"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.796
+      "p": 0.773
      }
     },
     "tipScore": 0.519,
@@ -94008,18 +94071,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.378,
+      "p": 0.388,
       "odds": 3.1,
       "value": "Ej värde",
       "probs": {
-       "home": 0.363,
-       "draw": 0.258,
-       "away": 0.378
+       "home": 0.345,
+       "draw": 0.268,
+       "away": 0.388
       }
      },
      "OU25": {
@@ -94036,13 +94099,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.628,
-      "expCards": 3.09,
+      "p": 0.607,
+      "expCards": 3.06,
       "referee": "Jakob Kehlet"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.665
+      "p": 0.66
      }
     },
     "tipScore": 0.498,
@@ -94102,18 +94165,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
-      "pick": "1",
-      "p": 0.399,
-      "odds": 2.65,
+      "pick": "2",
+      "p": 0.416,
+      "odds": 2.61,
       "value": "Ej värde",
       "probs": {
-       "home": 0.399,
-       "draw": 0.231,
-       "away": 0.371
+       "home": 0.347,
+       "draw": 0.237,
+       "away": 0.416
       }
      },
      "OU25": {
@@ -94130,13 +94193,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.508,
-      "expCards": 3.71,
+      "p": 0.541,
+      "expCards": 3.79,
       "referee": "Jørgen Haugen"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.757
+      "p": 0.767
      }
     },
     "tipScore": 0.479,
@@ -94196,18 +94259,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.426,
-      "odds": 2.12,
+      "p": 0.432,
+      "odds": 2.06,
       "value": "Ej värde",
       "probs": {
-       "home": 0.426,
-       "draw": 0.257,
-       "away": 0.317
+       "home": 0.432,
+       "draw": 0.266,
+       "away": 0.302
       }
      },
      "OU25": {
@@ -94224,13 +94287,13 @@
      "CARDS": {
       "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.581,
-      "expCards": 5.13,
+      "p": 0.585,
+      "expCards": 5.18,
       "referee": "Sávio Pereira Sampaio"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.884
+      "p": 0.888
      }
     },
     "tipScore": 0.511,
@@ -94290,18 +94353,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.437,
+      "p": 0.42,
       "odds": 2.65,
       "value": "Ej värde",
       "probs": {
-       "home": 0.437,
-       "draw": 0.267,
-       "away": 0.296
+       "home": 0.42,
+       "draw": 0.275,
+       "away": 0.305
       }
      },
      "OU25": {
@@ -94318,13 +94381,13 @@
      "CARDS": {
       "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.551,
-      "expCards": 4.95,
+      "p": 0.574,
+      "expCards": 5.12,
       "referee": "Rafael Rodrigo Klein"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.872
+      "p": 0.883
      }
     },
     "tipScore": 0.518,
@@ -94384,18 +94447,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.491,
-      "odds": 1.63,
+      "p": 0.53,
+      "odds": 1.67,
       "value": "Ej värde",
       "probs": {
-       "home": 0.491,
-       "draw": 0.263,
-       "away": 0.246
+       "home": 0.53,
+       "draw": 0.261,
+       "away": 0.21
       }
      },
      "OU25": {
@@ -94412,13 +94475,13 @@
      "CARDS": {
       "pick": "OVER 5.5",
       "line": 5.5,
-      "p": 0.575,
-      "expCards": 6.13,
+      "p": 0.508,
+      "expCards": 5.81,
       "referee": "Davi de Oliveira Lacerda"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.929
+      "p": 0.919
      }
     },
     "tipScore": 0.519,
@@ -94478,24 +94541,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.415,
-      "odds": 2,
+      "p": 0.462,
+      "odds": 2.03,
       "value": "Ej värde",
       "probs": {
-       "home": 0.415,
-       "draw": 0.259,
-       "away": 0.325
+       "home": 0.462,
+       "draw": 0.258,
+       "away": 0.28
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
       "p": 0.57,
-      "odds": 2.1,
+      "odds": 2.08,
       "value": "Ej värde",
       "expGoals": 2.47
      },
@@ -94504,15 +94567,15 @@
       "p": 0.545
      },
      "CARDS": {
-      "pick": "OVER 5.5",
+      "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.514,
-      "expCards": 5.75,
+      "p": 0.519,
+      "expCards": 5.64,
       "referee": "Rodrigo José Pereira de Lima"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.915
+      "p": 0.912
      }
     },
     "tipScore": 0.504,
@@ -94572,18 +94635,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.567,
+      "p": 0.558,
       "odds": 1.56,
       "value": "Ej värde",
       "probs": {
-       "home": 0.567,
-       "draw": 0.23,
-       "away": 0.203
+       "home": 0.558,
+       "draw": 0.222,
+       "away": 0.22
       }
      },
      "OU25": {
@@ -94600,13 +94663,13 @@
      "CARDS": {
       "pick": "OVER 5.5",
       "line": 5.5,
-      "p": 0.602,
-      "expCards": 6.3,
+      "p": 0.578,
+      "expCards": 6.26,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.932
+      "p": 0.933
      }
     },
     "tipScore": 0.516,
@@ -94666,18 +94729,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.463,
+      "p": 0.456,
       "odds": 2.05,
       "value": "Ej värde",
       "probs": {
-       "home": 0.463,
-       "draw": 0.224,
-       "away": 0.313
+       "home": 0.456,
+       "draw": 0.225,
+       "away": 0.319
       }
      },
      "OU25": {
@@ -94694,13 +94757,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.583,
-      "expCards": 4.24,
+      "p": 0.587,
+      "expCards": 4.18,
       "referee": "Mischa Huru"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.794
+      "p": 0.796
      }
     },
     "tipScore": 0.573,
@@ -94760,24 +94823,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.533,
+      "p": 0.517,
       "odds": 1.7,
       "value": "Ej värde",
       "probs": {
-       "home": 0.533,
-       "draw": 0.227,
-       "away": 0.24
+       "home": 0.517,
+       "draw": 0.226,
+       "away": 0.257
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.533,
-      "odds": 1.78,
+      "p": 0.54,
+      "odds": 1.73,
       "value": "Ej värde",
       "expGoals": 2.5
      },
@@ -94788,13 +94851,13 @@
      "CARDS": {
       "pick": "OVER 5.5",
       "line": 5.5,
-      "p": 0.59,
-      "expCards": 6.22,
+      "p": 0.569,
+      "expCards": 6.2,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.923
+      "p": 0.927
      }
     },
     "tipScore": 0.529,
@@ -94861,23 +94924,23 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.393,
-      "odds": 3.15,
+      "p": 0.39,
+      "odds": 3,
       "value": "Ej värde",
       "probs": {
-       "home": 0.36,
-       "draw": 0.247,
-       "away": 0.393
+       "home": 0.351,
+       "draw": 0.26,
+       "away": 0.39
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.51,
+      "p": 0.512,
       "odds": 1.8,
       "value": "Ej värde",
       "expGoals": 2.45
@@ -94889,13 +94952,13 @@
      "CARDS": {
       "pick": "OVER 5.5",
       "line": 5.5,
-      "p": 0.577,
-      "expCards": 6.14,
+      "p": 0.564,
+      "expCards": 6.17,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.93
+      "p": 0.933
      }
     },
     "tipScore": 0.488,
@@ -94969,18 +95032,18 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.458,
+      "p": 0.434,
       "odds": 2.45,
       "value": "Ej värde",
       "probs": {
-       "home": 0.458,
-       "draw": 0.257,
-       "away": 0.286
+       "home": 0.434,
+       "draw": 0.277,
+       "away": 0.289
       }
      },
      "OU25": {
@@ -94997,13 +95060,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.571,
-      "expCards": 4.06,
+      "p": 0.58,
+      "expCards": 4.03,
       "referee": "Jérôme Brisard"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.763
+      "p": 0.771
      }
     },
     "tipScore": 0.511,
@@ -95012,8 +95075,8 @@
      {
       "market": "1X2",
       "pick": "X",
-      "odds": 3.6,
-      "p": 0.2936
+      "odds": 3.55,
+      "p": 0.293
      }
     ],
     "lineupStatus": "none"
@@ -95070,24 +95133,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.681,
-      "odds": 1.22,
+      "p": 0.741,
+      "odds": 1.21,
       "value": "Ej värde",
       "probs": {
-       "home": 0.681,
-       "draw": 0.192,
-       "away": 0.127
+       "home": 0.741,
+       "draw": 0.147,
+       "away": 0.112
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.721,
-      "odds": 1.33,
+      "p": 0.724,
+      "odds": 1.32,
       "value": "Ej värde",
       "expGoals": 3.51
      },
@@ -95098,13 +95161,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.568,
-      "expCards": 3.39,
+      "p": 0.54,
+      "expCards": 3.42,
       "referee": "Giuseppe Collu"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.703
+      "p": 0.712
      }
     },
     "tipScore": 0.616,
@@ -95171,23 +95234,23 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.423,
+      "p": 0.373,
       "odds": 2.05,
       "value": "Ej värde",
       "probs": {
-       "home": 0.423,
-       "draw": 0.254,
-       "away": 0.323
+       "home": 0.373,
+       "draw": 0.275,
+       "away": 0.352
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.521,
+      "p": 0.519,
       "odds": 1.85,
       "value": "Ej värde",
       "expGoals": 2.69
@@ -95199,13 +95262,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.585,
-      "expCards": 3.31,
+      "p": 0.552,
+      "expCards": 3.35,
       "referee": "Maurizio Mariani"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.702
+      "p": 0.709
      }
     },
     "tipScore": 0.519,
@@ -95215,7 +95278,7 @@
       "market": "1X2",
       "pick": "X",
       "odds": 3.75,
-      "p": 0.2918
+      "p": 0.2923
      }
     ],
     "lineupStatus": "none"
@@ -95272,24 +95335,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.552,
-      "odds": 1.52,
+      "p": 0.604,
+      "odds": 1.45,
       "value": "Ej värde",
       "probs": {
-       "home": 0.552,
-       "draw": 0.219,
-       "away": 0.229
+       "home": 0.604,
+       "draw": 0.193,
+       "away": 0.203
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.687,
-      "odds": 1.39,
+      "p": 0.712,
+      "odds": 1.35,
       "value": "Ej värde",
       "expGoals": 2.85
      },
@@ -95300,13 +95363,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.588,
-      "expCards": 3.29,
-      "referee": null
+      "p": 0.635,
+      "expCards": 2.92,
+      "referee": "Kevin Bonacina"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.698
+      "p": 0.638
      }
     },
     "tipScore": 0.544,
@@ -95366,23 +95429,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.475,
+      "p": 0.471,
       "odds": 2.18,
       "value": "Ej värde",
       "probs": {
-       "home": 0.283,
-       "draw": 0.242,
-       "away": 0.475
+       "home": 0.275,
+       "draw": 0.254,
+       "away": 0.471
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.51,
+      "p": 0.503,
       "odds": 1.94,
       "value": "Ej värde",
       "expGoals": 2.78
@@ -95394,13 +95457,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.58,
-      "expCards": 3.33,
-      "referee": null
+      "p": 0.622,
+      "expCards": 2.99,
+      "referee": "Daniele Chiffi"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.696
+      "p": 0.646
      }
     },
     "tipScore": 0.533,
@@ -95467,24 +95530,24 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.49,
+      "p": 0.54,
       "odds": 1.77,
       "value": "Värde",
       "probs": {
-       "home": 0.278,
-       "draw": 0.233,
-       "away": 0.49
+       "home": 0.225,
+       "draw": 0.235,
+       "away": 0.54
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.506,
-      "odds": 1.87,
+      "odds": 1.89,
       "value": "Ej värde",
       "expGoals": 2.52
      },
@@ -95495,13 +95558,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.664,
-      "expCards": 2.92,
-      "referee": null
+      "p": 0.708,
+      "expCards": 2.56,
+      "referee": "Marco Di Bello"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.633
+      "p": 0.568
      }
     },
     "tipScore": 0.529,
@@ -95568,18 +95631,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
-      "pick": "1",
-      "p": 0.364,
-      "odds": 3.85,
+      "pick": "2",
+      "p": 0.381,
+      "odds": 2.22,
       "value": "Ej värde",
       "probs": {
-       "home": 0.364,
-       "draw": 0.288,
-       "away": 0.348
+       "home": 0.322,
+       "draw": 0.298,
+       "away": 0.381
       }
      },
      "OU25": {
@@ -95594,15 +95657,15 @@
       "p": 0.526
      },
      "CARDS": {
-      "pick": "OVER 5.5",
+      "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.507,
-      "expCards": 6.11,
+      "p": 0.545,
+      "expCards": 5.76,
       "referee": "Nazareno Arasa"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.932
+      "p": 0.918
      }
     },
     "tipScore": 0.495,
@@ -95651,24 +95714,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.598,
+      "p": 0.674,
       "odds": 1.25,
       "value": "Ej värde",
       "probs": {
-       "home": 0.195,
-       "draw": 0.207,
-       "away": 0.598
+       "home": 0.152,
+       "draw": 0.174,
+       "away": 0.674
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.769,
-      "odds": 1.25,
+      "p": 0.773,
+      "odds": 1.24,
       "value": "Ej värde",
       "expGoals": 3.37
      },
@@ -95734,24 +95797,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.494,
+      "p": 0.517,
       "odds": 1.46,
       "value": "Ej värde",
       "probs": {
-       "home": 0.494,
-       "draw": 0.287,
-       "away": 0.219
+       "home": 0.517,
+       "draw": 0.296,
+       "away": 0.187
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
       "p": 0.599,
-      "odds": 1.67,
+      "odds": 1.68,
       "value": "Ej värde",
       "expGoals": 2.29
      },
@@ -95762,13 +95825,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.504,
-      "expCards": 4.95,
+      "p": 0.511,
+      "expCards": 4.88,
       "referee": "Pablo Dóvalo"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.86
+      "p": 0.864
      }
     },
     "tipScore": 0.531,
@@ -95835,23 +95898,23 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.501,
+      "p": 0.575,
       "odds": 1.68,
       "value": "Värde",
       "probs": {
-       "home": 0.265,
-       "draw": 0.234,
-       "away": 0.501
+       "home": 0.205,
+       "draw": 0.221,
+       "away": 0.575
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.604,
+      "p": 0.606,
       "odds": 1.58,
       "value": "Ej värde",
       "expGoals": 2.66
@@ -95863,13 +95926,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.679,
-      "expCards": 2.85,
+      "p": 0.625,
+      "expCards": 2.97,
       "referee": "Marco Guida"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.616
+      "p": 0.644
      }
     },
     "tipScore": 0.504,
@@ -95936,18 +95999,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.53,
+      "p": 0.616,
       "odds": 1.42,
       "value": "Ej värde",
       "probs": {
-       "home": 0.53,
-       "draw": 0.262,
-       "away": 0.209
+       "home": 0.616,
+       "draw": 0.238,
+       "away": 0.146
       }
      },
      "OU25": {
@@ -95964,13 +96027,13 @@
      "CARDS": {
       "pick": "OVER 5.5",
       "line": 5.5,
-      "p": 0.566,
-      "expCards": 6.69,
+      "p": 0.503,
+      "expCards": 6.21,
       "referee": "Darío Herrera"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.944
+      "p": 0.933
      }
     },
     "tipScore": 0.527,
@@ -96037,18 +96100,18 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.495,
+      "p": 0.576,
       "odds": 1.91,
       "value": "Värde",
       "probs": {
-       "home": 0.275,
-       "draw": 0.23,
-       "away": 0.495
+       "home": 0.206,
+       "draw": 0.218,
+       "away": 0.576
       }
      },
      "OU25": {
@@ -96065,13 +96128,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.765,
-      "expCards": 2.43,
+      "p": 0.69,
+      "expCards": 2.65,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.543
+      "p": 0.588
      }
     },
     "tipScore": 0.505,
@@ -96138,18 +96201,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.388,
-      "odds": 1.93,
+      "p": 0.385,
+      "odds": 1.9,
       "value": "Ej värde",
       "probs": {
        "home": 0.372,
-       "draw": 0.24,
-       "away": 0.388
+       "draw": 0.243,
+       "away": 0.385
       }
      },
      "OU25": {
@@ -96164,15 +96227,15 @@
       "p": 0.527
      },
      "CARDS": {
-      "pick": "OVER 5.5",
+      "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.543,
-      "expCards": 5.93,
+      "p": 0.547,
+      "expCards": 5.47,
       "referee": "Lawrence Visser"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.917
+      "p": 0.897
      }
     },
     "tipScore": 0.497,
@@ -96232,18 +96295,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.421,
-      "odds": 2.43,
+      "p": 0.419,
+      "odds": 2.45,
       "value": "Ej värde",
       "probs": {
-       "home": 0.421,
-       "draw": 0.237,
-       "away": 0.342
+       "home": 0.419,
+       "draw": 0.23,
+       "away": 0.351
       }
      },
      "OU25": {
@@ -96260,13 +96323,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.539,
-      "expCards": 3.86,
+      "p": 0.567,
+      "expCards": 3.93,
       "referee": "Jan Boterberg"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.768
+      "p": 0.776
      }
     },
     "tipScore": 0.524,
@@ -96326,18 +96389,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.529,
+      "p": 0.579,
       "odds": 1.55,
       "value": "Ej värde",
       "probs": {
-       "home": 0.251,
-       "draw": 0.22,
-       "away": 0.529
+       "home": 0.213,
+       "draw": 0.208,
+       "away": 0.579
       }
      },
      "OU25": {
@@ -96354,13 +96417,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.532,
-      "expCards": 3.83,
+      "p": 0.569,
+      "expCards": 3.94,
       "referee": "Bram van Driessche"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.767
+      "p": 0.784
      }
     },
     "tipScore": 0.551,
@@ -96420,18 +96483,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.426,
+      "p": 0.436,
       "odds": 1.9,
       "value": "Ej värde",
       "probs": {
-       "home": 0.331,
-       "draw": 0.244,
-       "away": 0.426
+       "home": 0.309,
+       "draw": 0.254,
+       "away": 0.436
       }
      },
      "OU25": {
@@ -96448,13 +96511,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.538,
-      "expCards": 4.47,
+      "p": 0.554,
+      "expCards": 4.37,
       "referee": "Nick Walsh"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.798
+      "p": 0.799
      }
     },
     "tipScore": 0.547,
@@ -96514,24 +96577,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.573,
-      "odds": 1.5,
+      "p": 0.623,
+      "odds": 1.48,
       "value": "Ej värde",
       "probs": {
-       "home": 0.573,
-       "draw": 0.228,
-       "away": 0.199
+       "home": 0.623,
+       "draw": 0.225,
+       "away": 0.152
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.545,
-      "odds": 1.75,
+      "p": 0.546,
+      "odds": 1.73,
       "value": "Ej värde",
       "expGoals": 3.09
      },
@@ -96542,13 +96605,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.578,
+      "p": 0.574,
       "expCards": 4.26,
       "referee": "Nicolas Laforge"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.808
+      "p": 0.809
      }
     },
     "tipScore": 0.528,
@@ -96608,23 +96671,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.437,
+      "p": 0.495,
       "odds": 1.76,
       "value": "Ej värde",
       "probs": {
-       "home": 0.301,
-       "draw": 0.263,
-       "away": 0.437
+       "home": 0.241,
+       "draw": 0.264,
+       "away": 0.495
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.518,
+      "p": 0.531,
       "odds": 1.88,
       "value": "Ej värde",
       "expGoals": 2.03
@@ -96636,13 +96699,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.523,
-      "expCards": 4.55,
-      "referee": null
+      "p": 0.576,
+      "expCards": 4.24,
+      "referee": "Miguel Ángel Ortiz Arias"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.841
+      "p": 0.814
      }
     },
     "tipScore": 0.504,
@@ -96702,24 +96765,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.647,
-      "odds": 1.32,
+      "p": 0.713,
+      "odds": 1.3,
       "value": "Ej värde",
       "probs": {
-       "home": 0.647,
-       "draw": 0.199,
-       "away": 0.154
+       "home": 0.713,
+       "draw": 0.168,
+       "away": 0.119
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.607,
-      "odds": 1.57,
+      "p": 0.629,
+      "odds": 1.54,
       "value": "Ej värde",
       "expGoals": 3.1
      },
@@ -96730,13 +96793,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.652,
-      "expCards": 2.98,
-      "referee": null
+      "p": 0.527,
+      "expCards": 3.49,
+      "referee": "Giovanni Ayroldi"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.649
+      "p": 0.728
      }
     },
     "tipScore": 0.585,
@@ -96803,24 +96866,24 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.389,
-      "odds": 2.28,
-      "value": "Ej värde",
+      "p": 0.411,
+      "odds": 2.3,
+      "value": "Värde",
       "probs": {
-       "home": 0.363,
-       "draw": 0.248,
-       "away": 0.389
+       "home": 0.346,
+       "draw": 0.243,
+       "away": 0.411
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.553,
-      "odds": 1.73,
+      "odds": 1.76,
       "value": "Ej värde",
       "expGoals": 2.49
      },
@@ -96831,13 +96894,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.57,
-      "expCards": 3.38,
+      "p": 0.545,
+      "expCards": 3.39,
       "referee": "Federico La Penna"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.711
+      "p": 0.714
      }
     },
     "tipScore": 0.503,
@@ -96846,8 +96909,14 @@
      {
       "market": "1X2",
       "pick": "X",
-      "odds": 3.75,
-      "p": 0.2826
+      "odds": 3.7,
+      "p": 0.2822
+     },
+     {
+      "market": "1X2",
+      "pick": "2",
+      "odds": 2.3,
+      "p": 0.4497
      }
     ],
     "lineupStatus": "none"
@@ -96904,18 +96973,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.498,
-      "odds": 2.15,
+      "p": 0.495,
+      "odds": 2.2,
       "value": "Ej värde",
       "probs": {
-       "home": 0.498,
-       "draw": 0.229,
-       "away": 0.274
+       "home": 0.495,
+       "draw": 0.228,
+       "away": 0.277
       }
      },
      "OU25": {
@@ -96932,18 +97001,25 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.578,
-      "expCards": 4.27,
+      "p": 0.59,
+      "expCards": 4.17,
       "referee": "Daniel Schlager"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.816
+      "p": 0.808
      }
     },
     "tipScore": 0.564,
     "topTip": false,
-    "valueBets": [],
+    "valueBets": [
+     {
+      "market": "1X2",
+      "pick": "2",
+      "odds": 3.3,
+      "p": 0.3155
+     }
+    ],
     "lineupStatus": "none"
    },
    "result": null
@@ -96998,24 +97074,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
-      "pick": "1",
-      "p": 0.4,
-      "odds": 2.75,
+      "pick": "2",
+      "p": 0.417,
+      "odds": 2.48,
       "value": "Ej värde",
       "probs": {
-       "home": 0.4,
-       "draw": 0.23,
-       "away": 0.37
+       "home": 0.352,
+       "draw": 0.231,
+       "away": 0.417
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.653,
-      "odds": 1.47,
+      "p": 0.647,
+      "odds": 1.49,
       "value": "Ej värde",
       "expGoals": 3.75
      },
@@ -97026,13 +97102,13 @@
      "CARDS": {
       "pick": "UNDER 3.5",
       "line": 3.5,
-      "p": 0.602,
-      "expCards": 3.21,
+      "p": 0.533,
+      "expCards": 3.42,
       "referee": "Benjamin Brand"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.686
+      "p": 0.716
      }
     },
     "tipScore": 0.554,
@@ -97092,18 +97168,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.511,
+      "p": 0.516,
       "odds": 1.73,
       "value": "Ej värde",
       "probs": {
-       "home": 0.511,
-       "draw": 0.218,
-       "away": 0.271
+       "home": 0.516,
+       "draw": 0.204,
+       "away": 0.28
       }
      },
      "OU25": {
@@ -97120,13 +97196,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.564,
-      "expCards": 4.02,
+      "p": 0.586,
+      "expCards": 4.05,
       "referee": "Dr. Matthias Jöllenbeck"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.791
+      "p": 0.794
      }
     },
     "tipScore": 0.591,
@@ -97186,23 +97262,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.655,
-      "odds": 1.14,
+      "p": 0.704,
+      "odds": 1.16,
       "value": "Ej värde",
       "probs": {
-       "home": 0.655,
-       "draw": 0.208,
-       "away": 0.137
+       "home": 0.704,
+       "draw": 0.176,
+       "away": 0.12
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.74,
+      "p": 0.738,
       "odds": 1.3,
       "value": "Ej värde",
       "expGoals": 3.02
@@ -97214,13 +97290,13 @@
      "CARDS": {
       "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.552,
-      "expCards": 4.96,
-      "referee": null
+      "p": 0.557,
+      "expCards": 5.01,
+      "referee": "César Soto Grado"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.87
+      "p": 0.875
      }
     },
     "tipScore": 0.57,
@@ -97280,18 +97356,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.401,
+      "p": 0.39,
       "odds": 2.23,
       "value": "Ej värde",
       "probs": {
-       "home": 0.356,
-       "draw": 0.243,
-       "away": 0.401
+       "home": 0.364,
+       "draw": 0.247,
+       "away": 0.39
       }
      },
      "OU25": {
@@ -97308,13 +97384,13 @@
      "CARDS": {
       "pick": "OVER 5.5",
       "line": 5.5,
-      "p": 0.564,
-      "expCards": 6.06,
+      "p": 0.553,
+      "expCards": 6.09,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.93
+      "p": 0.931
      }
     },
     "tipScore": 0.514,
@@ -97374,23 +97450,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.444,
+      "p": 0.451,
       "odds": 2.08,
       "value": "Ej värde",
       "probs": {
-       "home": 0.444,
-       "draw": 0.282,
-       "away": 0.273
+       "home": 0.451,
+       "draw": 0.307,
+       "away": 0.242
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
-      "p": 0.604,
+      "p": 0.603,
       "odds": 1.6,
       "value": "Ej värde",
       "expGoals": 1.96
@@ -97402,13 +97478,13 @@
      "CARDS": {
       "pick": "OVER 5.5",
       "line": 5.5,
-      "p": 0.625,
-      "expCards": 6.46,
+      "p": 0.54,
+      "expCards": 6.01,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.943
+      "p": 0.928
      }
     },
     "tipScore": 0.554,
@@ -97468,23 +97544,23 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.463,
-      "odds": 2.6,
+      "p": 0.485,
+      "odds": 2.55,
       "value": "Ej värde",
       "probs": {
-       "home": 0.463,
-       "draw": 0.239,
-       "away": 0.299
+       "home": 0.485,
+       "draw": 0.241,
+       "away": 0.273
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
-      "p": 0.577,
+      "p": 0.576,
       "odds": 1.68,
       "value": "Ej värde",
       "expGoals": 2.8
@@ -97496,13 +97572,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.529,
-      "expCards": 4.54,
+      "p": 0.552,
+      "expCards": 4.38,
       "referee": "Guillaume Paradis"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.84
+      "p": 0.828
      }
     },
     "tipScore": 0.507,
@@ -97562,18 +97638,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.43,
+      "p": 0.435,
       "odds": 1.98,
       "value": "Ej värde",
       "probs": {
-       "home": 0.327,
-       "draw": 0.243,
-       "away": 0.43
+       "home": 0.318,
+       "draw": 0.247,
+       "away": 0.435
       }
      },
      "OU25": {
@@ -97590,13 +97666,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.594,
-      "expCards": 4.19,
+      "p": 0.593,
+      "expCards": 4.1,
       "referee": "François Letexier"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.804
+      "p": 0.796
      }
     },
     "tipScore": 0.49,
@@ -97656,18 +97732,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.429,
+      "p": 0.439,
       "odds": 2.2,
       "value": "Ej värde",
       "probs": {
-       "home": 0.429,
-       "draw": 0.262,
-       "away": 0.309
+       "home": 0.439,
+       "draw": 0.268,
+       "away": 0.293
       }
      },
      "OU25": {
@@ -97684,13 +97760,13 @@
      "CARDS": {
       "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.534,
+      "p": 0.533,
       "expCards": 4.86,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.862
+      "p": 0.865
      }
     },
     "tipScore": 0.518,
@@ -97750,18 +97826,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.491,
-      "odds": 2.16,
+      "p": 0.51,
+      "odds": 2.15,
       "value": "Ej värde",
       "probs": {
-       "home": 0.491,
-       "draw": 0.242,
-       "away": 0.268
+       "home": 0.51,
+       "draw": 0.243,
+       "away": 0.247
       }
      },
      "OU25": {
@@ -97776,15 +97852,15 @@
       "p": 0.564
      },
      "CARDS": {
-      "pick": "OVER 5.5",
+      "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.504,
-      "expCards": 5.69,
+      "p": 0.548,
+      "expCards": 5.47,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.912
+      "p": 0.903
      }
     },
     "tipScore": 0.53,
@@ -97844,18 +97920,18 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.437,
+      "p": 0.459,
       "odds": 1.79,
       "value": "Ej värde",
       "probs": {
-       "home": 0.294,
-       "draw": 0.269,
-       "away": 0.437
+       "home": 0.258,
+       "draw": 0.283,
+       "away": 0.459
       }
      },
      "OU25": {
@@ -97872,13 +97948,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.591,
-      "expCards": 4.13,
-      "referee": null
+      "p": 0.557,
+      "expCards": 3.88,
+      "referee": "Michael Oliver"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.804
+      "p": 0.776
      }
     },
     "tipScore": 0.524,
@@ -97945,18 +98021,18 @@
     ],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
-      "pick": "1",
-      "p": 0.365,
-      "odds": 4.07,
+      "pick": "X",
+      "p": 0.311,
+      "odds": 3.55,
       "value": "Ej värde",
       "probs": {
-       "home": 0.365,
-       "draw": 0.291,
-       "away": 0.345
+       "home": 0.363,
+       "draw": 0.311,
+       "away": 0.326
       }
      },
      "OU25": {
@@ -97971,27 +98047,20 @@
       "p": 0.547
      },
      "CARDS": {
-      "pick": "OVER 4.5",
-      "line": 4.5,
-      "p": 0.571,
-      "expCards": 5.07,
-      "referee": null
+      "pick": "UNDER 5.5",
+      "line": 5.5,
+      "p": 0.587,
+      "expCards": 5.23,
+      "referee": "Peter Bankes"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.872
+      "p": 0.882
      }
     },
     "tipScore": 0.531,
     "topTip": false,
-    "valueBets": [
-     {
-      "market": "1X2",
-      "pick": "2",
-      "odds": 2.1,
-      "p": 0.492
-     }
-    ],
+    "valueBets": [],
     "lineupStatus": "pending"
    },
    "result": null
@@ -98046,24 +98115,24 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.481,
+      "p": 0.488,
       "odds": 1.59,
       "value": "Ej värde",
       "probs": {
-       "home": 0.481,
-       "draw": 0.258,
-       "away": 0.261
+       "home": 0.488,
+       "draw": 0.259,
+       "away": 0.252
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
       "p": 0.502,
-      "odds": 2.52,
+      "odds": 2.51,
       "value": "Ej värde",
       "expGoals": 3.7
      },
@@ -98074,9 +98143,9 @@
      "CARDS": {
       "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.558,
-      "expCards": 4.99,
-      "referee": null
+      "p": 0.557,
+      "expCards": 5.01,
+      "referee": "Simon Hooper"
      },
      "BOTH_CARDS": {
       "pick": "JA",
@@ -98147,18 +98216,18 @@
     ],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.437,
+      "p": 0.399,
       "odds": 1.96,
       "value": "Ej värde",
       "probs": {
-       "home": 0.437,
-       "draw": 0.285,
-       "away": 0.278
+       "home": 0.399,
+       "draw": 0.296,
+       "away": 0.306
       }
      },
      "OU25": {
@@ -98175,13 +98244,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.547,
-      "expCards": 4.42,
-      "referee": null
+      "p": 0.529,
+      "expCards": 4.51,
+      "referee": "Jarred Gillett"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.803
+      "p": 0.821
      }
     },
     "tipScore": 0.512,
@@ -98191,7 +98260,7 @@
       "market": "1X2",
       "pick": "2",
       "odds": 4.25,
-      "p": 0.2517
+      "p": 0.2515
      }
     ],
     "lineupStatus": "pending"
@@ -98248,18 +98317,18 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.39,
+      "p": 0.391,
       "odds": 2.6,
       "value": "Ej värde",
       "probs": {
-       "home": 0.331,
-       "draw": 0.279,
-       "away": 0.39
+       "home": 0.319,
+       "draw": 0.291,
+       "away": 0.391
       }
      },
      "OU25": {
@@ -98274,15 +98343,15 @@
       "p": 0.667
      },
      "CARDS": {
-      "pick": "UNDER 4.5",
+      "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.539,
-      "expCards": 4.46,
-      "referee": null
+      "p": 0.547,
+      "expCards": 4.95,
+      "referee": "Stuart Attwell"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.825
+      "p": 0.862
      }
     },
     "tipScore": 0.55,
@@ -98342,24 +98411,24 @@
     "valueBets": [],
     "lineupStatus": "pending"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.478,
+      "p": 0.475,
       "odds": 2.02,
       "value": "Ej värde",
       "probs": {
-       "home": 0.478,
-       "draw": 0.269,
-       "away": 0.253
+       "home": 0.475,
+       "draw": 0.286,
+       "away": 0.239
       }
      },
      "OU25": {
       "pick": "OVER 2.5",
       "p": 0.539,
-      "odds": 1.76,
+      "odds": 1.77,
       "value": "Ej värde",
       "expGoals": 3.55
      },
@@ -98368,15 +98437,15 @@
       "p": 0.639
      },
      "CARDS": {
-      "pick": "OVER 3.5",
-      "line": 3.5,
-      "p": 0.573,
-      "expCards": 4.03,
-      "referee": null
+      "pick": "OVER 4.5",
+      "line": 4.5,
+      "p": 0.509,
+      "expCards": 4.72,
+      "referee": "John Brooks"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.773
+      "p": 0.84
      }
     },
     "tipScore": 0.553,
@@ -98436,18 +98505,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.605,
-      "odds": 1.18,
+      "p": 0.654,
+      "odds": 1.19,
       "value": "Ej värde",
       "probs": {
-       "home": 0.605,
-       "draw": 0.224,
-       "away": 0.171
+       "home": 0.654,
+       "draw": 0.206,
+       "away": 0.14
       }
      },
      "OU25": {
@@ -98464,13 +98533,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.525,
-      "expCards": 4.59,
+      "p": 0.513,
+      "expCards": 4.68,
       "referee": "Miguel Nogueira"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.839
+      "p": 0.849
      }
     },
     "tipScore": 0.549,
@@ -98526,18 +98595,18 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.543,
+      "p": 0.558,
       "odds": 1.68,
       "value": "Ej värde",
       "probs": {
-       "home": 0.543,
-       "draw": 0.216,
-       "away": 0.241
+       "home": 0.558,
+       "draw": 0.217,
+       "away": 0.226
       }
      },
      "OU25": {
@@ -98616,24 +98685,24 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.47,
-      "odds": 1.68,
+      "p": 0.488,
+      "odds": 1.65,
       "value": "Ej värde",
       "probs": {
-       "home": 0.47,
-       "draw": 0.257,
-       "away": 0.273
+       "home": 0.488,
+       "draw": 0.274,
+       "away": 0.238
       }
      },
      "OU25": {
       "pick": "UNDER 2.5",
       "p": 0.52,
-      "odds": 2.23,
+      "odds": 2.28,
       "value": "Ej värde",
       "expGoals": 2.68
      },
@@ -98644,13 +98713,13 @@
      "CARDS": {
       "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.559,
-      "expCards": 5.33,
+      "p": 0.577,
+      "expCards": 5.3,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.885
+      "p": 0.889
      }
     },
     "tipScore": 0.506,
@@ -98699,18 +98768,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.496,
+      "p": 0.481,
       "odds": 1.52,
       "value": "Ej värde",
       "probs": {
-       "home": 0.496,
-       "draw": 0.243,
-       "away": 0.262
+       "home": 0.481,
+       "draw": 0.237,
+       "away": 0.282
       }
      },
      "OU25": {
@@ -98782,18 +98851,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.403,
+      "p": 0.369,
       "odds": 2.05,
       "value": "Ej värde",
       "probs": {
-       "home": 0.403,
-       "draw": 0.281,
-       "away": 0.315
+       "home": 0.369,
+       "draw": 0.302,
+       "away": 0.329
       }
      },
      "OU25": {
@@ -98810,13 +98879,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.586,
-      "expCards": 4.24,
+      "p": 0.575,
+      "expCards": 4.27,
       "referee": "Wojciech Myć"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.782
+      "p": 0.794
      }
     },
     "tipScore": 0.52,
@@ -98876,18 +98945,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.519,
+      "p": 0.597,
       "odds": 1.48,
       "value": "Ej värde",
       "probs": {
-       "home": 0.235,
-       "draw": 0.245,
-       "away": 0.519
+       "home": 0.167,
+       "draw": 0.236,
+       "away": 0.597
       }
      },
      "OU25": {
@@ -98904,13 +98973,13 @@
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.562,
-      "expCards": 4.38,
+      "p": 0.542,
+      "expCards": 4.49,
       "referee": "António Nobre"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.822
+      "p": 0.836
      }
     },
     "tipScore": 0.558,
@@ -98977,18 +99046,18 @@
     ],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.402,
+      "p": 0.419,
       "odds": 2.6,
       "value": "Ej värde",
       "probs": {
-       "home": 0.402,
-       "draw": 0.274,
-       "away": 0.324
+       "home": 0.419,
+       "draw": 0.268,
+       "away": 0.313
       }
      },
      "OU25": {
@@ -99005,13 +99074,13 @@
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.581,
-      "expCards": 4.07,
+      "p": 0.597,
+      "expCards": 4.1,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.791
+      "p": 0.796
      }
     },
     "tipScore": 0.514,
@@ -99021,7 +99090,7 @@
       "market": "1X2",
       "pick": "X",
       "odds": 3.3,
-      "p": 0.3192
+      "p": 0.3199
      }
     ],
     "lineupStatus": "none"
@@ -99067,18 +99136,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.423,
+      "p": 0.469,
       "odds": 1.9,
       "value": "Ej värde",
       "probs": {
-       "home": 0.333,
-       "draw": 0.243,
-       "away": 0.423
+       "home": 0.284,
+       "draw": 0.248,
+       "away": 0.469
       }
      },
      "OU25": {
@@ -99150,18 +99219,18 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.574,
+      "p": 0.619,
       "odds": 1.71,
       "value": "Ej värde",
       "probs": {
-       "home": 0.574,
-       "draw": 0.231,
-       "away": 0.195
+       "home": 0.619,
+       "draw": 0.217,
+       "away": 0.164
       }
      },
      "OU25": {
@@ -99178,13 +99247,13 @@
      "CARDS": {
       "pick": "OVER 4.5",
       "line": 4.5,
-      "p": 0.567,
-      "expCards": 5.04,
+      "p": 0.542,
+      "expCards": 4.92,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.879
+      "p": 0.871
      }
     },
     "tipScore": 0.567,
@@ -99312,42 +99381,35 @@
     ],
     "lineupStatus": null
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "2",
-      "p": 0.368,
-      "odds": 3.85,
-      "value": "Värde",
+      "p": 0.364,
+      "odds": 3.8,
+      "value": "Ej värde",
       "probs": {
-       "home": 0.362,
-       "draw": 0.271,
-       "away": 0.368
+       "home": 0.361,
+       "draw": 0.275,
+       "away": 0.364
       }
      },
      "CARDS": {
       "pick": "UNDER 4.5",
       "line": 4.5,
-      "p": 0.531,
-      "expCards": 4.51,
+      "p": 0.562,
+      "expCards": 4.32,
       "referee": "Armando Villarreal"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.832
+      "p": 0.818
      }
     },
-    "tipScore": 0.368,
+    "tipScore": 0.364,
     "topTip": false,
-    "valueBets": [
-     {
-      "market": "1X2",
-      "pick": "2",
-      "odds": 3.85,
-      "p": 0.2684
-     }
-    ],
+    "valueBets": [],
     "lineupStatus": null
    },
    "result": null
@@ -99391,33 +99453,33 @@
     "valueBets": [],
     "lineupStatus": null
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.449,
+      "p": 0.495,
       "odds": 1.65,
       "value": "Ej värde",
       "probs": {
-       "home": 0.449,
-       "draw": 0.246,
-       "away": 0.305
+       "home": 0.495,
+       "draw": 0.244,
+       "away": 0.261
       }
      },
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.562,
-      "expCards": 3.98,
+      "p": 0.589,
+      "expCards": 4.06,
       "referee": "Víctor Manuel Rivas"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.785
+      "p": 0.795
      }
     },
-    "tipScore": 0.449,
+    "tipScore": 0.495,
     "topTip": false,
     "valueBets": [],
     "lineupStatus": null
@@ -99470,40 +99532,40 @@
     ],
     "lineupStatus": null
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
-      "p": 0.38,
-      "odds": 2.12,
+      "p": 0.387,
+      "odds": 2.15,
       "value": "Ej värde",
       "probs": {
-       "home": 0.38,
-       "draw": 0.248,
-       "away": 0.372
+       "home": 0.387,
+       "draw": 0.245,
+       "away": 0.368
       }
      },
      "CARDS": {
       "pick": "OVER 3.5",
       "line": 3.5,
-      "p": 0.562,
+      "p": 0.574,
       "expCards": 3.97,
       "referee": "Jon Freemon"
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.778
+      "p": 0.782
      }
     },
-    "tipScore": 0.38,
+    "tipScore": 0.387,
     "topTip": false,
     "valueBets": [
      {
       "market": "1X2",
       "pick": "2",
       "odds": 3.3,
-      "p": 0.316
+      "p": 0.3122
      }
     ],
     "lineupStatus": null
@@ -99549,13 +99611,13 @@
     "valueBets": [],
     "lineupStatus": null
    },
-   "latestAt": "2026-11-27T20:50:31.127Z",
+   "latestAt": "2026-11-28T09:13:13.306Z",
    "latest": {
     "markets": {
      "1X2": {
       "pick": "1",
       "p": 0.672,
-      "odds": 2.08,
+      "odds": 2.12,
       "value": "Ej värde",
       "probs": {
        "home": 0.672,
@@ -99566,19 +99628,214 @@
      "CARDS": {
       "pick": "UNDER 5.5",
       "line": 5.5,
-      "p": 0.508,
+      "p": 0.523,
       "expCards": 5.62,
       "referee": null
      },
      "BOTH_CARDS": {
       "pick": "JA",
-      "p": 0.911
+      "p": 0.91
      }
     },
     "tipScore": 0.672,
     "topTip": false,
-    "valueBets": [],
+    "valueBets": [
+     {
+      "market": "1X2",
+      "pick": "2",
+      "odds": 4.6,
+      "p": 0.2265
+     }
+    ],
     "lineupStatus": null
+   },
+   "result": null
+  },
+  "2026-11-29|SA|Venezia|Bologna": {
+   "id": "2026-11-29|SA|Venezia|Bologna",
+   "product": "oddset",
+   "date": "2026-11-29",
+   "kickoff": null,
+   "league": "SA",
+   "home": "Venezia",
+   "away": "Bologna",
+   "firstAt": "2026-11-28T09:13:13.306Z",
+   "first": {
+    "markets": {
+     "1X2": {
+      "pick": "2",
+      "p": 0.495,
+      "odds": null,
+      "value": null,
+      "probs": {
+       "home": 0.263,
+       "draw": 0.242,
+       "away": 0.495
+      }
+     },
+     "OU25": {
+      "pick": "UNDER 2.5",
+      "p": 0.567,
+      "odds": null,
+      "value": null,
+      "expGoals": 2.13
+     },
+     "BTTS": {
+      "pick": "NEJ",
+      "p": 0.551
+     },
+     "CARDS": {
+      "pick": "UNDER 3.5",
+      "line": 3.5,
+      "p": 0.504,
+      "expCards": 3.62,
+      "referee": "Andrea Colombo"
+     },
+     "BOTH_CARDS": {
+      "pick": "JA",
+      "p": 0.741
+     }
+    },
+    "tipScore": 0.537,
+    "topTip": false,
+    "valueBets": [],
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-11-28T09:13:13.306Z",
+   "latest": {
+    "markets": {
+     "1X2": {
+      "pick": "2",
+      "p": 0.495,
+      "odds": null,
+      "value": null,
+      "probs": {
+       "home": 0.263,
+       "draw": 0.242,
+       "away": 0.495
+      }
+     },
+     "OU25": {
+      "pick": "UNDER 2.5",
+      "p": 0.567,
+      "odds": null,
+      "value": null,
+      "expGoals": 2.13
+     },
+     "BTTS": {
+      "pick": "NEJ",
+      "p": 0.551
+     },
+     "CARDS": {
+      "pick": "UNDER 3.5",
+      "line": 3.5,
+      "p": 0.504,
+      "expCards": 3.62,
+      "referee": "Andrea Colombo"
+     },
+     "BOTH_CARDS": {
+      "pick": "JA",
+      "p": 0.741
+     }
+    },
+    "tipScore": 0.537,
+    "topTip": false,
+    "valueBets": [],
+    "lineupStatus": "none"
+   },
+   "result": null
+  },
+  "2026-11-29|LL|Levante|Santander": {
+   "id": "2026-11-29|LL|Levante|Santander",
+   "product": "oddset",
+   "date": "2026-11-29",
+   "kickoff": null,
+   "league": "LL",
+   "home": "Levante",
+   "away": "Santander",
+   "firstAt": "2026-11-28T09:13:13.306Z",
+   "first": {
+    "markets": {
+     "1X2": {
+      "pick": "1",
+      "p": 0.566,
+      "odds": null,
+      "value": null,
+      "probs": {
+       "home": 0.566,
+       "draw": 0.2,
+       "away": 0.234
+      }
+     },
+     "OU25": {
+      "pick": "OVER 2.5",
+      "p": 0.545,
+      "odds": null,
+      "value": null,
+      "expGoals": 2.6
+     },
+     "BTTS": {
+      "pick": "JA",
+      "p": 0.536
+     },
+     "CARDS": {
+      "pick": "OVER 4.5",
+      "line": 4.5,
+      "p": 0.524,
+      "expCards": 4.81,
+      "referee": "Miguel Sesma Espinosa"
+     },
+     "BOTH_CARDS": {
+      "pick": "JA",
+      "p": 0.863
+     }
+    },
+    "tipScore": 0.518,
+    "topTip": false,
+    "valueBets": [],
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-11-28T09:13:13.306Z",
+   "latest": {
+    "markets": {
+     "1X2": {
+      "pick": "1",
+      "p": 0.566,
+      "odds": null,
+      "value": null,
+      "probs": {
+       "home": 0.566,
+       "draw": 0.2,
+       "away": 0.234
+      }
+     },
+     "OU25": {
+      "pick": "OVER 2.5",
+      "p": 0.545,
+      "odds": null,
+      "value": null,
+      "expGoals": 2.6
+     },
+     "BTTS": {
+      "pick": "JA",
+      "p": 0.536
+     },
+     "CARDS": {
+      "pick": "OVER 4.5",
+      "line": 4.5,
+      "p": 0.524,
+      "expCards": 4.81,
+      "referee": "Miguel Sesma Espinosa"
+     },
+     "BOTH_CARDS": {
+      "pick": "JA",
+      "p": 0.863
+     }
+    },
+    "tipScore": 0.518,
+    "topTip": false,
+    "valueBets": [],
+    "lineupStatus": "none"
    },
    "result": null
   }

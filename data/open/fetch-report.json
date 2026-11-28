@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-11-27T21:19:28.2483083+01:00",
+    "updatedAt":  "2026-11-28T09:50:35.4238918+01:00",
     "sources":  [
                     {
                         "name":  "csv:PL_2627.csv",
@@ -159,8 +159,8 @@
                         "name":  "csv:SB_2425.csv",
                         "url":  "https://www.football-data.co.uk/mmz4281/2425/I2.csv",
                         "path":  "data\\raw\\SB_2425.csv",
-                        "ok":  false,
-                        "error":  "The operation has timed out."
+                        "ok":  true,
+                        "bytes":  192674
                     },
                     {
                         "name":  "csv:BL_2627.csv",
@@ -408,7 +408,7 @@
                         "bytes":  41499
                     }
                 ],
-    "upcomingCount":  1740,
+    "upcomingCount":  1736,
     "extraLeagues":  true,
     "referees":  true,
     "bolldata":  true,
@@ -425,8 +425,8 @@
                               "SA":  0,
                               "BL":  0,
                               "L1":  0,
-                              "ED":  453,
-                              "CH":  572
+                              "ED":  443,
+                              "CH":  562
                           },
     "playerImpact":  false
 }

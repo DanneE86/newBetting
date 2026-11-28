@@ -2160,14 +2160,6 @@
     "round": "Matchday 38"
   },
   {
-    "date": "2026-11-27",
-    "league": "CH",
-    "home": "Southampton",
-    "away": "Middlesbrough",
-    "source": "openfootball",
-    "round": "Matchday 18"
-  },
-  {
     "date": "2026-11-28",
     "league": "CH",
     "home": "Blackburn",
@@ -9024,14 +9016,6 @@
     "round": "Matchday 38"
   },
   {
-    "date": "2026-11-27",
-    "league": "BL",
-    "home": "Werder Bremen",
-    "away": "M'gladbach",
-    "source": "openfootball",
-    "round": "Matchday 11"
-  },
-  {
     "date": "2026-11-28",
     "league": "BL",
     "home": "FC Koln",
@@ -10750,14 +10734,6 @@
     "away": "Paderborn",
     "source": "openfootball",
     "round": "Matchday 34"
-  },
-  {
-    "date": "2026-11-27",
-    "league": "L1",
-    "home": "Brest",
-    "away": "Paris FC",
-    "source": "openfootball",
-    "round": "Matchday 12"
   },
   {
     "date": "2026-11-28",
@@ -12406,14 +12382,6 @@
     "away": "Nice",
     "source": "openfootball",
     "round": "Matchday 34"
-  },
-  {
-    "date": "2026-11-27",
-    "league": "ED",
-    "home": "Groningen",
-    "away": "Willem II",
-    "source": "openfootball",
-    "round": "Matchday 14"
   },
   {
     "date": "2026-11-28",
@@ -14055,6 +14023,51 @@
     "round": "Omg 17"
   },
   {
+    "date": "2026-12-19",
+    "league": "HR",
+    "home": "Rijeka",
+    "away": "Slaven Belupo Koprivnica",
+    "source": "thesportsdb",
+    "kickoffUtc": "2026-12-19T16:00:00Z",
+    "round": "Omg 18"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "HR",
+    "home": "Dinamo Zagreb",
+    "away": "Hajduk Split",
+    "source": "thesportsdb",
+    "kickoffUtc": "2026-12-19T16:00:00Z",
+    "round": "Omg 18"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "HR",
+    "home": "Istra 1961",
+    "away": "Osijek",
+    "source": "thesportsdb",
+    "kickoffUtc": "2026-12-19T16:00:00Z",
+    "round": "Omg 18"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "HR",
+    "home": "Rudeš",
+    "away": "HNK Gorica",
+    "source": "thesportsdb",
+    "kickoffUtc": "2026-12-19T16:00:00Z",
+    "round": "Omg 18"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "HR",
+    "home": "Varaždin",
+    "away": "Lokomotiva Zagreb",
+    "source": "thesportsdb",
+    "kickoffUtc": "2026-12-19T16:00:00Z",
+    "round": "Omg 18"
+  },
+  {
     "date": "2026-11-28",
     "league": "CZ",
     "home": "Mladá Boleslav",
@@ -14262,18 +14275,6 @@
     "round": "Omg 18"
   },
   {
-    "date": "2026-11-27",
-    "league": "EK",
-    "home": "Gornik Zabrze",
-    "away": "Wisla Plock",
-    "homeId": 8020,
-    "awayId": 8243,
-    "source": "fotmob",
-    "kickoffUtc": "2026-11-27T19:30:00.000Z",
-    "round": "Omg 16",
-    "fotmobMatchId": "5804049"
-  },
-  {
     "date": "2026-11-28",
     "league": "EK",
     "home": "Widzew Lodz",
@@ -14281,7 +14282,7 @@
     "homeId": 8024,
     "awayId": 8021,
     "source": "fotmob",
-    "kickoffUtc": "2026-11-28T13:45:00Z",
+    "kickoffUtc": "2026-11-28T13:45:00.000Z",
     "round": "Omg 16",
     "fotmobMatchId": "5804056"
   },
@@ -14293,7 +14294,7 @@
     "homeId": 8025,
     "awayId": 4023,
     "source": "fotmob",
-    "kickoffUtc": "2026-11-28T16:30:00Z",
+    "kickoffUtc": "2026-11-28T16:30:00.000Z",
     "round": "Omg 16",
     "fotmobMatchId": "5804055"
   },
@@ -14305,7 +14306,7 @@
     "homeId": 10265,
     "awayId": 89466,
     "source": "fotmob",
-    "kickoffUtc": "2026-11-28T19:15:00Z",
+    "kickoffUtc": "2026-11-28T19:15:00.000Z",
     "round": "Omg 16",
     "fotmobMatchId": "5804057"
   },
@@ -14600,36 +14601,12 @@
   {
     "date": "2026-11-28",
     "league": "KR",
-    "home": "FC Anyang",
-    "away": "Jeju SK",
-    "homeId": null,
-    "awayId": null,
-    "source": "fotmob",
-    "kickoffUtc": "2026-11-28T05:00:00Z",
-    "round": "Omg 37",
-    "fotmobMatchId": "6503957"
-  },
-  {
-    "date": "2026-11-28",
-    "league": "KR",
-    "home": "FC Seoul",
-    "away": "Daejeon Hana Citizen",
-    "homeId": null,
-    "awayId": null,
-    "source": "fotmob",
-    "kickoffUtc": "2026-11-28T05:00:00Z",
-    "round": "Omg 37",
-    "fotmobMatchId": "6503841"
-  },
-  {
-    "date": "2026-11-28",
-    "league": "KR",
     "home": "Bucheon FC 1995",
     "away": "Gimcheon Sangmu",
     "homeId": null,
     "awayId": null,
     "source": "fotmob",
-    "kickoffUtc": "2026-11-28T07:30:00Z",
+    "kickoffUtc": "2026-11-28T07:30:00.000Z",
     "round": "Omg 37",
     "fotmobMatchId": "6503958"
   },
@@ -14641,7 +14618,7 @@
     "homeId": null,
     "awayId": null,
     "source": "fotmob",
-    "kickoffUtc": "2026-11-28T07:30:00Z",
+    "kickoffUtc": "2026-11-28T07:30:00.000Z",
     "round": "Omg 37",
     "fotmobMatchId": "6503959"
   },
@@ -15222,16 +15199,136 @@
     "espnEventId": "401880057"
   },
   {
-    "date": "2026-11-27",
-    "league": "LL2",
-    "home": "Leganes",
-    "away": "Sabadell",
-    "homeId": 7854,
-    "awayId": 4033,
+    "date": "2026-12-19",
+    "league": "EL1",
+    "home": "Barnsley",
+    "away": "Huddersfield",
+    "homeId": 8283,
+    "awayId": 9796,
     "source": "espn",
-    "kickoffUtc": "2026-11-27T19:30Z",
+    "kickoffUtc": "2026-12-19T12:30Z",
     "round": "Grundserie",
-    "espnEventId": "401883102"
+    "espnEventId": "401880060"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "EL1",
+    "home": "Sheffield Weds",
+    "away": "Luton",
+    "homeId": 10163,
+    "awayId": 8346,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T12:30Z",
+    "round": "Grundserie",
+    "espnEventId": "401880053"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "EL1",
+    "home": "AFC Wimbledon",
+    "away": "Oxford",
+    "homeId": 158319,
+    "awayId": 8653,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401880061"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "EL1",
+    "home": "Blackpool",
+    "away": "Burton",
+    "homeId": 8483,
+    "awayId": 9792,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401880059"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "EL1",
+    "home": "Bromley",
+    "away": "Bradford",
+    "homeId": 45729,
+    "awayId": 8484,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401880058"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "EL1",
+    "home": "Leyton Orient",
+    "away": "Notts County",
+    "homeId": 8351,
+    "awayId": 9819,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401880056"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "EL1",
+    "home": "Plymouth",
+    "away": "Mansfield",
+    "homeId": 8401,
+    "awayId": 9818,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401880055"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "EL1",
+    "home": "Reading",
+    "away": "Leicester",
+    "homeId": 9798,
+    "awayId": 8197,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401880054"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "EL1",
+    "home": "Stockport",
+    "away": "Milton Keynes Dons",
+    "homeId": 10007,
+    "awayId": 8645,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401880052"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "EL1",
+    "home": "Wigan",
+    "away": "Peterboro",
+    "homeId": 8528,
+    "awayId": 8677,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401880051"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "EL1",
+    "home": "Wycombe",
+    "away": "Doncaster",
+    "homeId": 8676,
+    "awayId": 9903,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401880050"
   },
   {
     "date": "2026-11-28",
@@ -16146,6 +16243,90 @@
     "espnEventId": "401899484"
   },
   {
+    "date": "2026-12-19",
+    "league": "SB",
+    "home": "Benevento",
+    "away": "Pisa",
+    "homeId": 6266,
+    "awayId": 6479,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T14:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401899488"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "SB",
+    "home": "Carrarese",
+    "away": "Avellino",
+    "homeId": 6488,
+    "awayId": 6722,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T14:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401899487"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "SB",
+    "home": "Juve Stabia",
+    "away": "Mantova",
+    "homeId": 6106,
+    "awayId": 9889,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T14:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401899483"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "SB",
+    "home": "Padova",
+    "away": "Cesena",
+    "homeId": 583944,
+    "awayId": 584022,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T14:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401899481"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "SB",
+    "home": "Vicenza",
+    "away": "Sudtirol",
+    "homeId": 145007,
+    "awayId": 189475,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T14:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401899482"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "SB",
+    "home": "Empoli",
+    "away": "Sampdoria",
+    "homeId": 8534,
+    "awayId": 9882,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T16:15Z",
+    "round": "Grundserie",
+    "espnEventId": "401899485"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "SB",
+    "home": "Ascoli",
+    "away": "Modena",
+    "homeId": 8522,
+    "awayId": 9887,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T18:30Z",
+    "round": "Grundserie",
+    "espnEventId": "401899489"
+  },
+  {
     "date": "2026-11-28",
     "league": "BL2",
     "home": "Dresden",
@@ -16470,6 +16651,54 @@
     "espnEventId": "401885012"
   },
   {
+    "date": "2026-12-19",
+    "league": "BL2",
+    "home": "Karlsruhe",
+    "away": "Dresden",
+    "homeId": 8295,
+    "awayId": 8480,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T12:00Z",
+    "round": "2026-27-german-2-bundesliga",
+    "espnEventId": "401885013"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "BL2",
+    "home": "St Pauli",
+    "away": "Hertha",
+    "homeId": 8152,
+    "awayId": 8177,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T12:00Z",
+    "round": "2026-27-german-2-bundesliga",
+    "espnEventId": "401885019"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "BL2",
+    "home": "Wolfsburg",
+    "away": "Bielefeld",
+    "homeId": 8721,
+    "awayId": 9912,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T12:00Z",
+    "round": "2026-27-german-2-bundesliga",
+    "espnEventId": "401885020"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "BL2",
+    "home": "Bochum",
+    "away": "Magdeburg",
+    "homeId": 9911,
+    "awayId": 8188,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T19:30Z",
+    "round": "2026-27-german-2-bundesliga",
+    "espnEventId": "401885014"
+  },
+  {
     "date": "2026-11-29",
     "league": "AS",
     "home": "Degerfors",
@@ -16564,18 +16793,6 @@
     "kickoffUtc": "2026-11-29T14:00Z",
     "round": "2026-allsvenskan",
     "espnEventId": "401842897"
-  },
-  {
-    "date": "2026-11-27",
-    "league": "BR",
-    "home": "Fluminense",
-    "away": "Cruzeiro",
-    "homeId": 9863,
-    "awayId": 9781,
-    "source": "espn",
-    "kickoffUtc": "2026-11-27T23:00Z",
-    "round": "2026-brasileiro-serie-a",
-    "espnEventId": "401841337"
   },
   {
     "date": "2026-11-29",
@@ -16782,18 +16999,6 @@
     "espnEventId": "401841342"
   },
   {
-    "date": "2026-11-27",
-    "league": "BR2",
-    "home": "Vila Nova",
-    "away": "Atlético Goianiense",
-    "homeId": 109706,
-    "awayId": 165545,
-    "source": "espn",
-    "kickoffUtc": "2026-11-27T23:00Z",
-    "round": "2026-brasileiro-serie-b",
-    "espnEventId": "401912683"
-  },
-  {
     "date": "2026-11-28",
     "league": "BR2",
     "home": "Fortaleza",
@@ -16802,7 +17007,7 @@
     "awayId": 7729,
     "source": "espn",
     "kickoffUtc": "2026-11-28T23:00Z",
-    "round": "2026-brasileiro-serie-b",
+    "round": "promotion-playoffs",
     "espnEventId": "401912709"
   },
   {
@@ -18486,18 +18691,6 @@
     "espnEventId": "401874729"
   },
   {
-    "date": "2026-11-27",
-    "league": "PT",
-    "home": "Maritimo",
-    "away": "Nacional",
-    "homeId": 10212,
-    "awayId": 10214,
-    "source": "espn",
-    "kickoffUtc": "2026-11-27T20:15Z",
-    "round": "2026-27-portuguese-primeira-liga",
-    "espnEventId": "401885389"
-  },
-  {
     "date": "2026-11-28",
     "league": "PT",
     "home": "Arouca",
@@ -18810,6 +19003,30 @@
     "espnEventId": "401885368"
   },
   {
+    "date": "2026-12-19",
+    "league": "PT",
+    "home": "Alverca",
+    "away": "Gil Vicente",
+    "homeId": 9780,
+    "awayId": 9764,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T18:00Z",
+    "round": "2026-27-portuguese-primeira-liga",
+    "espnEventId": "401885366"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "PT",
+    "home": "Arouca",
+    "away": "Casa Pia",
+    "homeId": 158085,
+    "awayId": 212821,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T20:30Z",
+    "round": "2026-27-portuguese-primeira-liga",
+    "espnEventId": "401885364"
+  },
+  {
     "date": "2026-11-28",
     "league": "GR",
     "home": "Iraklis",
@@ -19074,64 +19291,40 @@
     "espnEventId": "401896749"
   },
   {
-    "date": "2026-11-28",
-    "league": "JP1",
-    "home": "Kyoto",
-    "away": "Cerezo Osaka",
-    "homeId": 8542,
-    "awayId": 4692,
+    "date": "2026-12-19",
+    "league": "GR",
+    "home": "Volos NFC",
+    "away": "Levadeiakos",
+    "homeId": 885256,
+    "awayId": 4493,
     "source": "espn",
-    "kickoffUtc": "2026-11-28T05:00Z",
+    "kickoffUtc": "2026-12-19T15:00Z",
     "round": "Grundserie",
-    "espnEventId": "401877537"
+    "espnEventId": "401896706"
   },
   {
-    "date": "2026-11-28",
-    "league": "JP1",
-    "home": "Shimizu S-Pulse",
-    "away": "Urawa Reds",
-    "homeId": 4426,
-    "awayId": 6244,
+    "date": "2026-12-19",
+    "league": "GR",
+    "home": "Asteras Tripolis",
+    "away": "PAOK",
+    "homeId": 80654,
+    "awayId": 8619,
     "source": "espn",
-    "kickoffUtc": "2026-11-28T05:00Z",
+    "kickoffUtc": "2026-12-19T17:30Z",
     "round": "Grundserie",
-    "espnEventId": "401877539"
+    "espnEventId": "401896708"
   },
   {
-    "date": "2026-11-28",
-    "league": "JP1",
-    "home": "Kashima Antlers",
-    "away": "Okayama",
-    "homeId": 4397,
-    "awayId": 164739,
+    "date": "2026-12-19",
+    "league": "GR",
+    "home": "Kifisia",
+    "away": "Atromitos",
+    "homeId": 488099,
+    "awayId": 10187,
     "source": "espn",
-    "kickoffUtc": "2026-11-28T06:00Z",
+    "kickoffUtc": "2026-12-19T18:00Z",
     "round": "Grundserie",
-    "espnEventId": "401877542"
-  },
-  {
-    "date": "2026-11-28",
-    "league": "JP1",
-    "home": "Vissel Kobe",
-    "away": "Chiba",
-    "homeId": 4688,
-    "awayId": 9756,
-    "source": "espn",
-    "kickoffUtc": "2026-11-28T06:00Z",
-    "round": "Grundserie",
-    "espnEventId": "401877516"
-  },
-  {
-    "date": "2026-11-28",
-    "league": "JP1",
-    "home": "Kashiwa Reysol",
-    "away": "Sanfrecce Hiroshima",
-    "homeId": 8699,
-    "awayId": 6224,
-    "source": "espn",
-    "kickoffUtc": "2026-11-28T07:00Z",
-    "round": "Grundserie",
-    "espnEventId": "401877525"
+    "espnEventId": "401896705"
   },
   {
     "date": "2026-11-29",
@@ -19482,6 +19675,102 @@
     "espnEventId": "401877498"
   },
   {
+    "date": "2026-12-19",
+    "league": "JP1",
+    "home": "Mito",
+    "away": "FC Tokyo",
+    "homeId": 162195,
+    "awayId": 4399,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T05:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401877502"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "JP1",
+    "home": "Nagoya Grampus",
+    "away": "Sanfrecce Hiroshima",
+    "homeId": 8006,
+    "awayId": 6224,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T05:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401877499"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "JP1",
+    "home": "Avispa Fukuoka",
+    "away": "Shimizu S-Pulse",
+    "homeId": 8270,
+    "awayId": 4426,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T05:30Z",
+    "round": "Grundserie",
+    "espnEventId": "401877492"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "JP1",
+    "home": "V-Varen Nagasaki",
+    "away": "Urawa Reds",
+    "homeId": 194016,
+    "awayId": 6244,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T05:30Z",
+    "round": "Grundserie",
+    "espnEventId": "401877497"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "JP1",
+    "home": "Kashima Antlers",
+    "away": "Verdy",
+    "homeId": 4397,
+    "awayId": 6223,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T06:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401877503"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "JP1",
+    "home": "Vissel Kobe",
+    "away": "Yokohama F. Marinos",
+    "homeId": 4688,
+    "awayId": 6581,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T06:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401877493"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "JP1",
+    "home": "Gamba Osaka",
+    "away": "Machida",
+    "homeId": 6582,
+    "awayId": 194011,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T07:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401877494"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "JP1",
+    "home": "Kawasaki Frontale",
+    "away": "Kashiwa Reysol",
+    "homeId": 6304,
+    "awayId": 8699,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T07:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401877500"
+  },
+  {
     "date": "2026-11-29",
     "league": "MX",
     "home": "Atlas",
@@ -19528,30 +19817,6 @@
     "kickoffUtc": "2026-11-30T03:00Z",
     "round": "apertura---quarterfinals",
     "espnEventId": "401932000"
-  },
-  {
-    "date": "2026-11-28",
-    "league": "MLS",
-    "home": "Columbus Crew",
-    "away": "Inter Miami",
-    "homeId": 6001,
-    "awayId": 960720,
-    "source": "espn",
-    "kickoffUtc": "2026-11-28T01:00Z",
-    "round": "eastern-conference-playoffs---round-one",
-    "espnEventId": "401933727"
-  },
-  {
-    "date": "2026-11-28",
-    "league": "MLS",
-    "home": "Real Salt Lake",
-    "away": "Vancouver Whitecaps",
-    "homeId": 6606,
-    "awayId": 307691,
-    "source": "espn",
-    "kickoffUtc": "2026-11-28T03:00Z",
-    "round": "western-conference-playoffs---round-one",
-    "espnEventId": "401933725"
   },
   {
     "date": "2026-11-28",
@@ -19722,30 +19987,6 @@
     "espnEventId": "401933715"
   },
   {
-    "date": "2026-11-27",
-    "league": "COL",
-    "home": "Deportivo Cali",
-    "away": "Atlético Bucaramanga",
-    "homeId": 6387,
-    "awayId": 4401,
-    "source": "espn",
-    "kickoffUtc": "2026-11-27T23:35Z",
-    "round": "playoffs---semifinals",
-    "espnEventId": "401936055"
-  },
-  {
-    "date": "2026-11-28",
-    "league": "COL",
-    "home": "Millonarios",
-    "away": "América de Cali",
-    "homeId": 4403,
-    "awayId": 10280,
-    "source": "espn",
-    "kickoffUtc": "2026-11-28T01:40Z",
-    "round": "playoffs---semifinals",
-    "espnEventId": "401936054"
-  },
-  {
     "date": "2026-11-29",
     "league": "COL",
     "home": "Independiente Santa Fe",
@@ -19864,18 +20105,6 @@
     "kickoffUtc": "2026-11-29T23:30Z",
     "round": "clausura---quarterfinals",
     "espnEventId": "401936657"
-  },
-  {
-    "date": "2026-11-27",
-    "league": "BE",
-    "home": "Oud-Heverlee Leuven",
-    "away": "Kortrijk",
-    "homeId": null,
-    "awayId": null,
-    "source": "espn",
-    "kickoffUtc": "2026-11-27T19:45Z",
-    "round": "Grundserie",
-    "espnEventId": "401878930"
   },
   {
     "date": "2026-11-28",
@@ -20092,6 +20321,54 @@
     "kickoffUtc": "2026-12-18T19:45Z",
     "round": "Grundserie",
     "espnEventId": "401878914"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "BE",
+    "home": "Beveren",
+    "away": "Mechelen",
+    "homeId": null,
+    "awayId": null,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401878915"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "BE",
+    "home": "Cercle Brugge",
+    "away": "Waregem",
+    "homeId": null,
+    "awayId": null,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T17:15Z",
+    "round": "Grundserie",
+    "espnEventId": "401878913"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "BE",
+    "home": "Lommel SK",
+    "away": "RAAL La Louviere",
+    "homeId": null,
+    "awayId": null,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T19:45Z",
+    "round": "Grundserie",
+    "espnEventId": "401878911"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "BE",
+    "home": "Charleroi",
+    "away": "Genk",
+    "homeId": null,
+    "awayId": null,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T19:45Z",
+    "round": "Grundserie",
+    "espnEventId": "401878912"
   },
   {
     "date": "2026-11-28",
@@ -20356,6 +20633,54 @@
     "kickoffUtc": "2026-12-13T15:00Z",
     "round": "first-phase",
     "espnEventId": "401878311"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "SC",
+    "home": "Dundee United",
+    "away": "Kilmarnock",
+    "homeId": null,
+    "awayId": null,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "first-phase",
+    "espnEventId": "401878307"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "SC",
+    "home": "Hibernian",
+    "away": "St Johnstone",
+    "homeId": null,
+    "awayId": null,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "first-phase",
+    "espnEventId": "401878306"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "SC",
+    "home": "Motherwell",
+    "away": "Dundee",
+    "homeId": null,
+    "awayId": null,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "first-phase",
+    "espnEventId": "401878305"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "SC",
+    "home": "St Mirren",
+    "away": "Falkirk",
+    "homeId": null,
+    "awayId": null,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T15:00Z",
+    "round": "first-phase",
+    "espnEventId": "401878303"
   },
   {
     "date": "2026-11-28",
@@ -20886,15 +21211,51 @@
     "espnEventId": "401892121"
   },
   {
-    "date": "2026-11-27",
-    "league": "URU",
-    "home": "Liverpool",
-    "away": "Racing (Montevideo)",
+    "date": "2026-12-19",
+    "league": "AUS",
+    "home": "Brisbane Roar FC",
+    "away": "Western Sydney Wanderers FC",
     "homeId": null,
     "awayId": null,
     "source": "espn",
-    "kickoffUtc": "2026-11-27T23:30Z",
-    "round": "championship-playoff-semifinal",
-    "espnEventId": "401936333"
+    "kickoffUtc": "2026-12-19T06:00Z",
+    "round": "Grundserie",
+    "espnEventId": "401892120"
+  },
+  {
+    "date": "2026-12-19",
+    "league": "AUS",
+    "home": "Melbourne City FC",
+    "away": "Melbourne Victory",
+    "homeId": null,
+    "awayId": null,
+    "source": "espn",
+    "kickoffUtc": "2026-12-19T08:40Z",
+    "round": "Grundserie",
+    "espnEventId": "401892119"
+  },
+  {
+    "date": "2026-12-03",
+    "league": "URU",
+    "home": "Liverpool",
+    "away": "Peñarol",
+    "homeId": null,
+    "awayId": null,
+    "source": "espn",
+    "kickoffUtc": "2026-12-03T23:00Z",
+    "round": "championship-playoff-finals",
+    "espnEventId": "401936535"
+  },
+  {
+    "date": "2026-12-06",
+    "league": "URU",
+    "home": "Peñarol",
+    "away": "Liverpool",
+    "homeId": null,
+    "awayId": null,
+    "source": "espn",
+    "kickoffUtc": "2026-12-06T22:00Z",
+    "round": "championship-playoff-finals",
+    "espnEventId": "401936534"
   }
 ]
