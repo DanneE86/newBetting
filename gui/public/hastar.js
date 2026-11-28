@@ -731,7 +731,8 @@ const isRadTop = () => sys.mode === "reducerat" && sys.expand === 16 && String(s
 function systemTable(legs, byLeg, locked = {}) {
   return `<div class="hs-sys-legs">${legs
     .map((l) => {
-      const hs = l.horses.map((nr) => byLeg[l.leg][nr]);
+      // alltid i nummerordning, inte efter chans
+      const hs = [...l.horses].sort((x, y) => x - y).map((nr) => byLeg[l.leg][nr]);
       return `<div class="hs-sys-leg${hs.length === 1 ? " is-spik" : ""}${locked[l.leg] ? " is-own" : ""}" id="hs-rad-${l.leg}">
         <div class="hs-sys-leg-head"><a class="hs-leg hs-leg-link" href="#hs-avd-${l.leg}" title="Visa avdelning ${l.leg}">Avd ${l.leg} ›</a>${hs.length === 1 ? `<span class="hs-spik">${locked[l.leg] ? "Din spik" : "Spik"}</span>` : `<span class="hs-sys-count">${hs.length} hästar</span>`}${locked[l.leg] && hs.length > 1 ? `<span class="hs-own-tag">dina val</span>` : ""}</div>
         <div class="hs-sys-picks">${hs.map((h) => {

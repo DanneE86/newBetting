@@ -850,6 +850,9 @@ test.describe('GUI: fliken Hästar', () => {
       const n = await leg.locator('.hs-pick').count();
       if (n === 1) await expect(leg.locator('.hs-spik')).toHaveCount(1);
       else await expect(leg.locator('.hs-sys-count')).toHaveText(`${n} hästar`);
+      // hästarna står i nummerordning
+      const nrs = (await leg.locator('.hs-pick-nr').allInnerTexts()).map(Number);
+      expect(nrs).toEqual([...nrs].sort((x, y) => x - y));
     }
     await expect(page.locator('.hs-sys-key')).toContainText('andel av folket som streckat hästen');
     // galopprisk syns på varje tippad häst med starter: "G n/m" med risknivå, ram om galopp senast
