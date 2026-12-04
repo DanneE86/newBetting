@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T20:51:08.390Z",
+ "updatedAt": "2026-12-04T13:06:04.991Z",
  "league": "AUS",
  "fotmobId": 113,
  "name": "A-League",
@@ -35,6 +35,20 @@
   },
   {
    "rank": 3,
+   "team": "Auckland FC",
+   "fotmobName": "Auckland FC",
+   "fotmobId": 1642068,
+   "group": null,
+   "played": 6,
+   "won": 2,
+   "drawn": 3,
+   "lost": 1,
+   "goals": "10-10",
+   "gd": 0,
+   "pts": 9
+  },
+  {
+   "rank": 4,
    "team": "Western Sydney Wanderers FC",
    "fotmobName": "Western Sydney Wanderers FC",
    "fotmobId": 323834,
@@ -48,7 +62,7 @@
    "pts": 8
   },
   {
-   "rank": 4,
+   "rank": 5,
    "team": "Sydney FC",
    "fotmobName": "Sydney FC",
    "fotmobId": 10164,
@@ -62,7 +76,7 @@
    "pts": 8
   },
   {
-   "rank": 5,
+   "rank": 6,
    "team": "Brisbane Roar FC",
    "fotmobName": "Brisbane Roar FC",
    "fotmobId": 8118,
@@ -76,7 +90,7 @@
    "pts": 8
   },
   {
-   "rank": 6,
+   "rank": 7,
    "team": "Perth Glory",
    "fotmobName": "Perth Glory",
    "fotmobId": 7961,
@@ -90,7 +104,7 @@
    "pts": 7
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "Melbourne City FC",
    "fotmobName": "Melbourne City FC",
    "fotmobId": 203576,
@@ -102,20 +116,6 @@
    "goals": "6-8",
    "gd": -2,
    "pts": 7
-  },
-  {
-   "rank": 8,
-   "team": "Auckland FC",
-   "fotmobName": "Auckland FC",
-   "fotmobId": 1642068,
-   "group": null,
-   "played": 5,
-   "won": 1,
-   "drawn": 3,
-   "lost": 1,
-   "goals": "7-8",
-   "gd": -1,
-   "pts": 6
   },
   {
    "rank": 9,
@@ -137,12 +137,12 @@
    "fotmobName": "Central Coast Mariners",
    "fotmobId": 8164,
    "group": null,
-   "played": 5,
+   "played": 6,
    "won": 0,
    "drawn": 3,
-   "lost": 2,
-   "goals": "4-9",
-   "gd": -5,
+   "lost": 3,
+   "goals": "6-12",
+   "gd": -6,
    "pts": 3
   },
   {
@@ -161,7 +161,7 @@
   },
   {
    "rank": 12,
-   "team": "Adelaide United",
+   "team": "Adelaide United FC",
    "fotmobName": "Adelaide United",
    "fotmobId": 8008,
    "group": null,
@@ -943,6 +943,92 @@
    ],
    [
     "Adelaide United",
+    12,
+    4,
+    1,
+    -7
+   ]
+  ],
+  "2026-12-04": [
+   [
+    "Macarthur FC",
+    1,
+    6,
+    11,
+    3
+   ],
+   [
+    "Wellington Phoenix",
+    2,
+    5,
+    10,
+    5
+   ],
+   [
+    "Auckland FC",
+    3,
+    6,
+    9,
+    0
+   ],
+   [
+    "Western Sydney Wanderers FC",
+    4,
+    5,
+    8,
+    4
+   ],
+   [
+    "Sydney FC",
+    5,
+    5,
+    8,
+    3
+   ],
+   [
+    "Brisbane Roar FC",
+    6,
+    4,
+    8,
+    2
+   ],
+   [
+    "Perth Glory",
+    7,
+    5,
+    7,
+    3
+   ],
+   [
+    "Melbourne City FC",
+    8,
+    5,
+    7,
+    -2
+   ],
+   [
+    "Melbourne Victory",
+    9,
+    5,
+    4,
+    -1
+   ],
+   [
+    "Central Coast Mariners",
+    10,
+    6,
+    3,
+    -6
+   ],
+   [
+    "Newcastle Jets",
+    11,
+    4,
+    2,
+    -4
+   ],
+   [
+    "Adelaide United FC",
     12,
     4,
     1,

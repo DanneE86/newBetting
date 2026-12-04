@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T20:51:08.390Z",
+ "updatedAt": "2026-12-04T13:06:04.991Z",
  "league": "AUS",
  "fotmobId": 113,
  "source": "FotMob",
@@ -26,12 +26,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "30/04/2027",
-      "name": "Shoulder injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1928513,
@@ -62,7 +57,7 @@
      "born": "1993-09-19",
      "country": "Japan",
      "height": 180,
-     "value": 117492,
+     "value": 135872,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -81,7 +76,7 @@
      "born": "1996-06-07",
      "country": "Australia",
      "height": 188,
-     "value": 75195,
+     "value": 90234,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -100,7 +95,7 @@
      "born": "2002-06-28",
      "country": "Australia",
      "height": null,
-     "value": 225981,
+     "value": 221442,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -119,19 +114,14 @@
      "born": "2003-08-21",
      "country": "Australia",
      "height": 193,
-     "value": 210240,
+     "value": 225685,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1227258,
@@ -143,7 +133,7 @@
      "born": "2001-02-26",
      "country": "Australia",
      "height": 175,
-     "value": 187581,
+     "value": 218968,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -181,19 +171,14 @@
      "born": "2006-06-07",
      "country": "Australia",
      "height": null,
-     "value": 333247,
+     "value": 317519,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 2019399,
@@ -218,7 +203,7 @@
      "id": 426142,
      "name": "Connor Pain",
      "role": "midfielders",
-     "position": "LM,LB,RW,LW,RB",
+     "position": "LM,RW,LW,RB,LB",
      "number": 7,
      "age": 33,
      "born": "1993-11-11",
@@ -243,7 +228,7 @@
      "born": "2006-11-12",
      "country": "Australia",
      "height": 182,
-     "value": 339632,
+     "value": 407559,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -300,7 +285,7 @@
      "born": "2000-08-10",
      "country": "Australia",
      "height": null,
-     "value": 198816,
+     "value": 198501,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -313,7 +298,7 @@
      "id": 1112688,
      "name": "Kai Kennedy",
      "role": "attackers",
-     "position": "LW,RW,CAM",
+     "position": "LW,RW,CAM,CM",
      "number": 6,
      "age": 24,
      "born": "2002-03-28",
@@ -338,7 +323,7 @@
      "born": "2005-10-25",
      "country": "Indonesia",
      "height": null,
-     "value": 505739,
+     "value": 590570,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -351,13 +336,13 @@
      "id": 1688566,
      "name": "Ben Gibson",
      "role": "attackers",
-     "position": "ST",
+     "position": "ST,LW",
      "number": 9,
      "age": 23,
      "born": "2003-07-14",
      "country": "Australia",
      "height": null,
-     "value": 274328,
+     "value": 300468,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -370,7 +355,7 @@
      "id": 230916,
      "name": "Ryan Fraser",
      "role": "attackers",
-     "position": "LW,LM",
+     "position": "LW,LM,CM",
      "number": 10,
      "age": 32,
      "born": "1994-02-24",
@@ -395,19 +380,14 @@
      "born": "2004-03-16",
      "country": "Australia",
      "height": 171,
-     "value": 432790,
+     "value": 346232,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1824128,
@@ -438,7 +418,7 @@
      "born": "1999-04-09",
      "country": "Australia",
      "height": 184,
-     "value": 260231,
+     "value": 270796,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -470,13 +450,13 @@
      "id": 1688759,
      "name": "Dean Bosnjak",
      "role": "attackers",
-     "position": "CAM,ST,LW",
+     "position": "CAM,ST,LW,RW",
      "number": 24,
      "age": 20,
      "born": "2006-10-11",
      "country": "Australia",
      "height": null,
-     "value": 497305,
+     "value": 596767,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -495,7 +475,7 @@
      "born": "2003-06-12",
      "country": "Australia",
      "height": null,
-     "value": 201557,
+     "value": 217002,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -514,7 +494,7 @@
      "born": "2006-04-21",
      "country": "Australia",
      "height": null,
-     "value": 301951,
+     "value": 280417,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -533,7 +513,7 @@
      "born": "2005-11-12",
      "country": "Australia",
      "height": 183,
-     "value": 304215,
+     "value": 365058,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -543,7 +523,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "fetchedAt": "2026-12-04T13:06:04.991Z",
    "coachHistory": [
     {
      "name": "Saša Ognenovski",
@@ -554,137 +534,137 @@
     "230916": {
      "name": "Ryan Fraser",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "309463": {
      "name": "Tatsuki Nara",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "426142": {
      "name": "Connor Pain",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "588426": {
      "name": "Liam Rose",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "622901": {
      "name": "Jonathan Aspropotamitis",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "891956": {
      "name": "Apostolos Stamatelopoulos",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "913821": {
      "name": "Kostandinos Grozos",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1112688": {
      "name": "Kai Kennedy",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1227258": {
      "name": "Callum Talbot",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1261660": {
      "name": "Jing Reec",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1312752": {
      "name": "Bernardo Oliveira",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1348516": {
      "name": "Harry Politidis",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1412744": {
      "name": "Musa Touré",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1555042": {
      "name": "Nathan Paull",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1612270": {
      "name": "Luke Vickery",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1686134": {
      "name": "Oliver Randazzo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1688566": {
      "name": "Ben Gibson",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1688759": {
      "name": "Dean Bosnjak",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1715701": {
      "name": "Henrique Olivera",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1823291": {
      "name": "Zane Helweh",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1823292": {
      "name": "Sebastian Kršlović",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1823293": {
      "name": "Will McKay",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1824102": {
      "name": "Dylan Rose",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1824128": {
      "name": "Michael Pratezina",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1824338": {
      "name": "James Hilton",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1928513": {
      "name": "Joshua Lakkis",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2019399": {
      "name": "Harry Menham",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     }
    },
    "left": []
@@ -704,7 +684,7 @@
      "born": "2005-03-29",
      "country": "New Zealand",
      "height": 193,
-     "value": 267921,
+     "value": 321505,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -723,7 +703,7 @@
      "born": "1999-10-02",
      "country": "Australia",
      "height": 176,
-     "value": 155157,
+     "value": 131293,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -761,7 +741,7 @@
      "born": "2005-03-18",
      "country": "New Zealand",
      "height": 198,
-     "value": 587330,
+     "value": 572134,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -780,7 +760,7 @@
      "born": "1998-04-09",
      "country": "New Zealand",
      "height": 180,
-     "value": 217409,
+     "value": 221742,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -799,7 +779,7 @@
      "born": "2004-05-09",
      "country": "New Zealand",
      "height": 178,
-     "value": 336910,
+     "value": 371419,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -844,12 +824,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1134447,
@@ -861,7 +836,7 @@
      "born": "2001-02-28",
      "country": "USA",
      "height": 170,
-     "value": 374674,
+     "value": 381946,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -880,7 +855,7 @@
      "born": "2001-05-17",
      "country": "Scotland",
      "height": 167,
-     "value": 298927,
+     "value": 297533,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -899,7 +874,7 @@
      "born": "1996-06-12",
      "country": "New Zealand",
      "height": 184,
-     "value": 340544,
+     "value": 335639,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -918,7 +893,7 @@
      "born": "1991-12-16",
      "country": "Japan",
      "height": 172,
-     "value": 111390,
+     "value": 133434,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -931,7 +906,7 @@
      "id": 861895,
      "name": "Rafael Durán",
      "role": "attackers",
-     "position": "ST,LW,LM",
+     "position": "ST,LW,RM,LM",
      "number": 9,
      "age": 29,
      "born": "1997-08-20",
@@ -956,7 +931,7 @@
      "born": "2002-03-12",
      "country": "New Zealand",
      "height": 185,
-     "value": 254832,
+     "value": 203865,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -975,7 +950,7 @@
      "born": "2002-09-10",
      "country": "New Zealand",
      "height": null,
-     "value": 227097,
+     "value": 259339,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -985,7 +960,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "fetchedAt": "2026-12-04T13:06:04.991Z",
    "coachHistory": [
     {
      "name": "Chris Greenacre",
@@ -996,77 +971,77 @@
     "459493": {
      "name": "Kazuki Nagasawa",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "505792": {
      "name": "Bill Poni Tuiloma",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "519240": {
      "name": "Alex Rufer",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "686053": {
      "name": "James McGarry",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "861895": {
      "name": "Rafael Durán",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "914814": {
      "name": "Walter Scott",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1050300": {
      "name": "Max Anderson",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1134447": {
      "name": "Bryce Duke",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1325762": {
      "name": "Henry Gray",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1353588": {
      "name": "Riley Bidois",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1436840": {
      "name": "Isaac Robert Hughes",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1477435": {
      "name": "Lukas Kelly-Heald",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1477441": {
      "name": "Fin Conchie",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1541879": {
      "name": "Matthew Sheridan",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1680420": {
      "name": "Corban Piper",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1838724": {
      "name": "Anaru Cassidy",
@@ -1083,6 +1058,395 @@
     }
    ]
   },
+  "Auckland FC": {
+   "fotmobName": "Auckland FC",
+   "fotmobId": 1642068,
+   "coach": "Pedro Moreira",
+   "players": [
+    {
+     "id": 848317,
+     "name": "Michael Woud",
+     "role": "keepers",
+     "position": "GK",
+     "number": 1,
+     "age": 27,
+     "born": "1999-01-16",
+     "country": "New Zealand",
+     "height": 196,
+     "value": 111454,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1541878,
+     "name": "Joseph Knowles",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": 30,
+     "age": 22,
+     "born": "2004-11-02",
+     "country": "New Zealand",
+     "height": 188,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 116645,
+     "name": "Hiroki Sakai",
+     "role": "defenders",
+     "position": "RB,CB,RWB,LB",
+     "number": 2,
+     "age": 36,
+     "born": "1990-04-12",
+     "country": "Japan",
+     "height": 185,
+     "value": 110422,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1053731,
+     "name": "Nando Pijnaker",
+     "role": "defenders",
+     "position": "CB,CDM",
+     "number": 4,
+     "age": 27,
+     "born": "1999-02-25",
+     "country": "New Zealand",
+     "height": 191,
+     "value": 138713,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 825593,
+     "name": "Francis De Vries",
+     "role": "defenders",
+     "position": "LB,CB",
+     "number": 15,
+     "age": 32,
+     "born": "1994-11-28",
+     "country": "New Zealand",
+     "height": 188,
+     "value": 333669,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1013276,
+     "name": "Callan Elliot",
+     "role": "defenders",
+     "position": "RB,LB,LWB,RWB",
+     "number": 17,
+     "age": 27,
+     "born": "1999-07-07",
+     "country": "New Zealand",
+     "height": 177,
+     "value": 133557,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 419514,
+     "name": "Aaron Calver",
+     "role": "defenders",
+     "position": "CB",
+     "number": 28,
+     "age": 30,
+     "born": "1996-01-12",
+     "country": "Australia",
+     "height": 186,
+     "value": 106707,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "30",
+      "expectedReturn": "A few weeks"
+     }
+    },
+    {
+     "id": 312764,
+     "name": "Cameron Howieson",
+     "role": "midfielders",
+     "position": "CM,CDM",
+     "number": 7,
+     "age": 31,
+     "born": "1994-12-22",
+     "country": "New Zealand",
+     "height": 180,
+     "value": 133514,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "42",
+      "expectedReturn": "Mid December 2026"
+     }
+    },
+    {
+     "id": 206847,
+     "name": "Luis Gallegos",
+     "role": "midfielders",
+     "position": "CM,CDM",
+     "number": 8,
+     "age": 35,
+     "born": "1991-12-03",
+     "country": "Chile",
+     "height": 173,
+     "value": 117492,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1565865,
+     "name": "Lachlan Bayliss",
+     "role": "midfielders",
+     "position": "CAM,ST,CM",
+     "number": 10,
+     "age": 24,
+     "born": "2002-07-24",
+     "country": "New Zealand",
+     "height": 178,
+     "value": 471017,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1566308,
+     "name": "Oliver Middleton",
+     "role": "midfielders",
+     "position": "CAM",
+     "number": 19,
+     "age": 21,
+     "born": "2005-09-19",
+     "country": "New Zealand",
+     "height": 180,
+     "value": 182421,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "142",
+      "expectedReturn": "Back in training"
+     }
+    },
+    {
+     "id": 760713,
+     "name": "Jake Brimmer",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 22,
+     "age": 28,
+     "born": "1998-04-03",
+     "country": "Malta",
+     "height": 169,
+     "value": 322977,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "6",
+      "expectedReturn": "A few weeks"
+     }
+    },
+    {
+     "id": 676431,
+     "name": "Logan Rogerson",
+     "role": "midfielders",
+     "position": "RM,RW,LW,LM",
+     "number": 27,
+     "age": 28,
+     "born": "1998-05-28",
+     "country": "New Zealand",
+     "height": 182,
+     "value": 152920,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 845381,
+     "name": "Lachlan Brook",
+     "role": "midfielders",
+     "position": "CAM,RM,RW,ST,CDM",
+     "number": 77,
+     "age": 25,
+     "born": "2001-02-08",
+     "country": "Australia",
+     "height": 178,
+     "value": 500181,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 609501,
+     "name": "Sam Cosgrove",
+     "role": "attackers",
+     "position": "ST,CAM",
+     "number": 9,
+     "age": 30,
+     "born": "1996-12-02",
+     "country": "England",
+     "height": 194,
+     "value": 259141,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    }
+   ],
+   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "coachHistory": [
+    {
+     "name": "Pedro Moreira",
+     "firstSeen": "2026-10-16"
+    }
+   ],
+   "history": {
+    "116645": {
+     "name": "Hiroki Sakai",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "206847": {
+     "name": "Luis Gallegos",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "312764": {
+     "name": "Cameron Howieson",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "419514": {
+     "name": "Aaron Calver",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "609501": {
+     "name": "Sam Cosgrove",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "676431": {
+     "name": "Logan Rogerson",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "760713": {
+     "name": "Jake Brimmer",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "825593": {
+     "name": "Francis De Vries",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "845381": {
+     "name": "Lachlan Brook",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "848317": {
+     "name": "Michael Woud",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "1013276": {
+     "name": "Callan Elliot",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "1053731": {
+     "name": "Nando Pijnaker",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "1541878": {
+     "name": "Joseph Knowles",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "1565865": {
+     "name": "Lachlan Bayliss",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    "1566308": {
+     "name": "Oliver Middleton",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    }
+   },
+   "left": []
+  },
   "Western Sydney Wanderers FC": {
    "fotmobName": "Western Sydney Wanderers FC",
    "fotmobId": 323834,
@@ -1098,7 +1462,7 @@
      "born": "1992-05-09",
      "country": "Australia",
      "height": 181,
-     "value": 111390,
+     "value": 127332,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1174,7 +1538,7 @@
      "born": "2001-02-08",
      "country": "Australia",
      "height": null,
-     "value": 270384,
+     "value": 285829,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1193,19 +1557,14 @@
      "born": "2003-04-22",
      "country": "Australia",
      "height": null,
-     "value": 254824,
+     "value": 270269,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "28/12/2026",
-      "name": "Hamstring injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1622778,
@@ -1217,7 +1576,7 @@
      "born": "2006-05-29",
      "country": "Australia",
      "height": null,
-     "value": 268782,
+     "value": 322538,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1255,7 +1614,7 @@
      "born": "1996-01-13",
      "country": "Argentina",
      "height": 178,
-     "value": 50000,
+     "value": 60000,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1312,7 +1671,7 @@
      "born": "2004-08-05",
      "country": "Australia",
      "height": null,
-     "value": 339171,
+     "value": 369840,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1325,13 +1684,13 @@
      "id": 464349,
      "name": "Steven Ugarković",
      "role": "midfielders",
-     "position": "CDM,CAM,RM,CM",
+     "position": "CDM,CAM,RM",
      "number": 6,
      "age": 32,
      "born": "1994-08-19",
      "country": "Australia",
      "height": 179,
-     "value": 134453,
+     "value": 112409,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1350,7 +1709,7 @@
      "born": "2003-12-23",
      "country": "Australia",
      "height": 175,
-     "value": 243110,
+     "value": 269249,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1369,7 +1728,7 @@
      "born": "2004-06-10",
      "country": "Australia",
      "height": null,
-     "value": 218146,
+     "value": 261775,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1407,7 +1766,7 @@
      "born": "2002-10-17",
      "country": "New Zealand",
      "height": 178,
-     "value": 308275,
+     "value": 326158,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1426,7 +1785,7 @@
      "born": "2007-12-22",
      "country": "Australia",
      "height": null,
-     "value": 597279,
+     "value": 599722,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1464,7 +1823,7 @@
      "born": "2000-02-08",
      "country": "Australia",
      "height": 178,
-     "value": 450872,
+     "value": 466317,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1502,7 +1861,7 @@
      "born": "2006-01-04",
      "country": "Australia",
      "height": null,
-     "value": 689751,
+     "value": 735167,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1540,7 +1899,7 @@
      "born": "2001-11-14",
      "country": "Australia",
      "height": 185,
-     "value": 450051,
+     "value": 445443,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1597,7 +1956,7 @@
      "born": "2007-04-04",
      "country": "Australia",
      "height": null,
-     "value": 375223,
+     "value": 300179,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1623,15 +1982,10 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "03/12/2026",
-      "name": "Hamstring injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     }
    ],
-   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "fetchedAt": "2026-12-04T13:06:04.991Z",
    "coachHistory": [
     {
      "name": "Ufuk Talay",
@@ -1642,142 +1996,142 @@
     "170453": {
      "name": "Hiroshi Ibusuki",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "254469": {
      "name": "Lawrence Thomas",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "464349": {
      "name": "Steven Ugarković",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "494312": {
      "name": "Brandon Borrello",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "589816": {
      "name": "Alex Gersbach",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "616154": {
      "name": "Germán Ferreyra",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "750901": {
      "name": "Jordan Holmes",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "913132": {
      "name": "Angus Thurgate",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1137943": {
      "name": "Jarrod Carluccio",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1217265": {
      "name": "Nicolas Milanović",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1409119": {
      "name": "Panashe Madanha",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1421822": {
      "name": "Dylan Scicluna",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1435045": {
      "name": "Liam Gillion",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1466656": {
      "name": "Miguel Di Pizio",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1565853": {
      "name": "Anthony Pantazopoulos",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1609284": {
      "name": "Aydan Hammond",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1622778": {
      "name": "Nathan Barrie",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1688570": {
      "name": "Tristan Vidackovic",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1717482": {
      "name": "Alaat Abdul-Rahman",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1823202": {
      "name": "Ricky Fransen",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1832578": {
      "name": "Awan Lual",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1881172": {
      "name": "Jai Rose",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1910414": {
      "name": "Atiya Waraga",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1945877": {
      "name": "Oscar Morrison",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2091892": {
      "name": "Georgio Hassarati",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2091895": {
      "name": "Emile Katrib",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2105660": {
      "name": "Joshua Cetinic",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2105668": {
      "name": "Marcus Savic",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     }
    },
    "left": []
@@ -1816,7 +2170,7 @@
      "born": "1996-10-27",
      "country": "Australia",
      "height": 190,
-     "value": 120748,
+     "value": 120949,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1835,7 +2189,7 @@
      "born": "2007-11-09",
      "country": "Australia",
      "height": 180,
-     "value": 466549,
+     "value": 494242,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1854,7 +2208,7 @@
      "born": "2002-11-06",
      "country": "Australia",
      "height": 189,
-     "value": 339608,
+     "value": 352265,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1873,7 +2227,7 @@
      "born": "2002-11-19",
      "country": "Australia",
      "height": 180,
-     "value": 525103,
+     "value": 474306,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1899,12 +2253,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Muscle injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 396259,
@@ -1916,7 +2265,7 @@
      "born": "1995-06-15",
      "country": "Australia",
      "height": 174,
-     "value": 210873,
+     "value": 209629,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1935,7 +2284,7 @@
      "born": "1991-02-26",
      "country": "Australia",
      "height": 176,
-     "value": 110446,
+     "value": 109402,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1992,7 +2341,7 @@
      "born": "2002-09-07",
      "country": "Australia",
      "height": 184,
-     "value": 339709,
+     "value": 342829,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2011,7 +2360,7 @@
      "born": "2006-04-17",
      "country": "Australia",
      "height": 178,
-     "value": 506273,
+     "value": 607528,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2030,19 +2379,14 @@
      "born": "2001-08-26",
      "country": "Australia",
      "height": 170,
-     "value": 259063,
+     "value": 271719,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Knock",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1621335,
@@ -2054,7 +2398,7 @@
      "born": "2006-06-16",
      "country": "Australia",
      "height": 176,
-     "value": 650081,
+     "value": 718105,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2092,7 +2436,7 @@
      "born": "2007-06-22",
      "country": "Wales",
      "height": null,
-     "value": 422308,
+     "value": 506770,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2111,7 +2455,7 @@
      "born": "2007-02-01",
      "country": "Australia",
      "height": null,
-     "value": 283976,
+     "value": 317278,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2130,7 +2474,7 @@
      "born": "2005-02-13",
      "country": "Australia",
      "height": 184,
-     "value": 470285,
+     "value": 564342,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2168,7 +2512,7 @@
      "born": "2009-05-21",
      "country": "Australia",
      "height": 176,
-     "value": 892631,
+     "value": 981669,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2187,7 +2531,7 @@
      "born": "2003-04-18",
      "country": "Nigeria",
      "height": 178,
-     "value": 190044,
+     "value": 228053,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2206,19 +2550,14 @@
      "born": "1997-05-31",
      "country": "Spain",
      "height": 174,
-     "value": 294046,
+     "value": 307207,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "30/06/2027",
-      "name": "Cruciate ligament tear",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1539120,
@@ -2237,12 +2576,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Ankle injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1069829,
@@ -2254,7 +2588,7 @@
      "born": "2003-07-28",
      "country": "Australia",
      "height": null,
-     "value": 261757,
+     "value": 274401,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2273,7 +2607,7 @@
      "born": "2007-04-12",
      "country": "Australia",
      "height": 178,
-     "value": 359783,
+     "value": 324374,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2292,7 +2626,7 @@
      "born": "2000-05-30",
      "country": "Australia",
      "height": 185,
-     "value": 200338,
+     "value": 231902,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2302,7 +2636,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "fetchedAt": "2026-12-04T13:06:04.991Z",
    "coachHistory": [
     {
      "name": "Patrick Kisnorbo",
@@ -2313,132 +2647,132 @@
     "161657": {
      "name": "Rhyan Grant",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "396259": {
      "name": "Benjamin Garuccio",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "523747": {
      "name": "Takahiro Sekine",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "800817": {
      "name": "Víctor Campuzano",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1069829": {
      "name": "Gabriel Popović",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1079940": {
      "name": "Al Hassan Touré",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1101031": {
      "name": "Jordan Courtney-Perkins",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1217249": {
      "name": "Jake Hollman",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1307327": {
      "name": "Harrison Devenish-Meares",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1312751": {
      "name": "Alexandar Popović",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1315434": {
      "name": "Jacob Farrell",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1338845": {
      "name": "Oriola Sunday",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1417672": {
      "name": "Rhys Youlley",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1539120": {
      "name": "Abel Walatee",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1565861": {
      "name": "Gus Hoefsloot",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1565867": {
      "name": "Wataru Kamijo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1572125": {
      "name": "Joseph Lacey",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1621335": {
      "name": "Tiago Quintal",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1637273": {
      "name": "Marin France",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1648069": {
      "name": "James Overy",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1720106": {
      "name": "Mathias Macallister",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1823245": {
      "name": "Nickolas Alfaro",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1823246": {
      "name": "Tyler Williams",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1823247": {
      "name": "Akol Akon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2108921": {
      "name": "Ethan Dyer",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2108927": {
      "name": "Sam Lancaster",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     }
    },
    "left": []
@@ -2541,12 +2875,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "31/12/2026",
-      "name": "Hamstring injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 184449,
@@ -2558,7 +2887,7 @@
      "born": "1990-09-11",
      "country": "Scotland",
      "height": 188,
-     "value": 55556,
+     "value": 66668,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2577,7 +2906,7 @@
      "born": "1999-05-31",
      "country": "Germany",
      "height": 178,
-     "value": 251940,
+     "value": 227716,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2596,7 +2925,7 @@
      "born": "1999-08-24",
      "country": "Australia",
      "height": null,
-     "value": 201874,
+     "value": 240345,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2615,7 +2944,7 @@
      "born": "2001-05-10",
      "country": "Australia",
      "height": 187,
-     "value": 164799,
+     "value": 180244,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2628,13 +2957,13 @@
      "id": 1017151,
      "name": "Joel King",
      "role": "defenders",
-     "position": "LB,CB",
+     "position": "CB,LB",
      "number": 16,
      "age": 26,
      "born": "2000-10-30",
      "country": "Australia",
      "height": 179,
-     "value": 284116,
+     "value": 292633,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2647,13 +2976,13 @@
      "id": 1787569,
      "name": "Milorad Stajić",
      "role": "defenders",
-     "position": "CB,CDM",
+     "position": "CB",
      "number": 77,
      "age": 24,
      "born": "2002-02-07",
      "country": "Bosnia and Herzegovina",
      "height": 178,
-     "value": 371631,
+     "value": 297304,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2672,7 +3001,7 @@
      "born": "2005-08-10",
      "country": "Australia",
      "height": 159,
-     "value": 346093,
+     "value": 415312,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2685,13 +3014,13 @@
      "id": 894805,
      "name": "Tyrese Francois",
      "role": "midfielders",
-     "position": "CM,CDM,CAM",
+     "position": "CM,CDM",
      "number": 8,
      "age": 26,
      "born": "2000-07-16",
      "country": "Australia",
      "height": 173,
-     "value": 183581,
+     "value": 214144,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2704,13 +3033,13 @@
      "id": 180292,
      "name": "Nam Tae-Hee",
      "role": "midfielders",
-     "position": "ST,CAM,CM",
+     "position": "CAM,ST,CM",
      "number": 10,
      "age": 35,
      "born": "1991-07-03",
      "country": "Korea Republic",
      "height": 174,
-     "value": 186120,
+     "value": 193520,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2729,7 +3058,7 @@
      "born": "2005-07-28",
      "country": "Australia",
      "height": null,
-     "value": 455544,
+     "value": 412002,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2767,7 +3096,7 @@
      "born": "2003-04-01",
      "country": "Australia",
      "height": null,
-     "value": 210469,
+     "value": 189436,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2786,7 +3115,7 @@
      "born": "2000-03-17",
      "country": "Moldova",
      "height": 188,
-     "value": 420617,
+     "value": 416936,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2805,7 +3134,7 @@
      "born": "2004-04-29",
      "country": "Australia",
      "height": null,
-     "value": 230219,
+     "value": 262461,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2824,7 +3153,7 @@
      "born": "2001-01-05",
      "country": "Australia",
      "height": null,
-     "value": 316746,
+     "value": 324504,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2862,7 +3191,7 @@
      "born": "2006-01-23",
      "country": "Australia",
      "height": null,
-     "value": 230674,
+     "value": 276809,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2891,7 +3220,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "fetchedAt": "2026-12-04T13:06:04.991Z",
    "coachHistory": [
     {
      "name": "Michael Valkanis",
@@ -2902,117 +3231,117 @@
     "69302": {
      "name": "Dean Bouzanis",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "180292": {
      "name": "Nam Tae-Hee",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "184449": {
      "name": "Tom Aldred",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "862700": {
      "name": "Hosine Bility",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "894805": {
      "name": "Tyrese Francois",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "949215": {
      "name": "Virgiliu Postolachi",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "970573": {
      "name": "Tate Russell",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1017151": {
      "name": "Joel King",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1409696": {
      "name": "Marko Ilic",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1411353": {
      "name": "Emin Durakovic",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1469770": {
      "name": "Sabit James Ngor",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1565863": {
      "name": "Justin Vidić",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1565868": {
      "name": "Nathan Amanatidis",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1609081": {
      "name": "Jordan Lauton",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1665588": {
      "name": "Noah Maieroni",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1711766": {
      "name": "Oscar Page",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1750321": {
      "name": "George Plusnin",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1787569": {
      "name": "Milorad Stajić",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1798777": {
      "name": "Dimitri Valkanis",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1824857": {
      "name": "Max Court",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1883411": {
      "name": "Emmett Shaw",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1899854": {
      "name": "Jacob Nasso",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1926974": {
      "name": "Niall Thom",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     }
    },
    "left": []
@@ -3108,7 +3437,7 @@
      "born": "2001-12-10",
      "country": "New Zealand",
      "height": 175,
-     "value": 304905,
+     "value": 320350,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3146,7 +3475,7 @@
      "born": "1995-03-12",
      "country": "Australia",
      "height": 196,
-     "value": 196007,
+     "value": 207936,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3165,19 +3494,14 @@
      "born": "2003-12-08",
      "country": "Australia",
      "height": null,
-     "value": 287883,
+     "value": 298926,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1686121,
@@ -3227,7 +3551,7 @@
      "born": "2006-12-28",
      "country": "Australia",
      "height": null,
-     "value": 332132,
+     "value": 398559,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3291,12 +3615,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 309646,
@@ -3346,7 +3665,7 @@
      "born": "2002-06-25",
      "country": "Australia",
      "height": null,
-     "value": 339026,
+     "value": 355777,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3365,19 +3684,14 @@
      "born": "1999-08-17",
      "country": "Australia",
      "height": 180,
-     "value": 242188,
+     "value": 240943,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1686122,
@@ -3389,7 +3703,7 @@
      "born": "2005-11-07",
      "country": "Malta",
      "height": null,
-     "value": 287316,
+     "value": 344780,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3408,7 +3722,7 @@
      "born": "2001-02-27",
      "country": "New Zealand",
      "height": 173,
-     "value": 171658,
+     "value": 168885,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3446,7 +3760,7 @@
      "born": "2005-11-04",
      "country": "Australia",
      "height": null,
-     "value": 656063,
+     "value": 721219,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3465,19 +3779,14 @@
      "born": "2001-02-17",
      "country": "Australia",
      "height": 182,
-     "value": 353278,
+     "value": 365935,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1875183,
@@ -3489,7 +3798,7 @@
      "born": "2007-04-16",
      "country": "Australia",
      "height": null,
-     "value": 685383,
+     "value": 752644,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3508,7 +3817,7 @@
      "born": "2000-04-20",
      "country": "North Macedonia",
      "height": null,
-     "value": 205936,
+     "value": 227172,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3527,7 +3836,7 @@
      "born": "1994-01-13",
      "country": "Wales",
      "height": 180,
-     "value": 754205,
+     "value": 760307,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3578,25 +3887,20 @@
      "id": 1101136,
      "name": "Trent Ostler",
      "role": "attackers",
-     "position": "RW,RM,RB",
+     "position": "RW,RM",
      "number": 20,
      "age": 24,
      "born": "2002-04-03",
      "country": "Australia",
      "height": 184,
-     "value": 254151,
+     "value": 219536,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1752002,
@@ -3608,7 +3912,7 @@
      "born": "2005-09-09",
      "country": "Australia",
      "height": 184,
-     "value": 322500,
+     "value": 387000,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3637,7 +3941,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "fetchedAt": "2026-12-04T13:06:04.991Z",
    "coachHistory": [
     {
      "name": "Adam David Griffiths",
@@ -3652,157 +3956,157 @@
     "75688": {
      "name": "Jay O'Shea",
      "firstSeen": "2026-10-24",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "229675": {
      "name": "Scott Wootton",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "309646": {
      "name": "Brandon O'Neill",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "494435": {
      "name": "Tom Lawrence",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "505932": {
      "name": "Brian Kaltak",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "624510": {
      "name": "Lachlan Jackson",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "915413": {
      "name": "Matthew Sutton",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1101136": {
      "name": "Trent Ostler",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1101260": {
      "name": "Sam Sutton",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1101904": {
      "name": "Stefan Colakovski",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1123206": {
      "name": "Calem Nieuwenhof",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1312753": {
      "name": "Henry Hore",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1409554": {
      "name": "Jaiden Kucharski",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1420208": {
      "name": "Matthew Dench",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1435048": {
      "name": "Matthew Ellis",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1607419": {
      "name": "Andriano Lebib",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1610770": {
      "name": "Charbel Shamoon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1686121": {
      "name": "Cher Deng",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1686122": {
      "name": "Lucas Scicluna",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1701526": {
      "name": "William Freney",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1702865": {
      "name": "Daniel Solsky",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1752002": {
      "name": "Sebastian Despotovski",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1791878": {
      "name": "Tadiwanashe Kuzamba",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1823248": {
      "name": "Oliver Evans",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1838265": {
      "name": "Ryan Warner",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1853368": {
      "name": "Riley Foxe",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1875183": {
      "name": "Giovanni De Abreu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1921661": {
      "name": "Anthony Didulica",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2360187": {
      "name": "Pieter Jacobsz",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2360230": {
      "name": "Sebastian Kukucka",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2470121": {
      "name": "Louis Sollitt",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     }
    },
    "left": []
@@ -3822,19 +4126,14 @@
      "born": "1999-01-06",
      "country": "Australia",
      "height": null,
-     "value": 195370,
+     "value": 204690,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "09/12/2026",
-      "name": "Groin injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1327400,
@@ -3846,7 +4145,7 @@
      "born": "2004-01-17",
      "country": "Australia",
      "height": null,
-     "value": 196910,
+     "value": 236292,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3884,7 +4183,7 @@
      "born": "1992-03-15",
      "country": "Australia",
      "height": 190,
-     "value": 78062,
+     "value": 93675,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3903,7 +4202,7 @@
      "born": "2005-03-29",
      "country": "Australia",
      "height": 193,
-     "value": 249951,
+     "value": 299941,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3922,7 +4221,7 @@
      "born": "1999-06-13",
      "country": "Australia",
      "height": 181,
-     "value": 225774,
+     "value": 242464,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3941,7 +4240,7 @@
      "born": "1990-12-16",
      "country": "Australia",
      "height": 170,
-     "value": 124215,
+     "value": 111471,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3960,7 +4259,7 @@
      "born": "1993-10-03",
      "country": "Costa Rica",
      "height": 186,
-     "value": 501656,
+     "value": 451732,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -3979,7 +4278,7 @@
      "born": "2007-01-29",
      "country": "Australia",
      "height": null,
-     "value": 376259,
+     "value": 409560,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4005,12 +4304,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Collateral ligament injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1686128,
@@ -4060,7 +4354,7 @@
      "born": "1996-06-03",
      "country": "Brazil",
      "height": 180,
-     "value": 739713,
+     "value": 694652,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4079,7 +4373,7 @@
      "born": "1991-02-04",
      "country": "Australia",
      "height": 181,
-     "value": 93835,
+     "value": 92590,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4098,7 +4392,26 @@
      "born": "1995-03-09",
      "country": "Denmark",
      "height": 182,
-     "value": 151742,
+     "value": 177264,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 421328,
+     "name": "Awer Mabil",
+     "role": "midfielders",
+     "position": "RM,LW,RW",
+     "number": 11,
+     "age": 31,
+     "born": "1995-09-15",
+     "country": "Australia",
+     "height": 178,
+     "value": 321445,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4117,7 +4430,7 @@
      "born": "2009-02-28",
      "country": "Australia",
      "height": null,
-     "value": 752053,
+     "value": 842481,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4130,13 +4443,13 @@
      "id": 1531562,
      "name": "Quinn Macnicol",
      "role": "midfielders",
-     "position": "CAM",
+     "position": "CAM,LW",
      "number": 19,
      "age": 18,
      "born": "2008-01-10",
      "country": "Australia",
      "height": null,
-     "value": 518657,
+     "value": 578154,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4155,7 +4468,7 @@
      "born": "2004-04-09",
      "country": "Australia",
      "height": null,
-     "value": 312453,
+     "value": 251421,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4174,7 +4487,7 @@
      "born": "2006-12-29",
      "country": "Australia",
      "height": 178,
-     "value": 609225,
+     "value": 707145,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4193,7 +4506,7 @@
      "born": "2007-10-06",
      "country": "Australia",
      "height": null,
-     "value": 559892,
+     "value": 615616,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4212,26 +4525,7 @@
      "born": "2005-08-17",
      "country": "Australia",
      "height": 185,
-     "value": 1036984,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 421328,
-     "name": "Awer Mabil",
-     "role": "attackers",
-     "position": "RM,LW,RW",
-     "number": 11,
-     "age": 31,
-     "born": "1995-09-15",
-     "country": "Australia",
-     "height": 178,
-     "value": 321445,
+     "value": 1127641,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4244,13 +4538,13 @@
      "id": 398901,
      "name": "Andrew Nabbout",
      "role": "attackers",
-     "position": "ST,RW,CAM",
+     "position": "ST,CAM",
      "number": 15,
      "age": 33,
      "born": "1992-12-17",
      "country": "Australia",
      "height": 178,
-     "value": 160681,
+     "value": 171375,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4269,19 +4563,14 @@
      "born": "2005-07-12",
      "country": "Australia",
      "height": null,
-     "value": 497540,
+     "value": 530841,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Ankle sprain",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1554827,
@@ -4293,7 +4582,7 @@
      "born": "2007-06-20",
      "country": "Australia",
      "height": null,
-     "value": 743442,
+     "value": 892131,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4331,7 +4620,7 @@
      "born": "2008-08-08",
      "country": "Australia",
      "height": null,
-     "value": 766109,
+     "value": 732307,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4363,13 +4652,13 @@
      "id": 431277,
      "name": "Takeshi Kanamori",
      "role": "attackers",
-     "position": "LW,RW",
+     "position": "RW",
      "number": 77,
      "age": 32,
      "born": "1994-04-04",
      "country": "Japan",
      "height": 171,
-     "value": 117492,
+     "value": 138070,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4379,7 +4668,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "fetchedAt": "2026-12-04T13:06:04.991Z",
    "coachHistory": [
     {
      "name": "Aurelio Vidmar",
@@ -4390,536 +4679,147 @@
     "185014": {
      "name": "Matthew Leckie",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "192735": {
      "name": "Aziz Behich",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "279274": {
      "name": "Julio Cascante",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "343316": {
      "name": "Emiliano Marcondes",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "398901": {
      "name": "Andrew Nabbout",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "421328": {
      "name": "Awer Mabil",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "431277": {
      "name": "Takeshi Kanamori",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "630865": {
      "name": "Harrison Delbridge",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "764133": {
      "name": "Matheus Rossetto",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "907799": {
      "name": "Nathaniel Atkinson",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1020310": {
      "name": "Macklin Freke",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1217272": {
      "name": "Alessandro Lopane",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1261990": {
      "name": "Max Caputo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1327400": {
      "name": "James Nieuwenhuizen",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1531562": {
      "name": "Quinn Macnicol",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1554827": {
      "name": "Medin Memeti",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1561040": {
      "name": "Benjamin Mazzeo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1686128": {
      "name": "Jayden Necovski",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1686130": {
      "name": "Peter Antoniou",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1686133": {
      "name": "Lawrence Wong",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1688569": {
      "name": "Kavian Rahmani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1750128": {
      "name": "Besian Kutleshi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1814029": {
      "name": "Mathew Baker",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1814030": {
      "name": "Liam Bonetig",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1814032": {
      "name": "Ryan Kalms",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1820423": {
      "name": "Beckham Baker",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1820425": {
      "name": "Akeem Gerald",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2384319": {
      "name": "Roland Ballah",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2426562": {
      "name": "Jonty Benfield",
      "firstSeen": "2026-10-31",
-     "lastSeen": "2026-11-27"
-    }
-   },
-   "left": []
-  },
-  "Auckland FC": {
-   "fotmobName": "Auckland FC",
-   "fotmobId": 1642068,
-   "coach": "Pedro Moreira",
-   "players": [
-    {
-     "id": 848317,
-     "name": "Michael Woud",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 27,
-     "born": "1999-01-16",
-     "country": "New Zealand",
-     "height": 196,
-     "value": 125670,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1541878,
-     "name": "Joseph Knowles",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 30,
-     "age": 22,
-     "born": "2004-11-02",
-     "country": "New Zealand",
-     "height": 188,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 116645,
-     "name": "Hiroki Sakai",
-     "role": "defenders",
-     "position": "RB,CB,RWB,LB",
-     "number": 2,
-     "age": 36,
-     "born": "1990-04-12",
-     "country": "Japan",
-     "height": 185,
-     "value": 110422,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1053731,
-     "name": "Nando Pijnaker",
-     "role": "defenders",
-     "position": "CB,CDM",
-     "number": 4,
-     "age": 27,
-     "born": "1999-02-25",
-     "country": "New Zealand",
-     "height": 191,
-     "value": 135593,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 825593,
-     "name": "Francis De Vries",
-     "role": "defenders",
-     "position": "LB,CB",
-     "number": 15,
-     "age": 31,
-     "born": "1994-11-28",
-     "country": "New Zealand",
-     "height": 188,
-     "value": 334913,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1013276,
-     "name": "Callan Elliot",
-     "role": "defenders",
-     "position": "RB,LB,LWB,RWB",
-     "number": 17,
-     "age": 27,
-     "born": "1999-07-07",
-     "country": "New Zealand",
-     "height": 177,
-     "value": 134751,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 419514,
-     "name": "Aaron Calver",
-     "role": "defenders",
-     "position": "CB",
-     "number": 28,
-     "age": 30,
-     "born": "1996-01-12",
-     "country": "Australia",
-     "height": 186,
-     "value": 106707,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "30",
-      "expectedReturn": "Late November 2026"
-     }
-    },
-    {
-     "id": 312764,
-     "name": "Cameron Howieson",
-     "role": "midfielders",
-     "position": "CM,CDM",
-     "number": 7,
-     "age": 31,
-     "born": "1994-12-22",
-     "country": "New Zealand",
-     "height": 180,
-     "value": 127332,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "42",
-      "expectedReturn": "Mid December 2026"
-     }
-    },
-    {
-     "id": 206847,
-     "name": "Luis Gallegos",
-     "role": "midfielders",
-     "position": "CM,CDM",
-     "number": 8,
-     "age": 34,
-     "born": "1991-12-03",
-     "country": "Chile",
-     "height": 173,
-     "value": 117492,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1565865,
-     "name": "Lachlan Bayliss",
-     "role": "midfielders",
-     "position": "CAM,ST,CM",
-     "number": 10,
-     "age": 24,
-     "born": "2002-07-24",
-     "country": "New Zealand",
-     "height": 178,
-     "value": 458360,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1566308,
-     "name": "Oliver Middleton",
-     "role": "midfielders",
-     "position": "CAM",
-     "number": 19,
-     "age": 21,
-     "born": "2005-09-19",
-     "country": "New Zealand",
-     "height": 180,
-     "value": 182646,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "142",
-      "expectedReturn": "Back in training"
-     }
-    },
-    {
-     "id": 760713,
-     "name": "Jake Brimmer",
-     "role": "midfielders",
-     "position": "CM,CDM",
-     "number": 22,
-     "age": 28,
-     "born": "1998-04-03",
-     "country": "Malta",
-     "height": 169,
-     "value": 324221,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "6",
-      "expectedReturn": "A few weeks"
-     }
-    },
-    {
-     "id": 845381,
-     "name": "Lachlan Brook",
-     "role": "midfielders",
-     "position": "RM,CAM,RW,ST,CDM",
-     "number": 77,
-     "age": 25,
-     "born": "2001-02-08",
-     "country": "Australia",
-     "height": 178,
-     "value": 500181,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 609501,
-     "name": "Sam Cosgrove",
-     "role": "attackers",
-     "position": "ST,CAM",
-     "number": 9,
-     "age": 29,
-     "born": "1996-12-02",
-     "country": "England",
-     "height": 194,
-     "value": 260385,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 676431,
-     "name": "Logan Rogerson",
-     "role": "attackers",
-     "position": "RW,RM,LW,LM",
-     "number": 27,
-     "age": 28,
-     "born": "1998-05-28",
-     "country": "New Zealand",
-     "height": 182,
-     "value": 154164,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    }
-   ],
-   "fetchedAt": "2026-11-27T20:51:08.390Z",
-   "coachHistory": [
-    {
-     "name": "Pedro Moreira",
-     "firstSeen": "2026-10-16"
-    }
-   ],
-   "history": {
-    "116645": {
-     "name": "Hiroki Sakai",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "206847": {
-     "name": "Luis Gallegos",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "312764": {
-     "name": "Cameron Howieson",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "419514": {
-     "name": "Aaron Calver",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "609501": {
-     "name": "Sam Cosgrove",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "676431": {
-     "name": "Logan Rogerson",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "760713": {
-     "name": "Jake Brimmer",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "825593": {
-     "name": "Francis De Vries",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "845381": {
-     "name": "Lachlan Brook",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "848317": {
-     "name": "Michael Woud",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "1013276": {
-     "name": "Callan Elliot",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "1053731": {
-     "name": "Nando Pijnaker",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "1541878": {
-     "name": "Joseph Knowles",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "1565865": {
-     "name": "Lachlan Bayliss",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
-    },
-    "1566308": {
-     "name": "Oliver Middleton",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     }
    },
    "left": []
@@ -4958,7 +4858,7 @@
      "born": "1993-04-19",
      "country": "Australia",
      "height": 189,
-     "value": 78062,
+     "value": 93675,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5015,7 +4915,7 @@
      "born": "1993-03-14",
      "country": "Germany",
      "height": 189,
-     "value": 216476,
+     "value": 215231,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5034,7 +4934,7 @@
      "born": "1992-09-18",
      "country": "Australia",
      "height": 185,
-     "value": 64839,
+     "value": 77807,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5047,9 +4947,9 @@
      "id": 369761,
      "name": "Tom Lockyer",
      "role": "defenders",
-     "position": "CB,CM",
+     "position": "CB,RB,CM",
      "number": 15,
-     "age": 31,
+     "age": 32,
      "born": "1994-12-03",
      "country": "Wales",
      "height": 185,
@@ -5072,19 +4972,14 @@
      "born": "2005-01-21",
      "country": "Australia",
      "height": 180,
-     "value": 312359,
+     "value": 346899,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Back injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1565855,
@@ -5115,7 +5010,7 @@
      "born": "2005-06-30",
      "country": "Australia",
      "height": null,
-     "value": 428570,
+     "value": 431374,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5153,7 +5048,7 @@
      "born": "2001-09-23",
      "country": "Australia",
      "height": 176,
-     "value": 239135,
+     "value": 218654,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5172,7 +5067,7 @@
      "born": "2003-03-04",
      "country": "Australia",
      "height": 177,
-     "value": 394484,
+     "value": 321077,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5191,7 +5086,7 @@
      "born": "1999-05-21",
      "country": "Australia",
      "height": 175,
-     "value": 407515,
+     "value": 411474,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5204,13 +5099,13 @@
      "id": 1534818,
      "name": "Matthew Grimaldi",
      "role": "midfielders",
-     "position": "CAM,RW,RM",
+     "position": "CAM,RM,RW",
      "number": 14,
-     "age": 22,
+     "age": 23,
      "born": "2003-11-28",
      "country": "Australia",
      "height": null,
-     "value": 285239,
+     "value": 297896,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5229,7 +5124,7 @@
      "born": "2007-10-10",
      "country": "Australia",
      "height": null,
-     "value": 456743,
+     "value": 467819,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5248,7 +5143,7 @@
      "born": "2006-08-21",
      "country": "Australia",
      "height": null,
-     "value": 275689,
+     "value": 295812,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5286,7 +5181,7 @@
      "born": "1996-12-31",
      "country": "Australia",
      "height": null,
-     "value": 239763,
+     "value": 237297,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5305,7 +5200,7 @@
      "born": "2001-07-27",
      "country": "Brazil",
      "height": null,
-     "value": 234596,
+     "value": 242714,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5324,7 +5219,7 @@
      "born": "1998-03-11",
      "country": "Uruguay",
      "height": 178,
-     "value": 303175,
+     "value": 301630,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5375,13 +5270,13 @@
      "id": 1702590,
      "name": "Michael Ghossaini",
      "role": "attackers",
-     "position": "ST",
+     "position": "RW",
      "number": 41,
      "age": 19,
      "born": "2007-08-25",
      "country": "Australia",
      "height": null,
-     "value": 452087,
+     "value": 454875,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5400,7 +5295,7 @@
      "born": "1998-08-08",
      "country": "Japan",
      "height": 183,
-     "value": 237289,
+     "value": 246609,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5410,7 +5305,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "fetchedAt": "2026-12-04T13:06:04.991Z",
    "coachHistory": [
     {
      "name": "Giovanni Savarese",
@@ -5421,127 +5316,127 @@
     "192303": {
      "name": "Jason Davidson",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "207037": {
      "name": "Brendan Hamill",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "240056": {
      "name": "Jack Duncan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "276711": {
      "name": "Philipp Ziereis",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "369761": {
      "name": "Tom Lockyer",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "814530": {
      "name": "Denis Genreau",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "821489": {
      "name": "Harrison Sawyer",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "915630": {
      "name": "Louis D'Arrigo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "979800": {
      "name": "Guillermo May",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1224986": {
      "name": "Keegan Jelacic",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1241593": {
      "name": "Charles Nduka",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1332670": {
      "name": "Jordi Valadon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1356317": {
      "name": "Jack Warshawsky",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1368342": {
      "name": "Clarismario Santos",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1467027": {
      "name": "Joshua Inserra",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1534818": {
      "name": "Matthew Grimaldi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1554828": {
      "name": "Harrison Shillington",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1565855": {
      "name": "Franco Lino",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1686140": {
      "name": "Daniel Graskoski",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1702590": {
      "name": "Michael Ghossaini",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1823286": {
      "name": "Jack Mihailidis",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1823288": {
      "name": "Oliver Dragicevic",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1823290": {
      "name": "Xavier Stella",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2019392": {
      "name": "John Radimisis",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2386415": {
      "name": "Malik Olukhale",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     }
    },
    "left": []
@@ -5580,7 +5475,7 @@
      "born": "1989-01-13",
      "country": "Australia",
      "height": 194,
-     "value": 100862,
+     "value": 102107,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5637,7 +5532,7 @@
      "born": "2004-08-04",
      "country": "Australia",
      "height": 188,
-     "value": 245382,
+     "value": 294459,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5675,7 +5570,7 @@
      "born": "2001-09-04",
      "country": "Australia",
      "height": 181,
-     "value": 245689,
+     "value": 251651,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5694,19 +5589,14 @@
      "born": "2005-09-01",
      "country": "Scotland",
      "height": null,
-     "value": 182646,
+     "value": 219176,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "30/11/2026",
-      "name": "concussion",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 424603,
@@ -5718,7 +5608,7 @@
      "born": "1993-01-13",
      "country": "New Zealand",
      "height": 181,
-     "value": 110146,
+     "value": 111390,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5763,12 +5653,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1833005,
@@ -5875,7 +5760,7 @@
      "born": "2008-02-27",
      "country": "Australia",
      "height": null,
-     "value": 840584,
+     "value": 969589,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5894,7 +5779,7 @@
      "born": "2004-01-24",
      "country": "Australia",
      "height": null,
-     "value": 243415,
+     "value": 251824,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5913,7 +5798,7 @@
      "born": "2002-10-12",
      "country": "Australia",
      "height": null,
-     "value": 235290,
+     "value": 222067,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5926,13 +5811,13 @@
      "id": 1678529,
      "name": "Arthur De Lima",
      "role": "midfielders",
-     "position": "LM",
+     "position": "RM",
      "number": 22,
      "age": 19,
      "born": "2007-06-11",
      "country": "Australia",
      "height": null,
-     "value": 620562,
+     "value": 635253,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5964,13 +5849,13 @@
      "id": 1125140,
      "name": "Ali Auglah",
      "role": "midfielders",
-     "position": "RM,RW,CAM",
+     "position": "RM,RW,LM,CAM",
      "number": 72,
      "age": 24,
      "born": "2002-03-11",
      "country": "Australia",
      "height": 175,
-     "value": 224145,
+     "value": 251191,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5989,7 +5874,7 @@
      "born": "2005-04-05",
      "country": "Australia",
      "height": null,
-     "value": 338775,
+     "value": 382507,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6008,7 +5893,7 @@
      "born": "2003-02-13",
      "country": "England",
      "height": 181,
-     "value": 220306,
+     "value": 214204,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6046,7 +5931,7 @@
      "born": "2005-06-28",
      "country": "Australia",
      "height": null,
-     "value": 393340,
+     "value": 430101,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6151,7 +6036,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "fetchedAt": "2026-12-04T13:06:04.991Z",
    "coachHistory": [
     {
      "name": "John Hutchinson",
@@ -6162,157 +6047,157 @@
     "110616": {
      "name": "Andrew Redmayne",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "207021": {
      "name": "Trent Sainsbury",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "424603": {
      "name": "Storm Roux",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1030312": {
      "name": "Kristian Popović",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1125140": {
      "name": "Ali Auglah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1169591": {
      "name": "John-Kymani Gordon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1170521": {
      "name": "Lucas Mauragis",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1315433": {
      "name": "Harrison Steele",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1316579": {
      "name": "Chris Donnell",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1414871": {
      "name": "Diesel Herrington",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1565719": {
      "name": "Dylan Peraić-Cullen",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1603555": {
      "name": "Bailey Brandtman",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1635566": {
      "name": "Oli Lavale",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1678528": {
      "name": "Haine Eames",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1678529": {
      "name": "Arthur De Lima",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1686125": {
      "name": "Jai Ajanovic",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1797425": {
      "name": "Noah McCann",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1817689": {
      "name": "Rufai Abubakar",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1820424": {
      "name": "Luke Becvinovski",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1824097": {
      "name": "Gabriel Tilo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1824871": {
      "name": "Presley Ortiz",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1833005": {
      "name": "Shumba Mutokoyi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1949001": {
      "name": "Jesse Mantell",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2308260": {
      "name": "Stevan Rujak",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2347479": {
      "name": "Alexander Bolton",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2347501": {
      "name": "Noah Hooper",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2353149": {
      "name": "Daniel Scarlet",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2384391": {
      "name": "Ty Mckibbin",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2407288": {
      "name": "Callum McCaskey",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2407289": {
      "name": "Max Naylor",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2428634": {
      "name": "Isaac Kwon",
      "firstSeen": "2026-11-04",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     }
    },
    "left": []
@@ -6332,7 +6217,7 @@
      "born": "1999-10-20",
      "country": "Australia",
      "height": 188,
-     "value": 180709,
+     "value": 154717,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6434,12 +6319,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Ankle injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1437063,
@@ -6451,7 +6331,7 @@
      "born": "2003-05-27",
      "country": "Australia",
      "height": null,
-     "value": 413428,
+     "value": 480433,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6470,7 +6350,7 @@
      "born": "2000-12-19",
      "country": "Australia",
      "height": 178,
-     "value": 247790,
+     "value": 243050,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6508,7 +6388,7 @@
      "born": "2001-02-02",
      "country": "Australia",
      "height": 178,
-     "value": 278924,
+     "value": 277699,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6534,12 +6414,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Foot injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 2339623,
@@ -6583,13 +6458,13 @@
      "id": 1543679,
      "name": "Zane Schreiber",
      "role": "midfielders",
-     "position": "CM,CDM,CAM",
+     "position": "CDM,CM,CAM",
      "number": 6,
      "age": 21,
      "born": "2005-05-31",
      "country": "Australia",
      "height": null,
-     "value": 519551,
+     "value": 587711,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6608,7 +6483,7 @@
      "born": "1995-01-16",
      "country": "Australia",
      "height": 185,
-     "value": 118686,
+     "value": 131741,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6627,7 +6502,7 @@
      "born": "2005-02-23",
      "country": "Australia",
      "height": 175,
-     "value": 413338,
+     "value": 430321,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6646,7 +6521,7 @@
      "born": "2007-02-22",
      "country": "Australia",
      "height": null,
-     "value": 335297,
+     "value": 350369,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6678,7 +6553,7 @@
      "id": 1688565,
      "name": "Will Dobson",
      "role": "midfielders",
-     "position": "CAM,LW,CM,RW",
+     "position": "CAM,CM,LW,RW",
      "number": 28,
      "age": 19,
      "born": "2007-09-07",
@@ -6722,7 +6597,7 @@
      "born": "2002-09-16",
      "country": "Australia",
      "height": 178,
-     "value": 355739,
+     "value": 371184,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6754,13 +6629,13 @@
      "id": 568580,
      "name": "Zach Clough",
      "role": "attackers",
-     "position": "LW,RW",
+     "position": "RW,LW,ST",
      "number": 10,
      "age": 31,
      "born": "1995-03-08",
      "country": "England",
      "height": 170,
-     "value": 329537,
+     "value": 328293,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6779,7 +6654,7 @@
      "born": "1992-08-25",
      "country": "England",
      "height": 178,
-     "value": 544120,
+     "value": 542875,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6817,7 +6692,7 @@
      "born": "2006-04-16",
      "country": "Australia",
      "height": null,
-     "value": 225815,
+     "value": 220732,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6887,13 +6762,13 @@
      "id": 1799002,
      "name": "Xavier Bertoncello",
      "role": "attackers",
-     "position": "LW,RW",
+     "position": "LW,RW,LM",
      "number": 43,
      "age": 21,
      "born": "2005-10-08",
      "country": "Australia",
      "height": null,
-     "value": 387779,
+     "value": 465335,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6941,7 +6816,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "fetchedAt": "2026-12-04T13:06:04.991Z",
    "coachHistory": [
     {
      "name": "Mark Milligan",
@@ -6952,167 +6827,167 @@
     "189927": {
      "name": "Joe Shaughnessy",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "316694": {
      "name": "Alexander Grant",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "471149": {
      "name": "Joe Lolley",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "521755": {
      "name": "Nikolaos Vergos",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "568580": {
      "name": "Zach Clough",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "590367": {
      "name": "Max Burgess",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1012192": {
      "name": "James Delianov",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1031032": {
      "name": "Daniel Wilmering",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1208173": {
      "name": "Patrick Wood",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1220079": {
      "name": "Thomas Aquilina",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1312639": {
      "name": "Alex Badolato",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1437063": {
      "name": "Joel Bertolissio",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1543679": {
      "name": "Zane Schreiber",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1688565": {
      "name": "Will Dobson",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1690873": {
      "name": "Will Kennedy",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1740783": {
      "name": "Jordan Baylis",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1750126": {
      "name": "Alex Nassiep",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1750231": {
      "name": "Alex Nunes",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1750237": {
      "name": "Oscar Fryer",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1799002": {
      "name": "Xavier Bertoncello",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1823250": {
      "name": "Max Cooper",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1824403": {
      "name": "Ethan Debono",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1824552": {
      "name": "Jesse Hill",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1824856": {
      "name": "Oscar Gonzalez",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "1869398": {
      "name": "Oliver Cockle",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2236975": {
      "name": "Angus Reid",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2237422": {
      "name": "Julian Recchia",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2237454": {
      "name": "Callan Prestwidge",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2237477": {
      "name": "Kaiden Walshe",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2237582": {
      "name": "Nicholas Badolato",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2332182": {
      "name": "Jake Goodwin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     },
     "2339623": {
      "name": "Archie Brideson",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "lastSeen": "2026-12-04"
     }
    },
    "left": []
   },
-  "Adelaide United": {
+  "Adelaide United FC": {
    "fotmobName": "Adelaide United",
    "fotmobId": 8008,
    "coach": "Airton Andrioli",
@@ -7146,7 +7021,7 @@
      "born": "1992-11-06",
      "country": "Netherlands",
      "height": 190,
-     "value": 119930,
+     "value": 118686,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7184,19 +7059,14 @@
      "born": "1991-05-09",
      "country": "Netherlands",
      "height": 188,
-     "value": 110647,
+     "value": 129055,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Leg injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1432502,
@@ -7208,7 +7078,7 @@
      "born": "2005-03-08",
      "country": "Australia",
      "height": 185,
-     "value": 1059651,
+     "value": 1271581,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7227,7 +7097,7 @@
      "born": "1994-08-09",
      "country": "Australia",
      "height": 179,
-     "value": 119930,
+     "value": 116248,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7240,13 +7110,13 @@
      "id": 1016844,
      "name": "Jay Barnett",
      "role": "defenders",
-     "position": "RB,CB",
+     "position": "RB,CB,CM,CDM",
      "number": 14,
      "age": 25,
      "born": "2001-02-14",
      "country": "Australia",
      "height": 179,
-     "value": 311871,
+     "value": 289037,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7291,12 +7161,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "31/12/2026",
-      "name": "Broken leg",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1724151,
@@ -7308,7 +7173,7 @@
      "born": "2006-08-11",
      "country": "Australia",
      "height": null,
-     "value": 362805,
+     "value": 408260,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7327,7 +7192,7 @@
      "born": "2007-02-03",
      "country": "Australia",
      "height": null,
-     "value": 359455,
+     "value": 431346,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7340,13 +7205,13 @@
      "id": 1686104,
      "name": "Fabian Talladira",
      "role": "defenders",
-     "position": "LB",
+     "position": "LB,CB",
      "number": 62,
      "age": 20,
      "born": "2006-02-04",
      "country": "Australia",
      "height": 176,
-     "value": 223036,
+     "value": 267643,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7403,7 +7268,7 @@
      "born": "2008-01-18",
      "country": "Australia",
      "height": null,
-     "value": 467071,
+     "value": 466252,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7416,13 +7281,13 @@
      "id": 2855,
      "name": "Juan Muñiz",
      "role": "midfielders",
-     "position": "CAM,RM,ST",
+     "position": "CAM,RM,ST,RW",
      "number": 10,
      "age": 34,
      "born": "1992-03-14",
      "country": "Spain",
      "height": 174,
-     "value": 208839,
+     "value": 206917,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7441,7 +7306,7 @@
      "born": "1991-12-16",
      "country": "Australia",
      "height": 180,
-     "value": 400935,
+     "value": 396756,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7460,26 +7325,7 @@
      "born": "2002-02-05",
      "country": "Australia",
      "height": 182,
-     "value": 301718,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2333079,
-     "name": "Mitchell Smith",
-     "role": "midfielders",
-     "position": "RM",
-     "number": 27,
-     "age": 19,
-     "born": "2007-08-28",
-     "country": "Australia",
-     "height": null,
-     "value": null,
+     "value": 315241,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7505,12 +7351,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1409525,
@@ -7522,7 +7363,7 @@
      "born": "2003-12-18",
      "country": "Australia",
      "height": 178,
-     "value": 911661,
+     "value": 965907,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7541,7 +7382,7 @@
      "born": "2006-04-10",
      "country": "Australia",
      "height": null,
-     "value": 350369,
+     "value": 420443,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7560,7 +7401,7 @@
      "born": "2005-03-05",
      "country": "Australia",
      "height": 174,
-     "value": 558020,
+     "value": 560431,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7579,7 +7420,7 @@
      "born": "1999-06-08",
      "country": "Australia",
      "height": 180,
-     "value": 211251,
+     "value": 221469,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7598,19 +7439,14 @@
      "born": "2005-03-14",
      "country": "Australia",
      "height": null,
-     "value": 347887,
+     "value": 363024,
      "rating": null,
      "goals": 0,
      "assists": 0,
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "31/12/2026",
-      "name": "Knee injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1686105,
@@ -7622,7 +7458,7 @@
      "born": "2008-07-01",
      "country": "Australia",
      "height": null,
-     "value": 496943,
+     "value": 505231,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7641,7 +7477,26 @@
      "born": "2006-01-20",
      "country": "Australia",
      "height": null,
-     "value": 391296,
+     "value": 388508,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2333079,
+     "name": "Mitchell Smith",
+     "role": "attackers",
+     "position": "ST",
+     "number": 27,
+     "age": 19,
+     "born": "2007-08-28",
+     "country": "Australia",
+     "height": null,
+     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7660,7 +7515,7 @@
      "born": "2006-03-13",
      "country": "Australia",
      "height": null,
-     "value": 313328,
+     "value": 375993,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7679,7 +7534,7 @@
      "born": "1989-02-20",
      "country": "Brazil",
      "height": 189,
-     "value": 140808,
+     "value": 118713,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -7708,163 +7563,163 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-11-27T20:51:08.390Z",
+   "fetchedAt": "2026-12-04T13:06:04.991Z",
    "coachHistory": [
     {
      "name": "Airton Andrioli",
-     "firstSeen": "2026-10-16"
+     "firstSeen": "2026-12-04"
     }
    ],
    "history": {
     "2855": {
      "name": "Juan Muñiz",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "150589": {
      "name": "Bart Vriends",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "202343": {
      "name": "Anselmo",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "279120": {
      "name": "Joshua Smits",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "305033": {
      "name": "Craig Goodwin",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "497657": {
      "name": "Ryan Kitto",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "823541": {
      "name": "Dylan Pierias",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "874601": {
      "name": "Ben Folami",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1016844": {
      "name": "Jay Barnett",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1101267": {
      "name": "Luke Đuzel",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1225025": {
      "name": "Jonny Yull",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1352508": {
      "name": "Max Vartuli",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1352512": {
      "name": "Ethan Cox",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1394949": {
      "name": "Ajak Riak",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1409174": {
      "name": "Jake Najdovski",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1409525": {
      "name": "Ethan Alagich",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1432502": {
      "name": "Panagiotis Kikianis",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1686104": {
      "name": "Fabian Talladira",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1686105": {
      "name": "Amlani Tatu",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1686108": {
      "name": "Malual Nichola",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1686110": {
      "name": "Feyzo Kasumovic",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1686120": {
      "name": "Jacob Brazete",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1689513": {
      "name": "Ryan White",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1713669": {
      "name": "Harry Crawford",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1724151": {
      "name": "Sotiri Phillis",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1823326": {
      "name": "Israel Monga",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1823327": {
      "name": "Joey Garuccio",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1823328": {
      "name": "Vinko Stanisic",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "1894010": {
      "name": "Brody Burkitt",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     },
     "2333079": {
      "name": "Mitchell Smith",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-11-27"
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-04"
     }
    },
    "left": []

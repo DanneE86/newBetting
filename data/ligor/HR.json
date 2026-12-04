@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T20:51:08.390Z",
+ "updatedAt": "2026-12-04T13:06:04.991Z",
  "league": "HR",
  "fotmobId": 252,
  "name": "HNL",
@@ -11,13 +11,13 @@
    "fotmobName": "Hajduk Split",
    "fotmobId": 10154,
    "group": null,
-   "played": 14,
-   "won": 10,
+   "played": 15,
+   "won": 11,
    "drawn": 2,
    "lost": 2,
-   "goals": "29-12",
-   "gd": 17,
-   "pts": 32
+   "goals": "33-13",
+   "gd": 20,
+   "pts": 35
   },
   {
    "rank": 2,
@@ -25,16 +25,30 @@
    "fotmobName": "Dinamo Zagreb",
    "fotmobId": 10156,
    "group": null,
-   "played": 13,
-   "won": 9,
+   "played": 15,
+   "won": 11,
    "drawn": 1,
    "lost": 3,
-   "goals": "31-17",
-   "gd": 14,
-   "pts": 28
+   "goals": "36-18",
+   "gd": 18,
+   "pts": 34
   },
   {
    "rank": 3,
+   "team": "Osijek",
+   "fotmobName": "Osijek",
+   "fotmobId": 10157,
+   "group": null,
+   "played": 15,
+   "won": 7,
+   "drawn": 2,
+   "lost": 6,
+   "goals": "23-19",
+   "gd": 4,
+   "pts": 23
+  },
+  {
+   "rank": 4,
    "team": "Istra 1961",
    "fotmobName": "NK Istra 1961",
    "fotmobId": 6038,
@@ -48,7 +62,7 @@
    "pts": 22
   },
   {
-   "rank": 4,
+   "rank": 5,
    "team": "Varaždin",
    "fotmobName": "NK Varaždin",
    "fotmobId": 10165,
@@ -62,32 +76,18 @@
    "pts": 22
   },
   {
-   "rank": 5,
+   "rank": 6,
    "team": "Rijeka",
    "fotmobName": "Rijeka",
    "fotmobId": 10162,
    "group": null,
-   "played": 13,
+   "played": 15,
    "won": 6,
    "drawn": 3,
-   "lost": 4,
-   "goals": "21-18",
-   "gd": 3,
-   "pts": 21
-  },
-  {
-   "rank": 6,
-   "team": "Osijek",
-   "fotmobName": "Osijek",
-   "fotmobId": 10157,
-   "group": null,
-   "played": 14,
-   "won": 6,
-   "drawn": 2,
    "lost": 6,
-   "goals": "22-19",
-   "gd": 3,
-   "pts": 20
+   "goals": "22-21",
+   "gd": 1,
+   "pts": 21
   },
   {
    "rank": 7,
@@ -95,12 +95,12 @@
    "fotmobName": "Slaven",
    "fotmobId": 1581,
    "group": null,
-   "played": 14,
+   "played": 15,
    "won": 6,
    "drawn": 1,
-   "lost": 7,
-   "goals": "20-28",
-   "gd": -8,
+   "lost": 8,
+   "goals": "21-30",
+   "gd": -9,
    "pts": 19
   },
   {
@@ -109,12 +109,12 @@
    "fotmobName": "Rudeš",
    "fotmobId": 187866,
    "group": null,
-   "played": 14,
+   "played": 15,
    "won": 5,
    "drawn": 1,
-   "lost": 8,
-   "goals": "16-29",
-   "gd": -13,
+   "lost": 9,
+   "goals": "17-33",
+   "gd": -16,
    "pts": 16
   },
   {
@@ -123,13 +123,13 @@
    "fotmobName": "NK Lokomotiva",
    "fotmobId": 175388,
    "group": null,
-   "played": 14,
-   "won": 3,
+   "played": 15,
+   "won": 4,
    "drawn": 2,
    "lost": 9,
-   "goals": "15-23",
-   "gd": -8,
-   "pts": 11
+   "goals": "17-24",
+   "gd": -7,
+   "pts": 14
   },
   {
    "rank": 10,
@@ -137,12 +137,12 @@
    "fotmobName": "HNK Gorica",
    "fotmobId": 206560,
    "group": null,
-   "played": 14,
+   "played": 15,
    "won": 1,
    "drawn": 4,
-   "lost": 9,
-   "goals": "10-27",
-   "gd": -17,
+   "lost": 10,
+   "goals": "10-30",
+   "gd": -20,
    "pts": 7
   }
  ],
@@ -865,6 +865,78 @@
     14,
     7,
     -17
+   ]
+  ],
+  "2026-12-04": [
+   [
+    "Hajduk Split",
+    1,
+    15,
+    35,
+    20
+   ],
+   [
+    "Dinamo Zagreb",
+    2,
+    15,
+    34,
+    18
+   ],
+   [
+    "Osijek",
+    3,
+    15,
+    23,
+    4
+   ],
+   [
+    "Istra 1961",
+    4,
+    15,
+    22,
+    5
+   ],
+   [
+    "Varaždin",
+    5,
+    15,
+    22,
+    4
+   ],
+   [
+    "Rijeka",
+    6,
+    15,
+    21,
+    1
+   ],
+   [
+    "Slaven Belupo Koprivnica",
+    7,
+    15,
+    19,
+    -9
+   ],
+   [
+    "Rudeš",
+    8,
+    15,
+    16,
+    -16
+   ],
+   [
+    "Lokomotiva Zagreb",
+    9,
+    15,
+    14,
+    -7
+   ],
+   [
+    "HNK Gorica",
+    10,
+    15,
+    7,
+    -20
    ]
   ]
  }

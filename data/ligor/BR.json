@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T20:51:08.390Z",
+ "updatedAt": "2026-12-04T13:06:04.991Z",
  "league": "BR",
  "fotmobId": 268,
  "name": "Série A",
@@ -11,13 +11,13 @@
    "fotmobName": "Flamengo",
    "fotmobId": 9770,
    "group": null,
-   "played": 36,
+   "played": 38,
    "won": 24,
-   "drawn": 8,
+   "drawn": 10,
    "lost": 4,
-   "goals": "74-31",
+   "goals": "76-33",
    "gd": 43,
-   "pts": 80
+   "pts": 82
   },
   {
    "rank": 2,
@@ -25,13 +25,13 @@
    "fotmobName": "Palmeiras",
    "fotmobId": 10283,
    "group": null,
-   "played": 37,
+   "played": 38,
    "won": 21,
-   "drawn": 11,
+   "drawn": 12,
    "lost": 5,
-   "goals": "64-29",
+   "goals": "65-30",
    "gd": 35,
-   "pts": 74
+   "pts": 75
   },
   {
    "rank": 3,
@@ -39,13 +39,13 @@
    "fotmobName": "Cruzeiro",
    "fotmobId": 9781,
    "group": null,
-   "played": 36,
-   "won": 20,
+   "played": 38,
+   "won": 22,
    "drawn": 6,
    "lost": 10,
-   "goals": "59-50",
-   "gd": 9,
-   "pts": 66
+   "goals": "63-52",
+   "gd": 11,
+   "pts": 72
   },
   {
    "rank": 4,
@@ -53,55 +53,55 @@
    "fotmobName": "Fluminense",
    "fotmobId": 9863,
    "group": null,
-   "played": 36,
+   "played": 38,
    "won": 18,
    "drawn": 9,
-   "lost": 9,
-   "goals": "57-42",
-   "gd": 15,
+   "lost": 11,
+   "goals": "58-45",
+   "gd": 13,
    "pts": 63
   },
   {
    "rank": 5,
-   "team": "Athletico-PR",
-   "fotmobName": "Athletico Paranaense",
-   "fotmobId": 10273,
-   "group": null,
-   "played": 36,
-   "won": 16,
-   "drawn": 9,
-   "lost": 11,
-   "goals": "56-47",
-   "gd": 9,
-   "pts": 57
-  },
-  {
-   "rank": 6,
    "team": "Bahia",
    "fotmobName": "Bahia",
    "fotmobId": 7877,
    "group": null,
-   "played": 36,
-   "won": 14,
+   "played": 38,
+   "won": 16,
    "drawn": 12,
    "lost": 10,
-   "goals": "50-46",
-   "gd": 4,
-   "pts": 54
+   "goals": "54-48",
+   "gd": 6,
+   "pts": 60
+  },
+  {
+   "rank": 6,
+   "team": "Athletico-PR",
+   "fotmobName": "Athletico Paranaense",
+   "fotmobId": 10273,
+   "group": null,
+   "played": 38,
+   "won": 16,
+   "drawn": 10,
+   "lost": 12,
+   "goals": "57-51",
+   "gd": 6,
+   "pts": 58
   },
   {
    "rank": 7,
-   "team": "Atletico-MG",
-   "fotmobName": "Atlético-MG",
-   "fotmobId": 10272,
+   "team": "Santos",
+   "fotmobName": "Santos",
+   "fotmobId": 8514,
    "group": null,
-   "played": 36,
-   "won": 14,
-   "drawn": 10,
+   "played": 38,
+   "won": 15,
+   "drawn": 11,
    "lost": 12,
-   "goals": "45-41",
-   "gd": 4,
-   "pts": 52
+   "goals": "58-53",
+   "gd": 5,
+   "pts": 56
   },
   {
    "rank": 8,
@@ -109,111 +109,111 @@
    "fotmobName": "RB Bragantino",
    "fotmobId": 109705,
    "group": null,
-   "played": 36,
-   "won": 14,
+   "played": 38,
+   "won": 15,
    "drawn": 8,
-   "lost": 14,
-   "goals": "46-41",
+   "lost": 15,
+   "goals": "48-43",
    "gd": 5,
-   "pts": 50
+   "pts": 53
   },
   {
    "rank": 9,
-   "team": "Santos",
-   "fotmobName": "Santos",
-   "fotmobId": 8514,
-   "group": null,
-   "played": 36,
-   "won": 13,
-   "drawn": 11,
-   "lost": 12,
-   "goals": "51-51",
-   "gd": 0,
-   "pts": 50
-  },
-  {
-   "rank": 10,
-   "team": "Sao Paulo",
-   "fotmobName": "São Paulo",
-   "fotmobId": 10277,
-   "group": null,
-   "played": 37,
-   "won": 13,
-   "drawn": 9,
-   "lost": 15,
-   "goals": "43-42",
-   "gd": 1,
-   "pts": 48
-  },
-  {
-   "rank": 11,
    "team": "Vasco",
    "fotmobName": "Vasco da Gama",
    "fotmobId": 10276,
    "group": null,
-   "played": 36,
-   "won": 13,
+   "played": 38,
+   "won": 15,
    "drawn": 8,
    "lost": 15,
-   "goals": "47-52",
-   "gd": -5,
-   "pts": 47
+   "goals": "52-52",
+   "gd": 0,
+   "pts": 53
+  },
+  {
+   "rank": 10,
+   "team": "Atletico-MG",
+   "fotmobName": "Atlético-MG",
+   "fotmobId": 10272,
+   "group": null,
+   "played": 38,
+   "won": 14,
+   "drawn": 10,
+   "lost": 14,
+   "goals": "46-45",
+   "gd": 1,
+   "pts": 52
+  },
+  {
+   "rank": 11,
+   "team": "Sao Paulo",
+   "fotmobName": "São Paulo",
+   "fotmobId": 10277,
+   "group": null,
+   "played": 38,
+   "won": 13,
+   "drawn": 10,
+   "lost": 15,
+   "goals": "44-43",
+   "gd": 1,
+   "pts": 49
   },
   {
    "rank": 12,
-   "team": "Coritiba",
-   "fotmobName": "Coritiba",
-   "fotmobId": 9767,
-   "group": null,
-   "played": 36,
-   "won": 12,
-   "drawn": 9,
-   "lost": 15,
-   "goals": "41-52",
-   "gd": -11,
-   "pts": 45
-  },
-  {
-   "rank": 13,
-   "team": "Vitoria",
-   "fotmobName": "Vitória",
-   "fotmobId": 7733,
-   "group": null,
-   "played": 36,
-   "won": 12,
-   "drawn": 8,
-   "lost": 16,
-   "goals": "42-54",
-   "gd": -12,
-   "pts": 44
-  },
-  {
-   "rank": 14,
-   "team": "Botafogo RJ",
-   "fotmobName": "Botafogo",
-   "fotmobId": 8517,
-   "group": null,
-   "played": 36,
-   "won": 11,
-   "drawn": 10,
-   "lost": 15,
-   "goals": "47-58",
-   "gd": -11,
-   "pts": 43
-  },
-  {
-   "rank": 15,
    "team": "Corinthians",
    "fotmobName": "Corinthians",
    "fotmobId": 9808,
    "group": null,
-   "played": 36,
-   "won": 10,
+   "played": 38,
+   "won": 12,
    "drawn": 11,
    "lost": 15,
-   "goals": "41-43",
-   "gd": -2,
-   "pts": 41
+   "goals": "47-44",
+   "gd": 3,
+   "pts": 47
+  },
+  {
+   "rank": 13,
+   "team": "Coritiba",
+   "fotmobName": "Coritiba",
+   "fotmobId": 9767,
+   "group": null,
+   "played": 38,
+   "won": 12,
+   "drawn": 11,
+   "lost": 15,
+   "goals": "44-55",
+   "gd": -11,
+   "pts": 47
+  },
+  {
+   "rank": 14,
+   "team": "Vitoria",
+   "fotmobName": "Vitória",
+   "fotmobId": 7733,
+   "group": null,
+   "played": 38,
+   "won": 12,
+   "drawn": 8,
+   "lost": 18,
+   "goals": "44-60",
+   "gd": -16,
+   "pts": 44
+  },
+  {
+   "rank": 15,
+   "team": "Mirassol",
+   "fotmobName": "Mirassol",
+   "fotmobId": 163782,
+   "group": null,
+   "played": 38,
+   "won": 11,
+   "drawn": 11,
+   "lost": 16,
+   "goals": "42-50",
+   "gd": -8,
+   "pts": 44
   },
   {
    "rank": 16,
@@ -221,27 +221,27 @@
    "fotmobName": "Grêmio",
    "fotmobId": 9769,
    "group": null,
-   "played": 36,
-   "won": 10,
+   "played": 38,
+   "won": 11,
    "drawn": 11,
-   "lost": 15,
-   "goals": "40-47",
-   "gd": -7,
-   "pts": 41
+   "lost": 16,
+   "goals": "42-50",
+   "gd": -8,
+   "pts": 44
   },
   {
    "rank": 17,
-   "team": "Mirassol",
-   "fotmobName": "Mirassol",
-   "fotmobId": 163782,
+   "team": "Botafogo RJ",
+   "fotmobName": "Botafogo",
+   "fotmobId": 8517,
    "group": null,
-   "played": 36,
-   "won": 10,
-   "drawn": 11,
-   "lost": 15,
-   "goals": "39-49",
-   "gd": -10,
-   "pts": 41
+   "played": 38,
+   "won": 11,
+   "drawn": 10,
+   "lost": 17,
+   "goals": "48-64",
+   "gd": -16,
+   "pts": 43
   },
   {
    "rank": 18,
@@ -249,13 +249,13 @@
    "fotmobName": "Internacional",
    "fotmobId": 8702,
    "group": null,
-   "played": 36,
-   "won": 9,
+   "played": 38,
+   "won": 10,
    "drawn": 11,
-   "lost": 16,
-   "goals": "41-49",
+   "lost": 17,
+   "goals": "44-52",
    "gd": -8,
-   "pts": 38
+   "pts": 41
   },
   {
    "rank": 19,
@@ -263,12 +263,12 @@
    "fotmobName": "Remo",
    "fotmobId": 1626,
    "group": null,
-   "played": 37,
+   "played": 38,
    "won": 7,
    "drawn": 11,
-   "lost": 19,
-   "goals": "42-64",
-   "gd": -22,
+   "lost": 20,
+   "goals": "42-67",
+   "gd": -25,
    "pts": 32
   },
   {
@@ -277,13 +277,13 @@
    "fotmobName": "Chapecoense",
    "fotmobId": 197693,
    "group": null,
-   "played": 37,
+   "played": 38,
    "won": 5,
-   "drawn": 9,
+   "drawn": 10,
    "lost": 23,
    "goals": "37-74",
    "gd": -37,
-   "pts": 24
+   "pts": 25
   }
  ],
  "tableHistory": {
@@ -2556,6 +2556,148 @@
     20,
     37,
     24,
+    -37
+   ]
+  ],
+  "2026-12-04": [
+   [
+    "Flamengo RJ",
+    1,
+    38,
+    82,
+    43
+   ],
+   [
+    "Palmeiras",
+    2,
+    38,
+    75,
+    35
+   ],
+   [
+    "Cruzeiro",
+    3,
+    38,
+    72,
+    11
+   ],
+   [
+    "Fluminense",
+    4,
+    38,
+    63,
+    13
+   ],
+   [
+    "Bahia",
+    5,
+    38,
+    60,
+    6
+   ],
+   [
+    "Athletico-PR",
+    6,
+    38,
+    58,
+    6
+   ],
+   [
+    "Santos",
+    7,
+    38,
+    56,
+    5
+   ],
+   [
+    "Bragantino",
+    8,
+    38,
+    53,
+    5
+   ],
+   [
+    "Vasco",
+    9,
+    38,
+    53,
+    0
+   ],
+   [
+    "Atletico-MG",
+    10,
+    38,
+    52,
+    1
+   ],
+   [
+    "Sao Paulo",
+    11,
+    38,
+    49,
+    1
+   ],
+   [
+    "Corinthians",
+    12,
+    38,
+    47,
+    3
+   ],
+   [
+    "Coritiba",
+    13,
+    38,
+    47,
+    -11
+   ],
+   [
+    "Vitoria",
+    14,
+    38,
+    44,
+    -16
+   ],
+   [
+    "Mirassol",
+    15,
+    38,
+    44,
+    -8
+   ],
+   [
+    "Gremio",
+    16,
+    38,
+    44,
+    -8
+   ],
+   [
+    "Botafogo RJ",
+    17,
+    38,
+    43,
+    -16
+   ],
+   [
+    "Internacional",
+    18,
+    38,
+    41,
+    -8
+   ],
+   [
+    "Remo",
+    19,
+    38,
+    32,
+    -25
+   ],
+   [
+    "Chapecoense-SC",
+    20,
+    38,
+    25,
     -37
    ]
   ]

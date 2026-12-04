@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T20:51:08.390Z",
+ "updatedAt": "2026-12-04T13:06:04.991Z",
  "league": "L1",
  "fotmobId": 53,
  "name": "Ligue 1",
@@ -11,13 +11,13 @@
    "fotmobName": "Paris Saint-Germain",
    "fotmobId": 9847,
    "group": null,
-   "played": 11,
-   "won": 8,
+   "played": 12,
+   "won": 9,
    "drawn": 2,
    "lost": 1,
-   "goals": "25-12",
-   "gd": 13,
-   "pts": 26
+   "goals": "27-12",
+   "gd": 15,
+   "pts": 29
   },
   {
    "rank": 2,
@@ -35,6 +35,20 @@
   },
   {
    "rank": 3,
+   "team": "Marseille",
+   "fotmobName": "Marseille",
+   "fotmobId": 8592,
+   "group": null,
+   "played": 12,
+   "won": 7,
+   "drawn": 0,
+   "lost": 5,
+   "goals": "26-17",
+   "gd": 9,
+   "pts": 21
+  },
+  {
+   "rank": 4,
    "team": "Brest",
    "fotmobName": "Brest",
    "fotmobId": 8521,
@@ -48,60 +62,46 @@
    "pts": 21
   },
   {
-   "rank": 4,
+   "rank": 5,
    "team": "Lille",
    "fotmobName": "Lille",
    "fotmobId": 8639,
    "group": null,
-   "played": 11,
+   "played": 12,
    "won": 6,
    "drawn": 3,
-   "lost": 2,
-   "goals": "14-8",
-   "gd": 6,
+   "lost": 3,
+   "goals": "15-10",
+   "gd": 5,
    "pts": 21
   },
   {
-   "rank": 5,
-   "team": "Lyon",
-   "fotmobName": "Lyon",
-   "fotmobId": 9748,
-   "group": null,
-   "played": 11,
-   "won": 6,
-   "drawn": 2,
-   "lost": 3,
-   "goals": "16-9",
-   "gd": 7,
-   "pts": 20
-  },
-  {
    "rank": 6,
-   "team": "Marseille",
-   "fotmobName": "Marseille",
-   "fotmobId": 8592,
-   "group": null,
-   "played": 11,
-   "won": 6,
-   "drawn": 0,
-   "lost": 5,
-   "goals": "24-17",
-   "gd": 7,
-   "pts": 18
-  },
-  {
-   "rank": 7,
    "team": "Nice",
    "fotmobName": "Nice",
    "fotmobId": 9831,
    "group": null,
-   "played": 11,
-   "won": 5,
+   "played": 12,
+   "won": 6,
    "drawn": 2,
    "lost": 4,
-   "goals": "17-15",
-   "gd": 2,
-   "pts": 17
+   "goals": "21-16",
+   "gd": 5,
+   "pts": 20
+  },
+  {
+   "rank": 7,
+   "team": "Lyon",
+   "fotmobName": "Lyon",
+   "fotmobId": 9748,
+   "group": null,
+   "played": 12,
+   "won": 6,
+   "drawn": 2,
+   "lost": 4,
+   "goals": "17-12",
+   "gd": 5,
+   "pts": 20
   },
   {
    "rank": 8,
@@ -109,69 +109,69 @@
    "fotmobName": "Monaco",
    "fotmobId": 9829,
    "group": null,
-   "played": 11,
-   "won": 4,
+   "played": 12,
+   "won": 5,
    "drawn": 5,
    "lost": 2,
-   "goals": "14-12",
-   "gd": 2,
-   "pts": 17
+   "goals": "17-13",
+   "gd": 4,
+   "pts": 20
   },
   {
    "rank": 9,
-   "team": "Rennes",
-   "fotmobName": "Rennes",
-   "fotmobId": 9851,
-   "group": null,
-   "played": 11,
-   "won": 5,
-   "drawn": 2,
-   "lost": 4,
-   "goals": "22-22",
-   "gd": 0,
-   "pts": 17
-  },
-  {
-   "rank": 10,
-   "team": "Lorient",
-   "fotmobName": "Lorient",
-   "fotmobId": 8689,
-   "group": null,
-   "played": 11,
-   "won": 4,
-   "drawn": 4,
-   "lost": 3,
-   "goals": "10-9",
-   "gd": 1,
-   "pts": 16
-  },
-  {
-   "rank": 11,
    "team": "Lens",
    "fotmobName": "Lens",
    "fotmobId": 8588,
    "group": null,
-   "played": 11,
-   "won": 4,
+   "played": 12,
+   "won": 5,
    "drawn": 2,
    "lost": 5,
-   "goals": "18-16",
-   "gd": 2,
-   "pts": 14
+   "goals": "23-18",
+   "gd": 5,
+   "pts": 17
   },
   {
-   "rank": 12,
+   "rank": 10,
    "team": "Toulouse",
    "fotmobName": "Toulouse",
    "fotmobId": 9941,
    "group": null,
-   "played": 11,
-   "won": 3,
+   "played": 12,
+   "won": 4,
    "drawn": 5,
    "lost": 3,
-   "goals": "16-15",
-   "gd": 1,
-   "pts": 14
+   "goals": "19-17",
+   "gd": 2,
+   "pts": 17
+  },
+  {
+   "rank": 11,
+   "team": "Rennes",
+   "fotmobName": "Rennes",
+   "fotmobId": 9851,
+   "group": null,
+   "played": 12,
+   "won": 5,
+   "drawn": 2,
+   "lost": 5,
+   "goals": "24-25",
+   "gd": -1,
+   "pts": 17
+  },
+  {
+   "rank": 12,
+   "team": "Lorient",
+   "fotmobName": "Lorient",
+   "fotmobId": 8689,
+   "group": null,
+   "played": 12,
+   "won": 4,
+   "drawn": 4,
+   "lost": 4,
+   "goals": "10-11",
+   "gd": -1,
+   "pts": 16
   },
   {
    "rank": 13,
@@ -179,55 +179,55 @@
    "fotmobName": "Le Mans",
    "fotmobId": 8682,
    "group": null,
-   "played": 11,
-   "won": 2,
+   "played": 12,
+   "won": 3,
    "drawn": 5,
    "lost": 4,
-   "goals": "15-21",
-   "gd": -6,
-   "pts": 11
+   "goals": "17-22",
+   "gd": -5,
+   "pts": 14
   },
   {
    "rank": 14,
+   "team": "Strasbourg",
+   "fotmobName": "Strasbourg",
+   "fotmobId": 9848,
+   "group": null,
+   "played": 12,
+   "won": 4,
+   "drawn": 1,
+   "lost": 7,
+   "goals": "21-24",
+   "gd": -3,
+   "pts": 13
+  },
+  {
+   "rank": 15,
    "team": "Troyes",
    "fotmobName": "Troyes",
    "fotmobId": 10242,
    "group": null,
-   "played": 11,
+   "played": 12,
    "won": 3,
    "drawn": 2,
-   "lost": 6,
-   "goals": "10-18",
-   "gd": -8,
-   "pts": 11
-  },
-  {
-   "rank": 15,
-   "team": "Auxerre",
-   "fotmobName": "Auxerre",
-   "fotmobId": 8583,
-   "group": null,
-   "played": 11,
-   "won": 3,
-   "drawn": 2,
-   "lost": 6,
-   "goals": "14-25",
+   "lost": 7,
+   "goals": "11-22",
    "gd": -11,
    "pts": 11
   },
   {
    "rank": 16,
-   "team": "Strasbourg",
-   "fotmobName": "Strasbourg",
-   "fotmobId": 9848,
+   "team": "Auxerre",
+   "fotmobName": "Auxerre",
+   "fotmobId": 8583,
    "group": null,
-   "played": 11,
+   "played": 12,
    "won": 3,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 7,
-   "goals": "18-23",
-   "gd": -5,
-   "pts": 10
+   "goals": "14-27",
+   "gd": -13,
+   "pts": 11
   },
   {
    "rank": 17,
@@ -235,12 +235,12 @@
    "fotmobName": "Angers",
    "fotmobId": 8121,
    "group": null,
-   "played": 11,
+   "played": 12,
    "won": 2,
    "drawn": 2,
-   "lost": 7,
-   "goals": "9-23",
-   "gd": -14,
+   "lost": 8,
+   "goals": "11-28",
+   "gd": -17,
    "pts": 8
   },
   {
@@ -249,12 +249,12 @@
    "fotmobName": "Le Havre",
    "fotmobId": 9746,
    "group": null,
-   "played": 11,
+   "played": 12,
    "won": 0,
    "drawn": 2,
-   "lost": 9,
-   "goals": "10-25",
-   "gd": -15,
+   "lost": 10,
+   "goals": "11-28",
+   "gd": -17,
    "pts": 2
   }
  ],
@@ -2049,6 +2049,134 @@
     11,
     2,
     -15
+   ]
+  ],
+  "2026-12-04": [
+   [
+    "Paris SG",
+    1,
+    12,
+    29,
+    15
+   ],
+   [
+    "Paris FC",
+    2,
+    12,
+    23,
+    10
+   ],
+   [
+    "Marseille",
+    3,
+    12,
+    21,
+    9
+   ],
+   [
+    "Brest",
+    4,
+    12,
+    21,
+    8
+   ],
+   [
+    "Lille",
+    5,
+    12,
+    21,
+    5
+   ],
+   [
+    "Nice",
+    6,
+    12,
+    20,
+    5
+   ],
+   [
+    "Lyon",
+    7,
+    12,
+    20,
+    5
+   ],
+   [
+    "Monaco",
+    8,
+    12,
+    20,
+    4
+   ],
+   [
+    "Lens",
+    9,
+    12,
+    17,
+    5
+   ],
+   [
+    "Toulouse",
+    10,
+    12,
+    17,
+    2
+   ],
+   [
+    "Rennes",
+    11,
+    12,
+    17,
+    -1
+   ],
+   [
+    "Lorient",
+    12,
+    12,
+    16,
+    -1
+   ],
+   [
+    "Le Mans",
+    13,
+    12,
+    14,
+    -5
+   ],
+   [
+    "Strasbourg",
+    14,
+    12,
+    13,
+    -3
+   ],
+   [
+    "Troyes",
+    15,
+    12,
+    11,
+    -11
+   ],
+   [
+    "Auxerre",
+    16,
+    12,
+    11,
+    -13
+   ],
+   [
+    "Angers",
+    17,
+    12,
+    8,
+    -17
+   ],
+   [
+    "Le Havre",
+    18,
+    12,
+    2,
+    -17
    ]
   ]
  }

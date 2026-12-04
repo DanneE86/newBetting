@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T20:51:08.390Z",
+ "updatedAt": "2026-12-04T13:06:04.991Z",
  "league": "DK",
  "fotmobId": 46,
  "name": "Superligaen",
@@ -11,13 +11,13 @@
    "fotmobName": "FC Midtjylland",
    "fotmobId": 8113,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 10,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 0,
    "goals": "31-17",
    "gd": 14,
-   "pts": 35
+   "pts": 36
   },
   {
    "rank": 2,
@@ -25,13 +25,13 @@
    "fotmobName": "FC København",
    "fotmobId": 8391,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 10,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 3,
    "goals": "29-17",
    "gd": 12,
-   "pts": 32
+   "pts": 33
   },
   {
    "rank": 3,
@@ -39,13 +39,13 @@
    "fotmobName": "Viborg",
    "fotmobId": 9939,
    "group": null,
-   "played": 15,
-   "won": 8,
+   "played": 16,
+   "won": 9,
    "drawn": 3,
    "lost": 4,
-   "goals": "22-13",
-   "gd": 9,
-   "pts": 27
+   "goals": "26-15",
+   "gd": 11,
+   "pts": 30
   },
   {
    "rank": 4,
@@ -53,12 +53,12 @@
    "fotmobName": "Nordsjælland",
    "fotmobId": 10202,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 7,
    "drawn": 5,
-   "lost": 3,
-   "goals": "31-18",
-   "gd": 13,
+   "lost": 4,
+   "goals": "32-20",
+   "gd": 12,
    "pts": 26
   },
   {
@@ -81,41 +81,41 @@
    "fotmobName": "OB",
    "fotmobId": 8414,
    "group": null,
-   "played": 15,
-   "won": 5,
+   "played": 16,
+   "won": 6,
    "drawn": 5,
    "lost": 5,
-   "goals": "18-20",
-   "gd": -2,
-   "pts": 20
+   "goals": "20-21",
+   "gd": -1,
+   "pts": 23
   },
   {
    "rank": 7,
-   "team": "Horsens",
-   "fotmobName": "AC Horsens",
-   "fotmobId": 9814,
-   "group": null,
-   "played": 15,
-   "won": 5,
-   "drawn": 4,
-   "lost": 6,
-   "goals": "26-24",
-   "gd": 2,
-   "pts": 19
-  },
-  {
-   "rank": 8,
    "team": "Aarhus",
    "fotmobName": "AGF",
    "fotmobId": 8071,
    "group": null,
-   "played": 15,
-   "won": 4,
+   "played": 16,
+   "won": 5,
    "drawn": 6,
    "lost": 5,
-   "goals": "21-22",
-   "gd": -1,
-   "pts": 18
+   "goals": "24-22",
+   "gd": 2,
+   "pts": 21
+  },
+  {
+   "rank": 8,
+   "team": "Horsens",
+   "fotmobName": "AC Horsens",
+   "fotmobId": 9814,
+   "group": null,
+   "played": 16,
+   "won": 5,
+   "drawn": 4,
+   "lost": 7,
+   "goals": "26-25",
+   "gd": 1,
+   "pts": 19
   },
   {
    "rank": 9,
@@ -123,12 +123,12 @@
    "fotmobName": "Silkeborg",
    "fotmobId": 8415,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 3,
    "drawn": 6,
-   "lost": 6,
-   "goals": "19-27",
-   "gd": -8,
+   "lost": 7,
+   "goals": "19-30",
+   "gd": -11,
    "pts": 15
   },
   {
@@ -137,13 +137,13 @@
    "fotmobName": "Randers FC",
    "fotmobId": 8410,
    "group": null,
-   "played": 15,
-   "won": 3,
+   "played": 16,
+   "won": 4,
    "drawn": 3,
    "lost": 9,
-   "goals": "14-27",
-   "gd": -13,
-   "pts": 12
+   "goals": "15-27",
+   "gd": -12,
+   "pts": 15
   },
   {
    "rank": 11,
@@ -151,12 +151,12 @@
    "fotmobName": "Lyngby",
    "fotmobId": 9907,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 2,
    "drawn": 5,
-   "lost": 8,
-   "goals": "20-31",
-   "gd": -11,
+   "lost": 9,
+   "goals": "22-35",
+   "gd": -13,
    "pts": 11
   },
   {
@@ -1542,6 +1542,92 @@
     15,
     11,
     -11
+   ],
+   [
+    "Sonderjyske",
+    12,
+    16,
+    10,
+    -15
+   ]
+  ],
+  "2026-12-04": [
+   [
+    "Midtjylland",
+    1,
+    16,
+    36,
+    14
+   ],
+   [
+    "FC Copenhagen",
+    2,
+    16,
+    33,
+    12
+   ],
+   [
+    "Viborg",
+    3,
+    16,
+    30,
+    11
+   ],
+   [
+    "Nordsjaelland",
+    4,
+    16,
+    26,
+    12
+   ],
+   [
+    "Brondby",
+    5,
+    16,
+    23,
+    0
+   ],
+   [
+    "Odense",
+    6,
+    16,
+    23,
+    -1
+   ],
+   [
+    "Aarhus",
+    7,
+    16,
+    21,
+    2
+   ],
+   [
+    "Horsens",
+    8,
+    16,
+    19,
+    1
+   ],
+   [
+    "Silkeborg",
+    9,
+    16,
+    15,
+    -11
+   ],
+   [
+    "Randers FC",
+    10,
+    16,
+    15,
+    -12
+   ],
+   [
+    "Lyngby",
+    11,
+    16,
+    11,
+    -13
    ],
    [
     "Sonderjyske",

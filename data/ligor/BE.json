@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T20:51:08.390Z",
+ "updatedAt": "2026-12-04T13:06:04.991Z",
  "league": "BE",
  "fotmobId": 40,
  "name": "First Division A",
@@ -11,13 +11,13 @@
    "fotmobName": "Union St.Gilloise",
    "fotmobId": 7978,
    "group": null,
-   "played": 12,
-   "won": 10,
+   "played": 13,
+   "won": 11,
    "drawn": 2,
    "lost": 0,
-   "goals": "31-7",
-   "gd": 24,
-   "pts": 32
+   "goals": "34-8",
+   "gd": 26,
+   "pts": 35
   },
   {
    "rank": 2,
@@ -25,12 +25,12 @@
    "fotmobName": "Club Brugge",
    "fotmobId": 8342,
    "group": null,
-   "played": 12,
+   "played": 13,
    "won": 10,
    "drawn": 1,
-   "lost": 1,
-   "goals": "32-10",
-   "gd": 22,
+   "lost": 2,
+   "goals": "33-13",
+   "gd": 20,
    "pts": 31
   },
   {
@@ -39,13 +39,13 @@
    "fotmobName": "Sporting Charleroi",
    "fotmobId": 9986,
    "group": null,
-   "played": 12,
+   "played": 13,
    "won": 9,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 2,
    "goals": "28-15",
    "gd": 13,
-   "pts": 28
+   "pts": 29
   },
   {
    "rank": 4,
@@ -53,12 +53,12 @@
    "fotmobName": "Gent",
    "fotmobId": 9991,
    "group": null,
-   "played": 12,
+   "played": 13,
    "won": 9,
    "drawn": 1,
-   "lost": 2,
-   "goals": "20-7",
-   "gd": 13,
+   "lost": 3,
+   "goals": "21-10",
+   "gd": 11,
    "pts": 28
   },
   {
@@ -67,41 +67,41 @@
    "fotmobName": "Anderlecht",
    "fotmobId": 8635,
    "group": null,
-   "played": 12,
-   "won": 7,
+   "played": 13,
+   "won": 8,
    "drawn": 2,
    "lost": 3,
-   "goals": "15-12",
-   "gd": 3,
-   "pts": 23
+   "goals": "16-12",
+   "gd": 4,
+   "pts": 25
   },
   {
    "rank": 6,
-   "team": "Genk",
-   "fotmobName": "Genk",
-   "fotmobId": 9987,
-   "group": null,
-   "played": 12,
-   "won": 5,
-   "drawn": 3,
-   "lost": 4,
-   "goals": "21-15",
-   "gd": 6,
-   "pts": 18
-  },
-  {
-   "rank": 7,
    "team": "Standard",
    "fotmobName": "Standard Liège",
    "fotmobId": 9985,
    "group": null,
-   "played": 12,
-   "won": 5,
+   "played": 13,
+   "won": 6,
    "drawn": 3,
    "lost": 4,
-   "goals": "20-17",
-   "gd": 3,
-   "pts": 18
+   "goals": "23-18",
+   "gd": 5,
+   "pts": 21
+  },
+  {
+   "rank": 7,
+   "team": "Genk",
+   "fotmobName": "Genk",
+   "fotmobId": 9987,
+   "group": null,
+   "played": 13,
+   "won": 5,
+   "drawn": 4,
+   "lost": 4,
+   "goals": "24-18",
+   "gd": 6,
+   "pts": 19
   },
   {
    "rank": 8,
@@ -109,109 +109,109 @@
    "fotmobName": "Lommel",
    "fotmobId": 6702,
    "group": null,
-   "played": 12,
+   "played": 13,
    "won": 4,
    "drawn": 4,
-   "lost": 4,
-   "goals": "16-15",
-   "gd": 1,
+   "lost": 5,
+   "goals": "16-16",
+   "gd": 0,
    "pts": 16
   },
   {
    "rank": 9,
-   "team": "Oud-Heverlee Leuven",
-   "fotmobName": "OH Leuven",
-   "fotmobId": 1773,
+   "team": "Cercle Brugge",
+   "fotmobName": "Cercle Brugge",
+   "fotmobId": 9984,
    "group": null,
    "played": 13,
    "won": 4,
    "drawn": 3,
    "lost": 6,
-   "goals": "13-18",
+   "goals": "18-23",
    "gd": -5,
    "pts": 15
   },
   {
    "rank": 10,
-   "team": "Westerlo",
-   "fotmobName": "Westerlo",
-   "fotmobId": 10001,
-   "group": null,
-   "played": 12,
-   "won": 4,
-   "drawn": 2,
-   "lost": 6,
-   "goals": "26-31",
-   "gd": -5,
-   "pts": 14
-  },
-  {
-   "rank": 11,
-   "team": "Beveren",
-   "fotmobName": "SK Beveren",
-   "fotmobId": 8475,
-   "group": null,
-   "played": 12,
-   "won": 4,
-   "drawn": 1,
-   "lost": 7,
-   "goals": "14-23",
-   "gd": -9,
-   "pts": 13
-  },
-  {
-   "rank": 12,
-   "team": "St Truiden",
-   "fotmobName": "St.Truiden",
-   "fotmobId": 9997,
-   "group": null,
-   "played": 12,
-   "won": 3,
-   "drawn": 3,
-   "lost": 6,
-   "goals": "24-24",
-   "gd": 0,
-   "pts": 12
-  },
-  {
-   "rank": 13,
-   "team": "Antwerp",
-   "fotmobName": "Royal Antwerp",
-   "fotmobId": 9988,
-   "group": null,
-   "played": 12,
-   "won": 3,
-   "drawn": 3,
-   "lost": 6,
-   "goals": "20-26",
-   "gd": -6,
-   "pts": 12
-  },
-  {
-   "rank": 14,
-   "team": "Cercle Brugge",
-   "fotmobName": "Cercle Brugge",
-   "fotmobId": 9984,
-   "group": null,
-   "played": 12,
-   "won": 3,
-   "drawn": 3,
-   "lost": 6,
-   "goals": "15-22",
-   "gd": -7,
-   "pts": 12
-  },
-  {
-   "rank": 15,
    "team": "Waregem",
    "fotmobName": "Zulte Waregem",
    "fotmobId": 10000,
    "group": null,
-   "played": 12,
-   "won": 3,
+   "played": 13,
+   "won": 4,
    "drawn": 3,
    "lost": 6,
-   "goals": "15-22",
+   "goals": "16-22",
+   "gd": -6,
+   "pts": 15
+  },
+  {
+   "rank": 11,
+   "team": "Westerlo",
+   "fotmobName": "Westerlo",
+   "fotmobId": 10001,
+   "group": null,
+   "played": 13,
+   "won": 4,
+   "drawn": 2,
+   "lost": 7,
+   "goals": "26-33",
+   "gd": -7,
+   "pts": 14
+  },
+  {
+   "rank": 12,
+   "team": "Beveren",
+   "fotmobName": "SK Beveren",
+   "fotmobId": 8475,
+   "group": null,
+   "played": 13,
+   "won": 4,
+   "drawn": 2,
+   "lost": 7,
+   "goals": "14-23",
+   "gd": -9,
+   "pts": 14
+  },
+  {
+   "rank": 13,
+   "team": "St Truiden",
+   "fotmobName": "St.Truiden",
+   "fotmobId": 9997,
+   "group": null,
+   "played": 13,
+   "won": 3,
+   "drawn": 4,
+   "lost": 6,
+   "goals": "27-27",
+   "gd": 0,
+   "pts": 13
+  },
+  {
+   "rank": 14,
+   "team": "Oud-Heverlee Leuven",
+   "fotmobName": "OH Leuven",
+   "fotmobId": 1773,
+   "group": null,
+   "played": 13,
+   "won": 3,
+   "drawn": 4,
+   "lost": 6,
+   "goals": "14-20",
+   "gd": -6,
+   "pts": 13
+  },
+  {
+   "rank": 15,
+   "team": "Antwerp",
+   "fotmobName": "Royal Antwerp",
+   "fotmobId": 9988,
+   "group": null,
+   "played": 13,
+   "won": 3,
+   "drawn": 3,
+   "lost": 7,
+   "goals": "20-27",
    "gd": -7,
    "pts": 12
   },
@@ -221,12 +221,12 @@
    "fotmobName": "KV Mechelen",
    "fotmobId": 8203,
    "group": null,
-   "played": 12,
+   "played": 13,
    "won": 3,
    "drawn": 3,
-   "lost": 6,
-   "goals": "14-25",
-   "gd": -11,
+   "lost": 7,
+   "goals": "15-28",
+   "gd": -13,
    "pts": 12
   },
   {
@@ -235,13 +235,13 @@
    "fotmobName": "RAAL La Louvière",
    "fotmobId": 1218969,
    "group": null,
-   "played": 12,
-   "won": 2,
+   "played": 13,
+   "won": 3,
    "drawn": 1,
    "lost": 9,
-   "goals": "13-27",
-   "gd": -14,
-   "pts": 7
+   "goals": "15-27",
+   "gd": -12,
+   "pts": 10
   },
   {
    "rank": 18,
@@ -251,11 +251,11 @@
    "group": null,
    "played": 13,
    "won": 1,
-   "drawn": 1,
-   "lost": 11,
-   "goals": "4-25",
-   "gd": -21,
-   "pts": 4
+   "drawn": 2,
+   "lost": 10,
+   "goals": "6-26",
+   "gd": -20,
+   "pts": 5
   }
  ],
  "tableHistory": {
@@ -1665,6 +1665,134 @@
     13,
     4,
     -21
+   ]
+  ],
+  "2026-12-04": [
+   [
+    "St. Gilloise",
+    1,
+    13,
+    35,
+    26
+   ],
+   [
+    "Club Brugge",
+    2,
+    13,
+    31,
+    20
+   ],
+   [
+    "Charleroi",
+    3,
+    13,
+    29,
+    13
+   ],
+   [
+    "Gent",
+    4,
+    13,
+    28,
+    11
+   ],
+   [
+    "Anderlecht",
+    5,
+    13,
+    25,
+    4
+   ],
+   [
+    "Standard",
+    6,
+    13,
+    21,
+    5
+   ],
+   [
+    "Genk",
+    7,
+    13,
+    19,
+    6
+   ],
+   [
+    "Lommel SK",
+    8,
+    13,
+    16,
+    0
+   ],
+   [
+    "Cercle Brugge",
+    9,
+    13,
+    15,
+    -5
+   ],
+   [
+    "Waregem",
+    10,
+    13,
+    15,
+    -6
+   ],
+   [
+    "Westerlo",
+    11,
+    13,
+    14,
+    -7
+   ],
+   [
+    "Beveren",
+    12,
+    13,
+    14,
+    -9
+   ],
+   [
+    "St Truiden",
+    13,
+    13,
+    13,
+    0
+   ],
+   [
+    "Oud-Heverlee Leuven",
+    14,
+    13,
+    13,
+    -6
+   ],
+   [
+    "Antwerp",
+    15,
+    13,
+    12,
+    -7
+   ],
+   [
+    "Mechelen",
+    16,
+    13,
+    12,
+    -13
+   ],
+   [
+    "RAAL La Louviere",
+    17,
+    13,
+    10,
+    -12
+   ],
+   [
+    "Kortrijk",
+    18,
+    13,
+    5,
+    -20
    ]
   ]
  }

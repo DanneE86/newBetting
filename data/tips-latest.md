@@ -1,6 +1,6 @@
 # Betting-tips (1X2 / BTTS / O-U 2.5)
 
-Uppdaterad: 2026-12-04T12:02:55.1732251+01:00
+Uppdaterad: 2026-12-04T15:01:49.8371967+01:00
 
 ## Modelltraffsakerhet (2026/27, rolling backtest)
 - **1X2:** 48.4% (3135/6474)
@@ -297,7 +297,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-05 Andorra vs Oviedo (LL2) | O/U 2.5 | UNDER 2.5 | 1.85 | Ej varde | 2.04 | 500 kr -> +425 kr (1:0.85, EV -33 kr) | 50.5% / 54.0% | - |
 | 2026-12-05 Sabadell vs Eibar (LL2) | 1X2 | X | 3.25 | Ej varde | 3.47 | 500 kr -> +1125 kr (1:2.25, EV -16 kr) | 29.8% / 30.8% | - |
 | 2026-12-05 Sabadell vs Eibar (LL2) | O/U 2.5 | UNDER 2.5 | 1.66 | Ej varde | 1.83 | 500 kr -> +330 kr (1:0.66, EV -21 kr) | 57.6% / 60.2% | - |
-| 2026-12-05 Cesena vs Carrarese (SB) | 1X2 | X | 3.3 | **VARDE** | 3 | 500 kr -> +1150 kr (1:2.3, EV +68 kr) | 34.4% / 30.3% | - |
+| 2026-12-05 Cesena vs Carrarese (SB) | 1X2 | X | 3.3 | **VARDE** | 3.26 | 500 kr -> +1150 kr (1:2.3, EV +21 kr) | 31.6% / 30.3% | - |
 | 2026-12-05 Cesena vs Carrarese (SB) | O/U 2.5 | UNDER 2.5 | 1.76 | Ej varde | 1.97 | 500 kr -> +380 kr (1:0.76, EV -29 kr) | 53.5% / 56.8% | - |
 | 2026-12-05 Tenerife vs Eldense (LL2) | 1X2 | 2 | 3.75 | Ej varde | 4.56 | 500 kr -> +1375 kr (1:2.75, EV -76 kr) | 22.6% / 26.7% | X @ 3.25 |
 | 2026-12-05 Tenerife vs Eldense (LL2) | O/U 2.5 | UNDER 2.5 | 1.61 | Ej varde | 1.8 | 500 kr -> +305 kr (1:0.61, EV -28 kr) | 58.6% / 62.1% | - |
@@ -309,11 +309,11 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-05 Olympiakos vs AEK (GR) | O/U 2.5 | UNDER 2.5 | 1.7 | Ej varde | 1.95 | 500 kr -> +350 kr (1:0.7, EV -41 kr) | 54.0% / 58.8% | - |
 | 2026-12-05 Peterboro vs Oxford (EL1) | 1X2 | 2 | 2.48 | Ej varde | 2.51 | 500 kr -> +740 kr (1:1.48, EV +10 kr) | 41.1% / 40.3% | - |
 | 2026-12-05 Peterboro vs Oxford (EL1) | O/U 2.5 | OVER 2.5 | 1.53 | Ej varde | 1.74 | 500 kr -> +265 kr (1:0.53, EV -37 kr) | 60.5% / 65.4% | - |
-| 2026-12-05 Mantova vs Ascoli (SB) | 1X2 | 1 | 2.08 | Ej varde | 2.18 | 500 kr -> +540 kr (1:1.08, EV -7 kr) | 47.4% / 48.1% | - |
+| 2026-12-05 Mantova vs Ascoli (SB) | 1X2 | 1 | 2.08 | Ej varde | 2.16 | 500 kr -> +540 kr (1:1.08, EV -3 kr) | 47.7% / 48.1% | - |
 | 2026-12-05 Mantova vs Ascoli (SB) | O/U 2.5 | OVER 2.5 | 1.7 | Ej varde | 1.87 | 500 kr -> +350 kr (1:0.7, EV -21 kr) | 56.4% / 58.8% | - |
-| 2026-12-05 Karlsruhe vs Holstein Kiel (BL2) | 1X2 | 1 | 2.7 | Ej varde | 2.9 | 500 kr -> +850 kr (1:1.7, EV -19 kr) | 35.6% / 37.0% | - |
+| 2026-12-05 Karlsruhe vs Holstein Kiel (BL2) | 1X2 | 1 | 2.7 | Ej varde | 2.95 | 500 kr -> +850 kr (1:1.7, EV -28 kr) | 35.0% / 37.0% | - |
 | 2026-12-05 Karlsruhe vs Holstein Kiel (BL2) | O/U 2.5 | OVER 2.5 | 1.58 | Ej varde | 1.77 | 500 kr -> +290 kr (1:0.58, EV -29 kr) | 59.6% / 63.3% | - |
-| 2026-12-05 Kaiserslautern vs Greuther Furth (BL2) | 1X2 | 1 | 1.88 | Ej varde | 2.08 | 500 kr -> +440 kr (1:0.88, EV -34 kr) | 49.6% / 53.2% | - |
+| 2026-12-05 Kaiserslautern vs Greuther Furth (BL2) | 1X2 | 1 | 1.88 | Ej varde | 2.07 | 500 kr -> +440 kr (1:0.88, EV -32 kr) | 49.8% / 53.2% | - |
 | 2026-12-05 Kaiserslautern vs Greuther Furth (BL2) | O/U 2.5 | OVER 2.5 | 1.68 | Ej varde | 1.84 | 500 kr -> +340 kr (1:0.68, EV -20 kr) | 57.1% / 59.5% | - |
 | 2026-12-05 Aalesund vs Bodo/Glimt (NO) | 1X2 | 2 | 1.24 | Ej varde | 1.35 | 500 kr -> +120 kr (1:0.24, EV -25 kr) | 76.6% / 80.7% | - |
 | 2026-12-05 Aalesund vs Bodo/Glimt (NO) | O/U 2.5 | OVER 2.5 | 1.18 | Ej varde | 1.34 | 500 kr -> +90 kr (1:0.18, EV -24 kr) | 80.7% / 84.8% | - |
@@ -321,25 +321,25 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-05 Hannover vs Hertha (BL2) | O/U 2.5 | OVER 2.5 | 1.58 | Ej varde | 1.85 | 500 kr -> +290 kr (1:0.58, EV -39 kr) | 58.4% / 63.3% | - |
 | 2026-12-05 Padova vs Vicenza (SB) | 1X2 | 1 | 2.35 | Ej varde | 2.7 | 500 kr -> +675 kr (1:1.35, EV -52 kr) | 38.1% / 42.5% | X @ 3.35 |
 | 2026-12-05 Padova vs Vicenza (SB) | O/U 2.5 | UNDER 2.5 | 1.8 | Ej varde | 1.94 | 500 kr -> +400 kr (1:0.8, EV -22 kr) | 53.1% / 55.6% | - |
-| 2026-12-05 Modena vs Arezzo (SB) | 1X2 | 1 | 1.42 | Ej varde | 1.49 | 500 kr -> +210 kr (1:0.42, EV -6 kr) | 69.6% / 70.4% | - |
+| 2026-12-05 Modena vs Arezzo (SB) | 1X2 | 1 | 1.42 | Ej varde | 1.52 | 500 kr -> +210 kr (1:0.42, EV -18 kr) | 67.9% / 70.4% | - |
 | 2026-12-05 Modena vs Arezzo (SB) | O/U 2.5 | OVER 2.5 | 1.71 | Ej varde | 1.91 | 500 kr -> +355 kr (1:0.71, EV -29 kr) | 55.1% / 58.5% | - |
 | 2026-12-05 Nurnberg vs Bochum (BL2) | 1X2 | 1 | 2.08 | Ej varde | 2.28 | 500 kr -> +540 kr (1:1.08, EV -29 kr) | 45.3% / 48.1% | - |
 | 2026-12-05 Nurnberg vs Bochum (BL2) | O/U 2.5 | OVER 2.5 | 1.62 | Ej varde | 1.83 | 500 kr -> +310 kr (1:0.62, EV -34 kr) | 57.5% / 61.7% | - |
 | 2026-12-05 Juve Stabia vs Benevento (SB) | 1X2 | X | 3.4 | **VARDE** | 3.31 | 500 kr -> +1200 kr (1:2.4, EV +30 kr) | 31.2% / 29.4% | - |
 | 2026-12-05 Juve Stabia vs Benevento (SB) | O/U 2.5 | UNDER 2.5 | 1.87 | Ej varde | 1.98 | 500 kr -> +435 kr (1:0.87, EV -13 kr) | 52.1% / 53.5% | - |
-| 2026-12-05 Sociedad B vs Leganes (LL2) | 1X2 | 1 | 2.3 | Ej varde | 2.42 | 500 kr -> +650 kr (1:1.3, EV -9 kr) | 42.7% / 43.5% | - |
+| 2026-12-05 Sociedad B vs Leganes (LL2) | 1X2 | 1 | 2.3 | Ej varde | 2.49 | 500 kr -> +650 kr (1:1.3, EV -23 kr) | 41.5% / 43.5% | - |
 | 2026-12-05 Sociedad B vs Leganes (LL2) | O/U 2.5 | OVER 2.5 | 1.85 | Ej varde | 1.99 | 500 kr -> +425 kr (1:0.85, EV -11 kr) | 52.9% / 54.0% | - |
-| 2026-12-05 Bolton vs Blackburn (CH) | 1X2 | 1 | 2.45 | Ej varde | 2.52 | 500 kr -> +725 kr (1:1.45, EV +1 kr) | 40.9% / 40.8% | - |
+| 2026-12-05 Bolton vs Blackburn (CH) | 1X2 | 1 | 2.45 | Ej varde | 2.54 | 500 kr -> +725 kr (1:1.45, EV -2 kr) | 40.6% / 40.8% | - |
 | 2026-12-05 Bolton vs Blackburn (CH) | O/U 2.5 | OVER 2.5 | 1.7 | Ej varde | 1.89 | 500 kr -> +350 kr (1:0.7, EV -26 kr) | 55.7% / 58.8% | - |
-| 2026-12-05 Bristol City vs Bristol City (CH) | 1X2 | 1 | 2.8 | Ej varde | 2.92 | 500 kr -> +900 kr (1:1.8, EV -5 kr) | 35.4% / 35.7% | - |
+| 2026-12-05 Bristol City vs Bristol City (CH) | 1X2 | 1 | 2.8 | Ej varde | 2.94 | 500 kr -> +900 kr (1:1.8, EV -8 kr) | 35.1% / 35.7% | - |
 | 2026-12-05 Bristol City vs Bristol City (CH) | O/U 2.5 | OVER 2.5 | 1.89 | Ej varde | 2.03 | 500 kr -> +445 kr (1:0.89, EV -19 kr) | 50.9% / 52.9% | - |
-| 2026-12-05 Chelsea vs Liverpool (PL) | 1X2 | 2 | 2.08 | Ej varde | 2.18 | 500 kr -> +540 kr (1:1.08, EV -8 kr) | 47.3% / 48.1% | - |
+| 2026-12-05 Chelsea vs Liverpool (PL) | 1X2 | 2 | 2.08 | Ej varde | 2.2 | 500 kr -> +540 kr (1:1.08, EV -13 kr) | 46.9% / 48.1% | - |
 | 2026-12-05 Chelsea vs Liverpool (PL) | O/U 2.5 | UNDER 2.5 | 2.6 | Ej varde | 2.94 | 500 kr -> +800 kr (1:1.6, EV -22 kr) | 36.8% / 38.5% | - |
-| 2026-12-05 Watford vs Millwall (CH) | 1X2 | 2 | 2.4 | Ej varde | 2.49 | 500 kr -> +700 kr (1:1.4, EV -3 kr) | 41.4% / 41.7% | - |
+| 2026-12-05 Watford vs Millwall (CH) | 1X2 | 2 | 2.4 | Ej varde | 2.52 | 500 kr -> +700 kr (1:1.4, EV -8 kr) | 41.0% / 41.7% | - |
 | 2026-12-05 Watford vs Millwall (CH) | O/U 2.5 | OVER 2.5 | 1.85 | Ej varde | 1.98 | 500 kr -> +425 kr (1:0.85, EV -17 kr) | 52.2% / 54.0% | - |
-| 2026-12-05 Middlesbrough vs Derby (CH) | 1X2 | 1 | 1.26 | Ej varde | 1.35 | 500 kr -> +130 kr (1:0.26, EV -18 kr) | 76.6% / 79.4% | - |
+| 2026-12-05 Middlesbrough vs Derby (CH) | 1X2 | 1 | 1.26 | Ej varde | 1.36 | 500 kr -> +130 kr (1:0.26, EV -20 kr) | 76.3% / 79.4% | - |
 | 2026-12-05 Middlesbrough vs Derby (CH) | O/U 2.5 | OVER 2.5 | 1.44 | Ej varde | 1.64 | 500 kr -> +220 kr (1:0.44, EV -25 kr) | 65.9% / 69.4% | - |
-| 2026-12-05 Bristol City vs Swansea (CH) | 1X2 | 1 | 2.8 | Ej varde | 2.92 | 500 kr -> +900 kr (1:1.8, EV -5 kr) | 35.4% / 35.7% | - |
+| 2026-12-05 Bristol City vs Swansea (CH) | 1X2 | 1 | 2.8 | Ej varde | 2.94 | 500 kr -> +900 kr (1:1.8, EV -8 kr) | 35.1% / 35.7% | - |
 | 2026-12-05 Bristol City vs Swansea (CH) | O/U 2.5 | OVER 2.5 | 1.89 | Ej varde | 2.03 | 500 kr -> +445 kr (1:0.89, EV -19 kr) | 50.9% / 52.9% | - |
 | 2026-12-05 Portsmouth vs West Brom (CH) | 1X2 | 2 | 2.38 | Ej varde | 2.44 | 500 kr -> +690 kr (1:1.38, EV +3 kr) | 42.3% / 42.0% | - |
 | 2026-12-05 Portsmouth vs West Brom (CH) | O/U 2.5 | UNDER 2.5 | 1.74 | Ej varde | 1.94 | 500 kr -> +370 kr (1:0.74, EV -28 kr) | 54.2% / 57.5% | - |
@@ -377,7 +377,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-06 Darmstadt vs Braunschweig (BL2) | O/U 2.5 | OVER 2.5 | 1.62 | Ej varde | 1.83 | 500 kr -> +310 kr (1:0.62, EV -33 kr) | 57.6% / 61.7% | - |
 | 2026-12-06 Verona vs Palermo (SB) | 1X2 | 2 | 3 | Ej varde | 3.38 | 500 kr -> +1000 kr (1:2, EV -42 kr) | 30.5% / 33.3% | X @ 3.5 |
 | 2026-12-06 Verona vs Palermo (SB) | O/U 2.5 | OVER 2.5 | 1.72 | Ej varde | 1.93 | 500 kr -> +360 kr (1:0.72, EV -31 kr) | 54.6% / 58.1% | - |
-| 2026-12-06 Santander vs La Coruna (LL) | 1X2 | 1 | 2.4 | Ej varde | 2.53 | 500 kr -> +700 kr (1:1.4, EV -11 kr) | 40.7% / 41.7% | - |
+| 2026-12-06 Santander vs La Coruna (LL) | 1X2 | 1 | 2.4 | Ej varde | 2.57 | 500 kr -> +700 kr (1:1.4, EV -17 kr) | 40.2% / 41.7% | - |
 | 2026-12-06 Santander vs La Coruna (LL) | O/U 2.5 | OVER 2.5 | 1.53 | Ej varde | 1.7 | 500 kr -> +265 kr (1:0.53, EV -26 kr) | 62.0% / 65.4% | - |
 | 2026-12-06 Cremonese vs Catanzaro (SB) | 1X2 | 1 | 1.73 | Ej varde | 1.88 | 500 kr -> +365 kr (1:0.73, EV -24 kr) | 55.0% / 57.8% | - |
 | 2026-12-06 Cremonese vs Catanzaro (SB) | O/U 2.5 | OVER 2.5 | 1.78 | Ej varde | 1.97 | 500 kr -> +390 kr (1:0.78, EV -34 kr) | 52.3% / 56.2% | - |
@@ -485,7 +485,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-06 Estoril vs Guimaraes (PT) | O/U 2.5 | OVER 2.5 | 1.76 | Ej varde | 1.96 | 500 kr -> +380 kr (1:0.76, EV -26 kr) | 53.8% / 56.8% | - |
 | 2026-12-06 Rio Ave vs Casa Pia (PT) | 1X2 | 1 | 2.22 | Ej varde | 2.43 | 500 kr -> +610 kr (1:1.22, EV -29 kr) | 42.5% / 45.1% | - |
 | 2026-12-06 Rio Ave vs Casa Pia (PT) | O/U 2.5 | UNDER 2.5 | 1.75 | Ej varde | 1.96 | 500 kr -> +375 kr (1:0.75, EV -30 kr) | 53.7% / 57.1% | - |
-| 2026-12-06 Monza vs Como (SA) | 1X2 | 2 | 1.44 | **VARDE** | 1.43 | 500 kr -> +220 kr (1:0.44, EV +21 kr) | 72.4% / 69.4% | - |
+| 2026-12-06 Monza vs Como (SA) | 1X2 | 2 | 1.44 | Ej varde | 1.53 | 500 kr -> +220 kr (1:0.44, EV -13 kr) | 67.6% / 69.4% | - |
 | 2026-12-06 Monza vs Como (SA) | O/U 2.5 | OVER 2.5 | 1.51 | Ej varde | 1.71 | 500 kr -> +255 kr (1:0.51, EV -23 kr) | 63.2% / 66.2% | - |
 | 2026-12-06 Venezia vs Sassuolo (SA) | 1X2 | 1 | 2.35 | Ej varde | 2.55 | 500 kr -> +675 kr (1:1.35, EV -25 kr) | 40.4% / 42.5% | X @ 3.65 |
 | 2026-12-06 Venezia vs Sassuolo (SA) | O/U 2.5 | OVER 2.5 | 1.81 | Ej varde | 1.93 | 500 kr -> +405 kr (1:0.81, EV -6 kr) | 54.6% / 55.3% | - |

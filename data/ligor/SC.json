@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T20:51:08.390Z",
+ "updatedAt": "2026-12-04T13:06:04.991Z",
  "league": "SC",
  "fotmobId": 64,
  "name": "Premiership",
@@ -7,100 +7,100 @@
  "table": [
   {
    "rank": 1,
-   "team": "Celtic",
-   "fotmobName": "Celtic",
-   "fotmobId": 9925,
-   "group": null,
-   "played": 14,
-   "won": 11,
-   "drawn": 1,
-   "lost": 2,
-   "goals": "32-11",
-   "gd": 21,
-   "pts": 34
-  },
-  {
-   "rank": 2,
    "team": "Rangers",
    "fotmobName": "Rangers",
    "fotmobId": 8548,
    "group": null,
-   "played": 14,
-   "won": 10,
+   "played": 16,
+   "won": 12,
    "drawn": 3,
    "lost": 1,
-   "goals": "26-12",
-   "gd": 14,
-   "pts": 33
+   "goals": "31-13",
+   "gd": 18,
+   "pts": 39
+  },
+  {
+   "rank": 2,
+   "team": "Celtic",
+   "fotmobName": "Celtic",
+   "fotmobId": 9925,
+   "group": null,
+   "played": 16,
+   "won": 12,
+   "drawn": 1,
+   "lost": 3,
+   "goals": "36-15",
+   "gd": 21,
+   "pts": 37
   },
   {
    "rank": 3,
-   "team": "Falkirk",
-   "fotmobName": "Falkirk",
-   "fotmobId": 8596,
-   "group": null,
-   "played": 14,
-   "won": 7,
-   "drawn": 3,
-   "lost": 4,
-   "goals": "22-15",
-   "gd": 7,
-   "pts": 24
-  },
-  {
-   "rank": 4,
    "team": "Hearts",
    "fotmobName": "Heart of Midlothian",
    "fotmobId": 9860,
    "group": null,
-   "played": 13,
-   "won": 7,
+   "played": 15,
+   "won": 9,
    "drawn": 2,
    "lost": 4,
-   "goals": "34-22",
-   "gd": 12,
-   "pts": 23
+   "goals": "41-24",
+   "gd": 17,
+   "pts": 29
+  },
+  {
+   "rank": 4,
+   "team": "Falkirk",
+   "fotmobName": "Falkirk",
+   "fotmobId": 8596,
+   "group": null,
+   "played": 16,
+   "won": 7,
+   "drawn": 4,
+   "lost": 5,
+   "goals": "24-18",
+   "gd": 6,
+   "pts": 25
   },
   {
    "rank": 5,
-   "team": "Dundee United",
-   "fotmobName": "Dundee United",
-   "fotmobId": 9938,
-   "group": null,
-   "played": 13,
-   "won": 5,
-   "drawn": 5,
-   "lost": 3,
-   "goals": "21-17",
-   "gd": 4,
-   "pts": 20
-  },
-  {
-   "rank": 6,
    "team": "St Johnstone",
    "fotmobName": "St. Johnstone",
    "fotmobId": 8467,
    "group": null,
-   "played": 14,
-   "won": 4,
+   "played": 16,
+   "won": 5,
+   "drawn": 5,
+   "lost": 6,
+   "goals": "26-28",
+   "gd": -2,
+   "pts": 20
+  },
+  {
+   "rank": 6,
+   "team": "Dundee United",
+   "fotmobName": "Dundee United",
+   "fotmobId": 9938,
+   "group": null,
+   "played": 15,
+   "won": 5,
    "drawn": 5,
    "lost": 5,
-   "goals": "18-22",
+   "goals": "23-27",
    "gd": -4,
-   "pts": 17
+   "pts": 20
   },
   {
    "rank": 7,
-   "team": "Dundee",
-   "fotmobName": "Dundee FC",
-   "fotmobId": 8284,
+   "team": "Motherwell",
+   "fotmobName": "Motherwell",
+   "fotmobId": 9927,
    "group": null,
-   "played": 14,
-   "won": 5,
-   "drawn": 2,
+   "played": 16,
+   "won": 4,
+   "drawn": 5,
    "lost": 7,
-   "goals": "19-25",
-   "gd": -6,
+   "goals": "20-24",
+   "gd": -4,
    "pts": 17
   },
   {
@@ -109,13 +109,13 @@
    "fotmobName": "Aberdeen",
    "fotmobId": 8485,
    "group": null,
-   "played": 14,
-   "won": 4,
+   "played": 16,
+   "won": 5,
    "drawn": 2,
-   "lost": 8,
-   "goals": "18-23",
-   "gd": -5,
-   "pts": 14
+   "lost": 9,
+   "goals": "21-27",
+   "gd": -6,
+   "pts": 17
   },
   {
    "rank": 9,
@@ -123,41 +123,41 @@
    "fotmobName": "Hibernian",
    "fotmobId": 10251,
    "group": null,
-   "played": 14,
-   "won": 4,
+   "played": 16,
+   "won": 5,
    "drawn": 2,
-   "lost": 8,
-   "goals": "17-22",
-   "gd": -5,
-   "pts": 14
+   "lost": 9,
+   "goals": "19-26",
+   "gd": -7,
+   "pts": 17
   },
   {
    "rank": 10,
+   "team": "Dundee",
+   "fotmobName": "Dundee FC",
+   "fotmobId": 8284,
+   "group": null,
+   "played": 16,
+   "won": 5,
+   "drawn": 2,
+   "lost": 9,
+   "goals": "20-30",
+   "gd": -10,
+   "pts": 17
+  },
+  {
+   "rank": 11,
    "team": "St Mirren",
    "fotmobName": "St. Mirren",
    "fotmobId": 9800,
    "group": null,
-   "played": 14,
-   "won": 4,
+   "played": 16,
+   "won": 5,
    "drawn": 2,
-   "lost": 8,
-   "goals": "13-26",
+   "lost": 9,
+   "goals": "18-31",
    "gd": -13,
-   "pts": 14
-  },
-  {
-   "rank": 11,
-   "team": "Motherwell",
-   "fotmobName": "Motherwell",
-   "fotmobId": 9927,
-   "group": null,
-   "played": 14,
-   "won": 3,
-   "drawn": 4,
-   "lost": 7,
-   "goals": "16-23",
-   "gd": -7,
-   "pts": 13
+   "pts": 17
   },
   {
    "rank": 12,
@@ -165,13 +165,13 @@
    "fotmobName": "Kilmarnock",
    "fotmobId": 8597,
    "group": null,
-   "played": 14,
-   "won": 2,
+   "played": 16,
+   "won": 3,
    "drawn": 3,
-   "lost": 9,
-   "goals": "15-33",
-   "gd": -18,
-   "pts": 9
+   "lost": 10,
+   "goals": "20-36",
+   "gd": -16,
+   "pts": 12
   }
  ],
  "tableHistory": {
@@ -1291,6 +1291,92 @@
     14,
     9,
     -18
+   ]
+  ],
+  "2026-12-04": [
+   [
+    "Rangers",
+    1,
+    16,
+    39,
+    18
+   ],
+   [
+    "Celtic",
+    2,
+    16,
+    37,
+    21
+   ],
+   [
+    "Hearts",
+    3,
+    15,
+    29,
+    17
+   ],
+   [
+    "Falkirk",
+    4,
+    16,
+    25,
+    6
+   ],
+   [
+    "St Johnstone",
+    5,
+    16,
+    20,
+    -2
+   ],
+   [
+    "Dundee United",
+    6,
+    15,
+    20,
+    -4
+   ],
+   [
+    "Motherwell",
+    7,
+    16,
+    17,
+    -4
+   ],
+   [
+    "Aberdeen",
+    8,
+    16,
+    17,
+    -6
+   ],
+   [
+    "Hibernian",
+    9,
+    16,
+    17,
+    -7
+   ],
+   [
+    "Dundee",
+    10,
+    16,
+    17,
+    -10
+   ],
+   [
+    "St Mirren",
+    11,
+    16,
+    17,
+    -13
+   ],
+   [
+    "Kilmarnock",
+    12,
+    16,
+    12,
+    -16
    ]
   ]
  }

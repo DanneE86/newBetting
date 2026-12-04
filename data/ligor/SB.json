@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T20:51:08.390Z",
+ "updatedAt": "2026-12-04T13:06:04.991Z",
  "league": "SB",
  "fotmobId": 86,
  "name": "Serie B",
@@ -11,13 +11,13 @@
    "fotmobName": "Palermo",
    "fotmobId": 8540,
    "group": null,
-   "played": 13,
-   "won": 9,
+   "played": 14,
+   "won": 10,
    "drawn": 3,
    "lost": 1,
-   "goals": "30-17",
-   "gd": 13,
-   "pts": 30
+   "goals": "33-17",
+   "gd": 16,
+   "pts": 33
   },
   {
    "rank": 2,
@@ -25,55 +25,55 @@
    "fotmobName": "Modena",
    "fotmobId": 9887,
    "group": null,
-   "played": 13,
-   "won": 8,
+   "played": 14,
+   "won": 9,
    "drawn": 3,
    "lost": 2,
-   "goals": "23-11",
-   "gd": 12,
-   "pts": 27
+   "goals": "26-11",
+   "gd": 15,
+   "pts": 30
   },
   {
    "rank": 3,
-   "team": "Avellino",
-   "fotmobName": "Avellino",
-   "fotmobId": 6722,
-   "group": null,
-   "played": 13,
-   "won": 6,
-   "drawn": 4,
-   "lost": 3,
-   "goals": "21-12",
-   "gd": 9,
-   "pts": 22
-  },
-  {
-   "rank": 4,
    "team": "Mantova",
    "fotmobName": "Mantova",
    "fotmobId": 9889,
    "group": null,
-   "played": 13,
-   "won": 6,
+   "played": 14,
+   "won": 7,
    "drawn": 4,
    "lost": 3,
-   "goals": "19-15",
-   "gd": 4,
-   "pts": 22
+   "goals": "21-15",
+   "gd": 6,
+   "pts": 25
   },
   {
-   "rank": 5,
+   "rank": 4,
    "team": "Ascoli",
    "fotmobName": "Ascoli",
    "fotmobId": 8522,
    "group": null,
-   "played": 13,
-   "won": 5,
+   "played": 14,
+   "won": 6,
    "drawn": 6,
    "lost": 2,
-   "goals": "20-14",
-   "gd": 6,
-   "pts": 21
+   "goals": "22-14",
+   "gd": 8,
+   "pts": 24
+  },
+  {
+   "rank": 5,
+   "team": "Avellino",
+   "fotmobName": "Avellino",
+   "fotmobId": 6722,
+   "group": null,
+   "played": 14,
+   "won": 6,
+   "drawn": 4,
+   "lost": 4,
+   "goals": "22-14",
+   "gd": 8,
+   "pts": 22
   },
   {
    "rank": 6,
@@ -81,13 +81,13 @@
    "fotmobName": "Cesena",
    "fotmobId": 584022,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 5,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 2,
-   "goals": "19-15",
+   "goals": "20-16",
    "gd": 4,
-   "pts": 21
+   "pts": 22
   },
   {
    "rank": 7,
@@ -95,12 +95,12 @@
    "fotmobName": "Pisa",
    "fotmobId": 6479,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 5,
    "drawn": 5,
-   "lost": 3,
-   "goals": "22-18",
-   "gd": 4,
+   "lost": 4,
+   "goals": "22-19",
+   "gd": 3,
    "pts": 20
   },
   {
@@ -109,152 +109,152 @@
    "fotmobName": "Benevento",
    "fotmobId": 6266,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 5,
    "drawn": 4,
-   "lost": 4,
-   "goals": "21-14",
-   "gd": 7,
+   "lost": 5,
+   "goals": "21-17",
+   "gd": 4,
    "pts": 19
   },
   {
    "rank": 9,
-   "team": "Sudtirol",
-   "fotmobName": "Südtirol",
-   "fotmobId": 189475,
-   "group": null,
-   "played": 13,
-   "won": 4,
-   "drawn": 6,
-   "lost": 3,
-   "goals": "15-16",
-   "gd": -1,
-   "pts": 18
-  },
-  {
-   "rank": 10,
-   "team": "Sampdoria",
-   "fotmobName": "Sampdoria",
-   "fotmobId": 9882,
-   "group": null,
-   "played": 13,
-   "won": 5,
-   "drawn": 2,
-   "lost": 6,
-   "goals": "16-20",
-   "gd": -4,
-   "pts": 17
-  },
-  {
-   "rank": 11,
-   "team": "Verona",
-   "fotmobName": "Hellas Verona",
-   "fotmobId": 9876,
-   "group": null,
-   "played": 13,
-   "won": 4,
-   "drawn": 4,
-   "lost": 5,
-   "goals": "20-17",
-   "gd": 3,
-   "pts": 16
-  },
-  {
-   "rank": 12,
-   "team": "Padova",
-   "fotmobName": "Padova",
-   "fotmobId": 583944,
-   "group": null,
-   "played": 13,
-   "won": 4,
-   "drawn": 4,
-   "lost": 5,
-   "goals": "14-16",
-   "gd": -2,
-   "pts": 16
-  },
-  {
-   "rank": 13,
    "team": "Carrarese",
    "fotmobName": "Carrarese",
    "fotmobId": 6488,
    "group": null,
-   "played": 13,
-   "won": 5,
+   "played": 14,
+   "won": 6,
    "drawn": 1,
    "lost": 7,
-   "goals": "11-14",
-   "gd": -3,
-   "pts": 16
+   "goals": "14-15",
+   "gd": -1,
+   "pts": 19
   },
   {
-   "rank": 14,
+   "rank": 10,
    "team": "Cremonese",
    "fotmobName": "Cremonese",
    "fotmobId": 7801,
    "group": null,
-   "played": 13,
-   "won": 4,
+   "played": 14,
+   "won": 5,
    "drawn": 3,
    "lost": 6,
-   "goals": "14-14",
-   "gd": 0,
-   "pts": 15
+   "goals": "16-15",
+   "gd": 1,
+   "pts": 18
+  },
+  {
+   "rank": 11,
+   "team": "Sudtirol",
+   "fotmobName": "Südtirol",
+   "fotmobId": 189475,
+   "group": null,
+   "played": 14,
+   "won": 4,
+   "drawn": 6,
+   "lost": 4,
+   "goals": "15-18",
+   "gd": -3,
+   "pts": 18
+  },
+  {
+   "rank": 12,
+   "team": "Verona",
+   "fotmobName": "Hellas Verona",
+   "fotmobId": 9876,
+   "group": null,
+   "played": 14,
+   "won": 4,
+   "drawn": 5,
+   "lost": 5,
+   "goals": "22-19",
+   "gd": 3,
+   "pts": 17
+  },
+  {
+   "rank": 13,
+   "team": "Sampdoria",
+   "fotmobName": "Sampdoria",
+   "fotmobId": 9882,
+   "group": null,
+   "played": 14,
+   "won": 5,
+   "drawn": 2,
+   "lost": 7,
+   "goals": "17-22",
+   "gd": -5,
+   "pts": 17
+  },
+  {
+   "rank": 14,
+   "team": "Padova",
+   "fotmobName": "Padova",
+   "fotmobId": 583944,
+   "group": null,
+   "played": 14,
+   "won": 4,
+   "drawn": 4,
+   "lost": 6,
+   "goals": "14-19",
+   "gd": -5,
+   "pts": 16
   },
   {
    "rank": 15,
-   "team": "Virtus Entella",
-   "fotmobName": "Virtus Entella",
-   "fotmobId": 208932,
-   "group": null,
-   "played": 13,
-   "won": 3,
-   "drawn": 4,
-   "lost": 6,
-   "goals": "13-16",
-   "gd": -3,
-   "pts": 13
-  },
-  {
-   "rank": 16,
-   "team": "Juve Stabia",
-   "fotmobName": "Juve Stabia",
-   "fotmobId": 6106,
-   "group": null,
-   "played": 13,
-   "won": 4,
-   "drawn": 4,
-   "lost": 5,
-   "goals": "13-16",
-   "gd": -3,
-   "pts": 12
-  },
-  {
-   "rank": 17,
    "team": "Catanzaro",
    "fotmobName": "Catanzaro",
    "fotmobId": 10168,
    "group": null,
-   "played": 13,
-   "won": 3,
+   "played": 14,
+   "won": 4,
    "drawn": 3,
    "lost": 7,
-   "goals": "17-25",
-   "gd": -8,
-   "pts": 12
+   "goals": "19-26",
+   "gd": -7,
+   "pts": 15
   },
   {
-   "rank": 18,
+   "rank": 16,
    "team": "Arezzo",
    "fotmobName": "Arezzo",
    "fotmobId": 9849,
    "group": null,
-   "played": 13,
-   "won": 3,
+   "played": 14,
+   "won": 4,
    "drawn": 3,
    "lost": 7,
-   "goals": "10-24",
-   "gd": -14,
+   "goals": "11-24",
+   "gd": -13,
+   "pts": 15
+  },
+  {
+   "rank": 17,
+   "team": "Virtus Entella",
+   "fotmobName": "Virtus Entella",
+   "fotmobId": 208932,
+   "group": null,
+   "played": 14,
+   "won": 3,
+   "drawn": 4,
+   "lost": 7,
+   "goals": "13-18",
+   "gd": -5,
+   "pts": 13
+  },
+  {
+   "rank": 18,
+   "team": "Juve Stabia",
+   "fotmobName": "Juve Stabia",
+   "fotmobId": 6106,
+   "group": null,
+   "played": 14,
+   "won": 4,
+   "drawn": 4,
+   "lost": 6,
+   "goals": "14-19",
+   "gd": -5,
    "pts": 12
   },
   {
@@ -263,13 +263,13 @@
    "fotmobName": "Vicenza",
    "fotmobId": 9877,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 2,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 7,
-   "goals": "16-27",
+   "goals": "17-28",
    "gd": -11,
-   "pts": 10
+   "pts": 11
   },
   {
    "rank": 20,
@@ -277,13 +277,13 @@
    "fotmobName": "Empoli",
    "fotmobId": 8534,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 2,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 8,
-   "goals": "12-25",
+   "goals": "14-27",
    "gd": -13,
-   "pts": 9
+   "pts": 10
   }
  ],
  "tableHistory": {
@@ -2556,6 +2556,148 @@
     20,
     13,
     9,
+    -13
+   ]
+  ],
+  "2026-12-04": [
+   [
+    "Palermo",
+    1,
+    14,
+    33,
+    16
+   ],
+   [
+    "Modena",
+    2,
+    14,
+    30,
+    15
+   ],
+   [
+    "Mantova",
+    3,
+    14,
+    25,
+    6
+   ],
+   [
+    "Ascoli",
+    4,
+    14,
+    24,
+    8
+   ],
+   [
+    "Avellino",
+    5,
+    14,
+    22,
+    8
+   ],
+   [
+    "Cesena",
+    6,
+    14,
+    22,
+    4
+   ],
+   [
+    "Pisa",
+    7,
+    14,
+    20,
+    3
+   ],
+   [
+    "Benevento",
+    8,
+    14,
+    19,
+    4
+   ],
+   [
+    "Carrarese",
+    9,
+    14,
+    19,
+    -1
+   ],
+   [
+    "Cremonese",
+    10,
+    14,
+    18,
+    1
+   ],
+   [
+    "Sudtirol",
+    11,
+    14,
+    18,
+    -3
+   ],
+   [
+    "Verona",
+    12,
+    14,
+    17,
+    3
+   ],
+   [
+    "Sampdoria",
+    13,
+    14,
+    17,
+    -5
+   ],
+   [
+    "Padova",
+    14,
+    14,
+    16,
+    -5
+   ],
+   [
+    "Catanzaro",
+    15,
+    14,
+    15,
+    -7
+   ],
+   [
+    "Arezzo",
+    16,
+    14,
+    15,
+    -13
+   ],
+   [
+    "Virtus Entella",
+    17,
+    14,
+    13,
+    -5
+   ],
+   [
+    "Juve Stabia",
+    18,
+    14,
+    12,
+    -5
+   ],
+   [
+    "Vicenza",
+    19,
+    14,
+    11,
+    -11
+   ],
+   [
+    "Empoli",
+    20,
+    14,
+    10,
     -13
    ]
   ]

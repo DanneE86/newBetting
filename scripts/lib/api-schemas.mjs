@@ -14,7 +14,7 @@ export const FM = 'https://www.fotmob.com/api/data';
 export const fotmobSchemas = {
   leagues: z.object({
     details: z.object({ id, name: z.string(), selectedSeason: z.string().optional() }),
-    table: z.array(z.object({ data: z.object({}).optional() })).optional(),
+    table: z.array(z.object({ data: z.object({}).optional() })).nullish(), // gamla säsonger på webbsidan: null
     fixtures: z.object({
       allMatches: z.array(z.object({ id, home: team, away: team, status: z.object({ utcTime: z.string().optional() }).optional() })),
     }).optional(),

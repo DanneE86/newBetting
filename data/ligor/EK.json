@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T20:51:08.390Z",
+ "updatedAt": "2026-12-04T13:06:04.991Z",
  "league": "EK",
  "fotmobId": 196,
  "name": "Ekstraklasa",
@@ -11,12 +11,12 @@
    "fotmobName": "Lech Poznań",
    "fotmobId": 2182,
    "group": null,
-   "played": 14,
+   "played": 15,
    "won": 11,
    "drawn": 2,
-   "lost": 1,
-   "goals": "35-13",
-   "gd": 22,
+   "lost": 2,
+   "goals": "35-16",
+   "gd": 19,
    "pts": 35
   },
   {
@@ -29,12 +29,26 @@
    "won": 10,
    "drawn": 4,
    "lost": 2,
-   "goals": "25-15",
+   "goals": "26-16",
    "gd": 10,
    "pts": 34
   },
   {
    "rank": 3,
+   "team": "Legia",
+   "fotmobName": "Legia Warszawa",
+   "fotmobId": 8673,
+   "group": null,
+   "played": 16,
+   "won": 8,
+   "drawn": 6,
+   "lost": 2,
+   "goals": "28-15",
+   "gd": 13,
+   "pts": 30
+  },
+  {
+   "rank": 4,
    "team": "Piast Gliwice",
    "fotmobName": "Piast Gliwice",
    "fotmobId": 8028,
@@ -48,32 +62,18 @@
    "pts": 28
   },
   {
-   "rank": 4,
-   "team": "Legia",
-   "fotmobName": "Legia Warszawa",
-   "fotmobId": 8673,
-   "group": null,
-   "played": 15,
-   "won": 7,
-   "drawn": 6,
-   "lost": 2,
-   "goals": "26-15",
-   "gd": 11,
-   "pts": 27
-  },
-  {
    "rank": 5,
-   "team": "Zaglebie",
-   "fotmobName": "Zagłębie Lubin",
-   "fotmobId": 8021,
+   "team": "Pogon Szczecin",
+   "fotmobName": "Pogoń Szczecin",
+   "fotmobId": 8023,
    "group": null,
    "played": 15,
-   "won": 7,
-   "drawn": 5,
-   "lost": 3,
-   "goals": "20-17",
-   "gd": 3,
-   "pts": 26
+   "won": 8,
+   "drawn": 3,
+   "lost": 4,
+   "goals": "24-17",
+   "gd": 7,
+   "pts": 27
   },
   {
    "rank": 6,
@@ -81,27 +81,27 @@
    "fotmobName": "Wisła Kraków",
    "fotmobId": 10265,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 7,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 4,
-   "goals": "22-19",
+   "goals": "23-20",
    "gd": 3,
-   "pts": 25
+   "pts": 26
   },
   {
    "rank": 7,
-   "team": "Pogon Szczecin",
-   "fotmobName": "Pogoń Szczecin",
-   "fotmobId": 8023,
+   "team": "Zaglebie",
+   "fotmobName": "Zagłębie Lubin",
+   "fotmobId": 8021,
    "group": null,
-   "played": 14,
+   "played": 16,
    "won": 7,
-   "drawn": 3,
+   "drawn": 5,
    "lost": 4,
-   "goals": "21-17",
-   "gd": 4,
-   "pts": 24
+   "goals": "20-19",
+   "gd": 1,
+   "pts": 26
   },
   {
    "rank": 8,
@@ -109,13 +109,13 @@
    "fotmobName": "GKS Katowice",
    "fotmobId": 4023,
    "group": null,
-   "played": 15,
-   "won": 7,
+   "played": 16,
+   "won": 8,
    "drawn": 0,
    "lost": 8,
-   "goals": "25-21",
-   "gd": 4,
-   "pts": 21
+   "goals": "28-21",
+   "gd": 7,
+   "pts": 24
   },
   {
    "rank": 9,
@@ -123,13 +123,13 @@
    "fotmobName": "Jagiellonia Białystok",
    "fotmobId": 1957,
    "group": null,
-   "played": 14,
-   "won": 7,
+   "played": 15,
+   "won": 8,
    "drawn": 0,
    "lost": 7,
-   "goals": "19-21",
-   "gd": -2,
-   "pts": 21
+   "goals": "21-22",
+   "gd": -1,
+   "pts": 24
   },
   {
    "rank": 10,
@@ -137,44 +137,58 @@
    "fotmobName": "Motor Lublin",
    "fotmobId": 89466,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 5,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 6,
-   "goals": "23-26",
+   "goals": "24-27",
    "gd": -3,
-   "pts": 19
+   "pts": 20
   },
   {
    "rank": 11,
-   "team": "Korona Kielce",
-   "fotmobName": "Korona Kielce",
-   "fotmobId": 8245,
-   "group": null,
-   "played": 15,
-   "won": 5,
-   "drawn": 3,
-   "lost": 7,
-   "goals": "14-23",
-   "gd": -9,
-   "pts": 18
-  },
-  {
-   "rank": 12,
    "team": "Cracovia",
    "fotmobName": "Cracovia",
    "fotmobId": 2186,
    "group": null,
-   "played": 15,
-   "won": 4,
+   "played": 16,
+   "won": 5,
    "drawn": 3,
    "lost": 8,
-   "goals": "19-24",
-   "gd": -5,
-   "pts": 15
+   "goals": "20-24",
+   "gd": -4,
+   "pts": 18
+  },
+  {
+   "rank": 12,
+   "team": "Korona Kielce",
+   "fotmobName": "Korona Kielce",
+   "fotmobId": 8245,
+   "group": null,
+   "played": 16,
+   "won": 5,
+   "drawn": 3,
+   "lost": 8,
+   "goals": "14-24",
+   "gd": -10,
+   "pts": 18
   },
   {
    "rank": 13,
+   "team": "Widzew Lodz",
+   "fotmobName": "Widzew Łódź",
+   "fotmobId": 8024,
+   "group": null,
+   "played": 16,
+   "won": 3,
+   "drawn": 8,
+   "lost": 5,
+   "goals": "23-22",
+   "gd": 1,
+   "pts": 17
+  },
+  {
+   "rank": 14,
    "team": "Rakow",
    "fotmobName": "Raków Częstochowa",
    "fotmobId": 4024,
@@ -188,7 +202,7 @@
    "pts": 15
   },
   {
-   "rank": 14,
+   "rank": 15,
    "team": "Wisla Plock",
    "fotmobName": "Wisła Płock",
    "fotmobId": 8243,
@@ -197,37 +211,23 @@
    "won": 4,
    "drawn": 3,
    "lost": 8,
-   "goals": "15-24",
+   "goals": "16-25",
    "gd": -9,
    "pts": 15
   },
   {
-   "rank": 15,
+   "rank": 16,
    "team": "Radomiak Radom",
    "fotmobName": "Radomiak Radom",
    "fotmobId": 5769,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 4,
    "drawn": 3,
-   "lost": 8,
-   "goals": "17-29",
-   "gd": -12,
+   "lost": 9,
+   "goals": "18-31",
+   "gd": -13,
    "pts": 15
-  },
-  {
-   "rank": 16,
-   "team": "Widzew Lodz",
-   "fotmobName": "Widzew Łódź",
-   "fotmobId": 8024,
-   "group": null,
-   "played": 15,
-   "won": 2,
-   "drawn": 8,
-   "lost": 5,
-   "goals": "21-22",
-   "gd": -1,
-   "pts": 14
   },
   {
    "rank": 17,
@@ -235,12 +235,12 @@
    "fotmobName": "Śląsk Wrocław",
    "fotmobId": 8025,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 3,
    "drawn": 4,
-   "lost": 8,
-   "goals": "19-26",
-   "gd": -7,
+   "lost": 9,
+   "goals": "19-29",
+   "gd": -10,
    "pts": 13
   },
   {
@@ -249,12 +249,12 @@
    "fotmobName": "Wieczysta Kraków",
    "fotmobId": 1286895,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 3,
    "drawn": 2,
-   "lost": 10,
-   "goals": "20-29",
-   "gd": -9,
+   "lost": 11,
+   "goals": "20-31",
+   "gd": -11,
    "pts": 11
   }
  ],
@@ -1921,6 +1921,134 @@
     15,
     11,
     -9
+   ]
+  ],
+  "2026-12-04": [
+   [
+    "Lech Poznan",
+    1,
+    15,
+    35,
+    19
+   ],
+   [
+    "Gornik Zabrze",
+    2,
+    16,
+    34,
+    10
+   ],
+   [
+    "Legia",
+    3,
+    16,
+    30,
+    13
+   ],
+   [
+    "Piast Gliwice",
+    4,
+    16,
+    28,
+    7
+   ],
+   [
+    "Pogon Szczecin",
+    5,
+    15,
+    27,
+    7
+   ],
+   [
+    "Wisla",
+    6,
+    16,
+    26,
+    3
+   ],
+   [
+    "Zaglebie",
+    7,
+    16,
+    26,
+    1
+   ],
+   [
+    "GKS Katowice",
+    8,
+    16,
+    24,
+    7
+   ],
+   [
+    "Jagiellonia",
+    9,
+    15,
+    24,
+    -1
+   ],
+   [
+    "Motor Lublin",
+    10,
+    16,
+    20,
+    -3
+   ],
+   [
+    "Cracovia",
+    11,
+    16,
+    18,
+    -4
+   ],
+   [
+    "Korona Kielce",
+    12,
+    16,
+    18,
+    -10
+   ],
+   [
+    "Widzew Lodz",
+    13,
+    16,
+    17,
+    1
+   ],
+   [
+    "Rakow",
+    14,
+    16,
+    15,
+    -7
+   ],
+   [
+    "Wisla Plock",
+    15,
+    15,
+    15,
+    -9
+   ],
+   [
+    "Radomiak Radom",
+    16,
+    16,
+    15,
+    -13
+   ],
+   [
+    "Slask Wroclaw",
+    17,
+    16,
+    13,
+    -10
+   ],
+   [
+    "Wieczysta Krakow",
+    18,
+    16,
+    11,
+    -11
    ]
   ]
  }

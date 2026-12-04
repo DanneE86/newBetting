@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T20:51:08.390Z",
+ "updatedAt": "2026-12-04T13:06:04.991Z",
  "league": "CZ",
  "fotmobId": 122,
  "name": "1. Liga",
@@ -11,13 +11,13 @@
    "fotmobName": "Slavia Prague",
    "fotmobId": 7787,
    "group": null,
-   "played": 15,
-   "won": 11,
+   "played": 16,
+   "won": 12,
    "drawn": 4,
    "lost": 0,
-   "goals": "38-8",
-   "gd": 30,
-   "pts": 37
+   "goals": "41-10",
+   "gd": 31,
+   "pts": 40
   },
   {
    "rank": 2,
@@ -25,13 +25,13 @@
    "fotmobName": "Slovan Liberec",
    "fotmobId": 10245,
    "group": null,
-   "played": 14,
-   "won": 9,
-   "drawn": 2,
+   "played": 16,
+   "won": 10,
+   "drawn": 3,
    "lost": 3,
-   "goals": "19-9",
-   "gd": 10,
-   "pts": 29
+   "goals": "24-12",
+   "gd": 12,
+   "pts": 33
   },
   {
    "rank": 3,
@@ -39,13 +39,13 @@
    "fotmobName": "Mladá Boleslav",
    "fotmobId": 10180,
    "group": null,
-   "played": 15,
-   "won": 8,
+   "played": 16,
+   "won": 9,
    "drawn": 4,
    "lost": 3,
-   "goals": "23-15",
-   "gd": 8,
-   "pts": 28
+   "goals": "26-17",
+   "gd": 9,
+   "pts": 31
   },
   {
    "rank": 4,
@@ -53,13 +53,13 @@
    "fotmobName": "Sparta Prague",
    "fotmobId": 10247,
    "group": null,
-   "played": 15,
-   "won": 7,
+   "played": 16,
+   "won": 8,
    "drawn": 3,
    "lost": 5,
-   "goals": "27-17",
-   "gd": 10,
-   "pts": 24
+   "goals": "30-17",
+   "gd": 13,
+   "pts": 27
   },
   {
    "rank": 5,
@@ -67,41 +67,41 @@
    "fotmobName": "Teplice",
    "fotmobId": 4721,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 7,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 5,
-   "goals": "24-23",
+   "goals": "26-25",
    "gd": 1,
-   "pts": 24
+   "pts": 25
   },
   {
    "rank": 6,
-   "team": "Sigma Olomouc",
-   "fotmobName": "Sigma Olomouc",
-   "fotmobId": 6461,
-   "group": null,
-   "played": 15,
-   "won": 7,
-   "drawn": 3,
-   "lost": 5,
-   "goals": "22-22",
-   "gd": 0,
-   "pts": 24
-  },
-  {
-   "rank": 7,
    "team": "Viktoria Plzeň",
    "fotmobName": "Viktoria Plzeň",
    "fotmobId": 6033,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 6,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 4,
    "goals": "31-23",
    "gd": 8,
-   "pts": 23
+   "pts": 24
+  },
+  {
+   "rank": 7,
+   "team": "Sigma Olomouc",
+   "fotmobName": "Sigma Olomouc",
+   "fotmobId": 6461,
+   "group": null,
+   "played": 16,
+   "won": 7,
+   "drawn": 3,
+   "lost": 6,
+   "goals": "24-25",
+   "gd": -1,
+   "pts": 24
   },
   {
    "rank": 8,
@@ -109,41 +109,41 @@
    "fotmobName": "Jablonec",
    "fotmobId": 7758,
    "group": null,
-   "played": 15,
-   "won": 6,
+   "played": 16,
+   "won": 7,
    "drawn": 3,
    "lost": 6,
-   "goals": "17-21",
-   "gd": -4,
-   "pts": 21
+   "goals": "18-21",
+   "gd": -3,
+   "pts": 24
   },
   {
    "rank": 9,
-   "team": "Zbrojovka Brno",
-   "fotmobName": "FC Zbrojovka Brno",
-   "fotmobId": 1673,
-   "group": null,
-   "played": 15,
-   "won": 6,
-   "drawn": 3,
-   "lost": 6,
-   "goals": "18-23",
-   "gd": -5,
-   "pts": 21
-  },
-  {
-   "rank": 10,
    "team": "Bohemians 1905",
    "fotmobName": "Bohemians 1905",
    "fotmobId": 1670,
    "group": null,
-   "played": 15,
-   "won": 5,
+   "played": 16,
+   "won": 6,
    "drawn": 5,
    "lost": 5,
-   "goals": "16-17",
-   "gd": -1,
-   "pts": 20
+   "goals": "18-18",
+   "gd": 0,
+   "pts": 23
+  },
+  {
+   "rank": 10,
+   "team": "Zbrojovka Brno",
+   "fotmobName": "FC Zbrojovka Brno",
+   "fotmobId": 1673,
+   "group": null,
+   "played": 16,
+   "won": 6,
+   "drawn": 4,
+   "lost": 6,
+   "goals": "18-23",
+   "gd": -5,
+   "pts": 22
   },
   {
    "rank": 11,
@@ -151,12 +151,12 @@
    "fotmobName": "Pardubice",
    "fotmobId": 2406,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 5,
    "drawn": 3,
-   "lost": 7,
-   "goals": "20-21",
-   "gd": -1,
+   "lost": 8,
+   "goals": "20-22",
+   "gd": -2,
    "pts": 18
   },
   {
@@ -165,12 +165,12 @@
    "fotmobName": "Hradec Králové",
    "fotmobId": 1712,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 5,
    "drawn": 3,
-   "lost": 7,
-   "goals": "19-22",
-   "gd": -3,
+   "lost": 8,
+   "goals": "20-24",
+   "gd": -4,
    "pts": 18
   },
   {
@@ -193,12 +193,12 @@
    "fotmobName": "Baník Ostrava",
    "fotmobId": 6362,
    "group": null,
-   "played": 14,
+   "played": 16,
    "won": 4,
    "drawn": 2,
-   "lost": 8,
-   "goals": "11-25",
-   "gd": -14,
+   "lost": 10,
+   "goals": "14-31",
+   "gd": -17,
    "pts": 14
   },
   {
@@ -221,12 +221,12 @@
    "fotmobName": "FC Zlín",
    "fotmobId": 1860,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 0,
    "drawn": 3,
-   "lost": 12,
-   "goals": "11-28",
-   "gd": -17,
+   "lost": 13,
+   "goals": "11-31",
+   "gd": -20,
    "pts": 3
   }
  ],
@@ -1483,6 +1483,120 @@
     15,
     3,
     -17
+   ]
+  ],
+  "2026-12-04": [
+   [
+    "Slavia Prague",
+    1,
+    16,
+    40,
+    31
+   ],
+   [
+    "Slovan Liberec",
+    2,
+    16,
+    33,
+    12
+   ],
+   [
+    "Mladá Boleslav",
+    3,
+    16,
+    31,
+    9
+   ],
+   [
+    "Sparta Prague",
+    4,
+    16,
+    27,
+    13
+   ],
+   [
+    "Teplice",
+    5,
+    16,
+    25,
+    1
+   ],
+   [
+    "Viktoria Plzeň",
+    6,
+    16,
+    24,
+    8
+   ],
+   [
+    "Sigma Olomouc",
+    7,
+    16,
+    24,
+    -1
+   ],
+   [
+    "Jablonec",
+    8,
+    16,
+    24,
+    -3
+   ],
+   [
+    "Bohemians 1905",
+    9,
+    16,
+    23,
+    0
+   ],
+   [
+    "Zbrojovka Brno",
+    10,
+    16,
+    22,
+    -5
+   ],
+   [
+    "Pardubice",
+    11,
+    16,
+    18,
+    -2
+   ],
+   [
+    "Hradec Králové",
+    12,
+    16,
+    18,
+    -4
+   ],
+   [
+    "Artis Brno",
+    13,
+    16,
+    16,
+    -8
+   ],
+   [
+    "Baník Ostrava",
+    14,
+    16,
+    14,
+    -17
+   ],
+   [
+    "Slovácko",
+    15,
+    16,
+    13,
+    -14
+   ],
+   [
+    "Zlín",
+    16,
+    16,
+    3,
+    -20
    ]
   ]
  }
