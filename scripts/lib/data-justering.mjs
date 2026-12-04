@@ -1,0 +1,52 @@
+// Justering av Oddset-tipsets 1X2 (bara data, inga odds) – felanalys 2026-12-04.
+//
+// 1) Hemmajustering: Dixon-Coles gav hemmalaget 1–2 procentenheter för lite i alla perioder
+//    (2025: 42,5 % mot 44,3 %, vår 2026: 42,8 mot 43,6, höst 2026: 42,7 mot 44,1).
+// 2) Lagform mot modellen: lag som tagit fler poäng än modellen väntade de senaste FORM_N matcherna fortsätter
+//    göra det en aning (t.ex. Man United 2025/26: 13 hemmasegrar av 19 mot modellens 7,6).
+//
+// Anpassat på 7 439 matcher 2025, kontroll på vår 2026 (5 633) och höst 2026 (4 988), log-loss:
+//   vår 1,0199 -> 1,0195, höst 1,0136 -> 1,0128; träff hösten 49,9 % -> 50,5 %.
+// Båda flyttar bara hemma mot borta på logit-skalan; krysset skalas om men ändras inte direkt.
+export const HOME_SHIFT = 0.05;
+export const FORM_BETA = 0.03;
+export const FORM_N = 10;
+
+const pts = (r, side) => (side === 'h' ? (r === 'H' ? 3 : r === 'D' ? 1 : 0) : (r === 'A' ? 3 : r === 'D' ? 1 : 0));
+const xPts = (p, side) => (side === 'h' ? 3 * p[0] + p[1] : 3 * p[2] + p[1]);
+
+/** [hemma, kryss, borta] -> justerat och normerat. x = hemmalagets formövertag (poäng/match) mot bortalaget. */
+export function adjust1x2(p, x = 0) {
+  const s = HOME_SHIFT + FORM_BETA * x;
+  const q = [p[0] * Math.exp(s), p[1], p[2] * Math.exp(-s)];
+  const t = q[0] + q[1] + q[2];
+  return q.map((v) => v / t);
+}
+
+/** Löpande lagform mot modellen per liga|lag. Matcherna ska läggas till i datumordning. */
+export function makeFormTracker() {
+  const hist = new Map();
+  const form = (league, team) => {
+    const a = hist.get(`${league}|${team}`);
+    if (!a?.length) return 0;
+    const t = a.slice(-FORM_N);
+    // färre än FORM_N matcher: krymp mot 0
+    return (t.reduce((s, v) => s + v, 0) / t.length) * Math.min(1, t.length / FORM_N);
+  };
+  return {
+    /** Hemmalagets formövertag i poäng per match (positivt = hemmalaget slår modellen mer). */
+    x: (league, home, away) => form(league, home) - form(league, away),
+    form,
+    /** pRaw = modellens [H,D,A] före justering, result = 'H' | 'D' | 'A'. */
+    add(league, home, away, pRaw, result) {
+      if (!pRaw || !['H', 'D', 'A'].includes(result)) return;
+      for (const [team, side] of [[home, 'h'], [away, 'a']]) {
+        const k = `${league}|${team}`;
+        if (!hist.has(k)) hist.set(k, []);
+        const a = hist.get(k);
+        a.push(pts(result, side) - xPts(pRaw, side));
+        if (a.length > FORM_N) a.shift();
+      }
+    },
+  };
+}

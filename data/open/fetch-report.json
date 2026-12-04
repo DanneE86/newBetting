@@ -1,12 +1,12 @@
 {
-    "updatedAt":  "2026-11-28T09:50:35.4238918+01:00",
+    "updatedAt":  "2026-12-04T08:53:50.6013314+01:00",
     "sources":  [
                     {
                         "name":  "csv:PL_2627.csv",
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
                         "path":  "data\\raw\\PL_2627.csv",
                         "ok":  true,
-                        "bytes":  53914
+                        "bytes":  63235
                     },
                     {
                         "name":  "csv:PL_2526.csv",
@@ -34,7 +34,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
                         "path":  "data\\raw\\CH_2627.csv",
                         "ok":  true,
-                        "bytes":  99559
+                        "bytes":  105325
                     },
                     {
                         "name":  "csv:CH_2526.csv",
@@ -62,7 +62,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
                         "path":  "data\\raw\\EL1_2627.csv",
                         "ok":  true,
-                        "bytes":  87968
+                        "bytes":  99668
                     },
                     {
                         "name":  "csv:EL1_2526.csv",
@@ -83,7 +83,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
                         "path":  "data\\raw\\LL_2627.csv",
                         "ok":  true,
-                        "bytes":  61535
+                        "bytes":  67173
                     },
                     {
                         "name":  "csv:LL_2526.csv",
@@ -104,7 +104,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/SP2.csv",
                         "path":  "data\\raw\\LL2_2627.csv",
                         "ok":  true,
-                        "bytes":  76637
+                        "bytes":  81796
                     },
                     {
                         "name":  "csv:LL2_2526.csv",
@@ -125,7 +125,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
                         "path":  "data\\raw\\SA_2627.csv",
                         "ok":  true,
-                        "bytes":  57029
+                        "bytes":  61711
                     },
                     {
                         "name":  "csv:SA_2526.csv",
@@ -146,7 +146,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
                         "path":  "data\\raw\\SB_2627.csv",
                         "ok":  true,
-                        "bytes":  62076
+                        "bytes":  66811
                     },
                     {
                         "name":  "csv:SB_2526.csv",
@@ -167,7 +167,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
                         "path":  "data\\raw\\BL_2627.csv",
                         "ok":  true,
-                        "bytes":  43272
+                        "bytes":  47583
                     },
                     {
                         "name":  "csv:BL_2526.csv",
@@ -188,7 +188,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
                         "path":  "data\\raw\\BL2_2627.csv",
                         "ok":  true,
-                        "bytes":  52193
+                        "bytes":  56505
                     },
                     {
                         "name":  "csv:BL2_2526.csv",
@@ -209,7 +209,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
                         "path":  "data\\raw\\L1_2627.csv",
                         "ok":  true,
-                        "bytes":  47278
+                        "bytes":  51532
                     },
                     {
                         "name":  "csv:L1_2526.csv",
@@ -230,7 +230,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/N1.csv",
                         "path":  "data\\raw\\ED_2627.csv",
                         "ok":  true,
-                        "bytes":  55548
+                        "bytes":  59776
                     },
                     {
                         "name":  "csv:ED_2526.csv",
@@ -251,7 +251,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/P1.csv",
                         "path":  "data\\raw\\PT_2627.csv",
                         "ok":  true,
-                        "bytes":  46646
+                        "bytes":  50861
                     },
                     {
                         "name":  "csv:PT_2526.csv",
@@ -272,7 +272,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/G1.csv",
                         "path":  "data\\raw\\GR_2627.csv",
                         "ok":  true,
-                        "bytes":  36249
+                        "bytes":  39576
                     },
                     {
                         "name":  "csv:GR_2526.csv",
@@ -293,7 +293,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/B1.csv",
                         "path":  "data\\raw\\BE_2627.csv",
                         "ok":  true,
-                        "bytes":  51856
+                        "bytes":  56149
                     },
                     {
                         "name":  "csv:BE_2526.csv",
@@ -314,7 +314,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/SC0.csv",
                         "path":  "data\\raw\\SC_2627.csv",
                         "ok":  true,
-                        "bytes":  40914
+                        "bytes":  46753
                     },
                     {
                         "name":  "csv:SC_2526.csv",
@@ -408,7 +408,7 @@
                         "bytes":  41499
                     }
                 ],
-    "upcomingCount":  1736,
+    "upcomingCount":  1661,
     "extraLeagues":  true,
     "referees":  true,
     "bolldata":  true,
@@ -420,13 +420,13 @@
     "odds":  true,
     "playerStats":  true,
     "playerStatsCounts":  {
-                              "PL":  674,
+                              "PL":  677,
                               "LL":  0,
                               "SA":  0,
                               "BL":  0,
                               "L1":  0,
-                              "ED":  443,
-                              "CH":  562
+                              "ED":  449,
+                              "CH":  565
                           },
     "playerImpact":  false
 }

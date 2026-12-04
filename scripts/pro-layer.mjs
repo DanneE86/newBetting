@@ -30,6 +30,10 @@ import { isCup } from './lib/cups.mjs';
 import { CUP_ELO, CUP_ELO_REGIONS, cupEloLookup, cupHomeLeagues, homeLeagueOf } from './lib/cup-elo.mjs';
 import { TEAM_ELO_HOME_ADV } from './lib/team-elo.mjs';
 import { attachKeyAbsences } from './lib/key-absences.mjs';
+import { adjust1x2, makeFormTracker } from './lib/data-justering.mjs';
+// Lagform mot modellen (lib/data-justering.mjs): fylls i datumordning av tipAccuracy, används sedan live.
+// var: tipAccuracy anropas innan modulens let-rader längre ned har körts.
+var formTracker = makeFormTracker(); // eslint-disable-line no-var
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const P = {
@@ -369,7 +373,14 @@ function buildPro(t) {
   const mix1 = (k) => (dc && base[k] != null ? w1 * dc[k] + (1 - w1) * base[k] : dc ? dc[k] : base[k]);
   const d1 = { home: mix1('home'), draw: mix1('draw'), away: mix1('away') };
   const s1 = d1.home + d1.draw + d1.away;
-  const data = s1 > 0 ? { home: d1.home / s1, draw: d1.draw / s1, away: d1.away / s1, source: t.dataSource ?? (dc ? 'dc' : 'grund') } : null;
+  let data = s1 > 0 ? { home: d1.home / s1, draw: d1.draw / s1, away: d1.away / s1, source: t.dataSource ?? (dc ? 'dc' : 'grund') } : null;
+  // Hemmajustering + lagform mot modellen (felanalys 2026-12-04), samma som i traffrutan. Bara när Dixon-Coles
+  // finns: med dcWeight1x2 = 1 är d1 då DC rakt av (oberört av dataProbs justering).
+  if (data && dc) {
+    const formX = formTracker.x(t.league, t.home, t.away);
+    const [h, d, a] = adjust1x2([data.home, data.draw, data.away], formX);
+    data = { ...data, home: h, draw: d, away: a, formX: round(formX, 3) };
+  }
 
   const ev = findLiveOdds(t);
   if (ev) usedEvents.add(ev);
@@ -784,7 +795,11 @@ function cupElo(league, name) {
 function dataProbs(league, home, away) {
   const model = models[league];
   const dc = model ? predictDixonColes(model, home, away, 10, { home: 1, away: 1 }) : null;
-  if (dc?.knownTeams) return { home: dc.home, draw: dc.draw, away: dc.away, source: 'dc' };
+  if (dc?.knownTeams) {
+    // Samma hemmajustering + lagform som Oddset-tipsets 1X2 (lib/data-justering.mjs)
+    const [h, d, a] = adjust1x2([dc.home, dc.draw, dc.away], formTracker.x(league, home, away));
+    return { home: h, draw: d, away: a, source: 'dc' };
+  }
   if (CUP_ELO[league]) {
     const [h, a] = [cupElo(league, home), cupElo(league, away)];
     if (!h || !a) return null;
@@ -1422,7 +1437,9 @@ function tipAccuracy(rowsByLeague) {
   const out = {};
   for (const [league, rows] of Object.entries(rowsByLeague)) {
     const bySeason = {};
-    for (const { m, dc, sharpClose } of rows) {
+    // datumordning: lagformen mot modellen räknas löpande (point-in-time)
+    const ordered = [...rows].sort((x, y) => (x.m.date < y.m.date ? -1 : x.m.date > y.m.date ? 1 : 0));
+    for (const { m, dc, sharpClose } of ordered) {
       if (!idx.hasOwnProperty(m.result)) continue;
       const key = `${m.date}|${m.league}|${m.home}|${m.away}`;
       const d = [dc.home, dc.draw, dc.away];
@@ -1434,7 +1451,11 @@ function tipAccuracy(rowsByLeague) {
       // Live-tipset bedoms utan odds sedan 2026-10-12 -> traffrutan raknar samma sak: Dixon-Coles + grundmodell.
       // Oddsens tecken raknas bredvid (marketCorrect) sa man ser vad det kostar/ger att strunta i dem.
       const src = 'modell';
-      const p = st ? d.map((x, i) => CONFIG.dcWeight1x2 * x + (1 - CONFIG.dcWeight1x2) * st[i]) : d;
+      const raw = st ? d.map((x, i) => CONFIG.dcWeight1x2 * x + (1 - CONFIG.dcWeight1x2) * st[i]) : d;
+      // Hemmajustering + lagform mot modellen (lib/data-justering.mjs, felanalys 2026-12-04), samma som live
+      const formX = formTracker.x(league, m.home, m.away);
+      const p = adjust1x2(raw, formX);
+      formTracker.add(league, m.home, m.away, raw, m.result);
       const pick = p.indexOf(Math.max(...p));
       const act = idx[m.result];
       const hit = pick === act;

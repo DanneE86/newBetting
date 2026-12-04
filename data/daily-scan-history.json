@@ -136,7 +136,9 @@
       "pick": "2",
       "odds": 3.7,
       "ev": 0.1168,
-      "scannedAt": "2026-11-04T05:48:48.699Z"
+      "scannedAt": "2026-11-04T05:48:48.699Z",
+      "result": "lost",
+      "score": "3-1"
     },
     {
       "id": "SB|2026-11-08|Carrarese|Sampdoria|draw",
@@ -148,7 +150,9 @@
       "pick": "X",
       "odds": 3.4,
       "ev": 0.1072,
-      "scannedAt": "2026-11-04T05:48:48.699Z"
+      "scannedAt": "2026-11-04T05:48:48.699Z",
+      "result": "lost",
+      "score": "0-1"
     },
     {
       "id": "SB|2026-11-07|Mantova|Verona|draw",
@@ -160,7 +164,9 @@
       "pick": "X",
       "odds": 3.6,
       "ev": 0.0856,
-      "scannedAt": "2026-11-04T05:48:48.699Z"
+      "scannedAt": "2026-11-04T05:48:48.699Z",
+      "result": "won",
+      "score": "0-0"
     },
     {
       "id": "AS|2026-11-07|Orgryte|Vasteras SK|home",
@@ -172,7 +178,9 @@
       "pick": "1",
       "odds": 3.25,
       "ev": 0.0797,
-      "scannedAt": "2026-11-04T05:48:48.699Z"
+      "scannedAt": "2026-11-04T05:48:48.699Z",
+      "result": "lost",
+      "score": "0-0"
     },
     {
       "id": "SA|2026-11-07|Parma|Bologna|away",
@@ -184,7 +192,9 @@
       "pick": "2",
       "odds": 1.93,
       "ev": 0.0765,
-      "scannedAt": "2026-11-04T05:48:48.699Z"
+      "scannedAt": "2026-11-04T05:48:48.699Z",
+      "result": "won",
+      "score": "1-2"
     },
     {
       "id": "MLS|2026-11-07|Orlando City|New England Revolution|away",
@@ -196,7 +206,81 @@
       "pick": "2",
       "odds": 3.6,
       "ev": 0.0651,
-      "scannedAt": "2026-11-04T05:48:48.699Z"
+      "scannedAt": "2026-11-04T05:48:48.699Z",
+      "result": "lost",
+      "score": "1-0"
+    },
+    {
+      "id": "SB|2026-12-05|Padova|Vicenza|draw",
+      "league": "SB",
+      "date": "2026-12-05",
+      "home": "Padova",
+      "away": "Vicenza",
+      "key": "draw",
+      "pick": "X",
+      "odds": 3.35,
+      "ev": 0.082,
+      "scannedAt": "2026-12-04T08:18:26.744Z"
+    },
+    {
+      "id": "L1|2026-12-05|Marseille|Nice|away",
+      "league": "L1",
+      "date": "2026-12-05",
+      "home": "Marseille",
+      "away": "Nice",
+      "key": "away",
+      "pick": "2",
+      "odds": 3.85,
+      "ev": 0.074,
+      "scannedAt": "2026-12-04T08:18:26.744Z"
+    },
+    {
+      "id": "BL|2026-12-05|Union Berlin|Hamburg|draw",
+      "league": "BL",
+      "date": "2026-12-05",
+      "home": "Union Berlin",
+      "away": "Hamburg",
+      "key": "draw",
+      "pick": "X",
+      "odds": 3.6,
+      "ev": 0.0794,
+      "scannedAt": "2026-12-04T08:18:26.744Z"
+    },
+    {
+      "id": "LL2|2026-12-06|Celta B|Mallorca|home",
+      "league": "LL2",
+      "date": "2026-12-06",
+      "home": "Celta B",
+      "away": "Mallorca",
+      "key": "home",
+      "pick": "1",
+      "odds": 4.6,
+      "ev": 0.0818,
+      "scannedAt": "2026-12-04T08:18:26.744Z"
+    },
+    {
+      "id": "SA|2026-12-06|Genoa|Torino|draw",
+      "league": "SA",
+      "date": "2026-12-06",
+      "home": "Genoa",
+      "away": "Torino",
+      "key": "draw",
+      "pick": "X",
+      "odds": 3.3,
+      "ev": 0.0719,
+      "scannedAt": "2026-12-04T08:18:26.744Z"
+    },
+    {
+      "id": "SA|2026-12-06|Bologna|Roma|draw",
+      "league": "SA",
+      "date": "2026-12-06",
+      "home": "Bologna",
+      "away": "Roma",
+      "key": "draw",
+      "pick": "X",
+      "odds": 4,
+      "ev": 0.0625,
+      "scannedAt": "2026-12-04T08:18:26.744Z"
     }
   ]
 }

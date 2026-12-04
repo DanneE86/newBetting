@@ -5283,3 +5283,54 @@ test('splitSeasonFix: ensam årsetikett inne i en höst-vår-säsong får säson
   expect(fix('2026/27', '2026-09-01')).toBe('2026/27');
   expect(splitSeasonFix([{ season: '2026', date: '2026-04-01' }])('2026', '2026-04-01')).toBe('2026');
 });
+
+// ---------- data-justering.mjs (felanalys 2026-12-04) ----------
+
+test.describe('data-justering: hemmajustering och lagform mot modellen', () => {
+  test('adjust1x2: summerar till 1, hemma upp och borta ned utan form, krysset nästan orört', async () => {
+    const { adjust1x2, HOME_SHIFT } = await lib('data-justering.mjs');
+    expect(HOME_SHIFT).toBeGreaterThan(0);
+    const p = [0.4, 0.27, 0.33];
+    const q = adjust1x2(p);
+    expect(q[0] + q[1] + q[2]).toBeCloseTo(1, 10);
+    expect(q[0]).toBeGreaterThan(p[0]);
+    expect(q[2]).toBeLessThan(p[2]);
+    expect(Math.abs(q[1] - p[1])).toBeLessThan(0.005);
+    // hemmajusteringen ska vara liten: under 2 procentenheter i en jämn match
+    expect(q[0] - p[0]).toBeLessThan(0.02);
+  });
+
+  test('adjust1x2: positiv form flyttar mot hemma, negativ mot borta, form 0 = bara hemmajustering', async () => {
+    const { adjust1x2 } = await lib('data-justering.mjs');
+    const p = [0.4, 0.27, 0.33];
+    expect(adjust1x2(p, 1)[0]).toBeGreaterThan(adjust1x2(p, 0)[0]);
+    expect(adjust1x2(p, -1)[0]).toBeLessThan(adjust1x2(p, 0)[0]);
+    expect(adjust1x2(p, 0)).toEqual(adjust1x2(p));
+  });
+
+  test('makeFormTracker: poäng mot modellens väntade poäng, krymper under FORM_N, glömmer äldre än FORM_N', async () => {
+    const { makeFormTracker, FORM_N } = await lib('data-justering.mjs');
+    const ft = makeFormTracker();
+    expect(ft.x('PL', 'A', 'B')).toBe(0);
+    // A vinner hemma där modellen gav 1/3 överallt: väntade poäng 3*1/3 + 1/3 = 4/3, fick 3 -> +5/3
+    ft.add('PL', 'A', 'B', [1 / 3, 1 / 3, 1 / 3], 'H');
+    expect(ft.form('PL', 'A')).toBeCloseTo((5 / 3) / FORM_N, 10);
+    expect(ft.form('PL', 'B')).toBeCloseTo((-4 / 3) / FORM_N, 10);
+    expect(ft.x('PL', 'A', 'B')).toBeCloseTo(3 / FORM_N, 10);
+    // annan liga påverkas inte
+    expect(ft.form('CH', 'A')).toBe(0);
+    // ogiltigt resultat ignoreras
+    ft.add('PL', 'A', 'B', [1 / 3, 1 / 3, 1 / 3], null);
+    expect(ft.form('PL', 'A')).toBeCloseTo((5 / 3) / FORM_N, 10);
+    // FORM_N oavgjorda med 1/3-modell (väntat 4/3, fick 1 -> -1/3) tränger ut segern
+    for (let i = 0; i < FORM_N; i++) ft.add('PL', 'A', 'C', [1 / 3, 1 / 3, 1 / 3], 'D');
+    expect(ft.form('PL', 'A')).toBeCloseTo(-1 / 3, 10);
+  });
+
+  test('pro-layer: Oddset-tipsets 1X2 och träffrutan använder justeringen', async () => {
+    const src = fs.readFileSync(path.join(ROOT, 'scripts', 'pro-layer.mjs'), 'utf8');
+    expect(src).toContain("from './lib/data-justering.mjs'");
+    expect((src.match(/adjust1x2\(/g) ?? []).length).toBeGreaterThanOrEqual(3); // buildPro, dataProbs, tipAccuracy
+    expect(src).toContain('formTracker.add(');
+  });
+});

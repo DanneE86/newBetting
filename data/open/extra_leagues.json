@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T08:50:46.892Z",
+  "updatedAt": "2026-12-04T07:54:02.062Z",
   "leagues": {
     "PL": {
       "name": "Premier League",
@@ -12,7 +12,7 @@
     "EL1": {
       "name": "League One",
       "history": "fd-main",
-      "upcoming": 51
+      "upcoming": 28
     },
     "LL": {
       "name": "La Liga",
@@ -21,7 +21,7 @@
     "LL2": {
       "name": "LaLiga 2",
       "history": "fd-main",
-      "upcoming": 35
+      "upcoming": 36
     },
     "SA": {
       "name": "Serie A",
@@ -30,7 +30,7 @@
     "SB": {
       "name": "Serie B",
       "history": "fd-main",
-      "upcoming": 48
+      "upcoming": 40
     },
     "BL": {
       "name": "Bundesliga",
@@ -39,7 +39,7 @@
     "BL2": {
       "name": "2. Bundesliga",
       "history": "fd-main",
-      "upcoming": 31
+      "upcoming": 27
     },
     "L1": {
       "name": "Ligue 1",
@@ -52,14 +52,14 @@
     "AS": {
       "name": "Allsvenskan",
       "history": "fd-new",
-      "historyMatches": 3616,
-      "upcoming": 8
+      "historyMatches": 3624,
+      "upcoming": 0
     },
     "SE2": {
       "name": "Superettan",
       "history": "fotmob",
-      "historyMatches": 479,
-      "upcoming": 0
+      "error": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=168",
+      "upcomingError": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=168"
     },
     "SE3N": {
       "name": "Div 1 Norra",
@@ -76,15 +76,15 @@
     "BR": {
       "name": "Brasileirão Série A",
       "history": "fd-new",
-      "historyMatches": 5682,
-      "upcoming": 17
+      "historyMatches": 5690,
+      "upcoming": 0
     },
     "BR2": {
       "name": "Brasileirão Série B",
       "history": "espn",
-      "historyMatches": 762,
-      "daysFetchedNow": 3,
-      "upcoming": 1
+      "historyMatches": 763,
+      "daysFetchedNow": 1,
+      "upcoming": 0
     },
     "CL": {
       "name": "Champions League",
@@ -104,17 +104,17 @@
     "ACL": {
       "name": "AFC Champions League Elite",
       "history": "none",
-      "upcoming": 16
+      "upcoming": 8
     },
     "ACL2": {
       "name": "AFC Champions League Two",
       "history": "none",
-      "upcoming": 16
+      "upcoming": 8
     },
     "LIB": {
       "name": "Copa Libertadores",
       "history": "none",
-      "upcoming": 1
+      "upcoming": 0
     },
     "SUD": {
       "name": "Copa Sudamericana",
@@ -124,8 +124,8 @@
     "NO": {
       "name": "Eliteserien",
       "history": "fd-new",
-      "historyMatches": 3598,
-      "upcoming": 24
+      "historyMatches": 3606,
+      "upcoming": 16
     },
     "NO2": {
       "name": "OBOS-ligaen",
@@ -136,112 +136,112 @@
     "EK": {
       "name": "Ekstraklasa",
       "history": "fd-new",
-      "historyMatches": 4215,
-      "upcoming": 27
+      "historyMatches": 4224,
+      "upcomingError": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=196"
     },
     "DK": {
       "name": "Superligaen",
       "history": "fd-new",
-      "historyMatches": 3042,
-      "upcoming": 11
+      "historyMatches": 3048,
+      "upcoming": 6
     },
     "PT": {
       "name": "Primeira Liga",
       "history": "fd-main",
-      "upcoming": 28
+      "upcoming": 27
     },
     "GR": {
       "name": "Super League",
       "history": "fd-main",
-      "upcoming": 25
+      "upcoming": 21
     },
     "HR": {
       "name": "HNL",
       "history": "tsdb",
-      "historyMatches": 258,
+      "historyMatches": 263,
       "callsNow": 23,
-      "upcoming": 20
+      "upcoming": 15
     },
     "JP1": {
       "name": "J1 League",
       "history": "fd-new",
-      "historyMatches": 4680,
-      "upcoming": 37
+      "historyMatches": 4690,
+      "upcoming": 32
     },
     "MX": {
       "name": "Liga MX",
       "history": "fd-new",
-      "historyMatches": 4812,
-      "upcoming": 4
+      "historyMatches": 4816,
+      "upcoming": 2
     },
     "MLS": {
       "name": "MLS",
       "history": "fd-new",
-      "historyMatches": 6336,
-      "upcoming": 14
+      "historyMatches": 6344,
+      "upcoming": 4
     },
     "CZ": {
       "name": "Chance Liga",
       "history": "tsdb",
-      "historyMatches": 390,
+      "historyMatches": 398,
       "callsNow": 26,
-      "upcoming": 23
+      "upcoming": 16
     },
     "COL": {
       "name": "Primera A",
       "history": "espn",
-      "historyMatches": 851,
+      "historyMatches": 857,
       "daysFetchedNow": 4,
-      "upcoming": 6
+      "upcoming": 4
     },
     "AR": {
       "name": "Liga Profesional",
       "history": "fd-new",
-      "historyMatches": 6483,
-      "upcoming": 4
+      "historyMatches": 6487,
+      "upcoming": 2
     },
     "BE": {
       "name": "Pro League",
       "history": "fd-main",
-      "upcoming": 22
+      "upcoming": 18
     },
     "SC": {
       "name": "Premiership",
       "history": "fd-main",
-      "upcoming": 26
+      "upcoming": 16
     },
     "SAU": {
       "name": "Saudi Pro League",
       "history": "espn",
-      "historyMatches": 413,
+      "historyMatches": 419,
       "daysFetchedNow": 3,
-      "upcoming": 31
+      "upcoming": 27
     },
     "AUS": {
       "name": "A-League",
       "history": "espn",
-      "historyMatches": 192,
-      "daysFetchedNow": 2,
-      "upcoming": 15
+      "historyMatches": 193,
+      "daysFetchedNow": 1,
+      "upcoming": 16
     },
     "KR": {
       "name": "K League 1",
       "history": "fotmob",
-      "historyMatches": 446,
-      "upcoming": 10
+      "error": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=9080",
+      "upcomingError": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=9080"
     },
     "CAN": {
       "name": "Canadian Premier League",
       "history": "fotmob",
-      "historyMatches": 234,
-      "upcoming": 0
+      "error": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=9986",
+      "upcomingError": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=9986"
     },
     "URU": {
       "name": "Primera División",
       "history": "espn",
-      "historyMatches": 598,
-      "daysFetchedNow": 2,
-      "upcoming": 2
+      "historyMatches": 599,
+      "daysFetchedNow": 1,
+      "upcoming": 1
     }
   }
 }
