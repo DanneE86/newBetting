@@ -30,7 +30,7 @@ import { isCup } from './lib/cups.mjs';
 import { CUP_ELO, CUP_ELO_REGIONS, cupEloLookup, cupHomeLeagues, homeLeagueOf } from './lib/cup-elo.mjs';
 import { TEAM_ELO_HOME_ADV } from './lib/team-elo.mjs';
 import { attachKeyAbsences } from './lib/key-absences.mjs';
-import { adjust1x2, makeFormTracker, overSure } from './lib/data-justering.mjs';
+import { adjust1x2, calGoal, makeFormTracker, overSure } from './lib/data-justering.mjs';
 // Lagform mot modellen (lib/data-justering.mjs): fylls i datumordning av tipAccuracy, används sedan live.
 // var: tipAccuracy anropas innan modulens let-rader längre ned har körts.
 var formTracker = makeFormTracker(); // eslint-disable-line no-var
@@ -609,7 +609,8 @@ function applyMarketLed(t) {
   delete t.marketLedNote;
   const d = t.pro?.data;
   const ml = t.pro?.marketLed;
-  if (d || ml?.sourceOu) t.modelTips = structuredClone(t.tips);
+  const dcg = t.pro?.dc?.knownTeams ? t.pro.dc : null;
+  if (d || ml?.sourceOu || dcg?.btts != null) t.modelTips = structuredClone(t.tips);
   if (d) {
     const probs = { home: d.home, draw: d.draw, away: d.away };
     t.tips['1X2'] = { ...t.tips['1X2'], probs: Object.fromEntries(Object.entries(probs).map(([k, v]) => [k, round(v, 3)])), source: d.source };
@@ -619,6 +620,15 @@ function applyMarketLed(t) {
   const os = t.tips['1X2'] ? overSure(t.tips['1X2'], t.pro?.market?.fair) : null;
   if (os) t.tips['1X2'].overSure = os;
   else if (t.tips['1X2']) delete t.tips['1X2'].overSure;
+  // BTTS alltid, Ö/U när odds saknas: kalibrerad Dixon-Coles i stället för tumregelmodellen (lib/data-justering.mjs)
+  if (dcg?.btts != null) {
+    const p = calGoal('btts', dcg.btts);
+    t.tips.BTTS = { pick: p >= 0.5 ? 'JA' : 'NEJ', confidence: round(Math.max(p, 1 - p), 3), pYes: round(p, 3), source: 'dc' };
+  }
+  if (dcg?.over25 != null && !ml?.sourceOu && t.pro?.market?.fair?.over25 == null) {
+    const p = calGoal('over25', dcg.over25);
+    t.tips.OU25 = { ...t.tips.OU25, pick: p >= 0.5 ? 'OVER 2.5' : 'UNDER 2.5', confidence: round(Math.max(p, 1 - p), 3), pOver: round(p, 3), source: 'dc' };
+  }
   if (ml?.sourceOu) {
     const b = t.pro.blended;
     t.tips.OU25 = { ...t.tips.OU25, pick: b.over25 >= 0.5 ? 'OVER 2.5' : 'UNDER 2.5', confidence: round(Math.max(b.over25, 1 - b.over25), 3), pOver: round(b.over25, 3) };
@@ -1477,6 +1487,11 @@ function tipAccuracy(rowsByLeague) {
         league, season: m.season, date: m.date, home: m.home, away: m.away, result: m.result, source: src,
         pick: picks[pick], hit, p: p.map((x) => round(x, 4)), dc: d.map((x) => round(x, 4)),
         base: st, market: market ? market.map((x) => round(x, 4)) : null,
+        // målmarknaderna (Dixon-Coles point-in-time) + facit, för backtest av Ö/U och BTTS
+        goals: Number.isFinite(m.hg) && Number.isFinite(m.ag) ? [m.hg, m.ag] : null,
+        lambda: dc.lambdaHome != null ? [round(dc.lambdaHome, 3), round(dc.lambdaAway, 3)] : null,
+        over25: dc.over25 != null ? round(dc.over25, 4) : null, btts: dc.btts != null ? round(dc.btts, 4) : null,
+        ouMarket: devigMultiplicative([m.closing?.pinnacle_over25, m.closing?.pinnacle_under25])?.[0] ?? devigMultiplicative([m.closing?.avg_over25, m.closing?.avg_under25])?.[0] ?? null,
       });
     }
     out[league] = Object.fromEntries(Object.entries(bySeason).sort().map(([s, a]) => [s, {

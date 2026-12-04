@@ -67,3 +67,18 @@ export function overSure(tip1x2, fair) {
   const gap = model - odds;
   return gap > OVERSURE_GAP ? { model: Math.round(model * 1000) / 1000, odds: Math.round(odds * 1000) / 1000, gap: Math.round(gap * 1000) / 1000 } : null;
 }
+
+// Målmarknaderna (felanalys 2026-12-04, iteration 2): Dixon-Coles är för säker på BTTS och Ö 2,5 (lutning ~0,5–0,6
+// på logit-skalan) och underskattar målen (BTTS-utfall 55–57 % mot modellens 53–55 %). Tips-sidans BTTS kom dessutom
+// från tumregelmodellen i Update-BettingStore.ps1 (BTTS Nej träffade 47 % live). Kalibrering a + b·logit(p), anpassad
+// på 2025 och kontrollerad: BTTS log-loss vår 0,6844 -> 0,6823, höst 0,6831 -> 0,6806; Ö 2,5 vår 0,6841 -> 0,6809,
+// höst 0,6791 -> 0,6767. Live-loggen okt–dec 2026 (samma matcher): BTTS 54,0 % -> 55,8 %, Ö/U utan odds 55,0 -> 56,0 %.
+// Konstanterna nedan = anpassning på senaste 12 månaderna (rullande 12 mån var bäst i kontrollen).
+export const GOAL_CAL = { btts: [0.15, 0.59], over25: [0.11, 0.64] };
+
+/** Kalibrerad chans för 'btts' eller 'over25' ur Dixon-Coles rå chans. */
+export function calGoal(kind, p) {
+  const c = GOAL_CAL[kind];
+  if (!c || p == null || !(p > 0 && p < 1)) return p;
+  return 1 / (1 + Math.exp(-(c[0] + c[1] * Math.log(p / (1 - p)))));
+}

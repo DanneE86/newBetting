@@ -5365,6 +5365,34 @@ test.describe('data-justering: oenighet med oddsen (Bästa tips-spärr)', () => 
   });
 });
 
+test.describe('data-justering: kalibrerade målmarknader (BTTS, Ö 2,5)', () => {
+  test('calGoal: drar mot mitten och lyfter målen (Dixon-Coles för säker och för låg)', async () => {
+    const { calGoal, GOAL_CAL } = await lib('data-justering.mjs');
+    expect(GOAL_CAL.btts[1]).toBeLessThan(1);
+    expect(GOAL_CAL.over25[1]).toBeLessThan(1);
+    expect(calGoal('btts', 0.5)).toBeGreaterThan(0.5); // fler mål än modellen tror
+    expect(calGoal('btts', 0.3)).toBeGreaterThan(0.3);
+    expect(calGoal('btts', 0.75)).toBeLessThan(0.75); // för säker högt upp
+    expect(calGoal('over25', 0.2)).toBeGreaterThan(0.2);
+    expect(calGoal('over25', 0.6)).toBeLessThan(calGoal('over25', 0.7)); // ordningen bevaras
+    expect(calGoal('okänd', 0.4)).toBe(0.4);
+    expect(calGoal('btts', null)).toBeNull();
+  });
+
+  test('pro-layer: BTTS alltid och Ö/U utan odds tas ur kalibrerad Dixon-Coles', async () => {
+    const src = fs.readFileSync(path.join(ROOT, 'scripts', 'pro-layer.mjs'), 'utf8');
+    expect(src).toContain("calGoal('btts'");
+    expect(src).toContain("calGoal('over25'");
+    const tips = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'tips-latest.json'), 'utf8').replace(/^﻿/, ''));
+    for (const t of tips.allCandidates ?? []) {
+      const b = t.tips?.BTTS;
+      if (b?.source !== 'dc') continue;
+      expect(b.pick).toBe(b.pYes >= 0.5 ? 'JA' : 'NEJ');
+      expect(b.confidence).toBeCloseTo(Math.max(b.pYes, 1 - b.pYes), 2);
+    }
+  });
+});
+
 test.describe('fotmob-sida: reserv när FotMob-API:et är spärrat', () => {
   test('pageFor: API-adress -> webbsida och var datan ligger', async () => {
     const { pageFor } = await lib('fotmob-sida.mjs');
