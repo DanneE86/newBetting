@@ -2,7 +2,8 @@
 // övriga fält får finnas eller saknas. Används via getJson(url, { schema }) i scripts/lib/http.mjs.
 // Ändrar en källa sitt format loggas en tydlig varning i stället för att fel siffror går vidare tyst.
 import { z } from 'zod';
-import { getJson } from './http.mjs';
+import { getJson, FormatError, noteFormatError } from './http.mjs';
+import { fotmobPage, pageFor } from './fotmob-sida.mjs';
 
 const id = z.union([z.string(), z.number()]);
 const team = z.object({ id, name: z.string() });
@@ -48,16 +49,43 @@ export function fotmob(kind, query, o = {}) {
 }
 
 /** Som fotmob() men med hel URL: schemat väljs efter sökvägen (…/api/data/<kind>). Okänd sökväg = ingen kontroll. */
-export function fotmobGet(url, o = {}) {
+export async function fotmobGet(url, o = {}) {
   const u = new URL(url);
   if (!u.hostname.endsWith('fotmob.com')) return getJson(url, { orNull: true, ...o });
   const p = u.pathname.replace(/^\/api\/data\//, '');
   const kind = p === 'search/suggest' ? 'suggest' : p;
-  return getJson(url, {
+  const opts = {
     orNull: true, throttleStatus: [429, 403], headers: { Accept: 'application/json' },
     schema: fotmobSchemas[kind], label: `FotMob ${kind}`, ...o,
-  });
+  };
+  // API:et spärrat (401 sedan 2026-12-04): läs samma data ur webbsidan (lib/fotmob-sida.mjs). Har sidan en gång
+  // svarat när API:et inte gjorde det går resten av körningen direkt till sidan.
+  const hasPage = !!pageFor(url);
+  if (!hasPage) return getJson(url, opts);
+  // orNull: false (anroparen vill ha felet): kastas först om även sidan saknar data
+  let apiErr = null;
+  if (!fotmobApiBlocked) {
+    try {
+      const data = await getJson(url, opts);
+      if (data != null) return data;
+    } catch (e) { apiErr = e; }
+  }
+  const data = await fotmobPage(url);
+  const fail = () => {
+    if (opts.orNull === false) throw apiErr ?? new Error(`FotMob: ingen data varken från API:et eller sidan (${url})`);
+    return null;
+  };
+  if (data == null) return fail();
+  const schema = fotmobSchemas[kind];
+  const r = schema ? schema.safeParse(data) : { success: true };
+  if (!r.success) {
+    noteFormatError(new FormatError(`FotMob-sida ${kind}`, url, r.error.issues), (s) => console.log(s));
+    return fail();
+  }
+  if (!fotmobApiBlocked) { fotmobApiBlocked = true; console.log('  FotMob-API:et svarar inte – läser webbsidorna i stället'); }
+  return data;
 }
+let fotmobApiBlocked = false;
 
 // ---------- Svenska Spel ----------
 const drawEvent = z.object({ eventNumber: z.number(), cancelled: z.boolean().optional() });

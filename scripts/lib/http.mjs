@@ -24,7 +24,7 @@ const warned = new Set();
 export const formatErrors = new Map(); // label -> antal (sammanfattas när processen avslutas)
 let summaryHooked = false;
 
-function noteFormatError(err, log) {
+export function noteFormatError(err, log) {
   formatErrors.set(err.label, (formatErrors.get(err.label) || 0) + 1);
   if (!warned.has(err.label)) { warned.add(err.label); log(`VARNING ${err.message}`); }
   if (!summaryHooked && typeof process !== 'undefined') {

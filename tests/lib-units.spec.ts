@@ -5334,3 +5334,62 @@ test.describe('data-justering: hemmajustering och lagform mot modellen', () => {
     expect(src).toContain('formTracker.add(');
   });
 });
+
+test.describe('data-justering: oenighet med oddsen (Bästa tips-spärr)', () => {
+  test('overSure: bara när datan ligger mer än 8 enh. över oddsen på det tippade tecknet', async () => {
+    const { overSure, OVERSURE_GAP } = await lib('data-justering.mjs');
+    expect(OVERSURE_GAP).toBe(0.08);
+    const t = (pick: string, home: number, draw: number, away: number) => ({ pick, probs: { home, draw, away } });
+    const fair = { home: 0.5, draw: 0.27, away: 0.23 };
+    expect(overSure(t('1', 0.62, 0.2, 0.18), fair)).toEqual({ model: 0.62, odds: 0.5, gap: 0.12 });
+    expect(overSure(t('1', 0.58, 0.22, 0.2), fair)).toBeNull(); // exakt 8 enh. räcker inte
+    expect(overSure(t('1', 0.45, 0.3, 0.25), fair)).toBeNull(); // oddsen säkrare än datan: ingen varning
+    expect(overSure(t('2', 0.2, 0.2, 0.6), fair)?.gap).toBeCloseTo(0.37, 6);
+    expect(overSure(t('1', 0.7, 0.2, 0.1), null)).toBeNull(); // inga odds
+    expect(overSure(null, fair)).toBeNull();
+  });
+
+  test('Discord och sidan: tips med overSure kommer aldrig med bland Bästa tips', async () => {
+    const { topTips } = await lib('discord-tips.mjs');
+    const now = new Date('2026-10-18T08:00:00Z');
+    const tip = (home: string, p: number, extra: any = {}) => ({
+      league: 'PL', date: '2026-10-20', kickoffUtc: '2026-10-20T18:00:00Z', home, away: `${home} B`, tipScore: 0.6,
+      tips: { '1X2': { pick: '1', confidence: p, ...extra } },
+      pro: { odds: { home: 1.6 }, verdicts: { home: { odds: 1.6, minOdds: 1.5, value: true } } },
+    });
+    const data = { bestUpcoming: [tip('A', 0.75, { overSure: { model: 0.75, odds: 0.6, gap: 0.15 } }), tip('B', 0.65)] };
+    expect(topTips(data, now).map((t: any) => t.home)).toEqual(['B']);
+    const app = fs.readFileSync(path.join(ROOT, 'gui', 'public', 'app.js'), 'utf8');
+    expect(app).toMatch(/function topEligible[\s\S]{0,300}overSure\) return false/);
+    expect(app).toContain('Oenig med oddsen');
+  });
+});
+
+test.describe('fotmob-sida: reserv när FotMob-API:et är spärrat', () => {
+  test('pageFor: API-adress -> webbsida och var datan ligger', async () => {
+    const { pageFor } = await lib('fotmob-sida.mjs');
+    const FM = 'https://www.fotmob.com/api/data';
+    expect(pageFor(`${FM}/leagues?id=47`)?.page).toBe('https://www.fotmob.com/leagues/47/overview');
+    expect(pageFor(`${FM}/leagues?id=47&season=${encodeURIComponent('2025/2026')}`)?.page)
+      .toBe('https://www.fotmob.com/leagues/47/overview?season=2025%2F2026');
+    expect(pageFor(`${FM}/matchDetails?matchId=4813470`)?.page).toBe('https://www.fotmob.com/match/4813470');
+    expect(pageFor(`${FM}/playerData?id=961995`)?.page).toBe('https://www.fotmob.com/players/961995');
+    const team = pageFor(`${FM}/teams?id=10260`);
+    expect(team?.page).toBe('https://www.fotmob.com/teams/10260/overview');
+    expect(team?.pick({ fallback: { 'team-10260': { details: { id: 10260 } } } })).toEqual({ details: { id: 10260 } });
+    expect(pageFor(`${FM}/playerData?id=1`)?.pick({ data: { id: 1, name: 'X' } })).toEqual({ id: 1, name: 'X' });
+    // ingen reserv
+    expect(pageFor(`${FM}/search/suggest?term=x`)).toBeNull();
+    expect(pageFor(`${FM}/playerStats?playerId=1`)).toBeNull();
+    expect(pageFor(`${FM}/leagues`)).toBeNull(); // id saknas
+  });
+
+  test('fotmobGet: försöker sidan när API:et inte ger data, kastar bara vid orNull: false', async () => {
+    const src = fs.readFileSync(path.join(ROOT, 'scripts', 'lib', 'api-schemas.mjs'), 'utf8');
+    expect(src).toContain("from './fotmob-sida.mjs'");
+    expect(src).toMatch(/await fotmobPage\(url\)/);
+    expect(src).toMatch(/orNull === false\) throw/);
+    // sidans svar går genom samma formatkontroll som API:ets
+    expect(src).toMatch(/schema\.safeParse\(data\)/);
+  });
+});

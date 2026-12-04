@@ -250894,10 +250894,10 @@
         }
       ]
     },
-    "2026-12-04|EK|Wieczysta Kraków|Korona Kielce": {
+    "2026-12-04|EK|Wieczysta Krakow|Korona Kielce": {
       "league": "EK",
       "date": "2026-12-04",
-      "match": "Wieczysta Kraków vs Korona Kielce",
+      "match": "Wieczysta Krakow vs Korona Kielce",
       "kickoffUtc": "2026-12-04T17:00:00Z",
       "first": {
         "at": "2026-11-27T20:50:17.878Z",
@@ -250927,7 +250927,7 @@
         "oddsAt": "2026-11-27T20:43:49.4768365Z"
       },
       "last": {
-        "at": "2026-12-04T08:17:12.195Z",
+        "at": "2026-12-04T11:03:28.510Z",
         "odds": {
           "home": 2.45,
           "draw": 3.55,
@@ -250953,7 +250953,7 @@
         "fairSourceOu": "snitt av 8 bolag",
         "oddsAt": "2026-11-28T09:08:36.6994505Z"
       },
-      "snapshots": 3,
+      "snapshots": 4,
       "points": [
         {
           "at": "2026-11-28T09:08:36.6994505Z",
@@ -250976,6 +250976,6 @@
       ]
     }
   },
-  "updatedAt": "2026-12-04T08:17:12.195Z",
+  "updatedAt": "2026-12-04T11:03:28.510Z",
   "note": "first = forsta sedda odds, last = senaste fore avspark (proxy for stangning dar closing saknas). Nyckel: datum|liga|hemma|borta."
 }

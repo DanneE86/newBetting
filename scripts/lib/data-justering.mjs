@@ -50,3 +50,20 @@ export function makeFormTracker() {
     },
   };
 }
+
+// Oenighet med oddsen (felanalys 2026-12-04): när modellens chans för det tippade tecknet ligger mer än
+// OVERSURE_GAP över oddsens (utan marginal) har oddsen nästan alltid rätt. Bästa tips-kandidater (>60 %) i
+// tips-backtest: modellen över oddsen >8 enh. vann 55 % (149/270) mot lovade ~66 %; utan dem träff 72–73 %.
+// Bara visning och urval – procenten ändras inte (1X2 bedöms utan odds).
+export const OVERSURE_GAP = 0.08;
+const PICK_KEY = { 1: 'home', X: 'draw', 2: 'away' };
+
+/** tip1x2 = tips['1X2'] ({ pick, probs }), fair = { home, draw, away } utan marginal. null om ingen varning. */
+export function overSure(tip1x2, fair) {
+  const k = PICK_KEY[tip1x2?.pick];
+  const model = k ? tip1x2?.probs?.[k] : null;
+  const odds = k ? fair?.[k] : null;
+  if (model == null || odds == null || !(odds > 0)) return null;
+  const gap = model - odds;
+  return gap > OVERSURE_GAP ? { model: Math.round(model * 1000) / 1000, odds: Math.round(odds * 1000) / 1000, gap: Math.round(gap * 1000) / 1000 } : null;
+}

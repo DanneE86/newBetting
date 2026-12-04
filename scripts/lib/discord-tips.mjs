@@ -1,5 +1,5 @@
 // Bästa tipsen som Discord-meddelande. Samma urval som "Bästa tips" på sidan (gui/public/app.js topOfDay, läget Alla):
-// 1X2-chans över 60 %, odds över 1.4, högst 3, första speldagen + 3 dagar. Varje odds får Värde/Ej värde, alltid avsparkstid.
+// 1X2-chans över 60 %, odds över 1.4, inte oenig med oddsen (tips['1X2'].overSure), högst 3, första speldagen + 3 dagar. Varje odds får Värde/Ej värde, alltid avsparkstid.
 
 export const TOP_N = 3;
 export const TOP_MIN_P = 0.6;
@@ -53,6 +53,7 @@ export function topTips(data, now = new Date()) {
   const today = now.toLocaleDateString('sv-SE', { timeZone: TZ });
   const list = all.filter((t) => {
     if (t.postponed) return false;
+    if (t.tips?.['1X2']?.overSure) return false; // datan >8 enh. över oddsen (felanalys 2026-12-04)
     const { p, odds } = pick1x2(t);
     return p > TOP_MIN_P && odds > TOP_MIN_ODDS;
   });

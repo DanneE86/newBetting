@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:54:02.062Z",
+  "updatedAt": "2026-12-04T09:29:00.455Z",
   "leagues": {
     "PL": {
       "name": "Premier League",
@@ -58,8 +58,8 @@
     "SE2": {
       "name": "Superettan",
       "history": "fotmob",
-      "error": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=168",
-      "upcomingError": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=168"
+      "historyMatches": 479,
+      "upcoming": 0
     },
     "SE3N": {
       "name": "Div 1 Norra",
@@ -137,7 +137,7 @@
       "name": "Ekstraklasa",
       "history": "fd-new",
       "historyMatches": 4224,
-      "upcomingError": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=196"
+      "upcoming": 20
     },
     "DK": {
       "name": "Superligaen",
@@ -159,7 +159,7 @@
       "name": "HNL",
       "history": "tsdb",
       "historyMatches": 263,
-      "callsNow": 23,
+      "callsNow": 21,
       "upcoming": 15
     },
     "JP1": {
@@ -184,7 +184,7 @@
       "name": "Chance Liga",
       "history": "tsdb",
       "historyMatches": 398,
-      "callsNow": 26,
+      "callsNow": 24,
       "upcoming": 16
     },
     "COL": {
@@ -227,14 +227,14 @@
     "KR": {
       "name": "K League 1",
       "history": "fotmob",
-      "error": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=9080",
-      "upcomingError": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=9080"
+      "historyMatches": 450,
+      "upcoming": 6
     },
     "CAN": {
       "name": "Canadian Premier League",
       "history": "fotmob",
-      "error": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=9986",
-      "upcomingError": "HTTP 401 https://www.fotmob.com/api/data/leagues?id=9986"
+      "historyMatches": 234,
+      "upcoming": 0
     },
     "URU": {
       "name": "Primera División",

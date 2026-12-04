@@ -30,7 +30,7 @@ import { isCup } from './lib/cups.mjs';
 import { CUP_ELO, CUP_ELO_REGIONS, cupEloLookup, cupHomeLeagues, homeLeagueOf } from './lib/cup-elo.mjs';
 import { TEAM_ELO_HOME_ADV } from './lib/team-elo.mjs';
 import { attachKeyAbsences } from './lib/key-absences.mjs';
-import { adjust1x2, makeFormTracker } from './lib/data-justering.mjs';
+import { adjust1x2, makeFormTracker, overSure } from './lib/data-justering.mjs';
 // Lagform mot modellen (lib/data-justering.mjs): fylls i datumordning av tipAccuracy, används sedan live.
 // var: tipAccuracy anropas innan modulens let-rader längre ned har körts.
 var formTracker = makeFormTracker(); // eslint-disable-line no-var
@@ -615,6 +615,10 @@ function applyMarketLed(t) {
     t.tips['1X2'] = { ...t.tips['1X2'], probs: Object.fromEntries(Object.entries(probs).map(([k, v]) => [k, round(v, 3)])), source: d.source };
   }
   applyDrawRule(t);
+  // Modellen mycket säkrare än oddsen på sitt tecken: varning på kortet, aldrig Bästa tips (lib/data-justering.mjs)
+  const os = t.tips['1X2'] ? overSure(t.tips['1X2'], t.pro?.market?.fair) : null;
+  if (os) t.tips['1X2'].overSure = os;
+  else if (t.tips['1X2']) delete t.tips['1X2'].overSure;
   if (ml?.sourceOu) {
     const b = t.pro.blended;
     t.tips.OU25 = { ...t.tips.OU25, pick: b.over25 >= 0.5 ? 'OVER 2.5' : 'UNDER 2.5', confidence: round(Math.max(b.over25, 1 - b.over25), 3), pOver: round(b.over25, 3) };

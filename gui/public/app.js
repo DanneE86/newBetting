@@ -90,6 +90,8 @@ function noteLines(tip) {
     const sharp = Math.round(u.p * 100);
     parts.push(`<span class="upset-note">★ Skräll med värde: ${escapeHtml(u.pick)} till ${escapeHtml(fmtOdd(u.odds))}${u.bookmaker ? ` hos ${escapeHtml(u.bookmaker)}` : ""} – chans ${own} %${own !== sharp ? ` (Pinnacle ${sharp} %, värdet räknas mot den)` : ""}, betalar ${Math.round(u.ev * 100)} % över rätt pris</span>`);
   }
+  const os = tip.tips?.["1X2"]?.overSure;
+  if (os) parts.push(`<span class="upset-note">⚠ Oenig med oddsen: datan ger ${Math.round(os.model * 100)} %, oddsen ${Math.round(os.odds * 100)} %. Då har oddsen oftast rätt – aldrig bland Bästa tips</span>`);
   if (tip.tips?.["1X2"]?.drawRule) parts.push(`<span class="market-only">${escapeHtml(tip.tips["1X2"].drawNote || "Kryss: X ligger nära favoriten")}</span>`);
   if (tip.lineupStatus && tip.lineupStatus !== "none") {
     const cls = tip.lineupStatus === "confirmed" ? "xi-confirmed" : "xi-pending";
@@ -764,6 +766,7 @@ function pick1x2(tip) {
 /** Får vara med bland bästa tipsen: 1X2 över 60 %, i läget Alla även odds över 1.4. */
 function topEligible(tip, needOdds) {
   if (tip.postponed) return false; // uppskjuten: går inte att spela
+  if (tip.tips?.["1X2"]?.overSure) return false; // datan >8 enh. över oddsen: oddsen har oftast rätt (felanalys 2026-12-04)
   const { p, odds } = pick1x2(tip);
   return p > TOP_MIN_P && (!needOdds || odds > TOP_MIN_ODDS);
 }
