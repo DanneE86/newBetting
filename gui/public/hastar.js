@@ -48,6 +48,9 @@ const FOCUS_TEXT = {
   normal: "Normal: chansen styr, men underspelade hästar går före överspelade när chansen är ungefär lika.",
   hog: "Hög: underspelade hästar prioriteras tydligt – färre träffar, men högre utdelning när det sitter.",
 };
+// Underspelad (UNDERSPELAD i trav-model.mjs): streck 2–20 % och modell + vinnarodds ≥ 1,5 × strecket
+const UNDER_AE = { 2024: 1.96, 2025: 1.69, 2026: 1.48 };
+const isUnderHorse = (h) => h.underKvot != null && h.underKvot >= 1.5 && h.marketPct >= 0.02 && h.marketPct < 0.2;
 const isValueHorse = (h) => h.isValue ?? (h.value != null && h.value >= 1.15 && h.p >= 0.03);
 
 /** Geometrisk blandning av modell-p och ibP (w=0→ren modell, w=1→ren Interbet), normaliserat per lopp. */
@@ -392,6 +395,20 @@ const fmRow = (h) =>
 const oddsRow = (h) =>
   `<li><span class="hs-leg">Avd ${h.leg}</span> ${h.nr} ${esc(h.horse)} · vinnarodds <b>${pct(h.oddsP)}</b> · folket ${pct(h.marketPct)} · <b>${dec(h.oddsKvot)}×</b> · modell ${pct(h.p)}</li>`;
 
+/** Underspelade hästar (UNDERSPELAD i trav-model.mjs): modellen + vinnaroddsen mot strecket. Viktigaste skrällkortet, först i listan. */
+function underspeladeCard(a) {
+  const list = a.folketMissar?.underspelade;
+  if (!list) return "";
+  const ae = Object.entries(UNDER_AE).map(([y, x]) => `${y} ${dec(x)}×`).join(", ");
+  return `<details class="hs-card hs-card-list hs-card-wide hs-under hs-fold" aria-label="Underspelade hästar">
+    <summary><h4>Underspelade hästar <span class="hs-fold-n">${list.length}</span></h4></summary>
+    <p class="hs-lead">Kort sagt: hästar som vinner klart oftare än folkets streck säger. Både modellen och vinnaroddsen (de som spelar vinnare) tror mer på dem än V-spelarna gör.
+      Bakkört ärligt 2024–2026 vann de <b>${ae}</b> oftare än strecket – ungefär var tionde vinner, men de betalar som var tjugonde.</p>
+    ${list.length ? `<ul>${list.map((h) => `<li><span class="hs-leg">Avd ${h.leg}</span> ${h.nr} ${esc(h.horse)} · trolig chans <b>${pct(h.pUnder)}</b> · folket ${pct(h.marketPct)} · <b>${dec(h.underKvot)}×</b> <small>modell ${pct(h.p)}${h.oddsP ? ` · vinnarodds ${pct(h.oddsP)}` : ""}</small></li>`).join("")}</ul>` : "<p>Ingen häst är tydligt underspelad i den här omgången.</p>"}
+    <p class="hs-note">Så läser du det här: <b>trolig chans</b> väger ihop modellen och vinnaroddsen. <b>×</b> = hur mycket oftare hästen vinner än strecket säger; 1,5× eller mer räknas som underspelad (streck 2–20 %). Strecket och oddsen rör sig fram till start – ladda om nära inlämning.</p>
+  </details>`;
+}
+
 /** Vad folket missar (FOLKET_MISSAR i trav-model.mjs), bakkört ärligt 658 omgångar 2023–2026, plus alla fyra år. */
 function folketMissarCard(a) {
   const fm = a.folketMissar;
@@ -439,6 +456,7 @@ function highlights(a) {
   const ups = a.upsets || [];
   const vul = a.vulnerable || [];
   return `<section class="hs-cards" aria-label="Spikar och skrällar">
+    ${underspeladeCard(a)}
     ${skrallOmgangCard(a)}
     ${folketMissarCard(a)}
     ${highlight("Bästa spiken", a.spikes?.sakerhet)}
@@ -737,8 +755,9 @@ function systemTable(legs, byLeg, locked = {}) {
         <div class="hs-sys-leg-head"><a class="hs-leg hs-leg-link" href="#hs-avd-${l.leg}" title="Visa avdelning ${l.leg}">Avd ${l.leg} ›</a>${hs.length === 1 ? `<span class="hs-spik">${locked[l.leg] ? "Din spik" : "Spik"}</span>` : `<span class="hs-sys-count">${hs.length} hästar</span>`}${locked[l.leg] && hs.length > 1 ? `<span class="hs-own-tag">dina val</span>` : ""}</div>
         <div class="hs-sys-picks">${hs.map((h) => {
           const v = isValueHorse(h);
+          const u = isUnderHorse(h);
           const streck = h.marketPct != null ? `<span class="hs-pick-streck">${pct(h.marketPct)}</span>` : "";
-          return `<span class="hs-pick rank-${h.rank}${v ? " is-value" : ""}" title="${esc(`${h.horse} · rank ${h.rank} · chans ${pct(h.p)} · streck ${pct(h.marketPct)}${v ? " · värde" : ""}`)}"><span class="hs-pick-nr">${h.nr}</span><span class="hs-pick-name">${esc(h.horse)}</span>${streck}${galoppBadge(h)}${v ? `<span class="hs-pick-value">värde</span>` : ""}</span>`;
+          return `<span class="hs-pick rank-${h.rank}${v ? " is-value" : ""}" title="${esc(`${h.horse} · rank ${h.rank} · chans ${pct(h.p)} · streck ${pct(h.marketPct)}${v ? " · värde" : ""}`)}"><span class="hs-pick-nr">${h.nr}</span><span class="hs-pick-name">${esc(h.horse)}</span>${streck}${galoppBadge(h)}${v ? `<span class="hs-pick-value">värde</span>` : ""}${u ? `<span class="hs-pick-under" title="Underspelad: ${dec(h.underKvot)} × strecket enligt modell + vinnarodds">under</span>` : ""}</span>`;
         }).join("")}</div></div>`;
     })
     .join("")}</div>
@@ -747,7 +766,8 @@ function systemTable(legs, byLeg, locked = {}) {
       <span class="hs-key"><span class="hs-key-dot rank-C"></span>skräll/gardering</span>
       <span class="hs-key"><span class="hs-pick-streck">40 %</span>andel av folket som streckat hästen</span>
       <span class="hs-key is-gal"><span class="hs-pick-gal is-hog">G 3/10</span>galopp senaste 10 starterna: <b class="hs-gal-key is-lag">låg</b> <b class="hs-gal-key is-medel">medel</b> <b class="hs-gal-key is-hog">hög</b> risk, ram = galopp senast</span>
-      <span class="hs-key"><span class="hs-pick-value">värde</span>vinner oftare än strecket säger</span></p>`;
+      <span class="hs-key"><span class="hs-pick-value">värde</span>vinner oftare än strecket säger</span>
+      <span class="hs-key"><span class="hs-pick-under">under</span>underspelad: modell + vinnarodds ≥ 1,5 × strecket</span></p>`;
 }
 
 // ---------- Lopp ----------

@@ -259,6 +259,8 @@ body.view-hastar main { display: none !important; }
 .hs-value-explain p:last-child { margin-bottom: 0; }
 .hs-focus-text { margin-top: 0; }
 .hs-pick-value { flex: none; font-size: var(--font-size-xs); font-weight: var(--font-weight-bold); color: var(--color-success); text-transform: uppercase; letter-spacing: .03em; }
+.hs-pick-under { flex: none; font-size: var(--font-size-xs); font-weight: var(--font-weight-bold); color: var(--color-brand); text-transform: uppercase; letter-spacing: .03em; }
+.hs-under { border-left: 3px solid var(--color-brand); }
 .hs-pick-gal { flex: none; font-size: var(--font-size-xs); font-weight: var(--font-weight-bold); font-variant-numeric: tabular-nums; white-space: nowrap; padding: 0 var(--space-1); border-radius: var(--radius-pill); border: 1px solid transparent; }
 .hs-pick-gal.is-hog, .hs-gal-key.is-hog { background: var(--color-danger-bg); color: var(--color-danger); }
 .hs-pick-gal.is-medel, .hs-gal-key.is-medel { background: var(--color-warning-bg); color: var(--color-warning); }

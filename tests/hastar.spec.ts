@@ -280,6 +280,56 @@ test.describe('trav-model: analyzeRace och analyzeGame', () => {
     expect(fm.odds[1]).toMatchObject({ leg: 2, raceNr: 3, oddsP: 0.09, oddsKvot: 1.8 });
   });
 
+  test('underspelade: modell + vinnarodds mot strecket, summan 1 per lopp, streck 2–20 % och kvot ≥ 1,5', async () => {
+    const { underspeladRace, pickUnderspelade, UNDERSPELAD, normalizeGame, analyzeGame } = await model();
+    expect(UNDERSPELAD).toMatchObject({ beta: { modell: 0.65, odds: 0.8, lag5: -0.267 }, streckMin: 0.02, streckMax: 0.2, kvot: 1.5 });
+    const h = (nr: number, p: number, s: number, oddsP: number | null, o: any = {}) => ({ nr, horse: `H${nr}`, scratched: false, p, marketPct: s, marketP: oddsP, marketSource: 'streck', ...o });
+    // Alla tre källorna lika: ingen signal, chansen = strecket
+    const flat = underspeladRace({ leg: 1, number: 1, horses: [h(1, 0.5, 0.5, 0.5), h(2, 0.3, 0.3, 0.3), h(3, 0.2, 0.2, 0.2)] });
+    for (const x of flat.horses) expect(x.underKvot).toBeCloseTo(1, 2);
+    const race = underspeladRace({ leg: 3, number: 5, horses: [
+      h(1, 0.45, 0.6, 0.5), // överspelad favorit
+      h(2, 0.2, 0.2, 0.15),
+      h(3, 0.2, 0.1, 0.25), // modell 2× och odds 2,5×: underspelad
+      h(4, 0.1, 0.06, 0.06), // bara modellen tror mer
+      h(5, 0.05, 0.04, null), // utan odds: oddsen tar strecket
+      h(6, 0.3, 0.1, 0.3, { scratched: true }),
+    ] });
+    const live = race.horses.filter((x: any) => !x.scratched);
+    expect(sum(live.map((x: any) => x.pUnder))).toBeCloseTo(1, 2);
+    expect(race.horses[5].pUnder).toBeUndefined();
+    const k = Object.fromEntries(live.map((x: any) => [x.nr, x.underKvot]));
+    expect(k[3]).toBeGreaterThan(1.5);
+    expect(k[1]).toBeLessThan(1);
+    expect(k[4]).toBeGreaterThan(1); // modellens del räcker för att lyfta
+    expect(k[3]).toBeGreaterThan(k[4]); // oddsen förstärker
+    const list = pickUnderspelade([race]);
+    expect(list.map((x: any) => x.nr)).toEqual([3]);
+    expect(list[0]).toMatchObject({ leg: 3, raceNr: 5, nr: 3, marketPct: 0.1, oddsP: 0.25 });
+    // Under 2 % streck, 20 % eller mer, och DD-odds räknas aldrig
+    const edge = underspeladRace({ leg: 1, number: 1, horses: [h(1, 0.6, 0.79, 0.6), h(2, 0.1, 0.01, 0.1), h(3, 0.3, 0.2, 0.3)] });
+    expect(edge.horses[1].underKvot).toBeGreaterThan(1.5);
+    expect(pickUnderspelade([edge])).toEqual([]);
+    const dd = underspeladRace({ leg: 1, number: 1, horses: [h(1, 0.5, 0.5, 0.5, { marketSource: 'odds' }), h(2, 0.5, 0.5, 0.5, { marketSource: 'odds' })] });
+    expect(dd.horses[0].underKvot).toBeUndefined();
+    const a = analyzeGame(normalizeGame(game()));
+    expect(Array.isArray(a.folketMissar.underspelade)).toBe(true);
+  });
+
+  test('underspelade: senaste sparade V-spelsanalysen har underspelade-listan och kvoten på hästarna', async () => {
+    const latest = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'hastar', 'index.json'), 'utf8')).latest;
+    const file = path.join(ROOT, 'data', 'hastar', 'analys', `${latest}.json`);
+    test.skip(!latest || /^(dd|ld)_/.test(latest) || !fs.existsSync(file), 'ingen sparad V-spelsanalys');
+    const a = JSON.parse(fs.readFileSync(file, 'utf8'));
+    expect(Array.isArray(a.folketMissar.underspelade)).toBe(true);
+    for (const u of a.folketMissar.underspelade) {
+      expect(u.marketPct).toBeGreaterThanOrEqual(0.02);
+      expect(u.marketPct).toBeLessThan(0.2);
+      expect(u.underKvot).toBeGreaterThanOrEqual(1.5);
+    }
+    expect(a.races.some((r: any) => r.horses.some((h: any) => h.underKvot != null))).toBe(true);
+  });
+
   test('öppet lopp (13+ hästar och volte eller tillägg): favoritens chans × OPEN_FAV.mul, summan 1', async () => {
     const F = await import(pathToFileURL(path.join(ROOT, 'scripts', 'lib', 'trav-features.mjs')).href);
     expect(F.OPEN_FAV).toEqual({ minField: 13, mul: 0.9 });

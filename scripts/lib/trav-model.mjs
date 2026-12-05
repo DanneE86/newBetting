@@ -637,6 +637,61 @@ export const FOLKET_MISSAR = {
   odds: { streckMax: 0.15, kvot: 1.6, ae: 1.32 },
 };
 
+// Underspelade hästar (2026-12-05): modellens chans OCH vinnaroddsen mot V-spelets streck i en ekvation,
+//   chans ∝ streck · (modell/streck)^0,65 · (vinnarodds/streck)^0,80 · e^(−0,27 om streck < 5 %), summan 1 per lopp.
+// Villkorad logit med strecket som utgångspunkt, skattad på 658 omgångar V85/V75/V86/GS75 2023–2026
+// (skrallmissar-cache, ärlig modellchans). Ärligt bakkört (vikter bara från åren före):
+//   streck 2–20 % och kvot ≥ 1,5 vann 1,96 / 1,69 / 1,48 × strecket 2024/2025/2026 (gamla regeln 1,58/1,64/1,22),
+//   ungefär 5 hästar per omgång, var tionde vinner. Håller i avd 1 (1,80), alltså inte slutodds-facit.
+//   Logloss per lopp 1,6829 mot strecket 1,7196. Form/historiska odds/förändringar tillförde inget utöver detta.
+export const UNDERSPELAD = {
+  beta: { modell: 0.65, odds: 0.8, lag5: -0.267 },
+  lagStreck: 0.05,
+  streckMin: 0.02,
+  streckMax: 0.2,
+  kvot: 1.5,
+  ae: { 2024: 1.96, 2025: 1.69, 2026: 1.48 },
+};
+
+/** Sätter h.pUnder (chans enligt modell + vinnarodds) och h.underKvot (pUnder / streck) på hästarna i ett V-spelslopp. */
+export function underspeladRace(race) {
+  const B = UNDERSPELAD.beta;
+  const live = race.horses.filter((h) => !h.scratched && h.marketSource === "streck" && h.marketPct > 0 && h.p > 0);
+  if (live.length < 2) return race;
+  const sum = (f) => live.reduce((a, h) => a + f(h), 0);
+  const S = sum((h) => h.marketPct);
+  const P = sum((h) => h.p);
+  const withOdds = live.filter((h) => h.marketP > 0);
+  // Saknar några hästar odds får de strecket som oddschans (ingen signal), resten skalas till samma totala massa
+  const O = withOdds.reduce((a, h) => a + h.marketP, 0);
+  const oddsMass = withOdds.reduce((a, h) => a + h.marketPct / S, 0);
+  const w = live.map((h) => {
+    const st = h.marketPct / S;
+    const pk = h.p / P;
+    const op = h.marketP > 0 && O > 0 ? (h.marketP / O) * oddsMass : st;
+    return st * Math.exp(B.modell * Math.log(pk / st) + B.odds * Math.log(op / st) + (st < UNDERSPELAD.lagStreck ? B.lag5 : 0));
+  });
+  const W = w.reduce((a, x) => a + x, 0);
+  live.forEach((h, i) => {
+    h.pUnder = r3(w[i] / W);
+    h.underKvot = r3(w[i] / W / (h.marketPct / S));
+  });
+  return race;
+}
+
+/** Underspelade hästar i omgången (streck 2–20 %, kvot ≥ 1,5), störst kvot först. */
+export function pickUnderspelade(races) {
+  const U = UNDERSPELAD;
+  const out = [];
+  for (const r of races)
+    for (const h of r.horses) {
+      if (h.scratched || h.marketSource !== "streck" || h.underKvot == null) continue;
+      if (h.marketPct < U.streckMin || h.marketPct >= U.streckMax || h.underKvot < U.kvot) continue;
+      out.push({ leg: r.leg, raceNr: r.number, nr: h.nr, horse: h.horse, p: h.p, pUnder: h.pUnder, oddsP: h.marketP ?? null, marketPct: h.marketPct, underKvot: h.underKvot });
+    }
+  return out.sort((a, b) => b.underKvot - a.underKvot || b.pUnder - a.pUnder);
+}
+
 /** Hästar där modellen och folket är oense. Bara V-spelens streck (inte DD-oddsen). Båda listorna sorteras på chansen. */
 export function pickFolketMissar(races) {
   const M = FOLKET_MISSAR.missad;
@@ -697,7 +752,8 @@ export function analyzeGame(game, ddGame = null, opts = {}) {
   if (dd) dd.type = DOUBLE_TYPES.includes(game.type) ? game.type : ddGame?.type || "dd";
   const spikes = pickSpikes(races);
   const upsets = pickUpsets(races);
-  const folketMissar = pickFolketMissar(races);
+  races.forEach(underspeladRace);
+  const folketMissar = { ...pickFolketMissar(races), underspelade: pickUnderspelade(races) };
   const vulnerable = races.filter((r) => r.favorite?.status === "SÅRBAR FAVORIT").map((r) => ({ leg: r.leg, raceNr: r.number, ...r.favorite }));
   return {
     id: game.id,
