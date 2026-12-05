@@ -256,13 +256,22 @@ async function action(kind, id) {
   try {
     const q = id ? `?id=${encodeURIComponent(id)}` : kind === "fetch" ? `?datum=${date}` : "";
     state = await api(`/api/hastar/${kind}${q}`, "POST");
-    msg = { kind: "ok", text: kind === "fetch" ? "Data hämtad och sparad. Analysen är klar." : kind === "analyze" ? "Omgången är analyserad om." : "Resultat och backtest uppdaterade." };
+    const ls = state.liveScratch; // webbversionen: bara strykningar live från ATG (gui/static-mode.js)
+    msg = { kind: "ok", text: ls ? scratchText(ls) : kind === "fetch" ? "Data hämtad och sparad. Analysen är klar." : kind === "analyze" ? "Omgången är analyserad om." : "Resultat och backtest uppdaterade." };
   } catch (e) {
     msg = { kind: "error", text: e.message };
   } finally {
     busy = null;
     render();
   }
+}
+
+/** Webbversionens svar på Hämta data: nya strykningar från ATG, systemen byggs om utan dem. */
+function scratchText(ls) {
+  const t = ls.fetchedAt ? new Date(ls.fetchedAt).toLocaleTimeString("sv-SE", { hour: "2-digit", minute: "2-digit" }) : "";
+  if (!ls.nya?.length) return `Strykningar kollade hos ATG ${t}: inga nya. Systemen gäller.`;
+  const list = ls.nya.map((h) => `avd ${h.leg} nr ${h.nr}${h.horse ? ` ${h.horse}` : ""}`).join(", ");
+  return `Nya strykningar från ATG ${t}: ${list}. Chansen är fördelad på de kvarvarande och systemen är byggda om utan dem.`;
 }
 
 // ---------- Delar ----------

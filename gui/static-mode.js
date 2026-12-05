@@ -43,6 +43,8 @@
     if (url.origin !== location.origin || !url.pathname.startsWith("/api/") || url.pathname.endsWith(".json")) {
       return realFetch(input, init);
     }
+    // Hästar "Hämta data": ATG:s strykningar live via /live/atg (functions/live/atg.js), systemen byggs om utan dem
+    if (url.pathname === "/api/hastar/fetch" && (init.method || "GET").toUpperCase() === "POST") return hastarScratch(url.searchParams.get("id"));
     if ((init.method || "GET").toUpperCase() !== "GET") return readOnly();
 
     if (url.pathname === "/api/analyze") {
@@ -100,6 +102,59 @@
       return json(200, { date, games, saved: true });
     }
     return realFetch(`${url.pathname}.json`, { cache: "no-store" });
+  };
+
+  /**
+   * Strykningar på webben: läser den publicerade analysen, frågar ATG vilka hästar som är strukna nu och markerar dem.
+   * Chans (p) och streck (marketPct) fördelas om på de kvarvarande i avdelningen, värdet räknas om, och kort som pekar
+   * på en struken häst tas bort. Hela modellen körs bara i den lokala appen.
+   */
+  const hastarScratch = async (id) => {
+    const res = await realFetch("/api/hastar.json", { cache: "no-store" });
+    const state = res.ok ? await res.json().catch(() => null) : null;
+    const a = state?.analysis;
+    if (!a) return json(404, { error: "Ingen publicerad omgång att uppdatera" });
+    if (id && id !== a.id) return json(409, { error: "Webbversionen har bara den publicerade omgången – hämta andra omgångar i den lokala appen." });
+    const lr = await realFetch(`/live/atg?id=${encodeURIComponent(a.id)}`, { cache: "no-store" });
+    const live = await lr.json().catch(() => ({}));
+    if (!lr.ok || live.error) return json(502, { error: live.error || `Kunde inte läsa ATG (HTTP ${lr.status})` });
+    const out = applyScratchings(a, live);
+    return json(200, { ...state, analysis: out.analysis, liveScratch: { fetchedAt: live.fetchedAt, nya: out.nya } });
+  };
+
+  const applyScratchings = (a, live) => {
+    const byNr = new Map((live.races || []).map((r) => [r.number, new Set(r.scratched || [])]));
+    const gone = new Set();
+    const nya = [];
+    const races = (a.races || []).map((r) => {
+      const s = byNr.get(r.number);
+      if (!s) return r;
+      const horses = r.horses.map((h) => {
+        if (!s.has(h.nr) || h.scratched) return h;
+        nya.push({ leg: r.leg, nr: h.nr, horse: h.horse || h.name || null });
+        return { ...h, scratched: true };
+      });
+      for (const h of horses) if (h.scratched) gone.add(`${r.leg}|${h.nr}`);
+      if (!horses.some((h, i) => h.scratched && !r.horses[i].scratched)) return r;
+      const left = horses.filter((h) => !h.scratched);
+      const ps = left.reduce((x, h) => x + (h.p || 0), 0) || 1;
+      const ms = left.reduce((x, h) => x + (h.marketPct || 0), 0) || 1;
+      return {
+        ...r,
+        horses: horses.map((h) => {
+          if (h.scratched) return h;
+          const p = (h.p || 0) / ps;
+          const marketPct = h.marketPct == null ? h.marketPct : h.marketPct / ms;
+          return { ...h, p, marketPct, value: marketPct > 0 ? p / marketPct : h.value };
+        }),
+      };
+    });
+    const keep = (e) => !(e && gone.has(`${e.leg}|${e.nr}`));
+    const pick = (x) => (Array.isArray(x) ? x.filter(keep) : x && typeof x === "object" ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, Array.isArray(v) ? v.filter(keep) : v && v.nr != null && !keep(v) ? null : v])) : x);
+    return {
+      nya,
+      analysis: { ...a, races, spikes: pick(a.spikes), upsets: pick(a.upsets), folketMissar: pick(a.folketMissar), vulnerable: pick(a.vulnerable), scratchCheckedAt: live.fetchedAt || null },
+    };
   };
 
   // Ingen server som strömmar loggar: stäng direkt så att GUI:t inte väntar.

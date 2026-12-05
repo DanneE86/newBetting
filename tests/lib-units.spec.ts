@@ -4417,6 +4417,64 @@ test.describe('static-mode: Hästars spellista på webbsidan', () => {
     expect(none).toMatchObject({ games: [], upcomingId: null, saved: true });
   });
 
+  test('Hämta data på webben: strykningar live från ATG, chans och streck fördelas om, kort med struken häst tas bort', async () => {
+    const vm = await import('vm');
+    const analysis = {
+      id: 'V75_2026-12-05_6_5', type: 'V75', races: [
+        { leg: 1, number: 5, horses: [{ nr: 1, horse: 'A', p: 0.5, marketPct: 0.4 }, { nr: 2, horse: 'B', p: 0.3, marketPct: 0.4 }, { nr: 3, horse: 'C', p: 0.2, marketPct: 0.2 }] },
+        { leg: 2, number: 6, horses: [{ nr: 1, horse: 'D', p: 0.6, marketPct: 0.6 }, { nr: 2, horse: 'E', p: 0.4, marketPct: 0.4, scratched: true }] },
+      ],
+      spikes: { sakerhet: { leg: 1, nr: 2, horse: 'B' }, varde: null },
+      upsets: [{ leg: 1, nr: 3, horse: 'C' }, { leg: 1, nr: 2, horse: 'B' }],
+      folketMissar: { missade: [{ leg: 1, nr: 2 }], overspelade: [{ leg: 1, nr: 1 }] },
+    };
+    const live = { id: analysis.id, fetchedAt: '2026-12-05T10:00:00.000Z', races: [{ leg: 1, number: 5, scratched: [2] }, { leg: 2, number: 6, scratched: [2] }] };
+    const asked: string[] = [];
+    const realFetch = async (u: string) => { asked.push(u); return new Response(JSON.stringify(u.startsWith('/live/atg') ? live : { analysis, index: {} }), { status: 200 }); };
+    const window: any = { fetch: realFetch };
+    const document = { createElement: () => ({}), head: { appendChild: () => {} } };
+    vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'gui', 'static-mode.js'), 'utf8'),
+      { window, document, location: { href: 'https://newbetting.pages.dev/hastar', origin: 'https://newbetting.pages.dev' }, Response, URL, JSON, setTimeout, Map, Set, Object });
+    const body = await (await window.fetch(`/api/hastar/fetch?id=${analysis.id}`, { method: 'POST' })).json();
+    expect(asked).toEqual(['/api/hastar.json', `/live/atg?id=${analysis.id}`]);
+    expect(body.liveScratch.nya).toEqual([{ leg: 1, nr: 2, horse: 'B' }]); // avd 2 nr 2 var redan struken
+    const r1 = body.analysis.races[0].horses;
+    expect(r1[1].scratched).toBe(true);
+    expect(r1[0].p).toBeCloseTo(0.5 / 0.7, 6);
+    expect(r1[0].marketPct).toBeCloseTo(0.4 / 0.6, 6);
+    expect(r1[0].value).toBeCloseTo((0.5 / 0.7) / (0.4 / 0.6), 6);
+    expect(r1.filter((h: any) => !h.scratched).reduce((s: number, h: any) => s + h.p, 0)).toBeCloseTo(1, 9);
+    expect(body.analysis.races[1]).toEqual(analysis.races[1]); // inget nytt i avd 2: orörd
+    expect(body.analysis.spikes.sakerhet).toBeNull();
+    expect(body.analysis.upsets.map((u: any) => u.nr)).toEqual([3]);
+    expect(body.analysis.folketMissar).toEqual({ missade: [], overspelade: [{ leg: 1, nr: 1 }] });
+    // Annan omgång än den publicerade: tydligt fel, ingen ATG-fråga
+    const other = await window.fetch('/api/hastar/fetch?id=V86_2026-12-02_40_1', { method: 'POST' });
+    expect(other.status).toBe(409);
+    // Övriga POST är fortfarande skrivskyddade
+    expect((await window.fetch('/api/hastar/analyze', { method: 'POST' })).status).toBe(403);
+  });
+
+  test('live/atg: Pages-funktionen ger strukna nummer per lopp och avvisar okända id', async () => {
+    const mod = await import(pathToFileURL(path.join(ROOT, 'functions', 'live', 'atg.js')).href);
+    const orig = globalThis.fetch;
+    const urls: string[] = [];
+    globalThis.fetch = (async (u: string) => { urls.push(u); return new Response(JSON.stringify({ status: 'bettable', races: [{ number: 9, starts: [{ number: 1 }, { number: 6, scratched: true }, { number: 12, scratched: true }] }] }), { status: 200 }); }) as any;
+    try {
+      const ok = await (await mod.onRequestGet({ request: new Request('https://x/live/atg?id=V75_2026-12-05_6_5') })).json();
+      expect(urls).toEqual(['https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-05_6_5']);
+      expect(ok.races).toEqual([{ leg: 1, number: 9, scratched: [6, 12] }]);
+      const bad = await mod.onRequestGet({ request: new Request('https://x/live/atg?id=../etc') });
+      expect(bad.status).toBe(400);
+    } finally { globalThis.fetch = orig; }
+  });
+
+  test('hastar.js: webbens Hämta data visar nya strykningar', () => {
+    const src = fs.readFileSync(path.join(ROOT, 'gui', 'public', 'hastar.js'), 'utf8');
+    expect(src).toContain('ls ? scratchText(ls)');
+    expect(src).toContain('Nya strykningar från ATG');
+  });
+
   test('hastar.js: saved-listan ger egen text och laddar omgången vid val', () => {
     const src = fs.readFileSync(path.join(ROOT, 'gui', 'public', 'hastar.js'), 'utf8');
     expect(src).toContain('games.saved ? "Ingen sparad omgång denna dag"');
