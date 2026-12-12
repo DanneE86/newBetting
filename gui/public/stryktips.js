@@ -844,17 +844,22 @@ function sharesForEngine(st) {
   }
   return out;
 }
+const DEFALL_SEG = ["seg-1", "seg-x", "seg-2"];
 function shareCouponLine(sys, dist, busy) {
   if (!dist) {
     const wait = busy ? `<span class="sb-defall-miss" role="status"><span class="sb-spin" aria-hidden="true"></span>räknar…</span>` : `<span class="sb-defall-miss">–</span>`;
     return `<div class="sb-defall-line is-empty"><span class="sb-defall-lab">${sys}</span>${wait}</div>`;
   }
-  const cells = SIGNS.map((sign, i) => `<div class="sb-defall-cell" title="${dist.cnt ? `${dist.cnt[i]} av ${dist.n} rader (${dist.pct[i]} %)` : `${dist.pct[i]} %`}">
-      <span class="sb-defall-sign">${sign}</span>
-      <span class="sb-defall-bar" aria-hidden="true"><i style="width:${dist.pct[i]}%"></i></span>
-      <span class="sb-defall-num"><b>${dist.pct[i]}%</b>${dist.cnt ? ` <small>${dist.cnt[i]}</small>` : ""}</span>
-    </div>`).join("");
-  return `<div class="sb-defall-line"><span class="sb-defall-lab" title="Kupong ${sys}: så den spelat matchen">${sys}</span>${cells}</div>`;
+  // En stapel för hela kupongen: hur stor andel av raderna som har 1, X och 2 (användaren 2026-12-12: "tydligare hur
+  // stor andel av kupongerna jag spelat på"). Siffran står i stapeln, antal rader under.
+  const segs = SIGNS.map((sign, i) => dist.pct[i] > 0
+    ? `<span class="sb-defall-seg ${DEFALL_SEG[i]}" style="flex:${dist.pct[i]} 1 0" title="${sign}: ${dist.pct[i]} % av raderna${dist.cnt ? ` (${dist.cnt[i]} av ${dist.n})` : ""}">${dist.pct[i] >= 12 ? `<b>${sign}</b> ${dist.pct[i]} %` : dist.pct[i] >= 6 ? `<b>${sign}</b>` : ""}</span>`
+    : "").join("");
+  const legend = SIGNS.map((sign, i) => `<span class="sb-defall-key${dist.pct[i] ? "" : " is-zero"}"><i class="${DEFALL_SEG[i]}" aria-hidden="true"></i><b>${sign}</b> ${dist.pct[i]} %${dist.cnt ? ` <small>${dist.cnt[i]} av ${dist.n} rader</small>` : ""}</span>`).join("");
+  return `<div class="sb-defall-line"><span class="sb-defall-lab" title="Kupong ${sys}: så den spelat matchen">${sys}</span><div class="sb-defall-stack">
+      <div class="sb-defall-split" role="img" aria-label="Kupong ${sys}: ${SIGNS.map((sign, i) => `${sign} ${dist.pct[i]} %`).join(", ")} av raderna">${segs}</div>
+      <div class="sb-defall-legend">${legend}</div>
+    </div></div>`;
 }
 function shareEditLine(sys, shares, sealed) {
   const chk = shareSumMsg(shares);

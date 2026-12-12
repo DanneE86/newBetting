@@ -151,6 +151,12 @@ test('Stryktipset: en sida, egna krav genererar kupong A', async ({ page }) => {
   const share = rows.nth(6).locator('.sb-defall');
   await expect(share).toHaveCount(1);
   await expect(share.locator('.sb-defall-line')).toHaveCount(1);
+  // Andelen rader på 1/X/2 som en delad stapel med procent, summerar till 100 (2026-12-12)
+  await expect(share.locator('.sb-defall-key')).toHaveCount(3);
+  const andelar = await share.locator('.sb-defall-key').allTextContents();
+  const summa = andelar.reduce((t, x) => t + Number(x.match(/(\d+) %/)![1]), 0);
+  expect(Math.abs(summa - 100)).toBeLessThanOrEqual(2);
+  expect(await share.locator('.sb-defall-seg').count()).toBeGreaterThanOrEqual(1);
   // Olåst match (Generera kräver inga lås sedan 2026-10-12) går att ändra direkt
   await expect(share.locator('[data-defall-toggle]')).toBeEnabled();
   await rows.nth(6).locator('[data-defall-toggle]').click();

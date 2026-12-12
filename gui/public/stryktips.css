@@ -316,17 +316,23 @@ body.view-stryktips main { display: none !important; }
 .sb-defall-status { display: inline-flex; align-items: center; gap: 6px; color: var(--color-info); font-weight: var(--font-weight-bold); }
 .sb-spin { width: 12px; height: 12px; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; animation: sb-spin 0.75s linear infinite; flex: 0 0 auto; }
 @media (prefers-reduced-motion: reduce) { .sb-spin { animation: none; border-right-color: currentColor; opacity: 0.55; } }
-.sb-defall-line { display: grid; grid-template-columns: 1.5rem repeat(3, minmax(0, 1fr)); gap: var(--space-2); align-items: center; padding: 4px 6px; border-radius: var(--radius-sm); background: var(--color-surface); border: 1px solid var(--color-border); }
+.sb-defall-line { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr); gap: var(--space-2); align-items: center; padding: 6px 8px; border-radius: var(--radius-sm); background: var(--color-surface); border: 1px solid var(--color-border); }
 .sb-defall-line.is-empty { opacity: 0.85; }
 .sb-defall-lab { font-weight: var(--font-weight-bold); font-variant-numeric: tabular-nums; }
 .sb-defall-miss { grid-column: 2 / -1; display: inline-flex; align-items: center; gap: 6px; color: var(--color-text-muted); }
-.sb-defall-cell { display: grid; grid-template-columns: 1rem minmax(0, 1fr) auto; gap: 4px; align-items: center; min-width: 0; }
-.sb-defall-sign { font-weight: var(--font-weight-bold); }
-.sb-defall-bar { display: block; height: 6px; border-radius: 99px; background: var(--color-surface-sunken); overflow: hidden; }
-.sb-defall-bar i { display: block; height: 100%; background: var(--color-success-solid); border-radius: inherit; }
-.sb-defall-num { font-variant-numeric: tabular-nums; white-space: nowrap; }
-.sb-defall-num b { font-size: var(--font-size-sm); }
-.sb-defall-num small { color: var(--color-text-muted); }
+/* Andel av raderna på 1/X/2: en delad stapel med procenten i, antal rader under */
+.sb-defall-stack { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.sb-defall-split { display: flex; gap: 2px; height: 1.6rem; border-radius: var(--radius-sm); overflow: hidden; background: var(--color-surface-sunken); }
+.sb-defall-seg { display: flex; align-items: center; justify-content: center; min-width: 4px; color: var(--color-text-on-brand); font-size: var(--font-size-sm); font-weight: var(--font-weight-bold); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; }
+.sb-defall-seg b { margin-right: 4px; font-size: var(--font-size-md); }
+.sb-defall-seg.seg-1, .sb-defall-key i.seg-1 { background: var(--color-success-solid); }
+.sb-defall-seg.seg-x, .sb-defall-key i.seg-x { background: color-mix(in srgb, var(--color-text-muted) 75%, var(--color-surface)); }
+.sb-defall-seg.seg-2, .sb-defall-key i.seg-2 { background: var(--color-info-solid); }
+.sb-defall-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 4px var(--space-3); font-variant-numeric: tabular-nums; }
+.sb-defall-key { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; font-size: var(--font-size-sm); }
+.sb-defall-key i { width: 0.7rem; height: 0.7rem; border-radius: 2px; }
+.sb-defall-key small { color: var(--color-text-muted); font-size: var(--font-size-xs); }
+.sb-defall-key.is-zero { color: var(--color-text-muted); }
 .sb-defall-edit { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); padding: 4px 6px; border-radius: var(--radius-sm); border: 1px dashed var(--color-border-strong); }
 .sb-defall-edit.is-on { border-style: solid; border-color: var(--color-success); background: var(--color-success-bg); }
 .sb-defall-edit.is-bad { border-color: var(--color-danger); background: var(--color-danger-bg); }
@@ -340,8 +346,7 @@ body.view-stryktips main { display: none !important; }
 .sb-defall-edit.is-bad .sb-defall-hint { color: var(--color-danger); }
 .sb-defall-on.active { background: var(--color-success-solid); color: var(--color-text-on-brand); }
 @media (max-width: 40rem) {
-  .sb-defall-line { grid-template-columns: 1.5rem 1fr; }
-  .sb-defall-cell { grid-column: 2; }
+  .sb-defall-line { grid-template-columns: 1.5rem minmax(0, 1fr); }
 }
 
 
