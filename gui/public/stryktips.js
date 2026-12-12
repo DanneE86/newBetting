@@ -849,10 +849,10 @@ function shareCouponLine(sys, dist, busy) {
     const wait = busy ? `<span class="sb-defall-miss" role="status"><span class="sb-spin" aria-hidden="true"></span>räknar…</span>` : `<span class="sb-defall-miss">–</span>`;
     return `<div class="sb-defall-line is-empty"><span class="sb-defall-lab">${sys}</span>${wait}</div>`;
   }
-  const cells = SIGNS.map((sign, i) => `<div class="sb-defall-cell" title="${dist.cnt[i]} av ${dist.n} rader (${dist.pct[i]} %)">
+  const cells = SIGNS.map((sign, i) => `<div class="sb-defall-cell" title="${dist.cnt ? `${dist.cnt[i]} av ${dist.n} rader (${dist.pct[i]} %)` : `${dist.pct[i]} %`}">
       <span class="sb-defall-sign">${sign}</span>
       <span class="sb-defall-bar" aria-hidden="true"><i style="width:${dist.pct[i]}%"></i></span>
-      <span class="sb-defall-num"><b>${dist.pct[i]}%</b> <small>${dist.cnt[i]}</small></span>
+      <span class="sb-defall-num"><b>${dist.pct[i]}%</b>${dist.cnt ? ` <small>${dist.cnt[i]}</small>` : ""}</span>
     </div>`).join("");
   return `<div class="sb-defall-line"><span class="sb-defall-lab" title="Kupong ${sys}: så den spelat matchen">${sys}</span>${cells}</div>`;
 }
@@ -869,6 +869,17 @@ function shareRow(e, raw, i, res, busy, sealed) {
   const pair = normalizeSharePair(raw) || modelSharePair(e);
   const allOk = SHARE_SYS.every((sys) => shareSumMsg(pair[sys]).ok);
   const dists = SHARE_SYS.map((sys) => egnaDistForMatch(res?.[sys], i));
+  // Låst match: bara läsbar sammanfattning, inga knappar eller rutor (användaren 2026-12-12: "mer tydligt när något är låst")
+  if (sealed) {
+    const lines = SHARE_SYS.map((sys, k) => shareCouponLine(sys, on ? (dists[k] || { pct: pair[sys] }) : dists[k], busy)).join("");
+    return `<div class="sb-defall is-locked" data-ev="${e.eventNumber}">
+    <div class="sb-defall-head">
+      <span class="sb-defall-k">Fördelning % <span class="sb-defall-who">${on ? "din egen" : "kupongen väljer"}</span></span>
+      <span class="sb-defall-lockinfo">🔒 Lås upp för att ändra</span>
+    </div>
+    ${lines}
+  </div>`;
+  }
   const status = busy ? `<span class="sb-defall-status" role="status"><span class="sb-spin" aria-hidden="true"></span>${dists.some(Boolean) ? "uppdaterar…" : "räknar…"}</span>` : "";
   return `<div class="sb-defall${busy ? " is-busy" : ""}${on ? " is-on" : ""}" data-ev="${e.eventNumber}">
     <div class="sb-defall-head">

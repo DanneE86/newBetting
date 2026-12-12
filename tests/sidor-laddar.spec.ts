@@ -254,7 +254,9 @@ test('Stryktipset: hänglås per match – låst går inte att ändra, Generera 
   await expect(r3).toHaveClass(/is-sealed/);
   for (const s of ['1', 'X', '2']) await expect(r3.locator(`.sb-sign[data-sign="${s}"]`)).toBeDisabled();
   await expect(view.locator('.sb-seal-count')).toContainText('13/13');
-  await expect(r3.locator('[data-defall-toggle]')).toBeDisabled();
+  // Låst fördelning är bara läsbar: inga knappar eller rutor (2026-12-12)
+  await expect(r3.locator('.sb-defall.is-locked')).toHaveCount(1);
+  await expect(r3.locator('.sb-defall button, .sb-defall input')).toHaveCount(0);
 
   // Låsa upp: går att ändra igen
   await r3.locator('.sb-seal').click();

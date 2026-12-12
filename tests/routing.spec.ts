@@ -85,9 +85,12 @@ test('Stryktipset: en sida, egna krav genererar kupong A', async ({ page }) => {
   }
   // Kupongen genereras direkt, utan krav
   await expect(page.locator('.sb-table tbody tr')).toHaveCount(13, { timeout: 240_000 });
-  // Filkupong A (2026-10-11, bara A sedan 2026-10-24): 4 spikar sedan 2026-10-20
+  // Filkupong A (2026-10-11, bara A sedan 2026-10-24): högst 4 spikar (3 starka + 1 skräll, 2026-10-20); starka bara
+  // när datan klarar 55 % (2026-10-25), så färre går bra
   const cellsA = await page.locator('.sb-table tbody tr').evaluateAll((trs) => trs.map((tr) => tr.children[2].textContent!.replace(/⚠.*$/s, '').replace('skräll', '').trim()));
-  expect(cellsA.filter((a) => a.split('+').length === 1).length).toBeGreaterThanOrEqual(4);
+  const nSpik = cellsA.filter((a) => a.split('+').length === 1).length;
+  expect(nSpik).toBeGreaterThanOrEqual(1);
+  expect(nSpik).toBeLessThanOrEqual(4);
   // Klick på turmatch fäller ut en förklaring i enkla ord
   const turBtn = page.locator('.sb-list .tur-btn').first();
   if (await turBtn.count()) {
