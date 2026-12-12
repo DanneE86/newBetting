@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T13:06:04.991Z",
+ "updatedAt": "2026-12-12T10:37:05.267Z",
  "league": "BE",
  "fotmobId": 40,
  "name": "First Division A",
@@ -95,12 +95,12 @@
    "fotmobName": "Genk",
    "fotmobId": 9987,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 5,
    "drawn": 4,
-   "lost": 4,
-   "goals": "24-18",
-   "gd": 6,
+   "lost": 5,
+   "goals": "24-20",
+   "gd": 4,
    "pts": 19
   },
   {
@@ -119,6 +119,20 @@
   },
   {
    "rank": 9,
+   "team": "Oud-Heverlee Leuven",
+   "fotmobName": "OH Leuven",
+   "fotmobId": 1773,
+   "group": null,
+   "played": 14,
+   "won": 4,
+   "drawn": 4,
+   "lost": 6,
+   "goals": "16-20",
+   "gd": -4,
+   "pts": 16
+  },
+  {
+   "rank": 10,
    "team": "Cercle Brugge",
    "fotmobName": "Cercle Brugge",
    "fotmobId": 9984,
@@ -132,7 +146,7 @@
    "pts": 15
   },
   {
-   "rank": 10,
+   "rank": 11,
    "team": "Waregem",
    "fotmobName": "Zulte Waregem",
    "fotmobId": 10000,
@@ -146,7 +160,7 @@
    "pts": 15
   },
   {
-   "rank": 11,
+   "rank": 12,
    "team": "Westerlo",
    "fotmobName": "Westerlo",
    "fotmobId": 10001,
@@ -160,7 +174,7 @@
    "pts": 14
   },
   {
-   "rank": 12,
+   "rank": 13,
    "team": "Beveren",
    "fotmobName": "SK Beveren",
    "fotmobId": 8475,
@@ -174,7 +188,7 @@
    "pts": 14
   },
   {
-   "rank": 13,
+   "rank": 14,
    "team": "St Truiden",
    "fotmobName": "St.Truiden",
    "fotmobId": 9997,
@@ -185,20 +199,6 @@
    "lost": 6,
    "goals": "27-27",
    "gd": 0,
-   "pts": 13
-  },
-  {
-   "rank": 14,
-   "team": "Oud-Heverlee Leuven",
-   "fotmobName": "OH Leuven",
-   "fotmobId": 1773,
-   "group": null,
-   "played": 13,
-   "won": 3,
-   "drawn": 4,
-   "lost": 6,
-   "goals": "14-20",
-   "gd": -6,
    "pts": 13
   },
   {
@@ -1765,6 +1765,134 @@
     13,
     13,
     -6
+   ],
+   [
+    "Antwerp",
+    15,
+    13,
+    12,
+    -7
+   ],
+   [
+    "Mechelen",
+    16,
+    13,
+    12,
+    -13
+   ],
+   [
+    "RAAL La Louviere",
+    17,
+    13,
+    10,
+    -12
+   ],
+   [
+    "Kortrijk",
+    18,
+    13,
+    5,
+    -20
+   ]
+  ],
+  "2026-12-12": [
+   [
+    "St. Gilloise",
+    1,
+    13,
+    35,
+    26
+   ],
+   [
+    "Club Brugge",
+    2,
+    13,
+    31,
+    20
+   ],
+   [
+    "Charleroi",
+    3,
+    13,
+    29,
+    13
+   ],
+   [
+    "Gent",
+    4,
+    13,
+    28,
+    11
+   ],
+   [
+    "Anderlecht",
+    5,
+    13,
+    25,
+    4
+   ],
+   [
+    "Standard",
+    6,
+    13,
+    21,
+    5
+   ],
+   [
+    "Genk",
+    7,
+    14,
+    19,
+    4
+   ],
+   [
+    "Lommel SK",
+    8,
+    13,
+    16,
+    0
+   ],
+   [
+    "Oud-Heverlee Leuven",
+    9,
+    14,
+    16,
+    -4
+   ],
+   [
+    "Cercle Brugge",
+    10,
+    13,
+    15,
+    -5
+   ],
+   [
+    "Waregem",
+    11,
+    13,
+    15,
+    -6
+   ],
+   [
+    "Westerlo",
+    12,
+    13,
+    14,
+    -7
+   ],
+   [
+    "Beveren",
+    13,
+    13,
+    14,
+    -9
+   ],
+   [
+    "St Truiden",
+    14,
+    13,
+    13,
+    0
    ],
    [
     "Antwerp",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T13:06:04.991Z",
+ "updatedAt": "2026-12-12T10:37:05.267Z",
  "league": "PT",
  "fotmobId": 61,
  "name": "Liga Portugal",
@@ -11,13 +11,13 @@
    "fotmobName": "FC Porto",
    "fotmobId": 9773,
    "group": null,
-   "played": 12,
+   "played": 13,
    "won": 12,
-   "drawn": 0,
+   "drawn": 1,
    "lost": 0,
-   "goals": "29-5",
+   "goals": "31-7",
    "gd": 24,
-   "pts": 36
+   "pts": 37
   },
   {
    "rank": 2,
@@ -25,13 +25,13 @@
    "fotmobName": "Benfica",
    "fotmobId": 9772,
    "group": null,
-   "played": 12,
-   "won": 10,
+   "played": 13,
+   "won": 11,
    "drawn": 1,
    "lost": 1,
-   "goals": "34-10",
-   "gd": 24,
-   "pts": 31
+   "goals": "38-10",
+   "gd": 28,
+   "pts": 34
   },
   {
    "rank": 3,
@@ -39,13 +39,13 @@
    "fotmobName": "Sporting CP",
    "fotmobId": 9768,
    "group": null,
-   "played": 12,
-   "won": 7,
+   "played": 13,
+   "won": 8,
    "drawn": 3,
    "lost": 2,
-   "goals": "24-13",
-   "gd": 11,
-   "pts": 24
+   "goals": "27-15",
+   "gd": 12,
+   "pts": 27
   },
   {
    "rank": 4,
@@ -53,69 +53,69 @@
    "fotmobName": "Santa Clara",
    "fotmobId": 1567,
    "group": null,
-   "played": 12,
+   "played": 13,
    "won": 7,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 2,
-   "goals": "18-8",
+   "goals": "20-10",
    "gd": 10,
-   "pts": 24
+   "pts": 25
   },
   {
    "rank": 5,
-   "team": "Gil Vicente",
-   "fotmobName": "Gil Vicente",
-   "fotmobId": 9764,
-   "group": null,
-   "played": 12,
-   "won": 6,
-   "drawn": 3,
-   "lost": 3,
-   "goals": "14-9",
-   "gd": 5,
-   "pts": 21
-  },
-  {
-   "rank": 6,
    "team": "Arouca",
    "fotmobName": "Arouca",
    "fotmobId": 158085,
    "group": null,
-   "played": 12,
+   "played": 14,
+   "won": 6,
+   "drawn": 4,
+   "lost": 4,
+   "goals": "16-12",
+   "gd": 4,
+   "pts": 22
+  },
+  {
+   "rank": 6,
+   "team": "Gil Vicente",
+   "fotmobName": "Gil Vicente",
+   "fotmobId": 9764,
+   "group": null,
+   "played": 13,
    "won": 6,
    "drawn": 3,
-   "lost": 3,
-   "goals": "13-8",
-   "gd": 5,
+   "lost": 4,
+   "goals": "14-10",
+   "gd": 4,
    "pts": 21
   },
   {
    "rank": 7,
-   "team": "Academico Viseu",
-   "fotmobName": "Académico Viseu",
-   "fotmobId": 1786,
-   "group": null,
-   "played": 12,
-   "won": 6,
-   "drawn": 2,
-   "lost": 4,
-   "goals": "16-15",
-   "gd": 1,
-   "pts": 20
-  },
-  {
-   "rank": 8,
    "team": "Sp Braga",
    "fotmobName": "Braga",
    "fotmobId": 10264,
    "group": null,
-   "played": 12,
-   "won": 5,
+   "played": 13,
+   "won": 6,
    "drawn": 3,
    "lost": 4,
-   "goals": "14-12",
-   "gd": 2,
-   "pts": 18
+   "goals": "17-14",
+   "gd": 3,
+   "pts": 21
+  },
+  {
+   "rank": 8,
+   "team": "Academico Viseu",
+   "fotmobName": "Académico Viseu",
+   "fotmobId": 1786,
+   "group": null,
+   "played": 14,
+   "won": 6,
+   "drawn": 3,
+   "lost": 5,
+   "goals": "18-19",
+   "gd": -1,
+   "pts": 21
   },
   {
    "rank": 9,
@@ -123,69 +123,69 @@
    "fotmobName": "Alverca",
    "fotmobId": 9780,
    "group": null,
-   "played": 12,
-   "won": 4,
+   "played": 13,
+   "won": 5,
    "drawn": 3,
    "lost": 5,
-   "goals": "16-16",
-   "gd": 0,
-   "pts": 15
+   "goals": "20-18",
+   "gd": 2,
+   "pts": 18
   },
   {
    "rank": 10,
-   "team": "Moreirense",
-   "fotmobName": "Moreirense",
-   "fotmobId": 8348,
-   "group": null,
-   "played": 12,
-   "won": 4,
-   "drawn": 2,
-   "lost": 6,
-   "goals": "13-20",
-   "gd": -7,
-   "pts": 14
-  },
-  {
-   "rank": 11,
    "team": "Famalicao",
    "fotmobName": "Famalicão",
    "fotmobId": 1634,
    "group": null,
-   "played": 12,
-   "won": 3,
+   "played": 13,
+   "won": 4,
    "drawn": 4,
    "lost": 5,
-   "goals": "15-18",
-   "gd": -3,
-   "pts": 13
+   "goals": "18-19",
+   "gd": -1,
+   "pts": 16
+  },
+  {
+   "rank": 11,
+   "team": "Moreirense",
+   "fotmobName": "Moreirense",
+   "fotmobId": 8348,
+   "group": null,
+   "played": 13,
+   "won": 4,
+   "drawn": 2,
+   "lost": 7,
+   "goals": "15-24",
+   "gd": -9,
+   "pts": 14
   },
   {
    "rank": 12,
-   "team": "Nacional",
-   "fotmobName": "Nacional",
-   "fotmobId": 10214,
-   "group": null,
-   "played": 12,
-   "won": 4,
-   "drawn": 1,
-   "lost": 7,
-   "goals": "13-20",
-   "gd": -7,
-   "pts": 13
-  },
-  {
-   "rank": 13,
    "team": "Estrela",
    "fotmobName": "Estrela da Amadora",
    "fotmobId": 1074320,
    "group": null,
-   "played": 12,
-   "won": 2,
+   "played": 13,
+   "won": 3,
    "drawn": 5,
    "lost": 5,
-   "goals": "18-23",
-   "gd": -5,
-   "pts": 11
+   "goals": "19-23",
+   "gd": -4,
+   "pts": 14
+  },
+  {
+   "rank": 13,
+   "team": "Nacional",
+   "fotmobName": "Nacional",
+   "fotmobId": 10214,
+   "group": null,
+   "played": 13,
+   "won": 4,
+   "drawn": 1,
+   "lost": 8,
+   "goals": "13-24",
+   "gd": -11,
+   "pts": 13
   },
   {
    "rank": 14,
@@ -193,13 +193,13 @@
    "fotmobName": "Vitória de Guimarães",
    "fotmobId": 7844,
    "group": null,
-   "played": 12,
+   "played": 13,
    "won": 2,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 6,
    "goals": "12-13",
    "gd": -1,
-   "pts": 10
+   "pts": 11
   },
   {
    "rank": 15,
@@ -207,40 +207,40 @@
    "fotmobName": "Casa Pia AC",
    "fotmobId": 212821,
    "group": null,
-   "played": 12,
+   "played": 13,
    "won": 2,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 7,
-   "goals": "7-21",
+   "goals": "9-23",
    "gd": -14,
-   "pts": 9
+   "pts": 10
   },
   {
    "rank": 16,
-   "team": "Maritimo",
-   "fotmobName": "Marítimo",
-   "fotmobId": 10212,
-   "group": null,
-   "played": 11,
-   "won": 2,
-   "drawn": 2,
-   "lost": 7,
-   "goals": "10-23",
-   "gd": -13,
-   "pts": 8
-  },
-  {
-   "rank": 17,
    "team": "Rio Ave",
    "fotmobName": "Rio Ave",
    "fotmobId": 7841,
+   "group": null,
+   "played": 13,
+   "won": 2,
+   "drawn": 3,
+   "lost": 8,
+   "goals": "11-26",
+   "gd": -15,
+   "pts": 9
+  },
+  {
+   "rank": 17,
+   "team": "Maritimo",
+   "fotmobName": "Marítimo",
+   "fotmobId": 10212,
    "group": null,
    "played": 12,
    "won": 2,
    "drawn": 2,
    "lost": 8,
-   "goals": "9-24",
-   "gd": -15,
+   "goals": "12-26",
+   "gd": -14,
    "pts": 8
   },
   {
@@ -249,13 +249,13 @@
    "fotmobName": "Estoril",
    "fotmobId": 7842,
    "group": null,
-   "played": 11,
+   "played": 12,
    "won": 0,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 9,
    "goals": "6-23",
    "gd": -17,
-   "pts": 2
+   "pts": 3
   }
  ],
  "tableHistory": {
@@ -2304,6 +2304,134 @@
     18,
     11,
     2,
+    -17
+   ]
+  ],
+  "2026-12-12": [
+   [
+    "Porto",
+    1,
+    13,
+    37,
+    24
+   ],
+   [
+    "Benfica",
+    2,
+    13,
+    34,
+    28
+   ],
+   [
+    "Sp Lisbon",
+    3,
+    13,
+    27,
+    12
+   ],
+   [
+    "Santa Clara",
+    4,
+    13,
+    25,
+    10
+   ],
+   [
+    "Arouca",
+    5,
+    14,
+    22,
+    4
+   ],
+   [
+    "Gil Vicente",
+    6,
+    13,
+    21,
+    4
+   ],
+   [
+    "Sp Braga",
+    7,
+    13,
+    21,
+    3
+   ],
+   [
+    "Academico Viseu",
+    8,
+    14,
+    21,
+    -1
+   ],
+   [
+    "Alverca",
+    9,
+    13,
+    18,
+    2
+   ],
+   [
+    "Famalicao",
+    10,
+    13,
+    16,
+    -1
+   ],
+   [
+    "Moreirense",
+    11,
+    13,
+    14,
+    -9
+   ],
+   [
+    "Estrela",
+    12,
+    13,
+    14,
+    -4
+   ],
+   [
+    "Nacional",
+    13,
+    13,
+    13,
+    -11
+   ],
+   [
+    "Guimaraes",
+    14,
+    13,
+    11,
+    -1
+   ],
+   [
+    "Casa Pia",
+    15,
+    13,
+    10,
+    -14
+   ],
+   [
+    "Rio Ave",
+    16,
+    13,
+    9,
+    -15
+   ],
+   [
+    "Maritimo",
+    17,
+    12,
+    8,
+    -14
+   ],
+   [
+    "Estoril",
+    18,
+    12,
+    3,
     -17
    ]
   ]

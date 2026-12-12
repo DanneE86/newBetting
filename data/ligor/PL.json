@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T13:06:04.991Z",
+ "updatedAt": "2026-12-12T10:37:05.267Z",
  "league": "PL",
  "fotmobId": 47,
  "name": "Premier League",
@@ -11,13 +11,13 @@
    "fotmobName": "Arsenal",
    "fotmobId": 9825,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 9,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 1,
-   "goals": "20-10",
+   "goals": "21-11",
    "gd": 10,
-   "pts": 30
+   "pts": 31
   },
   {
    "rank": 2,
@@ -25,13 +25,13 @@
    "fotmobName": "Manchester City",
    "fotmobId": 8456,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 8,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 3,
-   "goals": "26-16",
+   "goals": "27-17",
    "gd": 10,
-   "pts": 26
+   "pts": 27
   },
   {
    "rank": 3,
@@ -39,12 +39,12 @@
    "fotmobName": "Liverpool",
    "fotmobId": 8650,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 7,
    "drawn": 4,
-   "lost": 2,
-   "goals": "21-12",
-   "gd": 9,
+   "lost": 3,
+   "goals": "21-15",
+   "gd": 6,
    "pts": 25
   },
   {
@@ -53,27 +53,27 @@
    "fotmobName": "Brighton & Hove Albion",
    "fotmobId": 10204,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 7,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 4,
    "goals": "26-10",
    "gd": 16,
-   "pts": 23
+   "pts": 24
   },
   {
    "rank": 5,
-   "team": "Bournemouth",
-   "fotmobName": "AFC Bournemouth",
-   "fotmobId": 8678,
+   "team": "Leeds",
+   "fotmobName": "Leeds United",
+   "fotmobId": 8463,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 6,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 3,
-   "goals": "20-15",
-   "gd": 5,
-   "pts": 22
+   "goals": "19-12",
+   "gd": 7,
+   "pts": 23
   },
   {
    "rank": 6,
@@ -81,97 +81,97 @@
    "fotmobName": "Brentford",
    "fotmobId": 9937,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 5,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 2,
-   "goals": "25-12",
+   "goals": "26-13",
    "gd": 13,
-   "pts": 21
+   "pts": 22
   },
   {
    "rank": 7,
-   "team": "Leeds",
-   "fotmobName": "Leeds United",
-   "fotmobId": 8463,
-   "group": null,
-   "played": 13,
-   "won": 5,
-   "drawn": 5,
-   "lost": 3,
-   "goals": "17-11",
-   "gd": 6,
-   "pts": 20
-  },
-  {
-   "rank": 8,
-   "team": "Tottenham",
-   "fotmobName": "Tottenham Hotspur",
-   "fotmobId": 8586,
-   "group": null,
-   "played": 13,
-   "won": 5,
-   "drawn": 4,
-   "lost": 4,
-   "goals": "15-12",
-   "gd": 3,
-   "pts": 19
-  },
-  {
-   "rank": 9,
    "team": "Chelsea",
    "fotmobName": "Chelsea",
    "fotmobId": 8455,
    "group": null,
-   "played": 13,
-   "won": 6,
+   "played": 14,
+   "won": 7,
    "drawn": 1,
    "lost": 6,
-   "goals": "24-24",
-   "gd": 0,
-   "pts": 19
+   "goals": "27-24",
+   "gd": 3,
+   "pts": 22
   },
   {
-   "rank": 10,
-   "team": "Newcastle",
-   "fotmobName": "Newcastle United",
-   "fotmobId": 10261,
+   "rank": 8,
+   "team": "Bournemouth",
+   "fotmobName": "AFC Bournemouth",
+   "fotmobId": 8678,
    "group": null,
-   "played": 13,
-   "won": 5,
+   "played": 14,
+   "won": 6,
    "drawn": 4,
    "lost": 4,
-   "goals": "18-19",
-   "gd": -1,
-   "pts": 19
+   "goals": "20-17",
+   "gd": 3,
+   "pts": 22
   },
   {
-   "rank": 11,
+   "rank": 9,
    "team": "Hull",
    "fotmobName": "Hull City",
    "fotmobId": 8667,
    "group": null,
-   "played": 13,
-   "won": 4,
+   "played": 14,
+   "won": 5,
    "drawn": 6,
    "lost": 3,
-   "goals": "17-14",
-   "gd": 3,
-   "pts": 18
+   "goals": "19-14",
+   "gd": 5,
+   "pts": 21
   },
   {
-   "rank": 12,
+   "rank": 10,
+   "team": "Tottenham",
+   "fotmobName": "Tottenham Hotspur",
+   "fotmobId": 8586,
+   "group": null,
+   "played": 14,
+   "won": 5,
+   "drawn": 5,
+   "lost": 4,
+   "goals": "16-13",
+   "gd": 3,
+   "pts": 20
+  },
+  {
+   "rank": 11,
    "team": "Aston Villa",
    "fotmobName": "Aston Villa",
    "fotmobId": 10252,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 4,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 3,
+   "goals": "21-23",
+   "gd": -2,
+   "pts": 19
+  },
+  {
+   "rank": 12,
+   "team": "Newcastle",
+   "fotmobName": "Newcastle United",
+   "fotmobId": 10261,
+   "group": null,
+   "played": 14,
+   "won": 5,
+   "drawn": 4,
+   "lost": 5,
    "goals": "18-20",
    "gd": -2,
-   "pts": 18
+   "pts": 19
   },
   {
    "rank": 13,
@@ -179,13 +179,13 @@
    "fotmobName": "Everton",
    "fotmobId": 8668,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 4,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 4,
-   "goals": "14-17",
+   "goals": "16-19",
    "gd": -3,
-   "pts": 17
+   "pts": 18
   },
   {
    "rank": 14,
@@ -193,12 +193,12 @@
    "fotmobName": "Coventry City",
    "fotmobId": 8669,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 5,
    "drawn": 0,
-   "lost": 8,
-   "goals": "15-24",
-   "gd": -9,
+   "lost": 9,
+   "goals": "16-27",
+   "gd": -11,
    "pts": 15
   },
   {
@@ -207,13 +207,13 @@
    "fotmobName": "Nottingham Forest",
    "fotmobId": 10203,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 3,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 6,
    "goals": "13-18",
    "gd": -5,
-   "pts": 13
+   "pts": 14
   },
   {
    "rank": 16,
@@ -221,13 +221,13 @@
    "fotmobName": "Fulham",
    "fotmobId": 9879,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 2,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 5,
-   "goals": "13-16",
+   "goals": "15-18",
    "gd": -3,
-   "pts": 12
+   "pts": 13
   },
   {
    "rank": 17,
@@ -235,12 +235,12 @@
    "fotmobName": "Ipswich Town",
    "fotmobId": 9902,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 3,
    "drawn": 3,
-   "lost": 7,
-   "goals": "17-26",
-   "gd": -9,
+   "lost": 8,
+   "goals": "18-28",
+   "gd": -10,
    "pts": 12
   },
   {
@@ -249,13 +249,13 @@
    "fotmobName": "Sunderland",
    "fotmobId": 8472,
    "group": null,
-   "played": 13,
-   "won": 2,
+   "played": 14,
+   "won": 3,
    "drawn": 3,
    "lost": 8,
-   "goals": "9-21",
-   "gd": -12,
-   "pts": 9
+   "goals": "10-21",
+   "gd": -11,
+   "pts": 12
   },
   {
    "rank": 19,
@@ -263,13 +263,13 @@
    "fotmobName": "Manchester United",
    "fotmobId": 10260,
    "group": null,
-   "played": 13,
-   "won": 1,
+   "played": 14,
+   "won": 2,
    "drawn": 5,
    "lost": 7,
-   "goals": "15-29",
-   "gd": -14,
-   "pts": 8
+   "goals": "18-30",
+   "gd": -12,
+   "pts": 11
   },
   {
    "rank": 20,
@@ -277,13 +277,13 @@
    "fotmobName": "Crystal Palace",
    "fotmobId": 9826,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 2,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 10,
-   "goals": "15-32",
+   "goals": "18-35",
    "gd": -17,
-   "pts": 7
+   "pts": 8
   }
  ],
  "tableHistory": {
@@ -2556,6 +2556,148 @@
     20,
     13,
     7,
+    -17
+   ]
+  ],
+  "2026-12-12": [
+   [
+    "Arsenal",
+    1,
+    14,
+    31,
+    10
+   ],
+   [
+    "Man City",
+    2,
+    14,
+    27,
+    10
+   ],
+   [
+    "Liverpool",
+    3,
+    14,
+    25,
+    6
+   ],
+   [
+    "Brighton",
+    4,
+    14,
+    24,
+    16
+   ],
+   [
+    "Leeds",
+    5,
+    14,
+    23,
+    7
+   ],
+   [
+    "Brentford",
+    6,
+    14,
+    22,
+    13
+   ],
+   [
+    "Chelsea",
+    7,
+    14,
+    22,
+    3
+   ],
+   [
+    "Bournemouth",
+    8,
+    14,
+    22,
+    3
+   ],
+   [
+    "Hull",
+    9,
+    14,
+    21,
+    5
+   ],
+   [
+    "Tottenham",
+    10,
+    14,
+    20,
+    3
+   ],
+   [
+    "Aston Villa",
+    11,
+    14,
+    19,
+    -2
+   ],
+   [
+    "Newcastle",
+    12,
+    14,
+    19,
+    -2
+   ],
+   [
+    "Everton",
+    13,
+    14,
+    18,
+    -3
+   ],
+   [
+    "Coventry",
+    14,
+    14,
+    15,
+    -11
+   ],
+   [
+    "Nott'm Forest",
+    15,
+    14,
+    14,
+    -5
+   ],
+   [
+    "Fulham",
+    16,
+    14,
+    13,
+    -3
+   ],
+   [
+    "Ipswich",
+    17,
+    14,
+    12,
+    -10
+   ],
+   [
+    "Sunderland",
+    18,
+    14,
+    12,
+    -11
+   ],
+   [
+    "Man United",
+    19,
+    14,
+    11,
+    -12
+   ],
+   [
+    "Crystal Palace",
+    20,
+    14,
+    8,
     -17
    ]
   ]

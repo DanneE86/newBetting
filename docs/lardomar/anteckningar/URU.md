@@ -4,16 +4,16 @@ En fil per liga. Den automatiska delen visar hur tipsen gått och vad som blivit
 
 <!-- AUTO:START (skrivs om av scripts/tips-felanalys.mjs, ändra inte här) -->
 
-Uppdaterad 2026-11-27. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/URU.csv`.
+Uppdaterad 2026-12-12. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/URU.csv`.
 
 ### Tipsens träff (1X2, samma motor som live)
 
 | Säsong | Matcher | Träff | Väntat (tipsens procent) | Skillnad (z) | Alltid hemma | Missar: kryss / skräll | Styrs av |
 |---|---|---|---|---|---|---|---|
-| 2025/26 | 244 | 50,4 % | 48,7 % | +1,7 pe (0,5) | 43,0 % | 59 / 62 | modell (inga odds) |
-| 2026/27 | 297 | 46,8 % | 45,9 % | +0,9 pe (0,3) | 41,1 % | 79 / 79 | modell (inga odds) |
+| 2025/26 | 244 | 50,4 % | 49,2 % | +1,2 pe (0,4) | 43,0 % | 58 / 63 | modell (inga odds) |
+| 2026/27 | 300 | 46,3 % | 48,9 % | −2,6 pe (−0,9) | 41,0 % | 81 / 80 | modell (inga odds) |
 
-Bedömning 2026/27: inom slumpen (z 0,3). Tipsen slår att alltid tippa hemma.
+Bedömning 2026/27: inom slumpen (z −0,9). Tipsen slår att alltid tippa hemma.
 
 ### Oddsfavoriten och kryssen per säsong
 
@@ -21,7 +21,7 @@ Inga odds i historiken för ligan (tipsen följer modellen).
 
 ### 2026/27: vad gick fel
 
-- 297 spelade matcher, inga odds. Tipsen följer modellen, se tabellen ovan.
+- 300 spelade matcher, inga odds. Tipsen följer modellen, se tabellen ovan.
 - Grundmodellen och oddsen var oense i 1 matcher: grundmodellen rätt 0, oddsen rätt 1.
 - Dixon-Coles och oddsen var oense i 1 matcher: DC rätt 0.
 

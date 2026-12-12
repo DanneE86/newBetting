@@ -4,16 +4,16 @@ En fil per liga. Den automatiska delen visar hur tipsen gått och vad som blivit
 
 <!-- AUTO:START (skrivs om av scripts/tips-felanalys.mjs, ändra inte här) -->
 
-Uppdaterad 2026-11-27. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/BL2.csv`.
+Uppdaterad 2026-12-12. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/BL2.csv`.
 
 ### Tipsens träff (1X2, samma motor som live)
 
 | Säsong | Matcher | Träff | Väntat (tipsens procent) | Skillnad (z) | Alltid hemma | Missar: kryss / skräll | Styrs av |
 |---|---|---|---|---|---|---|---|
-| 2025/26 | 306 | 48,0 % | 45,7 % | +2,4 pe (0,8) | 46,1 % | 74 / 85 | modell (inga odds) |
-| 2026/27 | 108 | 52,8 % | 44,7 % | +8,1 pe (1,7) | 47,2 % | 29 / 22 | modell (inga odds) |
+| 2025/26 | 306 | 46,4 % | 46,6 % | −0,2 pe (−0,1) | 46,1 % | 74 / 90 | modell (inga odds) |
+| 2026/27 | 126 | 51,6 % | 46,9 % | +4,7 pe (1,1) | 48,4 % | 33 / 28 | modell (inga odds) |
 
-Bedömning 2026/27: inom slumpen (z 1,7). Tipsen slår att alltid tippa hemma.
+Bedömning 2026/27: inom slumpen (z 1,1). Tipsen slår att alltid tippa hemma.
 
 ### Oddsfavoriten och kryssen per säsong
 
@@ -23,16 +23,16 @@ Bedömning 2026/27: inom slumpen (z 1,7). Tipsen slår att alltid tippa hemma.
 | 2023/24 | 306 | 51,0 % | 47,7 % | 1,2 | 23,2 % | 25,0 % | −0,7 |
 | 2024/25 | 306 | 42,8 % | 48,5 % | −2,0 | 28,1 % | 25,2 % | 1,2 |
 | 2025/26 | 306 | 50,3 % | 46,7 % | 1,3 | 24,2 % | 25,7 % | −0,6 |
-| 2026/27 | 108 | 49,1 % | 46,5 % | 0,5 | 26,9 % | 24,8 % | 0,5 |
+| 2026/27 | 126 | 50,0 % | 46,6 % | 0,8 | 26,2 % | 24,8 % | 0,4 |
 
 ### 2026/27: vad gick fel
 
-- Kryss: 29 av 108 (26,9 %) mot väntat 26,7 (z 0,5).
-- Hemmafavoriter vann 41 av 78 (väntat 37,4), bortafavoriter 12 av 30 (väntat 12,8), favoriter ≥ 60 % 5 av 8 (väntat 5,1).
-- Lag sämst mot oddsen (poäng mot förväntat): Holstein Kiel −8,2 (12 m), Dresden −4,3 (12 m), Hannover −4,0 (12 m), St Pauli −3,6 (12 m).
-- Lag bäst mot oddsen: Hertha +14,9 (12 m), Kaiserslautern +6,2 (12 m), Nurnberg +5,9 (12 m), Magdeburg +5,4 (12 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
-- Grundmodellen och oddsen var oense i 19 matcher: grundmodellen rätt 5, oddsen rätt 8.
-- Dixon-Coles och oddsen var oense i 19 matcher: DC rätt 7.
+- Kryss: 33 av 126 (26,2 %) mot väntat 31,2 (z 0,4).
+- Hemmafavoriter vann 49 av 89 (väntat 42,9), bortafavoriter 14 av 37 (väntat 15,8), favoriter ≥ 60 % 6 av 9 (väntat 5,8).
+- Lag sämst mot oddsen (poäng mot förväntat): Holstein Kiel −5,2 (14 m), Osnabruck −4,7 (14 m), Karlsruhe −4,0 (14 m), St Pauli −3,8 (14 m).
+- Lag bäst mot oddsen: Hertha +15,2 (14 m), Magdeburg +8,5 (14 m), Kaiserslautern +6,2 (14 m), Nurnberg +3,1 (14 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
+- Grundmodellen och oddsen var oense i 25 matcher: grundmodellen rätt 7, oddsen rätt 11.
+- Dixon-Coles och oddsen var oense i 24 matcher: DC rätt 9.
 
 ### Vad systemet kan missa: situationer mot öppningsoddsen
 
@@ -40,10 +40,10 @@ Favoritens vinst och kryss mot oddsens förväntan. Träning = före 2023/24, ko
 
 | Situation | n tr / ko | Favorit tr (z) | Favorit ko (z) | Kryss tr (z) | Kryss ko (z) | Bedömning |
 |---|---|---|---|---|---|---|
-| Jämn match (favorit < 45 %) | 960 / 511 | −0,1 pe (−0,1) | +4,1 pe (1,9) | −0,9 pe (−0,6) | −0,1 pe (−0,1) | ingen säker effekt |
+| Jämn match (favorit < 45 %) | 960 / 522 | −0,1 pe (−0,1) | +4,4 pe (2,1) | −0,9 pe (−0,6) | −0,3 pe (−0,1) | ingen säker effekt |
 | Omgång 1–5 | 270 / 180 | +0,9 pe (0,3) | +3,7 pe (1,0) | +0,9 pe (0,3) | −2,5 pe (−0,8) | ingen säker effekt |
-| Oddsen rör sig bort från favoriten (öppning → stängning) | 725 / 362 | −4,0 pe (−2,2) | −2,6 pe (−1,0) | +1,5 pe (0,9) | +3,8 pe (1,7) | ingen säker effekt |
-| Bortafavorit | 514 / 282 | −2,9 pe (−1,4) | +0,8 pe (0,3) | +0,8 pe (0,4) | +0,9 pe (0,3) | ingen säker effekt |
+| Oddsen rör sig bort från favoriten (öppning → stängning) | 725 / 366 | −4,0 pe (−2,2) | −2,2 pe (−0,8) | +1,5 pe (0,9) | +3,5 pe (1,5) | ingen säker effekt |
+| Bortafavorit | 514 / 288 | −2,9 pe (−1,4) | +0,6 pe (0,2) | +0,8 pe (0,4) | +1,4 pe (0,5) | ingen säker effekt |
 
 Oddsrörelser mot favoriten är redan inräknade när tipset bygger på de senaste oddsen (motorn läser om oddsen vid varje körning). Storfavoriters underskattning ändrar inte vilket tecken som tippas.
 

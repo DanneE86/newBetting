@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T13:06:04.991Z",
+ "updatedAt": "2026-12-12T10:37:05.267Z",
  "league": "SAU",
  "fotmobId": 536,
  "name": "Saudi Pro League",
@@ -11,13 +11,13 @@
    "fotmobName": "Al Hilal",
    "fotmobId": 2529,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 12,
-   "drawn": 0,
+   "drawn": 1,
    "lost": 1,
-   "goals": "38-10",
+   "goals": "40-12",
    "gd": 28,
-   "pts": 36
+   "pts": 37
   },
   {
    "rank": 2,
@@ -25,13 +25,13 @@
    "fotmobName": "Al Qadsiah",
    "fotmobId": 101919,
    "group": null,
-   "played": 13,
-   "won": 10,
+   "played": 15,
+   "won": 11,
    "drawn": 1,
-   "lost": 2,
-   "goals": "34-12",
+   "lost": 3,
+   "goals": "36-14",
    "gd": 22,
-   "pts": 31
+   "pts": 34
   },
   {
    "rank": 3,
@@ -39,13 +39,13 @@
    "fotmobName": "Al Nassr FC",
    "fotmobId": 101918,
    "group": null,
-   "played": 13,
-   "won": 10,
+   "played": 14,
+   "won": 11,
    "drawn": 1,
    "lost": 2,
-   "goals": "30-14",
-   "gd": 16,
-   "pts": 31
+   "goals": "31-14",
+   "gd": 17,
+   "pts": 34
   },
   {
    "rank": 4,
@@ -53,13 +53,13 @@
    "fotmobName": "Al Ahli",
    "fotmobId": 2530,
    "group": null,
-   "played": 13,
-   "won": 9,
-   "drawn": 0,
+   "played": 15,
+   "won": 10,
+   "drawn": 1,
    "lost": 4,
-   "goals": "34-21",
-   "gd": 13,
-   "pts": 27
+   "goals": "37-23",
+   "gd": 14,
+   "pts": 31
   },
   {
    "rank": 5,
@@ -67,13 +67,13 @@
    "fotmobName": "Al Ittihad",
    "fotmobId": 8577,
    "group": null,
-   "played": 12,
+   "played": 14,
    "won": 8,
-   "drawn": 3,
+   "drawn": 5,
    "lost": 1,
-   "goals": "22-11",
+   "goals": "25-14",
    "gd": 11,
-   "pts": 27
+   "pts": 29
   },
   {
    "rank": 6,
@@ -81,12 +81,12 @@
    "fotmobName": "Neom SC",
    "fotmobId": 1699505,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 7,
    "drawn": 1,
-   "lost": 5,
-   "goals": "18-11",
-   "gd": 7,
+   "lost": 6,
+   "goals": "19-14",
+   "gd": 5,
    "pts": 22
   },
   {
@@ -105,6 +105,20 @@
   },
   {
    "rank": 8,
+   "team": "Al Kholood",
+   "fotmobName": "Al Kholood",
+   "fotmobId": 1523706,
+   "group": null,
+   "played": 15,
+   "won": 5,
+   "drawn": 5,
+   "lost": 5,
+   "goals": "25-31",
+   "gd": -6,
+   "pts": 20
+  },
+  {
+   "rank": 9,
    "team": "Al Ettifaq",
    "fotmobName": "Al-Ettifaq",
    "fotmobId": 101915,
@@ -118,102 +132,88 @@
    "pts": 19
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "Al Diriyah",
    "fotmobName": "Al Diriyah",
    "fotmobId": 1787233,
    "group": null,
-   "played": 14,
+   "played": 15,
    "won": 4,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 6,
-   "goals": "12-18",
+   "goals": "13-19",
    "gd": -6,
-   "pts": 16
+   "pts": 17
   },
   {
-   "rank": 10,
+   "rank": 11,
    "team": "Al Khaleej",
    "fotmobName": "Al Khaleej",
    "fotmobId": 550433,
    "group": null,
-   "played": 13,
+   "played": 15,
    "won": 3,
-   "drawn": 6,
-   "lost": 4,
-   "goals": "15-21",
-   "gd": -6,
-   "pts": 15
-  },
-  {
-   "rank": 11,
-   "team": "Al Kholood",
-   "fotmobName": "Al Kholood",
-   "fotmobId": 1523706,
-   "group": null,
-   "played": 12,
-   "won": 4,
-   "drawn": 3,
+   "drawn": 7,
    "lost": 5,
-   "goals": "19-27",
+   "goals": "18-26",
    "gd": -8,
-   "pts": 15
+   "pts": 16
   },
   {
    "rank": 12,
-   "team": "Al Riyadh",
-   "fotmobName": "Al Riyadh",
-   "fotmobId": 582739,
-   "group": null,
-   "played": 12,
-   "won": 3,
-   "drawn": 3,
-   "lost": 6,
-   "goals": "11-26",
-   "gd": -15,
-   "pts": 12
-  },
-  {
-   "rank": 13,
    "team": "Al Fayha",
    "fotmobName": "Al-Fayha",
    "fotmobId": 582749,
    "group": null,
-   "played": 13,
-   "won": 2,
-   "drawn": 5,
+   "played": 15,
+   "won": 3,
+   "drawn": 6,
    "lost": 6,
-   "goals": "16-22",
-   "gd": -6,
-   "pts": 11
+   "goals": "20-24",
+   "gd": -4,
+   "pts": 15
   },
   {
-   "rank": 14,
+   "rank": 13,
    "team": "Al Faisaly",
    "fotmobName": "Al-Faisaly",
    "fotmobId": 205687,
    "group": null,
-   "played": 13,
-   "won": 2,
+   "played": 15,
+   "won": 3,
    "drawn": 5,
-   "lost": 6,
-   "goals": "15-26",
-   "gd": -11,
-   "pts": 11
+   "lost": 7,
+   "goals": "19-29",
+   "gd": -10,
+   "pts": 14
   },
   {
-   "rank": 15,
+   "rank": 14,
    "team": "Al Hazem",
    "fotmobName": "Al Hazem",
    "fotmobId": 101911,
    "group": null,
-   "played": 13,
-   "won": 2,
+   "played": 14,
+   "won": 3,
    "drawn": 4,
    "lost": 7,
-   "goals": "14-21",
-   "gd": -7,
-   "pts": 10
+   "goals": "20-23",
+   "gd": -3,
+   "pts": 13
+  },
+  {
+   "rank": 15,
+   "team": "Al Riyadh",
+   "fotmobName": "Al Riyadh",
+   "fotmobId": 582739,
+   "group": null,
+   "played": 14,
+   "won": 3,
+   "drawn": 4,
+   "lost": 7,
+   "goals": "13-32",
+   "gd": -19,
+   "pts": 13
   },
   {
    "rank": 16,
@@ -221,12 +221,12 @@
    "fotmobName": "Al Fateh FC",
    "fotmobId": 177356,
    "group": null,
-   "played": 13,
+   "played": 15,
    "won": 2,
    "drawn": 3,
-   "lost": 8,
-   "goals": "11-25",
-   "gd": -14,
+   "lost": 10,
+   "goals": "13-30",
+   "gd": -17,
    "pts": 9
   },
   {
@@ -249,13 +249,13 @@
    "fotmobName": "Abha",
    "fotmobId": 150414,
    "group": null,
-   "played": 13,
+   "played": 15,
    "won": 0,
-   "drawn": 3,
+   "drawn": 5,
    "lost": 10,
-   "goals": "8-22",
+   "goals": "9-23",
    "gd": -14,
-   "pts": 3
+   "pts": 5
   }
  ],
  "tableHistory": {
@@ -2176,6 +2176,134 @@
     18,
     13,
     3,
+    -14
+   ]
+  ],
+  "2026-12-12": [
+   [
+    "Al Hilal",
+    1,
+    14,
+    37,
+    28
+   ],
+   [
+    "Al Qadsiah",
+    2,
+    15,
+    34,
+    22
+   ],
+   [
+    "Al Nassr",
+    3,
+    14,
+    34,
+    17
+   ],
+   [
+    "Al Ahli",
+    4,
+    15,
+    31,
+    14
+   ],
+   [
+    "Al Ittihad",
+    5,
+    14,
+    29,
+    11
+   ],
+   [
+    "Neom SC",
+    6,
+    14,
+    22,
+    5
+   ],
+   [
+    "Al Shabab",
+    7,
+    13,
+    20,
+    7
+   ],
+   [
+    "Al Kholood",
+    8,
+    15,
+    20,
+    -6
+   ],
+   [
+    "Al Ettifaq",
+    9,
+    14,
+    19,
+    -2
+   ],
+   [
+    "Al Diriyah",
+    10,
+    15,
+    17,
+    -6
+   ],
+   [
+    "Al Khaleej",
+    11,
+    15,
+    16,
+    -8
+   ],
+   [
+    "Al Fayha",
+    12,
+    15,
+    15,
+    -4
+   ],
+   [
+    "Al Faisaly",
+    13,
+    15,
+    14,
+    -10
+   ],
+   [
+    "Al Hazem",
+    14,
+    14,
+    13,
+    -3
+   ],
+   [
+    "Al Riyadh",
+    15,
+    14,
+    13,
+    -19
+   ],
+   [
+    "Al Fateh",
+    16,
+    15,
+    9,
+    -17
+   ],
+   [
+    "Al Taawoun",
+    17,
+    14,
+    8,
+    -15
+   ],
+   [
+    "Abha",
+    18,
+    15,
+    5,
     -14
    ]
   ]

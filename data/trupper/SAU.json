@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T13:06:04.991Z",
+ "updatedAt": "2026-12-12T10:37:05.267Z",
  "league": "SAU",
  "fotmobId": 536,
  "source": "FotMob",
@@ -45,7 +45,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Back problems",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 340020,
@@ -186,7 +191,7 @@
      "role": "defenders",
      "position": "Defender",
      "number": 44,
-     "age": 19,
+     "age": 20,
      "born": "2006-12-06",
      "country": "Saudi Arabia",
      "height": 172,
@@ -311,7 +316,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "flu",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 534684,
@@ -336,7 +346,7 @@
      "id": 1668894,
      "name": "Murad Al Hawsawi",
      "role": "midfielders",
-     "position": "CM,CDM",
+     "position": "CDM,CM",
      "number": 18,
      "age": 25,
      "born": "2001-06-03",
@@ -406,7 +416,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "31/12/2026",
+      "name": "Hamstring injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1325889,
@@ -469,7 +484,7 @@
      "id": 540088,
      "name": "Ollie Watkins",
      "role": "attackers",
-     "position": "ST,CAM",
+     "position": "ST",
      "number": 11,
      "age": 30,
      "born": "1995-12-30",
@@ -628,7 +643,7 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Simone Inzaghi",
@@ -639,162 +654,162 @@
     "210428": {
      "name": "Kalidou Koulibaly",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "307753": {
      "name": "Salem Al Dawsari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "340020": {
      "name": "Yassine Bounou",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "463301": {
      "name": "Milinković-Savić",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "534684": {
      "name": "Rúben Neves",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "535669": {
      "name": "Mohammed Al Owais",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "540088": {
      "name": "Ollie Watkins",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "619824": {
      "name": "Sultan Mandash",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "640284": {
      "name": "Ali Lajami",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "724371": {
      "name": "Théo Hernández",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "848607": {
      "name": "Hassan Al Tambakti",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "848612": {
      "name": "Nasser Al Dawsari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "848616": {
      "name": "Mohammed Al Yami",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "866373": {
      "name": "Mohamed Kanno",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "941213": {
      "name": "Crysencio Summerville",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "959353": {
      "name": "Hamad Al Yami",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "963730": {
      "name": "Nawaf Al Habashi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1021586": {
      "name": "Gabriel Martinelli",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1138003": {
      "name": "Moteb Al Harbi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1325889": {
      "name": "Abdullah Al Anazi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1478975": {
      "name": "Suhayb Al Zaid",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1487959": {
      "name": "Saïmon Bouabré",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1527135": {
      "name": "Mohammed Mahzari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1561568": {
      "name": "Yusuf Akçiçek",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1668894": {
      "name": "Murad Al Hawsawi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1693546": {
      "name": "Mohamed Meïté",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1696379": {
      "name": "Turki Al Ghumayl",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1763972": {
      "name": "Saad Al Muthary",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1771195": {
      "name": "Saud Harun",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1843899": {
      "name": "Meshal Al Dawood",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1844115": {
      "name": "Sabri Dahal",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1879474": {
      "name": "Mohammed Al Sarnoukh",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     }
    },
    "left": []
@@ -848,7 +863,7 @@
      "role": "keepers",
      "position": "GK",
      "number": 50,
-     "age": 24,
+     "age": 25,
      "born": "2001-12-05",
      "country": "Saudi Arabia",
      "height": 175,
@@ -986,7 +1001,7 @@
      "role": "defenders",
      "position": "CB",
      "number": 26,
-     "age": 19,
+     "age": 20,
      "born": "2006-12-05",
      "country": "Côte d'Ivoire",
      "height": 190,
@@ -1008,7 +1023,7 @@
      "id": 1543647,
      "name": "Mohammed Abu Al Shamat",
      "role": "midfielders",
-     "position": "RM,RB,RWB",
+     "position": "RM,RWB,RB",
      "number": 2,
      "age": 24,
      "born": "2002-08-11",
@@ -1046,7 +1061,7 @@
      "id": 899277,
      "name": "Turki Al Ammar",
      "role": "midfielders",
-     "position": "LM",
+     "position": "LM,RM",
      "number": 7,
      "age": 27,
      "born": "1999-09-24",
@@ -1232,7 +1247,7 @@
      "id": 1897591,
      "name": "Ahmed Al Siyahi",
      "role": "midfielders",
-     "position": "CDM,CM,CB",
+     "position": "CDM,CB,CM",
      "number": 35,
      "age": 21,
      "born": "2005-02-20",
@@ -1270,7 +1285,7 @@
      "id": 1374055,
      "name": "Sani Suleiman",
      "role": "midfielders",
-     "position": "LW,LM",
+     "position": "LM,LW",
      "number": 70,
      "age": 20,
      "born": "2006-09-01",
@@ -1381,7 +1396,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Brendan Rodgers",
@@ -1392,147 +1407,147 @@
     "170322": {
      "name": "Koen Casteels",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "213499": {
      "name": "Nacho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "392208": {
      "name": "Yasser Al Shahrani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "521421": {
      "name": "Julian Weigl",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "523985": {
      "name": "Mohammed Qassim",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "544589": {
      "name": "Ahmed Al Kassar",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618180": {
      "name": "Abdullah Al Salem",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "643573": {
      "name": "Nahitan Nández",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "671290": {
      "name": "Ali Hazazi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "720560": {
      "name": "Julián Quiñones",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "868344": {
      "name": "Tijjani Reijnders",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "899277": {
      "name": "Turki Al Ammar",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "905546": {
      "name": "Mateo Retegui",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1012566": {
      "name": "Meshari Sunyur",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1028352": {
      "name": "Waleed Al Ahmad",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1060634": {
      "name": "Gastón Álvarez",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1173632": {
      "name": "Haitham Asiri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1232530": {
      "name": "Jehad Thakri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1235341": {
      "name": "Musab Al Juwayr",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1309655": {
      "name": "Mohammed Al Qahtani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1363812": {
      "name": "Abdulaziz Al Elewai",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1374055": {
      "name": "Sani Suleiman",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1452385": {
      "name": "Christopher Bonsu Baah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1543647": {
      "name": "Mohammed Abu Al Shamat",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1586389": {
      "name": "Mahamadou Sangaré",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1640879": {
      "name": "Abdulmalik Al Jaber",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1818172": {
      "name": "Eyad Houssa",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1883406": {
      "name": "Ali Diabaté",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1897591": {
      "name": "Ahmed Al Siyahi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     }
    },
    "left": []
@@ -1816,7 +1831,7 @@
      "red": 0,
      "injury": {
       "typeId": null,
-      "expectedReturn": "16/12/2026",
+      "expectedReturn": "31/12/2026",
       "name": "Knee injury",
       "source": "Transfermarkt"
      }
@@ -1920,7 +1935,7 @@
      "id": 1130583,
      "name": "Samú",
      "role": "midfielders",
-     "position": "CDM,CM",
+     "position": "CM,CDM",
      "number": 11,
      "age": 26,
      "born": "2000-11-27",
@@ -2020,7 +2035,7 @@
      "id": 1818165,
      "name": "Rakan Al Ghamdi",
      "role": "midfielders",
-     "position": "RM",
+     "position": "RM,CM",
      "number": 56,
      "age": 21,
      "born": "2005-09-06",
@@ -2174,7 +2189,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Ange Postecoglou",
@@ -2185,162 +2200,162 @@
     "30893": {
      "name": "Cristiano Ronaldo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "282676": {
      "name": "Iñigo Martínez",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "303339": {
      "name": "Sadio Mané",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "429265": {
      "name": "Kingsley Coman",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "722259": {
      "name": "Sultan Al Ghannam",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "749010": {
      "name": "Sami Al Naji",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "794427": {
      "name": "João Félix",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "823457": {
      "name": "Abdullah Al Khaibari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "848600": {
      "name": "Abdulelah Al Amri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "909198": {
      "name": "Abdullah Al Hamddan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "911531": {
      "name": "Abdulrahman Ghareeb",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1039600": {
      "name": "Mohamed Simakan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1043761": {
      "name": "Bento",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1095207": {
      "name": "Aiman Yahya",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1125074": {
      "name": "Mohammed Marran",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1125083": {
      "name": "Nawaf Al Aqidi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1130583": {
      "name": "Samú",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1133583": {
      "name": "Nader Al Sharari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1199757": {
      "name": "Ângelo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1221925": {
      "name": "Saad Al Nasser",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1238193": {
      "name": "Aser Hawsawi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1325891": {
      "name": "Salem Al Najdi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1377991": {
      "name": "Majed Qasheesh",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1401228": {
      "name": "Nawaf Bu Washl",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1608559": {
      "name": "Awad Aman",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1675653": {
      "name": "Saad Haqawi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1680347": {
      "name": "Mubarak Al Buainain",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1818165": {
      "name": "Rakan Al Ghamdi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1844083": {
      "name": "Abdulrahman Sufyani",
      "firstSeen": "2026-11-04",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1973304": {
      "name": "Abdulrahman Al Otaibi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2355049": {
      "name": "Abdulhadi Al Alwan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2395557": {
      "name": "Yassin Sallem",
      "firstSeen": "2026-10-22",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     }
    },
    "left": []
@@ -2443,7 +2458,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Muscle strain",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1642823,
@@ -2924,7 +2944,7 @@
      "id": 1251448,
      "name": "Saleh Abu Al Shamat",
      "role": "attackers",
-     "position": "CAM,LW,RW,ST",
+     "position": "CAM,LW,ST",
      "number": 47,
      "age": 24,
      "born": "2002-08-11",
@@ -2937,12 +2957,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Shoulder injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1946265,
@@ -2964,7 +2979,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Marino Pušić",
@@ -2975,102 +2990,102 @@
     "408987": {
      "name": "Ivan Toney",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "732282": {
      "name": "Trincão",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "773229": {
      "name": "Édouard Mendy",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "776972": {
      "name": "Galeno",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "823078": {
      "name": "Merih Demiral",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "844226": {
      "name": "Feras Al Brikan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "862538": {
      "name": "Roger Ibañez",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "910986": {
      "name": "Ali Majrashi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "938297": {
      "name": "Eduard Spertsyan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1116325": {
      "name": "Artem Bondarenko",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1174962": {
      "name": "Ziyad Al Johani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1188101": {
      "name": "Saad Yaslam",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1228554": {
      "name": "Abdullah Radif",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1251448": {
      "name": "Saleh Abu Al Shamat",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1287535": {
      "name": "Rayan Hamed",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1399717": {
      "name": "Zakaria Hawsawi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1414577": {
      "name": "Matheus Gonçalves",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1439625": {
      "name": "Valentin Atangana Edoa",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1524217": {
      "name": "Abdulrahman Al Sanbi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1526851": {
      "name": "Saeed Baattia",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1527079": {
      "name": "Meshal Al Mutairi",
@@ -3080,62 +3095,62 @@
     "1527140": {
      "name": "Mohammed Abdulrahman",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1527318": {
      "name": "Meshal Al-Mutairi",
      "firstSeen": "2026-10-25",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1536524": {
      "name": "Abdullah Abdo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1543650": {
      "name": "Naif Masoud",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1642823": {
      "name": "Mohammed Sulaiman",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1734316": {
      "name": "Abubacarr Sedi Kinteh",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1785898": {
      "name": "Ibrahima Diaby",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1818174": {
      "name": "Ramez Al Attar",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1877292": {
      "name": "Ziyad Mallah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1888666": {
      "name": "Ibrahim Azzam",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1946265": {
      "name": "Salem Abdullah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2219280": {
      "name": "Faisal Fallatah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     }
    },
    "left": [
@@ -3253,7 +3268,7 @@
      "role": "defenders",
      "position": "CB",
      "number": 6,
-     "age": 23,
+     "age": 24,
      "born": "2002-12-10",
      "country": "Saudi Arabia",
      "height": 182,
@@ -3419,7 +3434,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "unknown injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 759808,
@@ -3487,7 +3507,7 @@
      "id": 108038,
      "name": "Georginio Wijnaldum",
      "role": "midfielders",
-     "position": "CM,ST,CAM,RW,RM",
+     "position": "CM,ST,CAM,RW,RM,CDM",
      "number": 23,
      "age": 36,
      "born": "1990-11-11",
@@ -3723,7 +3743,7 @@
      "id": 1066583,
      "name": "Ahmed Al Ghamdi",
      "role": "attackers",
-     "position": "RW,LW,CDM,RM",
+     "position": "RW,CDM,LW,RM",
      "number": 27,
      "age": 25,
      "born": "2001-09-20",
@@ -3755,12 +3775,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "bruise",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 2425608,
@@ -3782,7 +3797,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Jens Wissing",
@@ -3793,162 +3808,162 @@
     "108038": {
      "name": "Georginio Wijnaldum",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "240235": {
      "name": "Danilo Pereira",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "384407": {
      "name": "Saleh Al Shehri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "431215": {
      "name": "Hassan Kadish",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "435614": {
      "name": "Predrag Rajković",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "528303": {
      "name": "Ahmed Sharahili",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "564818": {
      "name": "Steven Bergwijn",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "759808": {
      "name": "Mukhtar Ali",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "776299": {
      "name": "Houssem Aouar",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "788555": {
      "name": "Youssef En-Nesyri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "873530": {
      "name": "Muhannad Al Shanqiti",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "904317": {
      "name": "Hamed Al Ghamdi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1053685": {
      "name": "Dion Lopy",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1066583": {
      "name": "Ahmed Al Ghamdi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1078013": {
      "name": "Faris Abdi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1174630": {
      "name": "Richard Ríos",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1283094": {
      "name": "Roger Fernandes",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1291611": {
      "name": "Saad Al Mosa",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1327115": {
      "name": "Rakan Kaabi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1331716": {
      "name": "Mohammed Al Absi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1369420": {
      "name": "Jan-Carlo Šimić",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1399713": {
      "name": "Marwan Al Sahafi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1399715": {
      "name": "Osama Al Mermesh",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1429005": {
      "name": "Muath Fagihy",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1431516": {
      "name": "George Ilenikhena",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1435226": {
      "name": "Mahamadou Doumbia",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1459705": {
      "name": "Ahmed Al Julaydan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1520116": {
      "name": "Farhah Al Shamrani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1607755": {
      "name": "Mohammed Barnawi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1673438": {
      "name": "Mohammed Fallatah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1718159": {
      "name": "Mohammed Hazazi",
      "firstSeen": "2026-12-04",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2425608": {
      "name": "Suhaib Al Hawsawi",
      "firstSeen": "2026-10-30",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     }
    },
    "left": []
@@ -4102,7 +4117,7 @@
      "role": "defenders",
      "position": "RB,CM,RWB,RM,CAM,LM",
      "number": 15,
-     "age": 22,
+     "age": 23,
      "born": "2003-12-10",
      "country": "Saudi Arabia",
      "height": 171,
@@ -4214,7 +4229,7 @@
      "id": 575227,
      "name": "Giorgos Masouras",
      "role": "midfielders",
-     "position": "LM,RM,LW,ST,CAM,RW",
+     "position": "LM,RM,ST,LW,CAM,RW",
      "number": 7,
      "age": 32,
      "born": "1994-01-01",
@@ -4271,7 +4286,7 @@
      "id": 1189048,
      "name": "Khalil Al Absi",
      "role": "midfielders",
-     "position": "LM,RM",
+     "position": "RM,LM",
      "number": 14,
      "age": 25,
      "born": "2001-05-28",
@@ -4482,7 +4497,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Christophe Galtier",
@@ -4493,137 +4508,137 @@
     "169193": {
      "name": "Alexandre Lacazette",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "491883": {
      "name": "Saïd Benrahma",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "562688": {
      "name": "Valentín Vada",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "575227": {
      "name": "Giorgos Masouras",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618102": {
      "name": "Abdulrahman Dagriri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618586": {
      "name": "Mohammed Al Burayk",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "697618": {
      "name": "Alaa Al Hejji",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "777035": {
      "name": "Luís Maximiano",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "782502": {
      "name": "Malang Sarr",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "863455": {
      "name": "Marcin Bułka",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "882065": {
      "name": "Mohammed Al Dossary",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "922677": {
      "name": "Haroune Camara",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "934552": {
      "name": "Khalifah Al Dawsari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1122232": {
      "name": "Faisal Al Ghamdi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1189048": {
      "name": "Khalil Al Absi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1220487": {
      "name": "Abbas Al Hassan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1235339": {
      "name": "Islam Hawsawi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1247001": {
      "name": "Mohannad Abu Taha",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1305882": {
      "name": "Abdulmalik Al Oyayari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1403363": {
      "name": "Abdulaziz Noor",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1429120": {
      "name": "Nathan Zézé",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1552923": {
      "name": "Muhannad Al Saad",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1572809": {
      "name": "Amadou Koné",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1578869": {
      "name": "Khaled Al Rammah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1668945": {
      "name": "Abdulaziz Al Othman",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1676270": {
      "name": "Mohammed Al Hakim",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1946304": {
      "name": "Ahmed Al Anazi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     }
    },
    "left": []
@@ -4984,25 +4999,6 @@
      "injury": null
     },
     {
-     "id": 1719359,
-     "name": "Talal Al Shubili",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": null,
-     "age": 21,
-     "born": "2005-03-07",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": 208638,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1174961,
      "name": "Awad Al Nashri",
      "role": "midfielders",
@@ -5032,6 +5028,25 @@
      "country": "England",
      "height": 180,
      "value": 3430463,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1719359,
+     "name": "Talal Al Shubili",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 14,
+     "age": 21,
+     "born": "2005-03-07",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": 208638,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5082,7 +5097,7 @@
      "id": 824687,
      "name": "Abdulrahman Al Obud",
      "role": "midfielders",
-     "position": "RM",
+     "position": "ST",
      "number": 24,
      "age": 31,
      "born": "1995-06-01",
@@ -5095,7 +5110,10 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "15",
+      "expectedReturn": "Mid January 2027"
+     }
     },
     {
      "id": 846002,
@@ -5133,7 +5151,10 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "74",
+      "expectedReturn": "A few weeks"
+     }
     },
     {
      "id": 1286969,
@@ -5307,7 +5328,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Thomas Letsch",
@@ -5318,177 +5339,948 @@
     "354467": {
      "name": "Yannick Carrasco",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "427062": {
      "name": "Tin Jedvaj",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "434325": {
      "name": "Thomas Partey",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "466436": {
      "name": "Mory Diaw",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "479026": {
      "name": "Roger Martínez",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "494597": {
      "name": "Josh Brownhill",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "524435": {
      "name": "Daniel Podence",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "670885": {
      "name": "Ali Al Bulayhi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "824687": {
      "name": "Abdulrahman Al Obud",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "846002": {
      "name": "Yacine Adli",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "848608": {
      "name": "Ali Al Asmari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "963981": {
      "name": "Mohammed Al Thani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1120998": {
      "name": "Mohammed Al Mahasnah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1174961": {
      "name": "Awad Al Nashri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1286969": {
      "name": "Abdullah Matuq",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1287476": {
      "name": "Abdullah Al Hawsawi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1368083": {
      "name": "Dhari Al Anazi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1406084": {
      "name": "Ali Makki",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1434701": {
      "name": "Abdulaziz Al Awardi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1435697": {
      "name": "Mohammed Essa Hurbush",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1524214": {
      "name": "Morad Khodari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1531114": {
      "name": "Mohammed Al Shwirekh",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1579478": {
      "name": "Lazar Stojanović",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1633691": {
      "name": "Hammam Al Hammami",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1640990": {
      "name": "Mamadou Barry",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1666534": {
      "name": "Ricardo Mathias",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1668960": {
      "name": "Hamad Al Khorayef",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1710508": {
      "name": "Mishal Saad",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1719359": {
      "name": "Talal Al Shubili",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1725397": {
      "name": "Abdulaziz Hadhood",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1807239": {
      "name": "Sultan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1840326": {
      "name": "Adel Qasem",
      "firstSeen": "2026-10-24",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1879749": {
      "name": "Muhammad Al Otaibi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1887389": {
      "name": "Nasser Ali Al Bishi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2137174": {
      "name": "Yazeed Al Dosari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
+    }
+   },
+   "left": []
+  },
+  "Al Kholood": {
+   "fotmobName": "Al Kholood",
+   "fotmobId": 1523706,
+   "coach": "Des Buckingham",
+   "players": [
+    {
+     "id": 1543642,
+     "name": "Hamed Al Shanqiti",
+     "role": "keepers",
+     "position": "GK",
+     "number": 1,
+     "age": 21,
+     "born": "2005-04-26",
+     "country": "Saudi Arabia",
+     "height": 195,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 936738,
+     "name": "Mohammed Al Shammari",
+     "role": "keepers",
+     "position": "GK",
+     "number": 30,
+     "age": 35,
+     "born": "1991-12-10",
+     "country": "Saudi Arabia",
+     "height": 184,
+     "value": 127948,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1975169,
+     "name": "Fares Al-Zahrani",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": 34,
+     "age": 0,
+     "born": null,
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1668629,
+     "name": "Muhannad Al Yahya",
+     "role": "keepers",
+     "position": "GK",
+     "number": 48,
+     "age": 22,
+     "born": "2004-09-19",
+     "country": "Saudi Arabia",
+     "height": 181,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 973827,
+     "name": "Edgaras Utkus",
+     "role": "defenders",
+     "position": "CB",
+     "number": 5,
+     "age": 26,
+     "born": "2000-06-22",
+     "country": "Lithuania",
+     "height": 190,
+     "value": 1138038,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "unknown injury",
+      "source": "Transfermarkt"
+     }
+    },
+    {
+     "id": 1668896,
+     "name": "Sultan Al Shehri",
+     "role": "defenders",
+     "position": "LB,RB",
+     "number": 7,
+     "age": 31,
+     "born": "1995-07-03",
+     "country": "Saudi Arabia",
+     "height": 179,
+     "value": 135175,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 989398,
+     "name": "Ramzi Solan",
+     "role": "defenders",
+     "position": "RB,RWB",
+     "number": 15,
+     "age": 28,
+     "born": "1998-04-18",
+     "country": "Saudi Arabia",
+     "height": 170,
+     "value": 161662,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1780632,
+     "name": "Yazan Madani",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 23,
+     "age": 21,
+     "born": "2005-02-07",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": 348682,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1832197,
+     "name": "Odai Slimani",
+     "role": "defenders",
+     "position": "RB",
+     "number": 24,
+     "age": 21,
+     "born": "2005-03-29",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1890212,
+     "name": "Mansour Camara",
+     "role": "defenders",
+     "position": "CB",
+     "number": 25,
+     "age": 19,
+     "born": "2007-08-20",
+     "country": "Guinea",
+     "height": null,
+     "value": 585784,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 820490,
+     "name": "Shaquille Pinas",
+     "role": "defenders",
+     "position": "CB,LB,LWB",
+     "number": 38,
+     "age": 28,
+     "born": "1998-03-19",
+     "country": "Suriname",
+     "height": 182,
+     "value": 1353800,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1791595,
+     "name": "Abdulrahman Al Obaid",
+     "role": "defenders",
+     "position": "CB",
+     "number": 47,
+     "age": 22,
+     "born": "2004-07-02",
+     "country": "Saudi Arabia",
+     "height": 181,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1030840,
+     "name": "John Buckley",
+     "role": "midfielders",
+     "position": "CM,CDM",
+     "number": 6,
+     "age": 27,
+     "born": "1999-10-13",
+     "country": "England",
+     "height": 173,
+     "value": 1084890,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1287783,
+     "name": "Seydouba Cissé",
+     "role": "midfielders",
+     "position": "CDM,CM,CAM",
+     "number": 8,
+     "age": 25,
+     "born": "2001-02-10",
+     "country": "Guinea",
+     "height": 177,
+     "value": 1479878,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1287791,
+     "name": "Iker Kortajarena",
+     "role": "midfielders",
+     "position": "CAM,CM,LM,CDM,ST",
+     "number": 10,
+     "age": 26,
+     "born": "2000-06-21",
+     "country": "Spain",
+     "height": 179,
+     "value": 649739,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1879531,
+     "name": "Ibrahem Barabaa",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 14,
+     "age": 20,
+     "born": "2006-05-21",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1616778,
+     "name": "Yaseen Al Zubaidi",
+     "role": "midfielders",
+     "position": "RM",
+     "number": 26,
+     "age": 23,
+     "born": "2003-04-26",
+     "country": "Saudi Arabia",
+     "height": 176,
+     "value": 334022,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 725226,
+     "name": "Abdulrahman Al Dosari",
+     "role": "midfielders",
+     "position": "CM,CDM,CAM",
+     "number": 39,
+     "age": 29,
+     "born": "1997-09-25",
+     "country": "Saudi Arabia",
+     "height": 179,
+     "value": 249302,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1904678,
+     "name": "Rakan bin Jaman",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 52,
+     "age": 21,
+     "born": "2005-10-24",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1901621,
+     "name": "Yousef Al Honaifesh",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 55,
+     "age": 21,
+     "born": "2005-10-28",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1691358,
+     "name": "Mohammed Al Rashdi",
+     "role": "midfielders",
+     "position": "CAM",
+     "number": 67,
+     "age": 24,
+     "born": "2002-05-06",
+     "country": "Saudi Arabia",
+     "height": 169,
+     "value": 176511,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1910925,
+     "name": "Samer Al Marwani",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 88,
+     "age": 20,
+     "born": "2006-05-13",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1676905,
+     "name": "Coba da Costa",
+     "role": "attackers",
+     "position": "LW,LM,RW",
+     "number": 11,
+     "age": 24,
+     "born": "2002-07-26",
+     "country": "Guinea-Bissau",
+     "height": 182,
+     "value": 1038062,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1411832,
+     "name": "Adam Berry",
+     "role": "attackers",
+     "position": "ST",
+     "number": 17,
+     "age": 20,
+     "born": "2006-01-09",
+     "country": "England",
+     "height": null,
+     "value": 396980,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1230315,
+     "name": "Ramiro Enrique",
+     "role": "attackers",
+     "position": "ST",
+     "number": 18,
+     "age": 25,
+     "born": "2001-05-04",
+     "country": "Argentina",
+     "height": 171,
+     "value": 3601945,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1701697,
+     "name": "Julien Domingues",
+     "role": "attackers",
+     "position": "ST",
+     "number": 22,
+     "age": 30,
+     "born": "1995-12-22",
+     "country": "France",
+     "height": 188,
+     "value": 155606,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "unknown injury",
+      "source": "Transfermarkt"
+     }
+    },
+    {
+     "id": 1890210,
+     "name": "Abdullah Al Ajyan",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 27,
+     "age": 22,
+     "born": "2004-10-07",
+     "country": "Saudi Arabia",
+     "height": 172,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1668898,
+     "name": "Abdulmalik Al Harbi",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 47,
+     "age": 21,
+     "born": "2005-10-06",
+     "country": "Saudi Arabia",
+     "height": 177,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1523819,
+     "name": "Muhammad Sawaan",
+     "role": "attackers",
+     "position": "LW,LM,RW,LWB",
+     "number": 70,
+     "age": 26,
+     "born": "2000-08-09",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": 272006,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1439361,
+     "name": "Loic Essomba",
+     "role": "attackers",
+     "position": "RW,LW",
+     "number": 77,
+     "age": 23,
+     "born": "2003-12-01",
+     "country": "Cameroon",
+     "height": 177,
+     "value": 318136,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1719844,
+     "name": "Guga",
+     "role": "attackers",
+     "position": "ST",
+     "number": 99,
+     "age": 20,
+     "born": "2006-09-28",
+     "country": "Brazil",
+     "height": 174,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    }
+   ],
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "coachHistory": [
+    {
+     "name": "Des Buckingham",
+     "firstSeen": "2026-10-16"
+    }
+   ],
+   "history": {
+    "725226": {
+     "name": "Abdulrahman Al Dosari",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "820490": {
+     "name": "Shaquille Pinas",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "936738": {
+     "name": "Mohammed Al Shammari",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "973827": {
+     "name": "Edgaras Utkus",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "989398": {
+     "name": "Ramzi Solan",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1030840": {
+     "name": "John Buckley",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1230315": {
+     "name": "Ramiro Enrique",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1287783": {
+     "name": "Seydouba Cissé",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1287791": {
+     "name": "Iker Kortajarena",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1411832": {
+     "name": "Adam Berry",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1439361": {
+     "name": "Loic Essomba",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1523819": {
+     "name": "Muhammad Sawaan",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1543642": {
+     "name": "Hamed Al Shanqiti",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1616778": {
+     "name": "Yaseen Al Zubaidi",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1668629": {
+     "name": "Muhannad Al Yahya",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1668896": {
+     "name": "Sultan Al Shehri",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1668898": {
+     "name": "Abdulmalik Al Harbi",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1676905": {
+     "name": "Coba da Costa",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1691358": {
+     "name": "Mohammed Al Rashdi",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1701697": {
+     "name": "Julien Domingues",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1719844": {
+     "name": "Guga",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1780632": {
+     "name": "Yazan Madani",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1791595": {
+     "name": "Abdulrahman Al Obaid",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1832197": {
+     "name": "Odai Slimani",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1879531": {
+     "name": "Ibrahem Barabaa",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1890210": {
+     "name": "Abdullah Al Ajyan",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1890212": {
+     "name": "Mansour Camara",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1901621": {
+     "name": "Yousef Al Honaifesh",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1904678": {
+     "name": "Rakan bin Jaman",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1910925": {
+     "name": "Samer Al Marwani",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-12-12"
+    },
+    "1975169": {
+     "name": "Fares Al-Zahrani",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
     }
    },
    "left": []
@@ -5651,25 +6443,6 @@
      "injury": null
     },
     {
-     "id": 2487838,
-     "name": "Wafi Sharif",
-     "role": "defenders",
-     "position": "CDM",
-     "number": 36,
-     "age": 0,
-     "born": null,
-     "country": "Sudan",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 980983,
      "name": "Radhi Al Otaibi",
      "role": "defenders",
@@ -5770,7 +6543,7 @@
      "role": "midfielders",
      "position": "CM,CDM",
      "number": 11,
-     "age": 31,
+     "age": 32,
      "born": "1994-12-05",
      "country": "Slovakia",
      "height": 181,
@@ -5813,6 +6586,25 @@
      "country": "Saudi Arabia",
      "height": 184,
      "value": 133487,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2487838,
+     "name": "Wafi Sharif",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 36,
+     "age": 0,
+     "born": null,
+     "country": "Sudan",
+     "height": null,
+     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5971,7 +6763,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Hamstring injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1946497,
@@ -6129,7 +6926,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Arthur Papas",
@@ -6140,167 +6937,167 @@
     "350634": {
      "name": "Ondrej Duda",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "509148": {
      "name": "Moussa Dembélé",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "523390": {
      "name": "Álvaro Medrán",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "525431": {
      "name": "Bersant Celina",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "535597": {
      "name": "Pedro Henrique",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "560584": {
      "name": "Jordan Larsson",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "605643": {
      "name": "Marek Rodák",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618209": {
      "name": "Abdullah Madu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618745": {
      "name": "Ahmad Al Harbi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618860": {
      "name": "Madallah Al Olayan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "640642": {
      "name": "Jack Hendry",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "670893": {
      "name": "Riyadh Sharahili",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "980983": {
      "name": "Radhi Al Otaibi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1024928": {
      "name": "Khalid Al Ghannam",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1053193": {
      "name": "Abdullah Khateeb",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1287534": {
      "name": "Meshal Sibyani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1430954": {
      "name": "Turki Ba Al Jawsh",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1485108": {
      "name": "Meshal Al Alaeli",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1516829": {
      "name": "Abdoulaye Kanté",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1555516": {
      "name": "Talal Haji",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1562899": {
      "name": "Matija Gluščević",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1608560": {
      "name": "Marzouq Tambakti",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1635507": {
      "name": "Rayane Messi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1683539": {
      "name": "Abdullah Al Bishi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1707180": {
      "name": "Abdulelah Hawsawi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1729680": {
      "name": "Mohammed Al Kadi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1729683": {
      "name": "Turki Al Madani",
      "firstSeen": "2026-12-04",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1737932": {
      "name": "Jalal Al Salem",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1763971": {
      "name": "Ziyad Al Ghamdi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1830486": {
      "name": "Yasir Shammari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1897034": {
      "name": "Sultan Harun",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1946497": {
      "name": "Abdulhakim Maghfori",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2487838": {
      "name": "Wafi Sharif",
      "firstSeen": "2026-12-04",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     }
    },
    "left": []
@@ -6409,7 +7206,7 @@
      "id": 1377989,
      "name": "Abdulaziz Al Faraj",
      "role": "defenders",
-     "position": "RB,CB",
+     "position": "RB,CB,RM",
      "number": 2,
      "age": 23,
      "born": "2003-06-23",
@@ -6618,7 +7415,7 @@
      "id": 1739906,
      "name": "Mathys de Carvalho",
      "role": "midfielders",
-     "position": "CM,CDM",
+     "position": "CM",
      "number": null,
      "age": 21,
      "born": "2005-05-01",
@@ -6656,7 +7453,7 @@
      "id": 889959,
      "name": "Sultan Farhan",
      "role": "midfielders",
-     "position": "CAM,CDM",
+     "position": "CAM,CDM,CM",
      "number": 6,
      "age": 30,
      "born": "1996-09-25",
@@ -6919,7 +7716,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Bruno Lage",
@@ -6930,162 +7727,162 @@
     "167357": {
      "name": "Waleed Abdullah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "179410": {
      "name": "Idrissa Gana Gueye",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "260964": {
      "name": "Berat Djimsiti",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "277761": {
      "name": "Chancel Mbemba",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "289745": {
      "name": "Hattan Bahbri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "466867": {
      "name": "Nikola Vasilj",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "492158": {
      "name": "Gaëtan Laborde",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "640282": {
      "name": "Qasem Lajami",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "670415": {
      "name": "Abdulelah Al Malki",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "670931": {
      "name": "Amin Al Bukhari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "816298": {
      "name": "Saeed Al Rubaie",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "863168": {
      "name": "Óscar Rodríguez",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "866656": {
      "name": "Hussain Al Qahtani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "889959": {
      "name": "Sultan Farhan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "950561": {
      "name": "Darwin Núñez",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1050859": {
      "name": "Enzo Millot",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1286991": {
      "name": "Fahad Al Obaid",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1298669": {
      "name": "Adil Boulbina",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1305614": {
      "name": "Hussain Al Sibyani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1363815": {
      "name": "Meshari Al Nemer",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1377989": {
      "name": "Abdulaziz Al Faraj",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1524218": {
      "name": "Khalid Al Asiri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1667976": {
      "name": "Clayton Diandy",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1739906": {
      "name": "Mathys de Carvalho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1830565": {
      "name": "Lovro Chelfi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1911206": {
      "name": "Mohamed Hameran",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1911207": {
      "name": "Taher Wadi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1920038": {
      "name": "Ziyad Al Qahtani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1920040": {
      "name": "Abdulelah Al Jaaferi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1920041": {
      "name": "Muteb Sharahili",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2134964": {
      "name": "Abdullah Al Zaid",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2355686": {
      "name": "Mansour Al Sibyani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     }
    },
    "left": []
@@ -7384,7 +8181,7 @@
      "id": 611528,
      "name": "Angelo Fulgini",
      "role": "midfielders",
-     "position": "CM,LM,CAM,RM,LW",
+     "position": "CM,CAM,LM,RM,LW",
      "number": 10,
      "age": 30,
      "born": "1996-08-20",
@@ -7441,7 +8238,7 @@
      "id": 618146,
      "name": "Mansour Hamzi",
      "role": "midfielders",
-     "position": "CM,RM,LW",
+     "position": "CM,RW,RM,LW",
      "number": 15,
      "age": 34,
      "born": "1992-01-17",
@@ -7498,7 +8295,7 @@
      "id": 850288,
      "name": "Miguel Crespo",
      "role": "midfielders",
-     "position": "CM,CAM",
+     "position": "CM,CDM,CAM",
      "number": 19,
      "age": 30,
      "born": "1996-09-11",
@@ -7587,7 +8384,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Muscle injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 2356795,
@@ -7726,7 +8528,7 @@
      "id": 910699,
      "name": "Musa Barrow",
      "role": "attackers",
-     "position": "ST,LW",
+     "position": "LW,ST",
      "number": 99,
      "age": 28,
      "born": "1998-11-14",
@@ -7742,7 +8544,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "José Gomes",
@@ -7753,1766 +8555,172 @@
     "148331": {
      "name": "Anthony Moris",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "185236": {
      "name": "Joshua King",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "264102": {
      "name": "Ahmed Asiri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "307227": {
      "name": "Abdullah Al Hafith",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "359191": {
      "name": "Omar Mascarell",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "500933": {
      "name": "Pedro Rebocho",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "611528": {
      "name": "Angelo Fulgini",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618146": {
      "name": "Mansour Hamzi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618283": {
      "name": "Saleh Al Amri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618908": {
      "name": "Fawaz Al Soqoor",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "619834": {
      "name": "Abdullah Al Ammar",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "623742": {
      "name": "Hamad Al Jayzani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "670933": {
      "name": "Saeed Al Hamsal",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "671295": {
      "name": "Mohammed Al Khabrani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "729192": {
      "name": "Majed Kanabah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "789318": {
      "name": "Kiki Kouyaté",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "795698": {
      "name": "Marwan Al Haidari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "848614": {
      "name": "Fahad Al Rashidi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "850288": {
      "name": "Miguel Crespo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "910699": {
      "name": "Musa Barrow",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1085045": {
      "name": "Hussain Al Eissa",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1229079": {
      "name": "Bader Munshi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1247402": {
      "name": "Nawaf Al Saadi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1585678": {
      "name": "Ali Al Shaafi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1612227": {
      "name": "Thamer Al Khaibri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1633686": {
      "name": "Mohammed Al Abdullah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1685818": {
      "name": "Mateo Benegas",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1695842": {
      "name": "Abdulmajeed Al Khathami",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1711971": {
      "name": "Ali Abdoulraouf Alabdrabalnabi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1854178": {
      "name": "Abdoulie Mboge",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1887051": {
      "name": "Raed Al Shanqiti",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2135073": {
      "name": "Mohammed Ibrahim",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2140572": {
      "name": "Witcha",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2356795": {
      "name": "Sultan Al-Dossary",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    }
-   },
-   "left": []
-  },
-  "Al Kholood": {
-   "fotmobName": "Al Kholood",
-   "fotmobId": 1523706,
-   "coach": "Des Buckingham",
-   "players": [
-    {
-     "id": 1543642,
-     "name": "Hamed Al Shanqiti",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 21,
-     "born": "2005-04-26",
-     "country": "Saudi Arabia",
-     "height": 195,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 936738,
-     "name": "Mohammed Al Shammari",
-     "role": "keepers",
-     "position": "GK",
-     "number": 30,
-     "age": 34,
-     "born": "1991-12-10",
-     "country": "Saudi Arabia",
-     "height": 184,
-     "value": 127948,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1975169,
-     "name": "Fares Al-Zahrani",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 34,
-     "age": 0,
-     "born": null,
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1668629,
-     "name": "Muhannad Al Yahya",
-     "role": "keepers",
-     "position": "GK",
-     "number": 48,
-     "age": 22,
-     "born": "2004-09-19",
-     "country": "Saudi Arabia",
-     "height": 181,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 973827,
-     "name": "Edgaras Utkus",
-     "role": "defenders",
-     "position": "CB",
-     "number": 5,
-     "age": 26,
-     "born": "2000-06-22",
-     "country": "Lithuania",
-     "height": 190,
-     "value": 1138038,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1668896,
-     "name": "Sultan Al Shehri",
-     "role": "defenders",
-     "position": "LB,RB",
-     "number": 7,
-     "age": 31,
-     "born": "1995-07-03",
-     "country": "Saudi Arabia",
-     "height": 179,
-     "value": 135175,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 989398,
-     "name": "Ramzi Solan",
-     "role": "defenders",
-     "position": "RB,RWB",
-     "number": 15,
-     "age": 28,
-     "born": "1998-04-18",
-     "country": "Saudi Arabia",
-     "height": 170,
-     "value": 161662,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1780632,
-     "name": "Yazan Madani",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 23,
-     "age": 21,
-     "born": "2005-02-07",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": 348682,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1832197,
-     "name": "Odai Slimani",
-     "role": "defenders",
-     "position": "RB",
-     "number": 24,
-     "age": 21,
-     "born": "2005-03-29",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1890212,
-     "name": "Mansour Camara",
-     "role": "defenders",
-     "position": "CB",
-     "number": 25,
-     "age": 19,
-     "born": "2007-08-20",
-     "country": "Guinea",
-     "height": null,
-     "value": 585784,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 820490,
-     "name": "Shaquille Pinas",
-     "role": "defenders",
-     "position": "CB,LB,LWB",
-     "number": 38,
-     "age": 28,
-     "born": "1998-03-19",
-     "country": "Suriname",
-     "height": 182,
-     "value": 1353800,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1791595,
-     "name": "Abdulrahman Al Obaid",
-     "role": "defenders",
-     "position": "CB",
-     "number": 47,
-     "age": 22,
-     "born": "2004-07-02",
-     "country": "Saudi Arabia",
-     "height": 181,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1030840,
-     "name": "John Buckley",
-     "role": "midfielders",
-     "position": "CM,CDM",
-     "number": 6,
-     "age": 27,
-     "born": "1999-10-13",
-     "country": "England",
-     "height": 173,
-     "value": 1084890,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1287783,
-     "name": "Seydouba Cissé",
-     "role": "midfielders",
-     "position": "CDM,CM,CAM",
-     "number": 8,
-     "age": 25,
-     "born": "2001-02-10",
-     "country": "Guinea",
-     "height": 177,
-     "value": 1479878,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1287791,
-     "name": "Iker Kortajarena",
-     "role": "midfielders",
-     "position": "CAM,LM,CM,ST,CDM",
-     "number": 10,
-     "age": 26,
-     "born": "2000-06-21",
-     "country": "Spain",
-     "height": 179,
-     "value": 649739,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1879531,
-     "name": "Ibrahem Barabaa",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 14,
-     "age": 20,
-     "born": "2006-05-21",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1616778,
-     "name": "Yaseen Al Zubaidi",
-     "role": "midfielders",
-     "position": "RM",
-     "number": 26,
-     "age": 23,
-     "born": "2003-04-26",
-     "country": "Saudi Arabia",
-     "height": 176,
-     "value": 334022,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 725226,
-     "name": "Abdulrahman Al Dosari",
-     "role": "midfielders",
-     "position": "CM,CDM,CAM",
-     "number": 39,
-     "age": 29,
-     "born": "1997-09-25",
-     "country": "Saudi Arabia",
-     "height": 179,
-     "value": 249302,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1904678,
-     "name": "Rakan bin Jaman",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 52,
-     "age": 21,
-     "born": "2005-10-24",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1901621,
-     "name": "Yousef Al Honaifesh",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 55,
-     "age": 21,
-     "born": "2005-10-28",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1691358,
-     "name": "Mohammed Al Rashdi",
-     "role": "midfielders",
-     "position": "CAM",
-     "number": 67,
-     "age": 24,
-     "born": "2002-05-06",
-     "country": "Saudi Arabia",
-     "height": 169,
-     "value": 176511,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1523819,
-     "name": "Muhammad Sawaan",
-     "role": "midfielders",
-     "position": "LM,RW,LW,LWB",
-     "number": 70,
-     "age": 26,
-     "born": "2000-08-09",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": 272006,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1910925,
-     "name": "Samer Al Marwani",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 88,
-     "age": 20,
-     "born": "2006-05-13",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1676905,
-     "name": "Coba da Costa",
-     "role": "attackers",
-     "position": "LW,LM",
-     "number": 11,
-     "age": 24,
-     "born": "2002-07-26",
-     "country": "Guinea-Bissau",
-     "height": 182,
-     "value": 1038062,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1411832,
-     "name": "Adam Berry",
-     "role": "attackers",
-     "position": "ST",
-     "number": 17,
-     "age": 20,
-     "born": "2006-01-09",
-     "country": "England",
-     "height": null,
-     "value": 396980,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1230315,
-     "name": "Ramiro Enrique",
-     "role": "attackers",
-     "position": "ST",
-     "number": 18,
-     "age": 25,
-     "born": "2001-05-04",
-     "country": "Argentina",
-     "height": 171,
-     "value": 3601945,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1701697,
-     "name": "Julien Domingues",
-     "role": "attackers",
-     "position": "ST",
-     "number": 22,
-     "age": 30,
-     "born": "1995-12-22",
-     "country": "France",
-     "height": 188,
-     "value": 155606,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1890210,
-     "name": "Abdullah Al Ajyan",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 27,
-     "age": 22,
-     "born": "2004-10-07",
-     "country": "Saudi Arabia",
-     "height": 172,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1668898,
-     "name": "Abdulmalik Al Harbi",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 47,
-     "age": 21,
-     "born": "2005-10-06",
-     "country": "Saudi Arabia",
-     "height": 177,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1439361,
-     "name": "Loic Essomba",
-     "role": "attackers",
-     "position": "RW,LW",
-     "number": 77,
-     "age": 23,
-     "born": "2003-12-01",
-     "country": "Cameroon",
-     "height": 177,
-     "value": 318136,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1719844,
-     "name": "Guga",
-     "role": "attackers",
-     "position": "ST",
-     "number": 99,
-     "age": 20,
-     "born": "2006-09-28",
-     "country": "Brazil",
-     "height": 174,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    }
-   ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
-   "coachHistory": [
-    {
-     "name": "Des Buckingham",
-     "firstSeen": "2026-10-16"
-    }
-   ],
-   "history": {
-    "725226": {
-     "name": "Abdulrahman Al Dosari",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "820490": {
-     "name": "Shaquille Pinas",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "936738": {
-     "name": "Mohammed Al Shammari",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "973827": {
-     "name": "Edgaras Utkus",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "989398": {
-     "name": "Ramzi Solan",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1030840": {
-     "name": "John Buckley",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1230315": {
-     "name": "Ramiro Enrique",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1287783": {
-     "name": "Seydouba Cissé",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1287791": {
-     "name": "Iker Kortajarena",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1411832": {
-     "name": "Adam Berry",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1439361": {
-     "name": "Loic Essomba",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1523819": {
-     "name": "Muhammad Sawaan",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1543642": {
-     "name": "Hamed Al Shanqiti",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1616778": {
-     "name": "Yaseen Al Zubaidi",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1668629": {
-     "name": "Muhannad Al Yahya",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1668896": {
-     "name": "Sultan Al Shehri",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1668898": {
-     "name": "Abdulmalik Al Harbi",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1676905": {
-     "name": "Coba da Costa",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1691358": {
-     "name": "Mohammed Al Rashdi",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1701697": {
-     "name": "Julien Domingues",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1719844": {
-     "name": "Guga",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1780632": {
-     "name": "Yazan Madani",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1791595": {
-     "name": "Abdulrahman Al Obaid",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1832197": {
-     "name": "Odai Slimani",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1879531": {
-     "name": "Ibrahem Barabaa",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1890210": {
-     "name": "Abdullah Al Ajyan",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1890212": {
-     "name": "Mansour Camara",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1901621": {
-     "name": "Yousef Al Honaifesh",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1904678": {
-     "name": "Rakan bin Jaman",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1910925": {
-     "name": "Samer Al Marwani",
-     "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-04"
-    },
-    "1975169": {
-     "name": "Fares Al-Zahrani",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    }
-   },
-   "left": []
-  },
-  "Al Riyadh": {
-   "fotmobName": "Al Riyadh",
-   "fotmobId": 582739,
-   "coach": "Maurício Dulac",
-   "players": [
-    {
-     "id": 1811320,
-     "name": "Jan Petek",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 28,
-     "age": 21,
-     "born": "2005-12-02",
-     "country": "Slovenia",
-     "height": 185,
-     "value": 254841,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 198337,
-     "name": "Milan Borjan",
-     "role": "keepers",
-     "position": "GK",
-     "number": 82,
-     "age": 39,
-     "born": "1987-10-23",
-     "country": "Canada",
-     "height": 195,
-     "value": 143747,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1035317,
-     "name": "Emad Fidaa",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 97,
-     "age": 29,
-     "born": "1997-06-19",
-     "country": "Saudi Arabia",
-     "height": 181,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1616572,
-     "name": "Sultan Al Essa",
-     "role": "defenders",
-     "position": "RB,RWB",
-     "number": 2,
-     "age": 21,
-     "born": "2005-06-30",
-     "country": "Saudi Arabia",
-     "height": 170,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1920054,
-     "name": "Yasser Al Musa",
-     "role": "defenders",
-     "position": "LB,CB",
-     "number": 3,
-     "age": 23,
-     "born": "2002-12-10",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": 256883,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1613518,
-     "name": "Hussam Majrashi",
-     "role": "defenders",
-     "position": "CB",
-     "number": 5,
-     "age": 23,
-     "born": "2003-11-03",
-     "country": "Saudi Arabia",
-     "height": 175,
-     "value": 275876,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1230141,
-     "name": "Sulaiman Hazazi",
-     "role": "defenders",
-     "position": "LB,LM",
-     "number": 12,
-     "age": 23,
-     "born": "2003-02-01",
-     "country": "Saudi Arabia",
-     "height": 173,
-     "value": 359613,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1691431,
-     "name": "Osama Al Bawardi",
-     "role": "defenders",
-     "position": "LB,RB,RWB",
-     "number": 13,
-     "age": 27,
-     "born": "1999-04-09",
-     "country": "Saudi Arabia",
-     "height": 166,
-     "value": 181981,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 849539,
-     "name": "Abdullah Tarmin",
-     "role": "defenders",
-     "position": "RB,RWB",
-     "number": 17,
-     "age": 29,
-     "born": "1997-03-19",
-     "country": "Saudi Arabia",
-     "height": 176,
-     "value": 98141,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 959072,
-     "name": "Hussain Qassem",
-     "role": "defenders",
-     "position": "LWB,LB",
-     "number": 23,
-     "age": 29,
-     "born": "1997-09-21",
-     "country": "Saudi Arabia",
-     "height": 174,
-     "value": 246138,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 690223,
-     "name": "Rodrigo Abascal",
-     "role": "defenders",
-     "position": "CB",
-     "number": 26,
-     "age": 32,
-     "born": "1994-01-14",
-     "country": "Uruguay",
-     "height": 187,
-     "value": 141546,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1806497,
-     "name": "Awad Dahal",
-     "role": "defenders",
-     "position": "RB",
-     "number": 32,
-     "age": 21,
-     "born": "2005-02-23",
-     "country": "Saudi Arabia",
-     "height": 179,
-     "value": 320871,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1176253,
-     "name": "Mohammed Al Khaibari",
-     "role": "defenders",
-     "position": "CB",
-     "number": 67,
-     "age": 24,
-     "born": "2002-04-18",
-     "country": "Saudi Arabia",
-     "height": 184,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2406175,
-     "name": "Ahmed Al Anazi",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 76,
-     "age": 0,
-     "born": null,
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1910817,
-     "name": "Fahad Al Jayzani",
-     "role": "defenders",
-     "position": "RB,CDM,CM,LB",
-     "number": 79,
-     "age": 22,
-     "born": "2004-02-04",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1077987,
-     "name": "Kader Keïta",
-     "role": "midfielders",
-     "position": "CM,CDM",
-     "number": 6,
-     "age": 26,
-     "born": "2000-11-06",
-     "country": "Côte d'Ivoire",
-     "height": 177,
-     "value": 848785,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1226017,
-     "name": "Hassan Al Ali",
-     "role": "midfielders",
-     "position": "RM,ST,LM",
-     "number": 11,
-     "age": 24,
-     "born": "2002-02-10",
-     "country": "Saudi Arabia",
-     "height": 174,
-     "value": 321218,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1904622,
-     "name": "Faisal Al Subhi",
-     "role": "midfielders",
-     "position": "CM",
-     "number": 16,
-     "age": 27,
-     "born": "1999-05-22",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": 122104,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1910864,
-     "name": "Hussain Al Shurafaa",
-     "role": "midfielders",
-     "position": "CAM,LW",
-     "number": 19,
-     "age": 24,
-     "born": "2001-12-25",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": 295250,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 421995,
-     "name": "Tozé",
-     "role": "midfielders",
-     "position": "CAM,CM,CDM",
-     "number": 20,
-     "age": 33,
-     "born": "1993-01-14",
-     "country": "Portugal",
-     "height": 166,
-     "value": 758891,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 438786,
-     "name": "Victor Lekhal",
-     "role": "midfielders",
-     "position": "CDM,CM,CAM",
-     "number": 22,
-     "age": 32,
-     "born": "1994-02-27",
-     "country": "Algeria",
-     "height": 187,
-     "value": 241787,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2139619,
-     "name": "Abdulilah Al Tale",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 24,
-     "age": 19,
-     "born": "2007-08-08",
-     "country": "Saudi Arabia",
-     "height": 173,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2139618,
-     "name": "Salman Matar",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 29,
-     "age": 21,
-     "born": "2005-09-06",
-     "country": "Saudi Arabia",
-     "height": 175,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 529285,
-     "name": "Bernard Mensah",
-     "role": "midfielders",
-     "position": "CM,CAM",
-     "number": 43,
-     "age": 32,
-     "born": "1994-10-17",
-     "country": "Ghana",
-     "height": 181,
-     "value": 1090928,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1612967,
-     "name": "Majed Nasser Al Qahtani",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 66,
-     "age": 21,
-     "born": "2005-01-05",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 431226,
-     "name": "Yahia Al Shehri",
-     "role": "midfielders",
-     "position": "CM",
-     "number": 88,
-     "age": 36,
-     "born": "1990-06-26",
-     "country": "Saudi Arabia",
-     "height": 160,
-     "value": 109708,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2139616,
-     "name": "Cheikh Fall",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 96,
-     "age": 19,
-     "born": "2007-07-01",
-     "country": "Senegal",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 513492,
-     "name": "Trezeguet",
-     "role": "attackers",
-     "position": "LW,ST,CM,LM",
-     "number": 7,
-     "age": 32,
-     "born": "1994-10-01",
-     "country": "Egypt",
-     "height": 181,
-     "value": 2281498,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 841552,
-     "name": "Teddy Okou",
-     "role": "attackers",
-     "position": "RW,RM,ST",
-     "number": 10,
-     "age": 28,
-     "born": "1998-05-15",
-     "country": "France",
-     "height": 166,
-     "value": 605080,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1888668,
-     "name": "Essam Bahri",
-     "role": "attackers",
-     "position": "LW",
-     "number": 14,
-     "age": 21,
-     "born": "2005-04-18",
-     "country": "Saudi Arabia",
-     "height": 169,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2139613,
-     "name": "Hussain Al Raqwani",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 17,
-     "age": 21,
-     "born": "2005-09-27",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2222618,
-     "name": "Battal Al Harthi",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 20,
-     "age": 21,
-     "born": "2005-04-14",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1761490,
-     "name": "Luca Ian Ramirez",
-     "role": "attackers",
-     "position": "ST",
-     "number": 32,
-     "age": 20,
-     "born": "2006-03-31",
-     "country": "Argentina",
-     "height": 178,
-     "value": 235792,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 777054,
-     "name": "Leandro Antunes",
-     "role": "attackers",
-     "position": "ST,LW,LM",
-     "number": 77,
-     "age": 29,
-     "born": "1997-07-28",
-     "country": "Portugal",
-     "height": 183,
-     "value": 808205,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    }
-   ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
-   "coachHistory": [
-    {
-     "name": "Maurício Dulac",
-     "firstSeen": "2026-10-16"
-    }
-   ],
-   "history": {
-    "198337": {
-     "name": "Milan Borjan",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "421995": {
-     "name": "Tozé",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "431226": {
-     "name": "Yahia Al Shehri",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "438786": {
-     "name": "Victor Lekhal",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "513492": {
-     "name": "Trezeguet",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "529285": {
-     "name": "Bernard Mensah",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "690223": {
-     "name": "Rodrigo Abascal",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "777054": {
-     "name": "Leandro Antunes",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "841552": {
-     "name": "Teddy Okou",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "849539": {
-     "name": "Abdullah Tarmin",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "959072": {
-     "name": "Hussain Qassem",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1035317": {
-     "name": "Emad Fidaa",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1077987": {
-     "name": "Kader Keïta",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1176253": {
-     "name": "Mohammed Al Khaibari",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1226017": {
-     "name": "Hassan Al Ali",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1230141": {
-     "name": "Sulaiman Hazazi",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1612967": {
-     "name": "Majed Nasser Al Qahtani",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1613518": {
-     "name": "Hussam Majrashi",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1616572": {
-     "name": "Sultan Al Essa",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1691431": {
-     "name": "Osama Al Bawardi",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1761490": {
-     "name": "Luca Ian Ramirez",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1806497": {
-     "name": "Awad Dahal",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1811320": {
-     "name": "Jan Petek",
-     "firstSeen": "2026-10-20",
-     "lastSeen": "2026-12-04"
-    },
-    "1888668": {
-     "name": "Essam Bahri",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1904622": {
-     "name": "Faisal Al Subhi",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1910817": {
-     "name": "Fahad Al Jayzani",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1910864": {
-     "name": "Hussain Al Shurafaa",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "1920054": {
-     "name": "Yasser Al Musa",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "2139613": {
-     "name": "Hussain Al Raqwani",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "2139616": {
-     "name": "Cheikh Fall",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "2139618": {
-     "name": "Salman Matar",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "2139619": {
-     "name": "Abdulilah Al Tale",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "2222618": {
-     "name": "Battal Al Harthi",
-     "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
-    },
-    "2406175": {
-     "name": "Ahmed Al Anazi",
-     "firstSeen": "2026-10-29",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     }
    },
    "left": []
@@ -9561,25 +8769,6 @@
      "injury": null
     },
     {
-     "id": 1554626,
-     "name": "Osama Al Thumayri",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 31,
-     "age": 21,
-     "born": "2005-09-26",
-     "country": "Saudi Arabia",
-     "height": 175,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 531913,
      "name": "Orlando Mosquera",
      "role": "keepers",
@@ -9615,7 +8804,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "traffic accident",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1549835,
@@ -9794,6 +8988,25 @@
      "injury": null
     },
     {
+     "id": 2502824,
+     "name": "Hameed Hazazi",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 84,
+     "age": 0,
+     "born": null,
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
      "id": 618100,
      "name": "Abdulhadi Al Harajin",
      "role": "midfielders",
@@ -9810,13 +9023,18 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Meniscus injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1028036,
      "name": "Hugo Moura",
      "role": "midfielders",
-     "position": "CDM,CM,CB",
+     "position": "CDM,CM",
      "number": 5,
      "age": 28,
      "born": "1998-01-03",
@@ -9835,7 +9053,7 @@
      "id": 1671250,
      "name": "Al Hussain Boulahrech",
      "role": "midfielders",
-     "position": "CM,CDM",
+     "position": "CM,CDM,LM",
      "number": 6,
      "age": 21,
      "born": "2005-06-04",
@@ -9954,7 +9172,7 @@
      "id": 1590255,
      "name": "Yago",
      "role": "midfielders",
-     "position": "CAM,CM,LM,RM",
+     "position": "CAM,CM,RM,LM",
      "number": 40,
      "age": 20,
      "born": "2006-02-11",
@@ -10127,7 +9345,7 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Fábio Carille",
@@ -10138,97 +9356,97 @@
     "193927": {
      "name": "Paulo Oliveira",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "440369": {
      "name": "Omar Colley",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "451984": {
      "name": "Jason",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "531913": {
      "name": "Orlando Mosquera",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618100": {
      "name": "Abdulhadi Al Harajin",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "637281": {
      "name": "Mohammed Al Baqawi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "702375": {
      "name": "Ziyad Al Sahafi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "816274": {
      "name": "Alfa Semedo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "825765": {
      "name": "Fashion Sakala",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "866401": {
      "name": "Ahmed Bamasud",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "915152": {
      "name": "Makhir Al Rashidi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1002614": {
      "name": "Nawaf Al Harthi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1028036": {
      "name": "Hugo Moura",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1039533": {
      "name": "Abdullah Al Qahtani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1054058": {
      "name": "Mansor Al Beshe",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1111981": {
      "name": "Lázaro",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1130172": {
      "name": "Malek Al Abadalmanam",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1452721": {
      "name": "Al Baraa Adawi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1549835": {
      "name": "Turki Al Jaadi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1554626": {
      "name": "Osama Al Thumayri",
@@ -10238,60 +9456,72 @@
     "1554630": {
      "name": "Abdulraouf Al Duqayl",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1590255": {
      "name": "Yago",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1594822": {
      "name": "Mohammed Al Dowaish",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1671250": {
      "name": "Al Hussain Boulahrech",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1671251": {
      "name": "Sattam Al Shammari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1780605": {
      "name": "Rayan Enad",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1819089": {
      "name": "Ammar Al Khaibari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1882182": {
      "name": "Danyal Aqeel Al Habeeb",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1920081": {
      "name": "Sultan Al Jabri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2139535": {
      "name": "Ali Dhafer Al Harshan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2139541": {
      "name": "Fahad Majed Alhubayshi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
+    },
+    "2502824": {
+     "name": "Hameed Hazazi",
+     "firstSeen": "2026-12-12",
+     "lastSeen": "2026-12-12"
     }
    },
-   "left": []
+   "left": [
+    {
+     "id": "1554626",
+     "name": "Osama Al Thumayri",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    }
+   ]
   },
   "Al Faisaly": {
    "fotmobName": "Al-Faisaly",
@@ -10779,7 +10009,7 @@
      "role": "attackers",
      "position": "ST",
      "number": 7,
-     "age": 28,
+     "age": 29,
      "born": "1997-12-09",
      "country": "Saudi Arabia",
      "height": 177,
@@ -10853,7 +10083,7 @@
      "id": 671261,
      "name": "Abdulaziz Al Bishi",
      "role": "attackers",
-     "position": "RW,LW",
+     "position": "LW,RW,LM",
      "number": 24,
      "age": 32,
      "born": "1994-03-11",
@@ -10931,7 +10161,7 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Giovanni Solinas",
@@ -10946,157 +10176,157 @@
     "241059": {
      "name": "Fernando Pacheco",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "466132": {
      "name": "Théo Bongonda",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "498655": {
      "name": "Andrei Girotto",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "560900": {
      "name": "Alexandre Mendy",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "588626": {
      "name": "Abdoulaye Seck",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618123": {
      "name": "Yaseen Barnawi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618289": {
      "name": "Mohammed Jahfali",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "671261": {
      "name": "Abdulaziz Al Bishi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "673854": {
      "name": "Christian Bassogog",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "750053": {
      "name": "Flávio",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "792783": {
      "name": "Jaime Seoane",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "805538": {
      "name": "Ibrahima N'diaye",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "911216": {
      "name": "Yousef Al Shammari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "936788": {
      "name": "Ahmed Abdu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "962432": {
      "name": "Jaber Issa",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1002615": {
      "name": "Abdullah Al Mogren",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1054044": {
      "name": "Mohammed Al Shanqiti",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1085333": {
      "name": "Abdulrahman Al Safari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1114306": {
      "name": "Mohammed Al Hasawi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1510465": {
      "name": "André-Jordy Ella",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1524233": {
      "name": "Eid Al Muwallad",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1528139": {
      "name": "Mohammed Al Aqeel",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1610382": {
      "name": "Ayman Fallatah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1671495": {
      "name": "Hussain Al Zarie",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1708837": {
      "name": "Mohammed Al Shammari",
      "firstSeen": "2026-11-04",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1910725": {
      "name": "Abdullah Bin Subayt",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1910840": {
      "name": "Wael Kadan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1910842": {
      "name": "Abdulrahman Al Sharif",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1910848": {
      "name": "Saud Haddad",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1910856": {
      "name": "Abdulelah Nassief",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1910858": {
      "name": "Moayad Saleem",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1911233": {
      "name": "Fawaz Rabie",
@@ -11106,12 +10336,12 @@
     "1920075": {
      "name": "Khalid Al Harbi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2378684": {
      "name": "Faisal Al Fahad",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     }
    },
    "left": [
@@ -11139,25 +10369,6 @@
      "country": "Saudi Arabia",
      "height": 182,
      "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 287640,
-     "name": "Bruno Varela",
-     "role": "keepers",
-     "position": "GK",
-     "number": 14,
-     "age": 32,
-     "born": "1994-11-04",
-     "country": "Cabo Verde",
-     "height": 191,
-     "value": 510105,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -11699,25 +10910,6 @@
      "injury": null
     },
     {
-     "id": 1903792,
-     "name": "Abdulrazzaq Awaji",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 30,
-     "age": 19,
-     "born": "2007-08-21",
-     "country": "Saudi Arabia",
-     "height": 171,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1911199,
      "name": "Mohammed Al Hamdani",
      "role": "attackers",
@@ -11775,7 +10967,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Jalel Kadri",
@@ -11791,137 +10983,137 @@
     "322997": {
      "name": "Amir Sayoud",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "431204": {
      "name": "Ibrahim Zaied",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "463967": {
      "name": "Jindřich Staněk",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "518374": {
      "name": "Elton Acolatse",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "641052": {
      "name": "Sofiane Bendebka",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "861736": {
      "name": "Afimico Pululu",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "866399": {
      "name": "Waleed Al Shanqiti",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "869780": {
      "name": "Mory Konaté",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1034691": {
      "name": "Abdurahman Al Dakheel",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1085329": {
      "name": "Ayman Al Hujaili",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1131928": {
      "name": "Amine Ben Hamida",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1176722": {
      "name": "Ahmed Al Nakhli",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1182330": {
      "name": "Majed Al Ghamdi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1198732": {
      "name": "Abdullah Al Shanqiti",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1286990": {
      "name": "Farhan Al Azzmi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1368065": {
      "name": "Abdulaziz Al Harbi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1371510": {
      "name": "Bonheur Mugisha",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1396619": {
      "name": "Mohammed Issa",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1442542": {
      "name": "Ahmed Al Shamrani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1524243": {
      "name": "Sultan Tanker",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1527080": {
      "name": "Khalid Al Subaie",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1586850": {
      "name": "Nawaf Al Bishri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1645680": {
      "name": "Hassan Idris",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1668897": {
      "name": "Saud Al Rashed",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1696412": {
      "name": "Aboubacar Diakité",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1806136": {
      "name": "Aboubacar Bah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1813014": {
      "name": "Abdulaziz Al Dhuwayhi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1903792": {
      "name": "Abdulrazzaq Awaji",
@@ -11931,27 +11123,873 @@
     "1911199": {
      "name": "Mohammed Al Hamdani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1921030": {
      "name": "Amadou Bamba Dieng",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1958888": {
      "name": "Yazan Al Ruwaili",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2174970": {
      "name": "Jaser Ateeq",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2356611": {
      "name": "Khalid Abduljawad",
      "firstSeen": "2026-10-30",
+     "lastSeen": "2026-12-12"
+    }
+   },
+   "left": [
+    {
+     "id": "287640",
+     "name": "Bruno Varela",
+     "firstSeen": "2026-10-16",
      "lastSeen": "2026-12-04"
+    },
+    {
+     "id": "1903792",
+     "name": "Abdulrazzaq Awaji",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    }
+   ]
+  },
+  "Al Riyadh": {
+   "fotmobName": "Al Riyadh",
+   "fotmobId": 582739,
+   "coach": "Maurício Dulac",
+   "players": [
+    {
+     "id": 1811320,
+     "name": "Jan Petek",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": 28,
+     "age": 21,
+     "born": "2005-12-02",
+     "country": "Slovenia",
+     "height": 185,
+     "value": 254841,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 198337,
+     "name": "Milan Borjan",
+     "role": "keepers",
+     "position": "GK",
+     "number": 82,
+     "age": 39,
+     "born": "1987-10-23",
+     "country": "Canada",
+     "height": 195,
+     "value": 143747,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1035317,
+     "name": "Emad Fidaa",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": 97,
+     "age": 29,
+     "born": "1997-06-19",
+     "country": "Saudi Arabia",
+     "height": 181,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1616572,
+     "name": "Sultan Al Essa",
+     "role": "defenders",
+     "position": "RB,RWB",
+     "number": 2,
+     "age": 21,
+     "born": "2005-06-30",
+     "country": "Saudi Arabia",
+     "height": 170,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1920054,
+     "name": "Yasser Al Musa",
+     "role": "defenders",
+     "position": "LB,CB",
+     "number": 3,
+     "age": 24,
+     "born": "2002-12-10",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": 256883,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1613518,
+     "name": "Hussam Majrashi",
+     "role": "defenders",
+     "position": "CB",
+     "number": 5,
+     "age": 23,
+     "born": "2003-11-03",
+     "country": "Saudi Arabia",
+     "height": 175,
+     "value": 275876,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1230141,
+     "name": "Sulaiman Hazazi",
+     "role": "defenders",
+     "position": "LB,LM",
+     "number": 12,
+     "age": 23,
+     "born": "2003-02-01",
+     "country": "Saudi Arabia",
+     "height": 173,
+     "value": 359613,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1691431,
+     "name": "Osama Al Bawardi",
+     "role": "defenders",
+     "position": "LB,RB,RWB",
+     "number": 13,
+     "age": 27,
+     "born": "1999-04-09",
+     "country": "Saudi Arabia",
+     "height": 166,
+     "value": 181981,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 849539,
+     "name": "Abdullah Tarmin",
+     "role": "defenders",
+     "position": "RB,RWB",
+     "number": 17,
+     "age": 29,
+     "born": "1997-03-19",
+     "country": "Saudi Arabia",
+     "height": 176,
+     "value": 98141,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 959072,
+     "name": "Hussain Qassem",
+     "role": "defenders",
+     "position": "LB,LWB",
+     "number": 23,
+     "age": 29,
+     "born": "1997-09-21",
+     "country": "Saudi Arabia",
+     "height": 174,
+     "value": 246138,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 690223,
+     "name": "Rodrigo Abascal",
+     "role": "defenders",
+     "position": "CB",
+     "number": 26,
+     "age": 32,
+     "born": "1994-01-14",
+     "country": "Uruguay",
+     "height": 187,
+     "value": 141546,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1806497,
+     "name": "Awad Dahal",
+     "role": "defenders",
+     "position": "RB",
+     "number": 32,
+     "age": 21,
+     "born": "2005-02-23",
+     "country": "Saudi Arabia",
+     "height": 179,
+     "value": 320871,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1176253,
+     "name": "Mohammed Al Khaibari",
+     "role": "defenders",
+     "position": "CB",
+     "number": 67,
+     "age": 24,
+     "born": "2002-04-18",
+     "country": "Saudi Arabia",
+     "height": 184,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2406175,
+     "name": "Ahmed Al Anazi",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 76,
+     "age": 0,
+     "born": null,
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1910817,
+     "name": "Fahad Al Jayzani",
+     "role": "defenders",
+     "position": "RB,CDM,CM,LB",
+     "number": 79,
+     "age": 22,
+     "born": "2004-02-04",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1077987,
+     "name": "Kader Keïta",
+     "role": "midfielders",
+     "position": "CM,CDM",
+     "number": 6,
+     "age": 26,
+     "born": "2000-11-06",
+     "country": "Côte d'Ivoire",
+     "height": 177,
+     "value": 848785,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1226017,
+     "name": "Hassan Al Ali",
+     "role": "midfielders",
+     "position": "RM,ST,LM",
+     "number": 11,
+     "age": 24,
+     "born": "2002-02-10",
+     "country": "Saudi Arabia",
+     "height": 174,
+     "value": 321218,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1904622,
+     "name": "Faisal Al Subhi",
+     "role": "midfielders",
+     "position": "CM",
+     "number": 16,
+     "age": 27,
+     "born": "1999-05-22",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": 122104,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1910864,
+     "name": "Hussain Al Shurafaa",
+     "role": "midfielders",
+     "position": "CAM,LW",
+     "number": 19,
+     "age": 24,
+     "born": "2001-12-25",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": 295250,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 421995,
+     "name": "Tozé",
+     "role": "midfielders",
+     "position": "CAM,CM,CDM",
+     "number": 20,
+     "age": 33,
+     "born": "1993-01-14",
+     "country": "Portugal",
+     "height": 166,
+     "value": 758891,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 438786,
+     "name": "Victor Lekhal",
+     "role": "midfielders",
+     "position": "CDM,CM,CAM",
+     "number": 22,
+     "age": 32,
+     "born": "1994-02-27",
+     "country": "Algeria",
+     "height": 187,
+     "value": 241787,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2139619,
+     "name": "Abdulilah Al Tale",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 24,
+     "age": 19,
+     "born": "2007-08-08",
+     "country": "Saudi Arabia",
+     "height": 173,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2139618,
+     "name": "Salman Matar",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 29,
+     "age": 21,
+     "born": "2005-09-06",
+     "country": "Saudi Arabia",
+     "height": 175,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 529285,
+     "name": "Bernard Mensah",
+     "role": "midfielders",
+     "position": "CM,CAM",
+     "number": 43,
+     "age": 32,
+     "born": "1994-10-17",
+     "country": "Ghana",
+     "height": 181,
+     "value": 1090928,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1612967,
+     "name": "Majed Nasser Al Qahtani",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 66,
+     "age": 21,
+     "born": "2005-01-05",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 431226,
+     "name": "Yahia Al Shehri",
+     "role": "midfielders",
+     "position": "CM",
+     "number": 88,
+     "age": 36,
+     "born": "1990-06-26",
+     "country": "Saudi Arabia",
+     "height": 160,
+     "value": 109708,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2139616,
+     "name": "Cheikh Fall",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": 96,
+     "age": 19,
+     "born": "2007-07-01",
+     "country": "Senegal",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 513492,
+     "name": "Trezeguet",
+     "role": "attackers",
+     "position": "LW,ST,LM,CM",
+     "number": 7,
+     "age": 32,
+     "born": "1994-10-01",
+     "country": "Egypt",
+     "height": 181,
+     "value": 2281498,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 841552,
+     "name": "Teddy Okou",
+     "role": "attackers",
+     "position": "RW,RM,ST",
+     "number": 10,
+     "age": 28,
+     "born": "1998-05-15",
+     "country": "France",
+     "height": 166,
+     "value": 605080,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1888668,
+     "name": "Essam Bahri",
+     "role": "attackers",
+     "position": "LW",
+     "number": 14,
+     "age": 21,
+     "born": "2005-04-18",
+     "country": "Saudi Arabia",
+     "height": 169,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2139613,
+     "name": "Hussain Al Raqwani",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 17,
+     "age": 21,
+     "born": "2005-09-27",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2222618,
+     "name": "Battal Al Harthi",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 20,
+     "age": 21,
+     "born": "2005-04-14",
+     "country": "Saudi Arabia",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1761490,
+     "name": "Luca Ian Ramirez",
+     "role": "attackers",
+     "position": "ST",
+     "number": 32,
+     "age": 20,
+     "born": "2006-03-31",
+     "country": "Argentina",
+     "height": 178,
+     "value": 235792,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 777054,
+     "name": "Leandro Antunes",
+     "role": "attackers",
+     "position": "ST,LW,LM",
+     "number": 77,
+     "age": 29,
+     "born": "1997-07-28",
+     "country": "Portugal",
+     "height": 183,
+     "value": 808205,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    }
+   ],
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "coachHistory": [
+    {
+     "name": "Maurício Dulac",
+     "firstSeen": "2026-10-16"
+    }
+   ],
+   "history": {
+    "198337": {
+     "name": "Milan Borjan",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "421995": {
+     "name": "Tozé",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "431226": {
+     "name": "Yahia Al Shehri",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "438786": {
+     "name": "Victor Lekhal",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "513492": {
+     "name": "Trezeguet",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "529285": {
+     "name": "Bernard Mensah",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "690223": {
+     "name": "Rodrigo Abascal",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "777054": {
+     "name": "Leandro Antunes",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "841552": {
+     "name": "Teddy Okou",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "849539": {
+     "name": "Abdullah Tarmin",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "959072": {
+     "name": "Hussain Qassem",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1035317": {
+     "name": "Emad Fidaa",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1077987": {
+     "name": "Kader Keïta",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1176253": {
+     "name": "Mohammed Al Khaibari",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1226017": {
+     "name": "Hassan Al Ali",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1230141": {
+     "name": "Sulaiman Hazazi",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1612967": {
+     "name": "Majed Nasser Al Qahtani",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1613518": {
+     "name": "Hussam Majrashi",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1616572": {
+     "name": "Sultan Al Essa",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1691431": {
+     "name": "Osama Al Bawardi",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1761490": {
+     "name": "Luca Ian Ramirez",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1806497": {
+     "name": "Awad Dahal",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1811320": {
+     "name": "Jan Petek",
+     "firstSeen": "2026-10-20",
+     "lastSeen": "2026-12-12"
+    },
+    "1888668": {
+     "name": "Essam Bahri",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1904622": {
+     "name": "Faisal Al Subhi",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1910817": {
+     "name": "Fahad Al Jayzani",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1910864": {
+     "name": "Hussain Al Shurafaa",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "1920054": {
+     "name": "Yasser Al Musa",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "2139613": {
+     "name": "Hussain Al Raqwani",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "2139616": {
+     "name": "Cheikh Fall",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "2139618": {
+     "name": "Salman Matar",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "2139619": {
+     "name": "Abdulilah Al Tale",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "2222618": {
+     "name": "Battal Al Harthi",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-12"
+    },
+    "2406175": {
+     "name": "Ahmed Al Anazi",
+     "firstSeen": "2026-10-29",
+     "lastSeen": "2026-12-12"
     }
    },
    "left": []
@@ -12152,6 +12190,25 @@
      "injury": null
     },
     {
+     "id": 2364516,
+     "name": "Ali Alamine",
+     "role": "defenders",
+     "position": "RM",
+     "number": 27,
+     "age": 21,
+     "born": "2005-05-08",
+     "country": "France",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
      "id": 1671494,
      "name": "Muntathir Al Shaqaq",
      "role": "defenders",
@@ -12231,7 +12288,7 @@
      "id": 1668631,
      "name": "Abdulaziz Al Fawaz",
      "role": "midfielders",
-     "position": "LW",
+     "position": "CM",
      "number": 18,
      "age": 18,
      "born": "2008-03-28",
@@ -12293,25 +12350,6 @@
      "age": 20,
      "born": "2006-05-24",
      "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2364516,
-     "name": "Ali Alamine",
-     "role": "midfielders",
-     "position": "RM",
-     "number": 27,
-     "age": 21,
-     "born": "2005-05-08",
-     "country": "France",
      "height": null,
      "value": null,
      "rating": null,
@@ -12570,7 +12608,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Jamal Sellami",
@@ -12581,57 +12619,57 @@
     "518628": {
      "name": "Lukás Haraslín",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "614912": {
      "name": "Marwane Saadane",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "617308": {
      "name": "Mourad Batna",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "670884": {
      "name": "Habib Al Watyan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "680326": {
      "name": "Waled Al-Enazi",
      "firstSeen": "2026-10-25",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "747079": {
      "name": "Adrian Šemper",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "793670": {
      "name": "Kennedy Boateng",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "797800": {
      "name": "Wilfried Kanga",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "813549": {
      "name": "Zaydou Youssouf",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "919900": {
      "name": "Ali Al Hassan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "929166": {
      "name": "Faisal Darisi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1132578": {
      "name": "Waleed Al Anzi",
@@ -12641,107 +12679,107 @@
     "1177724": {
      "name": "Ziyad Al Jari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1220488": {
      "name": "Othman Al Othman",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1272334": {
      "name": "Mihai Lixandru",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1325887": {
      "name": "Faisal Al Abdulwahed",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1325893": {
      "name": "Ali Al Masoud",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1444406": {
      "name": "Sattam Al Tumbukti",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1482302": {
      "name": "Saad Al Sharfa",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1524238": {
      "name": "Jordan Harrison",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1528062": {
      "name": "Abdulelah Al Khaibari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1649146": {
      "name": "Hossam Essadak",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1668576": {
      "name": "Fahad Al Zubaidi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1668631": {
      "name": "Abdulaziz Al Fawaz",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1671494": {
      "name": "Muntathir Al Shaqaq",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1671496": {
      "name": "Mehdi Al Aboud",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1797833": {
      "name": "Robin Kelder",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1806492": {
      "name": "Abdul Rahman Al Khaibari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1813104": {
      "name": "Mohammed Al Sahihi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1832896": {
      "name": "Jefferson Ramos",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1920166": {
      "name": "Sorriso",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1946495": {
      "name": "Abdulaziz Al Suwailem",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2364516": {
      "name": "Ali Alamine",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     }
    },
    "left": [
@@ -12826,6 +12864,25 @@
      "country": "Saudi Arabia",
      "height": null,
      "value": 318207,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1806465,
+     "name": "Nasser Al Haleel",
+     "role": "defenders",
+     "position": "CB",
+     "number": 4,
+     "age": 26,
+     "born": "2000-02-06",
+     "country": "Saudi Arabia",
+     "height": 180,
+     "value": 316499,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -12940,25 +12997,6 @@
      "country": "Saudi Arabia",
      "height": null,
      "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1806465,
-     "name": "Nasser Al Haleel",
-     "role": "defenders",
-     "position": "CB",
-     "number": 44,
-     "age": 26,
-     "born": "2000-02-06",
-     "country": "Saudi Arabia",
-     "height": 180,
-     "value": 316499,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -13085,7 +13123,7 @@
      "id": 822794,
      "name": "Nedim Bajrami",
      "role": "midfielders",
-     "position": "CAM,ST,LM,LW",
+     "position": "CAM,ST,LM",
      "number": 10,
      "age": 27,
      "born": "1999-02-28",
@@ -13256,7 +13294,7 @@
      "id": 1186770,
      "name": "Parfait Guiagon",
      "role": "attackers",
-     "position": "LW,CM,CAM,LM",
+     "position": "LW,CAM,CM,LM",
      "number": 8,
      "age": 25,
      "born": "2001-02-22",
@@ -13448,7 +13486,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Vuk Rašović",
@@ -13459,182 +13497,182 @@
     "422288": {
      "name": "Abderrazak Hamdallah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "613251": {
      "name": "Aschraf El Mahdioui",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618398": {
      "name": "Mohammed Al Kuwaykibi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "619314": {
      "name": "Abdullah Al Jadani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "685833": {
      "name": "Oscar Dorley",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "822794": {
      "name": "Nedim Bajrami",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "844530": {
      "name": "Mailson",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "848596": {
      "name": "Awn Al Saluli",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "909889": {
      "name": "Muteb Al Mufarrij",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "911246": {
      "name": "Ibrahim Mahnashi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1054476": {
      "name": "Marin Petkov",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1118823": {
      "name": "Zineddine Belaïd",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1186770": {
      "name": "Parfait Guiagon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1197390": {
      "name": "Bassam Al Hurayji",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1287860": {
      "name": "Mohammed Al Aqel",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1354479": {
      "name": "Rakan Al Tulayhi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1471741": {
      "name": "Jair Collahuazo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1559682": {
      "name": "Faris Al Ghamdi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1671498": {
      "name": "Saif Rajab",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1693336": {
      "name": "Abdulrahman Al Marwani",
      "firstSeen": "2026-11-04",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1697209": {
      "name": "Abdulrahman Al Ghamdi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1713579": {
      "name": "Abdulrahman Al Senaid",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1761075": {
      "name": "Ali Sharahili",
      "firstSeen": "2026-10-25",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1763970": {
      "name": "Ibrahim Alzahrani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1806465": {
      "name": "Nasser Al Haleel",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1806698": {
      "name": "Mohammed Al Saedi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1810430": {
      "name": "Younes El Bahraoui",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1896895": {
      "name": "Nawaf Al Huwayri",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1897124": {
      "name": "Mustapha Samb",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1920085": {
      "name": "Abdulrahman Hindi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1920087": {
      "name": "Adeeb Al Hassan",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2140573": {
      "name": "Bassem Al Arini",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2353960": {
      "name": "Yafaye Kandé",
      "firstSeen": "2026-10-29",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2354885": {
      "name": "Yousef Saleh Al Salem",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2354927": {
      "name": "Luay Al Mohaimeed",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "2406176": {
      "name": "Adel Fallatah",
      "firstSeen": "2026-10-25",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     }
    },
    "left": []
@@ -13720,7 +13758,7 @@
      "red": 0,
      "injury": {
       "typeId": null,
-      "expectedReturn": "Unknown",
+      "expectedReturn": "31/01/2027",
       "name": "Hamstring injury",
       "source": "Transfermarkt"
      }
@@ -13742,26 +13780,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1910809,
-     "name": "Moayad Mohammed",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 17,
-     "age": 19,
-     "born": "2007-08-25",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Adductor tear",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 618840,
@@ -14033,25 +14057,6 @@
      "injury": null
     },
     {
-     "id": 1910807,
-     "name": "Mohammed Al Hamsal",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 18,
-     "age": 19,
-     "born": "2007-09-18",
-     "country": "Saudi Arabia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1526854,
      "name": "Bader Al Mutairi",
      "role": "midfielders",
@@ -14106,7 +14111,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "unknown injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1610074,
@@ -14137,25 +14147,6 @@
      "born": "2006-03-03",
      "country": "Saudi Arabia",
      "height": 177,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1910811,
-     "name": "Mubarak",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 95,
-     "age": 20,
-     "born": "2006-03-06",
-     "country": "Saudi Arabia",
-     "height": null,
      "value": null,
      "rating": null,
      "goals": 0,
@@ -14242,7 +14233,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-04T13:06:04.991Z",
+   "fetchedAt": "2026-12-12T10:37:05.267Z",
    "coachHistory": [
     {
      "name": "Damir Burić",
@@ -14257,137 +14248,137 @@
     "117516": {
      "name": "Mustafa Malayekah",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "248689": {
      "name": "Michy Batshuayi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "279866": {
      "name": "Donovan Léon",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "469852": {
      "name": "Nabil Fekir",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "473855": {
      "name": "Georges-Kévin N'Koudou",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "563215": {
      "name": "Abdou Diallo",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "618840": {
      "name": "Abdullah Al Fahad",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "708738": {
      "name": "Juriën Gaari",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "765158": {
      "name": "Alimami Gory",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "955808": {
      "name": "Loreintz Rosier",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "958741": {
      "name": "Abdulbasit Hindi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "980972": {
      "name": "Feras Al Ghamdi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1008223": {
      "name": "Mohammed Al Dossary",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1019226": {
      "name": "Nasser Al Daajani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1251447": {
      "name": "Basil Al Sayyali",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1447389": {
      "name": "Abdulrahman Al Bouq",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1526854": {
      "name": "Bader Al Mutairi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1559681": {
      "name": "Abdulkarim Darisi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1578426": {
      "name": "Mohammed Al Zaid",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1600309": {
      "name": "Nawaf Al Ghulaimish",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1610074": {
      "name": "Safwan Al Johani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1612228": {
      "name": "Majed Dawran",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1617145": {
      "name": "Faisal Al Subiani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1696021": {
      "name": "Mateo Borrell",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1818164": {
      "name": "Amar Al Yuhaybi",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1900349": {
      "name": "Keshim Al Qahtani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1904583": {
      "name": "Kamil Boumedmed",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     },
     "1910807": {
      "name": "Mohammed Al Hamsal",
@@ -14407,10 +14398,29 @@
     "1911181": {
      "name": "Khaled Al Shamrani",
      "firstSeen": "2026-10-16",
-     "lastSeen": "2026-12-04"
+     "lastSeen": "2026-12-12"
     }
    },
-   "left": []
+   "left": [
+    {
+     "id": "1910807",
+     "name": "Mohammed Al Hamsal",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    {
+     "id": "1910809",
+     "name": "Moayad Mohammed",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    },
+    {
+     "id": "1910811",
+     "name": "Mubarak",
+     "firstSeen": "2026-10-16",
+     "lastSeen": "2026-12-04"
+    }
+   ]
   }
  }
 }

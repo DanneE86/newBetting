@@ -1,18 +1,18 @@
 {
-    "updatedAt":  "2026-12-04T09:13:00.0521163+01:00",
+    "updatedAt":  "2026-12-12T11:14:19.9671789+01:00",
     "source":  "https://site.web.api.espn.com (eng.1 + eng.2)",
     "note":  "Elvor bekraftas nar ESPN publicerar starters (~1h fore kickoff). pending = ej slappta an.",
-    "fixtureCount":  74,
+    "fixtureCount":  66,
     "confirmedCount":  1,
-    "pendingCount":  73,
+    "pendingCount":  65,
     "fixtures":  [
                      {
-                         "espnEventId":  "401879206",
-                         "date":  "2026-12-12",
-                         "kickoffUtc":  "2026-12-12T15:00Z",
+                         "espnEventId":  "401878734",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
                          "league":  "PL",
                          "home":  "Fulham",
-                         "away":  "Brentford",
+                         "away":  "Brighton",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -28,33 +28,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880096",
-                         "date":  "2026-12-13",
-                         "kickoffUtc":  "2026-12-13T14:00Z",
-                         "league":  "CH",
-                         "home":  "Lincoln City",
-                         "away":  "Norwich",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879208",
-                         "date":  "2026-12-13",
-                         "kickoffUtc":  "2026-12-13T16:30Z",
+                         "espnEventId":  "401879198",
+                         "date":  "2026-12-20",
+                         "kickoffUtc":  "2026-12-20T14:00Z",
                          "league":  "PL",
-                         "home":  "Coventry",
-                         "away":  "Aston Villa",
+                         "home":  "Nott\u0027m Forest",
+                         "away":  "Everton",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -70,54 +49,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880098",
-                         "date":  "2026-12-12",
-                         "kickoffUtc":  "2026-12-12T15:00Z",
-                         "league":  "CH",
-                         "home":  "Cardiff City",
-                         "away":  "Southampton",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879215",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T15:00Z",
+                         "espnEventId":  "401878739",
+                         "date":  "2026-12-20",
+                         "kickoffUtc":  "2026-12-20T14:00Z",
                          "league":  "PL",
-                         "home":  "Aston Villa",
-                         "away":  "Crystal Palace",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880083",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T12:30Z",
-                         "league":  "CH",
-                         "home":  "Millwall",
-                         "away":  "Charlton",
+                         "home":  "Brighton",
+                         "away":  "Ipswich",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -154,330 +91,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880114",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T12:30Z",
+                         "espnEventId":  "401880073",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
                          "league":  "CH",
-                         "home":  "Watford",
-                         "away":  "Millwall",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880112",
-                         "date":  "2026-12-08",
-                         "kickoffUtc":  "2026-12-08T20:00Z",
-                         "league":  "CH",
-                         "home":  "Birmingham",
-                         "away":  "Watford",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880084",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T15:00Z",
-                         "league":  "CH",
-                         "home":  "Middlesbrough",
-                         "away":  "Portsmouth",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880079",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T12:30Z",
-                         "league":  "CH",
-                         "home":  "Watford",
-                         "away":  "Bolton Wanderers",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879213",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T12:30Z",
-                         "league":  "PL",
-                         "home":  "Chelsea",
-                         "away":  "Liverpool",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880108",
-                         "date":  "2026-12-08",
-                         "kickoffUtc":  "2026-12-08T19:45Z",
-                         "league":  "CH",
-                         "home":  "Swansea",
-                         "away":  "Bolton Wanderers",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879211",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T15:00Z",
-                         "league":  "PL",
-                         "home":  "Leeds",
-                         "away":  "Ipswich",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401878744",
-                         "date":  "2026-12-12",
-                         "kickoffUtc":  "2026-12-12T15:00Z",
-                         "league":  "PL",
-                         "home":  "Ipswich",
-                         "away":  "Newcastle",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401878749",
-                         "date":  "2026-12-03",
-                         "kickoffUtc":  "2026-12-03T20:00Z",
-                         "league":  "PL",
-                         "home":  "Tottenham",
-                         "away":  "Fulham",
-                         "matchStatus":  "STATUS_FULL_TIME",
-                         "lineupStatus":  "confirmed",
-                         "homeFormation":  "4-3-3",
-                         "awayFormation":  "4-2-3-1",
-                         "homeStarters":  [
-                                              {
-                                                  "name":  "Antonín Kinsky",
-                                                  "jersey":  "31",
-                                                  "position":  "G"
-                                              },
-                                              {
-                                                  "name":  "Micky van de Ven",
-                                                  "jersey":  "37",
-                                                  "position":  "CD-L"
-                                              },
-                                              {
-                                                  "name":  "Jan Paul van Hecke",
-                                                  "jersey":  "6",
-                                                  "position":  "CD-R"
-                                              },
-                                              {
-                                                  "name":  "Destiny Udogie",
-                                                  "jersey":  "13",
-                                                  "position":  "LB"
-                                              },
-                                              {
-                                                  "name":  "Archie Gray",
-                                                  "jersey":  "14",
-                                                  "position":  "RB"
-                                              },
-                                              {
-                                                  "name":  "Mateus Fernandes",
-                                                  "jersey":  "18",
-                                                  "position":  "CM"
-                                              },
-                                              {
-                                                  "name":  "Conor Gallagher",
-                                                  "jersey":  "8",
-                                                  "position":  "LM"
-                                              },
-                                              {
-                                                  "name":  "Sandro Tonali",
-                                                  "jersey":  "16",
-                                                  "position":  "RM"
-                                              },
-                                              {
-                                                  "name":  "Omar Marmoush",
-                                                  "jersey":  "22",
-                                                  "position":  "F"
-                                              },
-                                              {
-                                                  "name":  "Luca Williams-Barnett",
-                                                  "jersey":  "68",
-                                                  "position":  "LF"
-                                              },
-                                              {
-                                                  "name":  "Pedro Porro",
-                                                  "jersey":  "23",
-                                                  "position":  "RF"
-                                              }
-                                          ],
-                         "awayStarters":  [
-                                              {
-                                                  "name":  "Bernd Leno",
-                                                  "jersey":  "1",
-                                                  "position":  "G"
-                                              },
-                                              {
-                                                  "name":  "Calvin Bassey",
-                                                  "jersey":  "3",
-                                                  "position":  "CD-L"
-                                              },
-                                              {
-                                                  "name":  "David Affengruber",
-                                                  "jersey":  "22",
-                                                  "position":  "CD-R"
-                                              },
-                                              {
-                                                  "name":  "Antonee Robinson",
-                                                  "jersey":  "33",
-                                                  "position":  "LB"
-                                              },
-                                              {
-                                                  "name":  "Kenny Tete",
-                                                  "jersey":  "2",
-                                                  "position":  "RB"
-                                              },
-                                              {
-                                                  "name":  "Josh King",
-                                                  "jersey":  "24",
-                                                  "position":  "AM"
-                                              },
-                                              {
-                                                  "name":  "Shea Charles",
-                                                  "jersey":  "19",
-                                                  "position":  "LM"
-                                              },
-                                              {
-                                                  "name":  "Sander Berge",
-                                                  "jersey":  "16",
-                                                  "position":  "RM"
-                                              },
-                                              {
-                                                  "name":  "Rodrigo Muniz",
-                                                  "jersey":  "9",
-                                                  "position":  "F"
-                                              },
-                                              {
-                                                  "name":  "Alex Iwobi",
-                                                  "jersey":  "17",
-                                                  "position":  "AM-L"
-                                              },
-                                              {
-                                                  "name":  "Ryan Sessegnon",
-                                                  "jersey":  "30",
-                                                  "position":  "AM-R"
-                                              }
-                                          ],
-                         "homeStarterCount":  11,
-                         "awayStarterCount":  11,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880106",
-                         "date":  "2026-12-08",
-                         "kickoffUtc":  "2026-12-08T20:00Z",
-                         "league":  "CH",
-                         "home":  "West Ham",
-                         "away":  "Middlesbrough",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880092",
-                         "date":  "2026-12-12",
-                         "kickoffUtc":  "2026-12-12T15:00Z",
-                         "league":  "CH",
-                         "home":  "Sheffield United",
-                         "away":  "Burnley",
+                         "home":  "Charlton",
+                         "away":  "Southampton",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -499,237 +118,6 @@
                          "league":  "CH",
                          "home":  "Southampton",
                          "away":  "Blackburn",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879205",
-                         "date":  "2026-12-14",
-                         "kickoffUtc":  "2026-12-14T20:00Z",
-                         "league":  "PL",
-                         "home":  "Hull",
-                         "away":  "Tottenham",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880093",
-                         "date":  "2026-12-12",
-                         "kickoffUtc":  "2026-12-12T12:30Z",
-                         "league":  "CH",
-                         "home":  "QPR",
-                         "away":  "Watford",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879200",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T17:30Z",
-                         "league":  "PL",
-                         "home":  "Liverpool",
-                         "away":  "Tottenham",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879212",
-                         "date":  "2026-12-06",
-                         "kickoffUtc":  "2026-12-06T14:00Z",
-                         "league":  "PL",
-                         "home":  "Everton",
-                         "away":  "Fulham",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880102",
-                         "date":  "2026-12-09",
-                         "kickoffUtc":  "2026-12-09T19:45Z",
-                         "league":  "CH",
-                         "home":  "Preston",
-                         "away":  "Portsmouth",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879199",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T15:00Z",
-                         "league":  "PL",
-                         "home":  "Man City",
-                         "away":  "Hull",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880117",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T15:00Z",
-                         "league":  "CH",
-                         "home":  "Portsmouth",
-                         "away":  "West Brom",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880111",
-                         "date":  "2026-12-08",
-                         "kickoffUtc":  "2026-12-08T19:45Z",
-                         "league":  "CH",
-                         "home":  "Blackburn",
-                         "away":  "Norwich",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880121",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T15:00Z",
-                         "league":  "CH",
-                         "home":  "Cardiff City",
-                         "away":  "Lincoln City",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880088",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T12:30Z",
-                         "league":  "CH",
-                         "home":  "Birmingham",
-                         "away":  "West Ham",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880085",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T15:00Z",
-                         "league":  "CH",
-                         "home":  "Derby",
-                         "away":  "Lincoln City",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -787,6 +175,384 @@
                          "source":  "espn-site-web-api"
                      },
                      {
+                         "espnEventId":  "401879208",
+                         "date":  "2026-12-13",
+                         "kickoffUtc":  "2026-12-13T16:30Z",
+                         "league":  "PL",
+                         "home":  "Coventry",
+                         "away":  "Aston Villa",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880098",
+                         "date":  "2026-12-12",
+                         "kickoffUtc":  "2026-12-12T15:00Z",
+                         "league":  "CH",
+                         "home":  "Cardiff City",
+                         "away":  "Southampton",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401878744",
+                         "date":  "2026-12-12",
+                         "kickoffUtc":  "2026-12-12T15:00Z",
+                         "league":  "PL",
+                         "home":  "Ipswich",
+                         "away":  "Newcastle",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401878731",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "PL",
+                         "home":  "Tottenham",
+                         "away":  "Bournemouth",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401879678",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "CH",
+                         "home":  "Wolves",
+                         "away":  "Swansea",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401879196",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "PL",
+                         "home":  "Ipswich",
+                         "away":  "Brentford",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401879206",
+                         "date":  "2026-12-12",
+                         "kickoffUtc":  "2026-12-12T15:00Z",
+                         "league":  "PL",
+                         "home":  "Fulham",
+                         "away":  "Brentford",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880096",
+                         "date":  "2026-12-13",
+                         "kickoffUtc":  "2026-12-13T14:00Z",
+                         "league":  "CH",
+                         "home":  "Lincoln City",
+                         "away":  "Norwich",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880076",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "CH",
+                         "home":  "Blackburn",
+                         "away":  "Birmingham",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401879202",
+                         "date":  "2026-12-21",
+                         "kickoffUtc":  "2026-12-21T20:00Z",
+                         "league":  "PL",
+                         "home":  "Chelsea",
+                         "away":  "Aston Villa",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401878737",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T12:30Z",
+                         "league":  "PL",
+                         "home":  "Aston Villa",
+                         "away":  "Leeds",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401879197",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "PL",
+                         "home":  "Everton",
+                         "away":  "Sunderland",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401878738",
+                         "date":  "2026-12-20",
+                         "kickoffUtc":  "2026-12-20T14:00Z",
+                         "league":  "PL",
+                         "home":  "Sunderland",
+                         "away":  "Crystal Palace",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401879681",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T12:30Z",
+                         "league":  "CH",
+                         "home":  "Sheffield United",
+                         "away":  "Middlesbrough",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880070",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "CH",
+                         "home":  "Preston",
+                         "away":  "Derby",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401879199",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T15:00Z",
+                         "league":  "PL",
+                         "home":  "Man City",
+                         "away":  "Hull",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880072",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "CH",
+                         "home":  "Lincoln City",
+                         "away":  "West Brom",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880085",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T15:00Z",
+                         "league":  "CH",
+                         "home":  "Derby",
+                         "away":  "Lincoln City",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
                          "espnEventId":  "401880078",
                          "date":  "2026-12-18",
                          "kickoffUtc":  "2026-12-18T20:00Z",
@@ -808,12 +574,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880124",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T12:30Z",
+                         "espnEventId":  "401880088",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T12:30Z",
                          "league":  "CH",
-                         "home":  "Bolton Wanderers",
-                         "away":  "Blackburn",
+                         "home":  "Birmingham",
+                         "away":  "West Ham",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -829,12 +595,54 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880119",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T12:30Z",
+                         "espnEventId":  "401880075",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T12:30Z",
                          "league":  "CH",
-                         "home":  "Middlesbrough",
-                         "away":  "Derby",
+                         "home":  "Bolton Wanderers",
+                         "away":  "Burnley",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880071",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "CH",
+                         "home":  "Portsmouth",
+                         "away":  "Watford",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401879205",
+                         "date":  "2026-12-14",
+                         "kickoffUtc":  "2026-12-14T20:00Z",
+                         "league":  "PL",
+                         "home":  "Hull",
+                         "away":  "Tottenham",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -871,117 +679,33 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880116",
-                         "date":  "2026-12-04",
-                         "kickoffUtc":  "2026-12-04T20:00Z",
-                         "league":  "CH",
-                         "home":  "Sheffield United",
-                         "away":  "West Ham",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401878740",
+                         "espnEventId":  "401879200",
                          "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T15:00Z",
-                         "league":  "PL",
-                         "home":  "Bournemouth",
-                         "away":  "Coventry",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880123",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T12:30Z",
-                         "league":  "CH",
-                         "home":  "Bristol City",
-                         "away":  "Swansea",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879214",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T20:00Z",
-                         "league":  "PL",
-                         "home":  "Brentford",
-                         "away":  "Man City",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880101",
-                         "date":  "2026-12-09",
-                         "kickoffUtc":  "2026-12-09T20:00Z",
-                         "league":  "CH",
-                         "home":  "Southampton",
-                         "away":  "Burnley",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401878743",
-                         "date":  "2026-12-12",
-                         "kickoffUtc":  "2026-12-12T15:00Z",
+                         "kickoffUtc":  "2026-12-19T17:30Z",
                          "league":  "PL",
                          "home":  "Liverpool",
-                         "away":  "Leeds",
+                         "away":  "Tottenham",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880083",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T12:30Z",
+                         "league":  "CH",
+                         "home":  "Millwall",
+                         "away":  "Charlton",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1018,6 +742,90 @@
                          "source":  "espn-site-web-api"
                      },
                      {
+                         "espnEventId":  "401878743",
+                         "date":  "2026-12-12",
+                         "kickoffUtc":  "2026-12-12T15:00Z",
+                         "league":  "PL",
+                         "home":  "Liverpool",
+                         "away":  "Leeds",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880069",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "CH",
+                         "home":  "QPR",
+                         "away":  "Bristol City",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401879680",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "CH",
+                         "home":  "Stoke",
+                         "away":  "Wrexham",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401878733",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T17:30Z",
+                         "league":  "PL",
+                         "home":  "Hull",
+                         "away":  "Liverpool",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
                          "espnEventId":  "401880089",
                          "date":  "2026-12-12",
                          "kickoffUtc":  "2026-12-12T15:00Z",
@@ -1039,33 +847,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880122",
-                         "date":  "2026-12-06",
-                         "kickoffUtc":  "2026-12-06T12:00Z",
+                         "espnEventId":  "401880100",
+                         "date":  "2026-12-12",
+                         "kickoffUtc":  "2026-12-12T15:00Z",
                          "league":  "CH",
-                         "home":  "Burnley",
-                         "away":  "Preston",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880113",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T15:00Z",
-                         "league":  "CH",
-                         "home":  "Wolves",
-                         "away":  "Southampton",
+                         "home":  "Blackburn",
+                         "away":  "Derby",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1144,12 +931,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880105",
-                         "date":  "2026-12-08",
-                         "kickoffUtc":  "2026-12-08T19:45Z",
+                         "espnEventId":  "401880074",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
                          "league":  "CH",
-                         "home":  "Wrexham",
-                         "away":  "Charlton",
+                         "home":  "Cardiff City",
+                         "away":  "Millwall",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1165,12 +952,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880120",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T15:00Z",
-                         "league":  "CH",
-                         "home":  "Charlton",
-                         "away":  "Birmingham",
+                         "espnEventId":  "401878740",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T15:00Z",
+                         "league":  "PL",
+                         "home":  "Bournemouth",
+                         "away":  "Coventry",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1186,54 +973,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880118",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T15:00Z",
-                         "league":  "CH",
-                         "home":  "Norwich",
-                         "away":  "Wrexham",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880095",
+                         "espnEventId":  "401880090",
                          "date":  "2026-12-12",
                          "kickoffUtc":  "2026-12-12T15:00Z",
                          "league":  "CH",
-                         "home":  "Portsmouth",
-                         "away":  "Birmingham",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880115",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T15:00Z",
-                         "league":  "CH",
-                         "home":  "Stoke",
-                         "away":  "QPR",
+                         "home":  "West Ham",
+                         "away":  "Bristol City",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1270,180 +1015,33 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880109",
-                         "date":  "2026-12-08",
-                         "kickoffUtc":  "2026-12-08T19:45Z",
+                         "espnEventId":  "401880095",
+                         "date":  "2026-12-12",
+                         "kickoffUtc":  "2026-12-12T15:00Z",
+                         "league":  "CH",
+                         "home":  "Portsmouth",
+                         "away":  "Birmingham",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880093",
+                         "date":  "2026-12-12",
+                         "kickoffUtc":  "2026-12-12T12:30Z",
                          "league":  "CH",
                          "home":  "QPR",
-                         "away":  "Wolves",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880087",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T12:30Z",
-                         "league":  "CH",
-                         "home":  "Bristol City",
-                         "away":  "Cardiff City",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880103",
-                         "date":  "2026-12-09",
-                         "kickoffUtc":  "2026-12-09T19:45Z",
-                         "league":  "CH",
-                         "home":  "Lincoln City",
-                         "away":  "Stoke",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880097",
-                         "date":  "2026-12-12",
-                         "kickoffUtc":  "2026-12-12T15:00Z",
-                         "league":  "CH",
-                         "home":  "Charlton",
-                         "away":  "Swansea",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879216",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T15:00Z",
-                         "league":  "PL",
-                         "home":  "Bournemouth",
-                         "away":  "Hull",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880100",
-                         "date":  "2026-12-12",
-                         "kickoffUtc":  "2026-12-12T15:00Z",
-                         "league":  "CH",
-                         "home":  "Blackburn",
-                         "away":  "Derby",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880110",
-                         "date":  "2026-12-08",
-                         "kickoffUtc":  "2026-12-08T19:45Z",
-                         "league":  "CH",
-                         "home":  "Millwall",
-                         "away":  "Sheffield United",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880077",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T15:00Z",
-                         "league":  "CH",
-                         "home":  "Wrexham",
-                         "away":  "QPR",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880099",
-                         "date":  "2026-12-11",
-                         "kickoffUtc":  "2026-12-11T20:00Z",
-                         "league":  "CH",
-                         "home":  "Bolton Wanderers",
-                         "away":  "Wrexham",
+                         "away":  "Watford",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1480,54 +1078,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879210",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T15:00Z",
-                         "league":  "PL",
-                         "home":  "Man United",
-                         "away":  "Coventry",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401878747",
-                         "date":  "2026-12-05",
-                         "kickoffUtc":  "2026-12-05T17:30Z",
-                         "league":  "PL",
-                         "home":  "Nott\u0027m Forest",
-                         "away":  "Brighton",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880104",
-                         "date":  "2026-12-09",
-                         "kickoffUtc":  "2026-12-09T19:45Z",
+                         "espnEventId":  "401880077",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T15:00Z",
                          "league":  "CH",
-                         "home":  "Derby",
-                         "away":  "Bristol City",
+                         "home":  "Wrexham",
+                         "away":  "QPR",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1543,12 +1099,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880107",
-                         "date":  "2026-12-08",
-                         "kickoffUtc":  "2026-12-08T19:45Z",
-                         "league":  "CH",
-                         "home":  "West Brom",
-                         "away":  "Cardiff City",
+                         "espnEventId":  "401878736",
+                         "date":  "2026-12-27",
+                         "kickoffUtc":  "2026-12-27T14:00Z",
+                         "league":  "PL",
+                         "home":  "Coventry",
+                         "away":  "Chelsea",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1564,12 +1120,96 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401878748",
-                         "date":  "2026-12-06",
-                         "kickoffUtc":  "2026-12-06T14:00Z",
+                         "espnEventId":  "401878735",
+                         "date":  "2026-12-27",
+                         "kickoffUtc":  "2026-12-27T19:00Z",
+                         "league":  "PL",
+                         "home":  "Crystal Palace",
+                         "away":  "Arsenal",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401878732",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T20:00Z",
                          "league":  "PL",
                          "home":  "Newcastle",
-                         "away":  "Sunderland",
+                         "away":  "Man City",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880092",
+                         "date":  "2026-12-12",
+                         "kickoffUtc":  "2026-12-12T15:00Z",
+                         "league":  "CH",
+                         "home":  "Sheffield United",
+                         "away":  "Burnley",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880084",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T15:00Z",
+                         "league":  "CH",
+                         "home":  "Middlesbrough",
+                         "away":  "Portsmouth",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880079",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T12:30Z",
+                         "league":  "CH",
+                         "home":  "Watford",
+                         "away":  "Bolton Wanderers",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1627,12 +1267,141 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879209",
-                         "date":  "2026-12-06",
-                         "kickoffUtc":  "2026-12-06T16:30Z",
+                         "espnEventId":  "401880099",
+                         "date":  "2026-12-11",
+                         "kickoffUtc":  "2026-12-11T20:00Z",
+                         "league":  "CH",
+                         "home":  "Bolton Wanderers",
+                         "away":  "Wrexham",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-2-3-1",
+                         "awayFormation":  "3-1-4-2",
+                         "homeStarters":  [
+                                              {
+                                                  "name":  "Gavin Bazunu",
+                                                  "jersey":  "31",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Akin Famewo",
+                                                  "jersey":  "14",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Christian Forino Joseph",
+                                                  "jersey":  "3",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Max Conway",
+                                                  "jersey":  "25",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Luca Stephenson",
+                                                  "jersey":  "27",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Ruben Rodrigues",
+                                                  "jersey":  "20",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Xavier Simons",
+                                                  "jersey":  "4",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Josh Sheehan",
+                                                  "jersey":  "8",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Thelonius Bair",
+                                                  "jersey":  "9",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Samuel Iling-Junior",
+                                                  "jersey":  "16",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Gaizka Larrazabal",
+                                                  "jersey":  "22",
+                                                  "position":  "AM-R"
+                                              }
+                                          ],
+                         "awayStarters":  [
+                                              {
+                                                  "name":  "Anthony Patterson",
+                                                  "jersey":  "22",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Joe Worrall",
+                                                  "jersey":  "6",
+                                                  "position":  "CD"
+                                              },
+                                              {
+                                                  "name":  "Callum Doyle",
+                                                  "jersey":  "2",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Max Cleworth",
+                                                  "jersey":  "4",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Benjamin Whiteman",
+                                                  "jersey":  "8",
+                                                  "position":  "SW"
+                                              },
+                                              {
+                                                  "name":  "George Thomason",
+                                                  "jersey":  "14",
+                                                  "position":  "CM-L"
+                                              },
+                                              {
+                                                  "name":  "George Dobson",
+                                                  "jersey":  "15",
+                                                  "position":  "CM-R"
+                                              },
+                                              {
+                                                  "name":  "Jacques Ekomie",
+                                                  "jersey":  "3",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Danny Imray",
+                                                  "jersey":  "30",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Kieffer Moore",
+                                                  "jersey":  "19",
+                                                  "position":  "CF-L"
+                                              },
+                                              {
+                                                  "name":  "Lewis O\u0027Brien",
+                                                  "jersey":  "27",
+                                                  "position":  "CF-R"
+                                              }
+                                          ],
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401879204",
+                         "date":  "2026-12-20",
+                         "kickoffUtc":  "2026-12-20T16:30Z",
                          "league":  "PL",
-                         "home":  "Tottenham",
-                         "away":  "Arsenal",
+                         "home":  "Arsenal",
+                         "away":  "Man United",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1648,12 +1417,75 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880090",
+                         "espnEventId":  "401880087",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T12:30Z",
+                         "league":  "CH",
+                         "home":  "Bristol City",
+                         "away":  "Cardiff City",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401879195",
+                         "date":  "2026-12-27",
+                         "kickoffUtc":  "2026-12-27T16:30Z",
+                         "league":  "PL",
+                         "home":  "Man United",
+                         "away":  "Nott\u0027m Forest",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880097",
                          "date":  "2026-12-12",
                          "kickoffUtc":  "2026-12-12T15:00Z",
                          "league":  "CH",
+                         "home":  "Charlton",
+                         "away":  "Swansea",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401879679",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "CH",
                          "home":  "West Ham",
-                         "away":  "Bristol City",
+                         "away":  "Norwich",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",

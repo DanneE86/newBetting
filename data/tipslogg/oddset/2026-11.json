@@ -1,7 +1,7 @@
 {
  "product": "oddset",
  "month": "2026-11",
- "updatedAt": "2026-12-04T08:17:19.340Z",
+ "updatedAt": "2026-12-05T09:10:24.754Z",
  "items": {
   "2026-11-01|AS|Malmo FF|Hammarby": {
    "id": "2026-11-01|AS|Malmo FF|Hammarby",
@@ -80282,7 +80282,15 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "1X2": "2",
+    "BTTS": "JA",
+    "OU25": "OVER 2.5",
+    "cards": 5,
+    "BOTH_CARDS": "JA",
+    "score": "1-2"
+   },
+   "settledAt": "2026-12-05T09:10:24.754Z"
   },
   "2026-11-28|EL1|Milton Keynes Dons|Notts County": {
    "id": "2026-11-28|EL1|Milton Keynes Dons|Notts County",
@@ -80478,7 +80486,15 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "1X2": "2",
+    "BTTS": "JA",
+    "OU25": "OVER 2.5",
+    "cards": 0,
+    "BOTH_CARDS": "NEJ",
+    "score": "2-4"
+   },
+   "settledAt": "2026-12-05T09:10:24.754Z"
   },
   "2026-11-28|EL1|Luton|Oxford": {
    "id": "2026-11-28|EL1|Luton|Oxford",
@@ -90266,7 +90282,15 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "1X2": "2",
+    "BTTS": "JA",
+    "OU25": "OVER 2.5",
+    "cards": 7,
+    "BOTH_CARDS": "JA",
+    "score": "1-2"
+   },
+   "settledAt": "2026-12-05T09:10:24.754Z"
   },
   "2026-11-29|PT|Gil Vicente|Estoril": {
    "id": "2026-11-29|PT|Gil Vicente|Estoril",
@@ -92587,7 +92611,15 @@
     "valueBets": [],
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "1X2": "2",
+    "BTTS": "JA",
+    "OU25": "OVER 2.5",
+    "cards": 4,
+    "BOTH_CARDS": "NEJ",
+    "score": "1-4"
+   },
+   "settledAt": "2026-12-05T09:10:24.754Z"
   },
   "2026-11-29|AS|Goteborg|Sirius": {
    "id": "2026-11-29|AS|Goteborg|Sirius",
