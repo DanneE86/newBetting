@@ -4,16 +4,16 @@ En fil per liga. Den automatiska delen visar hur tipsen gått och vad som blivit
 
 <!-- AUTO:START (skrivs om av scripts/tips-felanalys.mjs, ändra inte här) -->
 
-Uppdaterad 2026-12-12. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/GR.csv`.
+Uppdaterad 2026-12-19. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/GR.csv`.
 
 ### Tipsens träff (1X2, samma motor som live)
 
 | Säsong | Matcher | Träff | Väntat (tipsens procent) | Skillnad (z) | Alltid hemma | Missar: kryss / skräll | Styrs av |
 |---|---|---|---|---|---|---|---|
 | 2025/26 | 236 | 51,3 % | 52,2 % | −0,9 pe (−0,3) | 41,1 % | 65 / 50 | modell (inga odds) |
-| 2026/27 | 89 | 64,0 % | 54,1 % | +10,0 pe (2,0) | 50,6 % | 18 / 14 | modell (inga odds) |
+| 2026/27 | 97 | 62,9 % | 54,0 % | +8,8 pe (1,8) | 48,4 % | 20 / 16 | modell (inga odds) |
 
-Bedömning 2026/27: inom slumpen (z 2,0). Tipsen slår att alltid tippa hemma.
+Bedömning 2026/27: inom slumpen (z 1,8). Tipsen slår att alltid tippa hemma.
 
 ### Oddsfavoriten och kryssen per säsong
 
@@ -23,16 +23,16 @@ Bedömning 2026/27: inom slumpen (z 2,0). Tipsen slår att alltid tippa hemma.
 | 2023/24 | 240 | 57,5 % | 56,2 % | 0,4 | 25,8 % | 24,4 % | 0,5 |
 | 2024/25 | 233 | 51,5 % | 54,9 % | −1,1 | 22,3 % | 25,7 % | −1,2 |
 | 2025/26 | 236 | 53,0 % | 55,6 % | −0,8 | 28,4 % | 25,1 % | 1,2 |
-| 2026/27 | 89 | 65,2 % | 56,8 % | 1,7 | 20,2 % | 24,4 % | −0,9 |
+| 2026/27 | 97 | 66,0 % | 56,6 % | 2,0 | 20,6 % | 24,5 % | −0,9 |
 
 ### 2026/27: vad gick fel
 
-- Kryss: 18 av 89 (20,2 %) mot väntat 21,7 (z −0,9).
-- Hemmafavoriter vann 40 av 61 (väntat 34,3), bortafavoriter 19 av 28 (väntat 16,0), favoriter ≥ 60 % 34 av 39 (väntat 28,5).
-- Lag sämst mot oddsen (poäng mot förväntat): Volos NFC −8,6 (13 m), Asteras Tripolis −7,7 (13 m), Atromitos −7,1 (12 m), Levadeiakos −6,5 (13 m).
-- Lag bäst mot oddsen: OFI Crete +8,2 (13 m), Panathinaikos +7,0 (13 m), Kalamata +3,7 (13 m), Kifisia +3,5 (13 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
-- Grundmodellen och oddsen var oense i 7 matcher: grundmodellen rätt 2, oddsen rätt 3.
-- Dixon-Coles och oddsen var oense i 12 matcher: DC rätt 1.
+- Kryss: 20 av 97 (20,6 %) mot väntat 23,7 (z −0,9).
+- Hemmafavoriter vann 42 av 65 (väntat 36,5), bortafavoriter 23 av 32 (väntat 18,1), favoriter ≥ 60 % 37 av 42 (väntat 30,6).
+- Lag sämst mot oddsen (poäng mot förväntat): Volos NFC −8,8 (14 m), Atromitos −8,3 (14 m), Asteras Tripolis −7,7 (14 m), Levadeiakos −7,2 (14 m).
+- Lag bäst mot oddsen: Panathinaikos +8,6 (14 m), OFI Crete +8,1 (14 m), Kalamata +4,9 (14 m), Aris +4,8 (14 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
+- Grundmodellen och oddsen var oense i 8 matcher: grundmodellen rätt 2, oddsen rätt 4.
+- Dixon-Coles och oddsen var oense i 13 matcher: DC rätt 1.
 
 ### Vad systemet kan missa: situationer mot öppningsoddsen
 
@@ -40,12 +40,12 @@ Favoritens vinst och kryss mot oddsens förväntan. Träning = före 2023/24, ko
 
 | Situation | n tr / ko | Favorit tr (z) | Favorit ko (z) | Kryss tr (z) | Kryss ko (z) | Bedömning |
 |---|---|---|---|---|---|---|
-| Oddsen rör sig bort från favoriten (öppning → stängning) | 560 / 257 | −5,7 pe (−2,8) | −8,8 pe (−2,9) | +2,9 pe (1,6) | +2,9 pe (1,1) | bekräftad: favoriten överskattad |
-| Målsnål match (över 2,5 < 45 %) | 985 / 319 | −4,1 pe (−2,6) | −3,2 pe (−1,2) | +3,9 pe (2,7) | +1,4 pe (0,5) | ingen säker effekt |
+| Oddsen rör sig bort från favoriten (öppning → stängning) | 560 / 260 | −5,7 pe (−2,8) | −8,0 pe (−2,7) | +2,9 pe (1,6) | +2,5 pe (0,9) | bekräftad: favoriten överskattad |
+| Målsnål match (över 2,5 < 45 %) | 985 / 321 | −4,1 pe (−2,6) | −3,1 pe (−1,1) | +3,9 pe (2,7) | +1,5 pe (0,6) | ingen säker effekt |
 | Omgång 1–5 | 221 / 142 | −2,4 pe (−0,7) | −3,8 pe (−1,0) | +4,8 pe (1,6) | +7,7 pe (2,2) | ingen säker effekt |
-| Storfavorit (≥ 70 %) | 248 / 173 | +6,6 pe (2,5) | +3,4 pe (1,1) | −3,9 pe (−1,7) | −1,2 pe (−0,5) | ingen säker effekt |
-| Jämn match (favorit < 45 %) | 500 / 263 | −5,1 pe (−2,3) | −2,6 pe (−0,8) | +4,4 pe (2,1) | +1,3 pe (0,5) | ingen säker effekt |
-| Bortafavorit | 415 / 245 | +2,2 pe (0,9) | +1,0 pe (0,3) | −1,0 pe (−0,5) | −1,0 pe (−0,4) | ingen säker effekt |
+| Storfavorit (≥ 70 %) | 248 / 174 | +6,6 pe (2,5) | +3,5 pe (1,1) | −3,9 pe (−1,7) | −1,3 pe (−0,5) | ingen säker effekt |
+| Jämn match (favorit < 45 %) | 500 / 267 | −5,1 pe (−2,3) | −2,4 pe (−0,8) | +4,4 pe (2,1) | +1,6 pe (0,6) | ingen säker effekt |
+| Bortafavorit | 415 / 248 | +2,2 pe (0,9) | +1,6 pe (0,5) | −1,0 pe (−0,5) | −1,3 pe (−0,5) | ingen säker effekt |
 
 Oddsrörelser mot favoriten är redan inräknade när tipset bygger på de senaste oddsen (motorn läser om oddsen vid varje körning). Storfavoriters underskattning ändrar inte vilket tecken som tippas.
 

@@ -4,14 +4,14 @@ En fil per liga. Den automatiska delen visar hur tipsen gått och vad som blivit
 
 <!-- AUTO:START (skrivs om av scripts/tips-felanalys.mjs, ändra inte här) -->
 
-Uppdaterad 2026-12-12. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/BR.csv`.
+Uppdaterad 2026-12-19. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/BR.csv`.
 
 ### Tipsens träff (1X2, samma motor som live)
 
 | Säsong | Matcher | Träff | Väntat (tipsens procent) | Skillnad (z) | Alltid hemma | Missar: kryss / skräll | Styrs av |
 |---|---|---|---|---|---|---|---|
 | 2025/26 | 380 | 53,2 % | 49,9 % | +3,3 pe (1,3) | 50,3 % | 99 / 79 | modell (inga odds) |
-| 2026/27 | 380 | 53,2 % | 50,6 % | +2,6 pe (1,0) | 48,7 % | 100 / 78 | modell (inga odds) |
+| 2026/27 | 380 | 53,2 % | 50,5 % | +2,6 pe (1,0) | 48,7 % | 100 / 78 | modell (inga odds) |
 
 Bedömning 2026/27: inom slumpen (z 1,0). Tipsen slår att alltid tippa hemma.
 

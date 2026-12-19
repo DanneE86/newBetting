@@ -4,16 +4,16 @@ En fil per liga. Den automatiska delen visar hur tipsen gått och vad som blivit
 
 <!-- AUTO:START (skrivs om av scripts/tips-felanalys.mjs, ändra inte här) -->
 
-Uppdaterad 2026-12-12. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/MLS.csv`.
+Uppdaterad 2026-12-19. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/MLS.csv`.
 
 ### Tipsens träff (1X2, samma motor som live)
 
 | Säsong | Matcher | Träff | Väntat (tipsens procent) | Skillnad (z) | Alltid hemma | Missar: kryss / skräll | Styrs av |
 |---|---|---|---|---|---|---|---|
 | 2025/26 | 540 | 48,3 % | 47,9 % | +0,5 pe (0,2) | 44,3 % | 135 / 144 | modell (inga odds) |
-| 2026/27 | 535 | 50,5 % | 49,4 % | +1,1 pe (0,5) | 46,9 % | 132 / 133 | modell (inga odds) |
+| 2026/27 | 537 | 50,6 % | 49,4 % | +1,2 pe (0,6) | 47,1 % | 132 / 133 | modell (inga odds) |
 
-Bedömning 2026/27: inom slumpen (z 0,5). Tipsen slår att alltid tippa hemma.
+Bedömning 2026/27: inom slumpen (z 0,6). Tipsen slår att alltid tippa hemma.
 
 ### Oddsfavoriten och kryssen per säsong
 
@@ -23,14 +23,14 @@ Bedömning 2026/27: inom slumpen (z 0,5). Tipsen slår att alltid tippa hemma.
 | 2023 | 521 | 47,0 % | 49,3 % | −1,0 | 29,2 % | 25,5 % | 1,9 |
 | 2024 | 522 | 46,2 % | 50,3 % | −1,9 | 24,9 % | 24,6 % | 0,1 |
 | 2025 | 540 | 49,8 % | 49,2 % | 0,3 | 25,0 % | 24,8 % | 0,1 |
-| 2026 | 535 | 50,8 % | 50,5 % | 0,2 | 24,7 % | 23,8 % | 0,5 |
+| 2026 | 537 | 51,0 % | 50,5 % | 0,3 | 24,6 % | 23,8 % | 0,4 |
 
 ### 2026: vad gick fel
 
-- Kryss: 132 av 535 (24,7 %) mot väntat 127,2 (z 0,5).
-- Hemmafavoriter vann 219 av 423 (väntat 219,4), bortafavoriter 53 av 112 (väntat 50,7), favoriter ≥ 60 % 66 av 102 (väntat 67,7).
+- Kryss: 132 av 537 (24,6 %) mot väntat 127,7 (z 0,4).
+- Hemmafavoriter vann 221 av 425 (väntat 220,5), bortafavoriter 53 av 112 (väntat 50,7), favoriter ≥ 60 % 67 av 103 (väntat 68,3).
 - Lag sämst mot oddsen (poäng mot förväntat): Los Angeles FC −13,8 (37 m), CF Montreal −10,5 (34 m), San Diego FC −9,8 (34 m), Atlanta Utd −8,3 (34 m).
-- Lag bäst mot oddsen: New England Revolution +18,3 (38 m), Nashville SC +15,8 (36 m), Charlotte +12,9 (37 m), St. Louis City +10,9 (38 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
+- Lag bäst mot oddsen: New England Revolution +19,7 (39 m), Nashville SC +15,8 (36 m), Charlotte +11,8 (38 m), FC Dallas +10,6 (37 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
 
 ### Vad systemet kan missa: situationer mot öppningsoddsen
 
