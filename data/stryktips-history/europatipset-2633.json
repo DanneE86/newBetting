@@ -2104,5 +2104,78 @@
         "finalBase": null
       }
     ]
+  },
+  "result": {
+    "at": "2026-12-19T14:07:00.288Z",
+    "outcomes": "1112XXX1X1222",
+    "scores": [
+      "2-1",
+      "4-1",
+      "2-1",
+      "0-6",
+      "2-2",
+      "2-2",
+      "1-1",
+      "1-0",
+      "1-1",
+      "2-0",
+      "0-3",
+      "1-4",
+      "1-2"
+    ],
+    "distribution": [
+      {
+        "name": "13 rätt",
+        "winners": 22,
+        "amount": "197693,00"
+      },
+      {
+        "name": "12 rätt",
+        "winners": 566,
+        "amount": "2765,00"
+      },
+      {
+        "name": "11 rätt",
+        "winners": 6967,
+        "amount": "122,00"
+      },
+      {
+        "name": "10 rätt",
+        "winners": 48261,
+        "amount": "36,00"
+      }
+    ]
+  },
+  "evaluation": {
+    "saved": {
+      "best": 9,
+      "perClass": {
+        "4": 40,
+        "5": 129,
+        "6": 170,
+        "7": 117,
+        "8": 43,
+        "9": 1
+      },
+      "winnings": 0,
+      "cost": 500,
+      "net": -500,
+      "groundCorrect": 13
+    },
+    "latest": {
+      "best": 9,
+      "perClass": {
+        "4": 40,
+        "5": 129,
+        "6": 170,
+        "7": 117,
+        "8": 43,
+        "9": 1
+      },
+      "winnings": 0,
+      "cost": 500,
+      "net": -500,
+      "groundCorrect": 13
+    }
   }
 }
