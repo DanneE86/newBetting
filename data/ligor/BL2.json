@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T10:37:05.267Z",
+ "updatedAt": "2026-12-19T12:48:24.604Z",
  "league": "BL2",
  "fotmobId": 146,
  "name": "2. Bundesliga",
@@ -11,13 +11,13 @@
    "fotmobName": "Hertha BSC",
    "fotmobId": 8177,
    "group": null,
-   "played": 14,
+   "played": 15,
    "won": 12,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 0,
-   "goals": "36-12",
+   "goals": "37-13",
    "gd": 24,
-   "pts": 38
+   "pts": 39
   },
   {
    "rank": 2,
@@ -35,6 +35,34 @@
   },
   {
    "rank": 3,
+   "team": "Wolfsburg",
+   "fotmobName": "Wolfsburg",
+   "fotmobId": 8721,
+   "group": null,
+   "played": 15,
+   "won": 7,
+   "drawn": 5,
+   "lost": 3,
+   "goals": "32-20",
+   "gd": 12,
+   "pts": 26
+  },
+  {
+   "rank": 4,
+   "team": "Nurnberg",
+   "fotmobName": "1. FC Nürnberg",
+   "fotmobId": 8165,
+   "group": null,
+   "played": 16,
+   "won": 7,
+   "drawn": 5,
+   "lost": 4,
+   "goals": "32-24",
+   "gd": 8,
+   "pts": 26
+  },
+  {
+   "rank": 5,
    "team": "Kaiserslautern",
    "fotmobName": "Kaiserslautern",
    "fotmobId": 8350,
@@ -48,35 +76,21 @@
    "pts": 26
   },
   {
-   "rank": 4,
-   "team": "Nurnberg",
-   "fotmobName": "1. FC Nürnberg",
-   "fotmobId": 8165,
+   "rank": 6,
+   "team": "Bochum",
+   "fotmobName": "Bochum",
+   "fotmobId": 9911,
    "group": null,
    "played": 15,
    "won": 7,
-   "drawn": 4,
-   "lost": 4,
-   "goals": "30-22",
-   "gd": 8,
-   "pts": 25
-  },
-  {
-   "rank": 5,
-   "team": "Wolfsburg",
-   "fotmobName": "Wolfsburg",
-   "fotmobId": 8721,
-   "group": null,
-   "played": 14,
-   "won": 6,
-   "drawn": 5,
-   "lost": 3,
-   "goals": "30-20",
-   "gd": 10,
+   "drawn": 2,
+   "lost": 6,
+   "goals": "20-18",
+   "gd": 2,
    "pts": 23
   },
   {
-   "rank": 6,
+   "rank": 7,
    "team": "Bielefeld",
    "fotmobName": "Arminia Bielefeld",
    "fotmobId": 9912,
@@ -90,74 +104,60 @@
    "pts": 20
   },
   {
-   "rank": 7,
-   "team": "Bochum",
-   "fotmobName": "Bochum",
-   "fotmobId": 9911,
-   "group": null,
-   "played": 14,
-   "won": 6,
-   "drawn": 2,
-   "lost": 6,
-   "goals": "16-16",
-   "gd": 0,
-   "pts": 20
-  },
-  {
    "rank": 8,
-   "team": "Heidenheim",
-   "fotmobName": "FC Heidenheim",
-   "fotmobId": 94937,
-   "group": null,
-   "played": 14,
-   "won": 5,
-   "drawn": 4,
-   "lost": 5,
-   "goals": "24-26",
-   "gd": -2,
-   "pts": 19
-  },
-  {
-   "rank": 9,
-   "team": "Hannover",
-   "fotmobName": "Hannover 96",
-   "fotmobId": 9904,
-   "group": null,
-   "played": 14,
-   "won": 5,
-   "drawn": 4,
-   "lost": 5,
-   "goals": "18-22",
-   "gd": -4,
-   "pts": 19
-  },
-  {
-   "rank": 10,
-   "team": "St Pauli",
-   "fotmobName": "St. Pauli",
-   "fotmobId": 8152,
-   "group": null,
-   "played": 14,
-   "won": 4,
-   "drawn": 6,
-   "lost": 4,
-   "goals": "18-19",
-   "gd": -1,
-   "pts": 18
-  },
-  {
-   "rank": 11,
    "team": "Dresden",
    "fotmobName": "Dynamo Dresden",
    "fotmobId": 8480,
    "group": null,
-   "played": 14,
-   "won": 4,
+   "played": 15,
+   "won": 5,
    "drawn": 4,
    "lost": 6,
-   "goals": "19-23",
+   "goals": "22-23",
+   "gd": -1,
+   "pts": 19
+  },
+  {
+   "rank": 9,
+   "team": "St Pauli",
+   "fotmobName": "St. Pauli",
+   "fotmobId": 8152,
+   "group": null,
+   "played": 15,
+   "won": 4,
+   "drawn": 7,
+   "lost": 4,
+   "goals": "18-19",
+   "gd": -1,
+   "pts": 19
+  },
+  {
+   "rank": 10,
+   "team": "Heidenheim",
+   "fotmobName": "FC Heidenheim",
+   "fotmobId": 94937,
+   "group": null,
+   "played": 15,
+   "won": 5,
+   "drawn": 4,
+   "lost": 6,
+   "goals": "26-30",
    "gd": -4,
-   "pts": 16
+   "pts": 19
+  },
+  {
+   "rank": 11,
+   "team": "Hannover",
+   "fotmobName": "Hannover 96",
+   "fotmobId": 9904,
+   "group": null,
+   "played": 15,
+   "won": 5,
+   "drawn": 4,
+   "lost": 6,
+   "goals": "18-26",
+   "gd": -8,
+   "pts": 19
   },
   {
    "rank": 12,
@@ -165,83 +165,83 @@
    "fotmobName": "Eintracht Braunschweig",
    "fotmobId": 9776,
    "group": null,
-   "played": 14,
-   "won": 4,
+   "played": 15,
+   "won": 5,
    "drawn": 3,
    "lost": 7,
-   "goals": "19-21",
-   "gd": -2,
-   "pts": 15
+   "goals": "23-23",
+   "gd": 0,
+   "pts": 18
   },
   {
    "rank": 13,
-   "team": "Darmstadt",
-   "fotmobName": "Darmstadt",
-   "fotmobId": 8262,
-   "group": null,
-   "played": 14,
-   "won": 4,
-   "drawn": 3,
-   "lost": 7,
-   "goals": "13-24",
-   "gd": -11,
-   "pts": 15
-  },
-  {
-   "rank": 14,
    "team": "Holstein Kiel",
    "fotmobName": "Holstein Kiel",
    "fotmobId": 8150,
    "group": null,
-   "played": 14,
-   "won": 3,
+   "played": 16,
+   "won": 4,
    "drawn": 5,
-   "lost": 6,
-   "goals": "15-17",
-   "gd": -2,
-   "pts": 14
+   "lost": 7,
+   "goals": "19-18",
+   "gd": 1,
+   "pts": 17
   },
   {
-   "rank": 15,
+   "rank": 14,
    "team": "Cottbus",
    "fotmobName": "Energie Cottbus",
    "fotmobId": 8398,
    "group": null,
-   "played": 14,
-   "won": 3,
+   "played": 16,
+   "won": 4,
    "drawn": 5,
-   "lost": 6,
-   "goals": "21-27",
-   "gd": -6,
-   "pts": 14
+   "lost": 7,
+   "goals": "22-30",
+   "gd": -8,
+   "pts": 17
+  },
+  {
+   "rank": 15,
+   "team": "Darmstadt",
+   "fotmobName": "Darmstadt",
+   "fotmobId": 8262,
+   "group": null,
+   "played": 15,
+   "won": 4,
+   "drawn": 4,
+   "lost": 7,
+   "goals": "14-25",
+   "gd": -11,
+   "pts": 16
   },
   {
    "rank": 16,
-   "team": "Greuther Furth",
-   "fotmobName": "Greuther Fürth",
-   "fotmobId": 8357,
-   "group": null,
-   "played": 14,
-   "won": 3,
-   "drawn": 4,
-   "lost": 7,
-   "goals": "16-24",
-   "gd": -8,
-   "pts": 13
-  },
-  {
-   "rank": 17,
    "team": "Osnabruck",
    "fotmobName": "VfL Osnabrück",
    "fotmobId": 9775,
    "group": null,
-   "played": 14,
+   "played": 16,
    "won": 3,
-   "drawn": 3,
+   "drawn": 5,
    "lost": 8,
-   "goals": "15-21",
+   "goals": "17-23",
    "gd": -6,
-   "pts": 12
+   "pts": 14
+  },
+  {
+   "rank": 17,
+   "team": "Greuther Furth",
+   "fotmobName": "Greuther Fürth",
+   "fotmobId": 8357,
+   "group": null,
+   "played": 15,
+   "won": 3,
+   "drawn": 4,
+   "lost": 8,
+   "goals": "16-26",
+   "gd": -10,
+   "pts": 13
   },
   {
    "rank": 18,
@@ -249,12 +249,12 @@
    "fotmobName": "Karlsruher SC",
    "fotmobId": 8295,
    "group": null,
-   "played": 14,
+   "played": 15,
    "won": 3,
    "drawn": 3,
-   "lost": 8,
-   "goals": "15-29",
-   "gd": -14,
+   "lost": 9,
+   "goals": "17-33",
+   "gd": -16,
    "pts": 12
   }
  ],
@@ -2305,6 +2305,134 @@
     14,
     12,
     -14
+   ]
+  ],
+  "2026-12-19": [
+   [
+    "Hertha",
+    1,
+    15,
+    39,
+    24
+   ],
+   [
+    "Magdeburg",
+    2,
+    15,
+    30,
+    16
+   ],
+   [
+    "Wolfsburg",
+    3,
+    15,
+    26,
+    12
+   ],
+   [
+    "Nurnberg",
+    4,
+    16,
+    26,
+    8
+   ],
+   [
+    "Kaiserslautern",
+    5,
+    15,
+    26,
+    1
+   ],
+   [
+    "Bochum",
+    6,
+    15,
+    23,
+    2
+   ],
+   [
+    "Bielefeld",
+    7,
+    15,
+    20,
+    1
+   ],
+   [
+    "Dresden",
+    8,
+    15,
+    19,
+    -1
+   ],
+   [
+    "St Pauli",
+    9,
+    15,
+    19,
+    -1
+   ],
+   [
+    "Heidenheim",
+    10,
+    15,
+    19,
+    -4
+   ],
+   [
+    "Hannover",
+    11,
+    15,
+    19,
+    -8
+   ],
+   [
+    "Braunschweig",
+    12,
+    15,
+    18,
+    0
+   ],
+   [
+    "Holstein Kiel",
+    13,
+    16,
+    17,
+    1
+   ],
+   [
+    "Cottbus",
+    14,
+    16,
+    17,
+    -8
+   ],
+   [
+    "Darmstadt",
+    15,
+    15,
+    16,
+    -11
+   ],
+   [
+    "Osnabruck",
+    16,
+    16,
+    14,
+    -6
+   ],
+   [
+    "Greuther Furth",
+    17,
+    15,
+    13,
+    -10
+   ],
+   [
+    "Karlsruhe",
+    18,
+    15,
+    12,
+    -16
    ]
   ]
  }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T10:37:05.267Z",
+ "updatedAt": "2026-12-19T12:51:37.595Z",
  "league": "GR",
  "fotmobId": 135,
  "name": "Super League 1",
@@ -11,41 +11,41 @@
    "fotmobName": "Panathinaikos",
    "fotmobId": 10200,
    "group": null,
-   "played": 13,
-   "won": 12,
+   "played": 14,
+   "won": 13,
    "drawn": 0,
    "lost": 1,
-   "goals": "30-5",
-   "gd": 25,
-   "pts": 36
+   "goals": "32-6",
+   "gd": 26,
+   "pts": 39
   },
   {
    "rank": 2,
-   "team": "Olympiakos",
-   "fotmobName": "Olympiacos",
-   "fotmobId": 8638,
-   "group": null,
-   "played": 12,
-   "won": 9,
-   "drawn": 2,
-   "lost": 1,
-   "goals": "24-7",
-   "gd": 17,
-   "pts": 29
-  },
-  {
-   "rank": 3,
    "team": "AEK",
    "fotmobName": "AEK Athens",
    "fotmobId": 8563,
    "group": null,
-   "played": 11,
-   "won": 8,
+   "played": 13,
+   "won": 10,
    "drawn": 2,
    "lost": 1,
-   "goals": "27-8",
-   "gd": 19,
-   "pts": 26
+   "goals": "34-8",
+   "gd": 26,
+   "pts": 32
+  },
+  {
+   "rank": 3,
+   "team": "Olympiakos",
+   "fotmobName": "Olympiacos",
+   "fotmobId": 8638,
+   "group": null,
+   "played": 13,
+   "won": 10,
+   "drawn": 2,
+   "lost": 1,
+   "goals": "26-8",
+   "gd": 18,
+   "pts": 32
   },
   {
    "rank": 4,
@@ -53,41 +53,41 @@
    "fotmobName": "PAOK Thessaloniki",
    "fotmobId": 8619,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 8,
    "drawn": 1,
-   "lost": 4,
-   "goals": "27-16",
-   "gd": 11,
+   "lost": 5,
+   "goals": "28-18",
+   "gd": 10,
    "pts": 25
   },
   {
    "rank": 5,
-   "team": "OFI Crete",
-   "fotmobName": "OFI Crete",
-   "fotmobId": 7753,
-   "group": null,
-   "played": 13,
-   "won": 7,
-   "drawn": 2,
-   "lost": 4,
-   "goals": "17-14",
-   "gd": 3,
-   "pts": 23
-  },
-  {
-   "rank": 6,
    "team": "Aris",
    "fotmobName": "Aris Thessaloniki",
    "fotmobId": 8239,
    "group": null,
-   "played": 13,
-   "won": 7,
+   "played": 14,
+   "won": 8,
    "drawn": 1,
    "lost": 5,
-   "goals": "17-21",
-   "gd": -4,
-   "pts": 22
+   "goals": "19-22",
+   "gd": -3,
+   "pts": 25
+  },
+  {
+   "rank": 6,
+   "team": "OFI Crete",
+   "fotmobName": "OFI Crete",
+   "fotmobId": 7753,
+   "group": null,
+   "played": 14,
+   "won": 7,
+   "drawn": 3,
+   "lost": 4,
+   "goals": "19-16",
+   "gd": 3,
+   "pts": 24
   },
   {
    "rank": 7,
@@ -95,13 +95,13 @@
    "fotmobName": "Kifisia FC",
    "fotmobId": 488099,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 5,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 5,
-   "goals": "21-22",
+   "goals": "23-24",
    "gd": -1,
-   "pts": 18
+   "pts": 19
   },
   {
    "rank": 8,
@@ -109,13 +109,13 @@
    "fotmobName": "Kalamata",
    "fotmobId": 1585,
    "group": null,
-   "played": 13,
-   "won": 4,
+   "played": 14,
+   "won": 5,
    "drawn": 4,
    "lost": 5,
-   "goals": "20-23",
-   "gd": -3,
-   "pts": 16
+   "goals": "22-24",
+   "gd": -2,
+   "pts": 19
   },
   {
    "rank": 9,
@@ -123,12 +123,12 @@
    "fotmobName": "Panetolikos",
    "fotmobId": 162386,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 5,
    "drawn": 0,
-   "lost": 8,
-   "goals": "11-24",
-   "gd": -13,
+   "lost": 9,
+   "goals": "12-26",
+   "gd": -14,
    "pts": 15
   },
   {
@@ -137,12 +137,12 @@
    "fotmobName": "Iraklis",
    "fotmobId": 8675,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 3,
    "drawn": 4,
-   "lost": 6,
-   "goals": "16-22",
-   "gd": -6,
+   "lost": 7,
+   "goals": "17-24",
+   "gd": -7,
    "pts": 13
   },
   {
@@ -151,39 +151,39 @@
    "fotmobName": "Asteras Tripolis",
    "fotmobId": 80654,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 1,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 7,
-   "goals": "10-23",
+   "goals": "11-24",
    "gd": -13,
-   "pts": 8
+   "pts": 9
   },
   {
    "rank": 12,
-   "team": "Atromitos",
-   "fotmobName": "Atromitos",
-   "fotmobId": 10187,
-   "group": null,
-   "played": 12,
-   "won": 1,
-   "drawn": 4,
-   "lost": 7,
-   "goals": "11-19",
-   "gd": -8,
-   "pts": 7
-  },
-  {
-   "rank": 13,
    "team": "Levadeiakos",
    "fotmobName": "Levadiakos",
    "fotmobId": 4493,
    "group": null,
-   "played": 13,
+   "played": 14,
+   "won": 1,
+   "drawn": 5,
+   "lost": 8,
+   "goals": "7-19",
+   "gd": -12,
+   "pts": 8
+  },
+  {
+   "rank": 13,
+   "team": "Atromitos",
+   "fotmobName": "Atromitos",
+   "fotmobId": 10187,
+   "group": null,
+   "played": 14,
    "won": 1,
    "drawn": 4,
-   "lost": 8,
-   "goals": "6-18",
+   "lost": 9,
+   "goals": "12-24",
    "gd": -12,
    "pts": 7
   },
@@ -193,12 +193,12 @@
    "fotmobName": "NFC Volos",
    "fotmobId": 885256,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 0,
    "drawn": 4,
-   "lost": 9,
-   "goals": "7-22",
-   "gd": -15,
+   "lost": 10,
+   "goals": "7-26",
+   "gd": -19,
    "pts": 1
   }
  ],
@@ -1701,6 +1701,106 @@
     13,
     1,
     -15
+   ]
+  ],
+  "2026-12-19": [
+   [
+    "Panathinaikos",
+    1,
+    14,
+    39,
+    26
+   ],
+   [
+    "AEK",
+    2,
+    13,
+    32,
+    26
+   ],
+   [
+    "Olympiakos",
+    3,
+    13,
+    32,
+    18
+   ],
+   [
+    "PAOK",
+    4,
+    14,
+    25,
+    10
+   ],
+   [
+    "Aris",
+    5,
+    14,
+    25,
+    -3
+   ],
+   [
+    "OFI Crete",
+    6,
+    14,
+    24,
+    3
+   ],
+   [
+    "Kifisia",
+    7,
+    14,
+    19,
+    -1
+   ],
+   [
+    "Kalamata",
+    8,
+    14,
+    19,
+    -2
+   ],
+   [
+    "Panetolikos",
+    9,
+    14,
+    15,
+    -14
+   ],
+   [
+    "Iraklis",
+    10,
+    14,
+    13,
+    -7
+   ],
+   [
+    "Asteras Tripolis",
+    11,
+    14,
+    9,
+    -13
+   ],
+   [
+    "Levadeiakos",
+    12,
+    14,
+    8,
+    -12
+   ],
+   [
+    "Atromitos",
+    13,
+    14,
+    7,
+    -12
+   ],
+   [
+    "Volos NFC",
+    14,
+    14,
+    1,
+    -19
    ]
   ]
  }

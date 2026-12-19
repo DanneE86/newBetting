@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T10:37:05.267Z",
+ "updatedAt": "2026-12-19T12:54:10.245Z",
  "league": "LL",
  "fotmobId": 87,
  "name": "LaLiga",
@@ -11,13 +11,13 @@
    "fotmobName": "Barcelona",
    "fotmobId": 8634,
    "group": null,
-   "played": 16,
-   "won": 15,
+   "played": 17,
+   "won": 16,
    "drawn": 0,
    "lost": 1,
-   "goals": "62-18",
-   "gd": 44,
-   "pts": 45
+   "goals": "68-18",
+   "gd": 50,
+   "pts": 48
   },
   {
    "rank": 2,
@@ -25,13 +25,13 @@
    "fotmobName": "Real Madrid",
    "fotmobId": 8633,
    "group": null,
-   "played": 16,
-   "won": 12,
+   "played": 17,
+   "won": 13,
    "drawn": 1,
    "lost": 3,
-   "goals": "39-14",
-   "gd": 25,
-   "pts": 37
+   "goals": "44-14",
+   "gd": 30,
+   "pts": 40
   },
   {
    "rank": 3,
@@ -39,13 +39,13 @@
    "fotmobName": "Atlético Madrid",
    "fotmobId": 9906,
    "group": null,
-   "played": 16,
+   "played": 17,
    "won": 11,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 4,
-   "goals": "35-20",
+   "goals": "37-22",
    "gd": 15,
-   "pts": 34
+   "pts": 35
   },
   {
    "rank": 4,
@@ -53,13 +53,13 @@
    "fotmobName": "Real Betis",
    "fotmobId": 8603,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 9,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 3,
-   "goals": "27-22",
+   "goals": "28-23",
    "gd": 5,
-   "pts": 30
+   "pts": 31
   },
   {
    "rank": 5,
@@ -77,31 +77,31 @@
   },
   {
    "rank": 6,
-   "team": "Ath Bilbao",
-   "fotmobName": "Athletic Club",
-   "fotmobId": 8315,
-   "group": null,
-   "played": 15,
-   "won": 6,
-   "drawn": 5,
-   "lost": 4,
-   "goals": "25-16",
-   "gd": 9,
-   "pts": 23
-  },
-  {
-   "rank": 7,
    "team": "Sociedad",
    "fotmobName": "Real Sociedad",
    "fotmobId": 8560,
    "group": null,
-   "played": 16,
-   "won": 7,
+   "played": 17,
+   "won": 8,
    "drawn": 1,
    "lost": 8,
-   "goals": "26-34",
-   "gd": -8,
-   "pts": 22
+   "goals": "28-34",
+   "gd": -6,
+   "pts": 25
+  },
+  {
+   "rank": 7,
+   "team": "Ath Bilbao",
+   "fotmobName": "Athletic Club",
+   "fotmobId": 8315,
+   "group": null,
+   "played": 16,
+   "won": 6,
+   "drawn": 6,
+   "lost": 4,
+   "goals": "26-17",
+   "gd": 9,
+   "pts": 24
   },
   {
    "rank": 8,
@@ -109,13 +109,13 @@
    "fotmobName": "Villarreal",
    "fotmobId": 10205,
    "group": null,
-   "played": 15,
-   "won": 6,
+   "played": 16,
+   "won": 7,
    "drawn": 3,
    "lost": 6,
-   "goals": "24-20",
-   "gd": 4,
-   "pts": 21
+   "goals": "26-20",
+   "gd": 6,
+   "pts": 24
   },
   {
    "rank": 9,
@@ -123,13 +123,13 @@
    "fotmobName": "Deportivo Alavés",
    "fotmobId": 9866,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 5,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 5,
-   "goals": "22-21",
+   "goals": "25-24",
    "gd": 1,
-   "pts": 20
+   "pts": 21
   },
   {
    "rank": 10,
@@ -137,69 +137,69 @@
    "fotmobName": "Racing Santander",
    "fotmobId": 8696,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 6,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 7,
-   "goals": "24-35",
+   "goals": "25-36",
    "gd": -11,
-   "pts": 20
+   "pts": 21
   },
   {
    "rank": 11,
-   "team": "Osasuna",
-   "fotmobName": "Osasuna",
-   "fotmobId": 8371,
-   "group": null,
-   "played": 15,
-   "won": 5,
-   "drawn": 4,
-   "lost": 6,
-   "goals": "16-24",
-   "gd": -8,
-   "pts": 19
-  },
-  {
-   "rank": 12,
    "team": "La Coruna",
    "fotmobName": "Deportivo A Coruña",
    "fotmobId": 9783,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 4,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 5,
-   "goals": "19-23",
+   "goals": "20-24",
    "gd": -4,
-   "pts": 18
+   "pts": 19
+  },
+  {
+   "rank": 12,
+   "team": "Osasuna",
+   "fotmobName": "Osasuna",
+   "fotmobId": 8371,
+   "group": null,
+   "played": 16,
+   "won": 5,
+   "drawn": 4,
+   "lost": 7,
+   "goals": "16-29",
+   "gd": -13,
+   "pts": 19
   },
   {
    "rank": 13,
-   "team": "Vallecano",
-   "fotmobName": "Rayo Vallecano",
-   "fotmobId": 8370,
-   "group": null,
-   "played": 15,
-   "won": 5,
-   "drawn": 3,
-   "lost": 7,
-   "goals": "18-28",
-   "gd": -10,
-   "pts": 18
-  },
-  {
-   "rank": 14,
    "team": "Espanol",
    "fotmobName": "Espanyol",
    "fotmobId": 8558,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 4,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 6,
-   "goals": "16-16",
+   "goals": "17-17",
    "gd": 0,
-   "pts": 17
+   "pts": 18
+  },
+  {
+   "rank": 14,
+   "team": "Vallecano",
+   "fotmobName": "Rayo Vallecano",
+   "fotmobId": 8370,
+   "group": null,
+   "played": 16,
+   "won": 5,
+   "drawn": 3,
+   "lost": 8,
+   "goals": "18-30",
+   "gd": -12,
+   "pts": 18
   },
   {
    "rank": 15,
@@ -207,13 +207,13 @@
    "fotmobName": "Valencia",
    "fotmobId": 10267,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 4,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 7,
-   "goals": "13-21",
+   "goals": "15-23",
    "gd": -8,
-   "pts": 16
+   "pts": 17
   },
   {
    "rank": 16,
@@ -221,41 +221,41 @@
    "fotmobName": "Celta Vigo",
    "fotmobId": 9910,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 2,
-   "drawn": 7,
+   "drawn": 8,
    "lost": 6,
-   "goals": "13-18",
+   "goals": "14-19",
    "gd": -5,
-   "pts": 13
+   "pts": 14
   },
   {
    "rank": 17,
-   "team": "Getafe",
-   "fotmobName": "Getafe",
-   "fotmobId": 8305,
-   "group": null,
-   "played": 15,
-   "won": 3,
-   "drawn": 4,
-   "lost": 8,
-   "goals": "8-24",
-   "gd": -16,
-   "pts": 13
-  },
-  {
-   "rank": 18,
    "team": "Levante",
    "fotmobName": "Levante",
    "fotmobId": 8581,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 2,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 7,
-   "goals": "19-27",
+   "goals": "22-30",
    "gd": -8,
-   "pts": 12
+   "pts": 13
+  },
+  {
+   "rank": 18,
+   "team": "Getafe",
+   "fotmobName": "Getafe",
+   "fotmobId": 8305,
+   "group": null,
+   "played": 16,
+   "won": 3,
+   "drawn": 4,
+   "lost": 9,
+   "goals": "8-26",
+   "gd": -18,
+   "pts": 13
   },
   {
    "rank": 19,
@@ -277,12 +277,12 @@
    "fotmobName": "Málaga",
    "fotmobId": 9864,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 0,
    "drawn": 5,
-   "lost": 10,
-   "goals": "13-34",
-   "gd": -21,
+   "lost": 11,
+   "goals": "13-40",
+   "gd": -27,
    "pts": 5
   }
  ],
@@ -2841,6 +2841,148 @@
     15,
     5,
     -21
+   ]
+  ],
+  "2026-12-19": [
+   [
+    "Barcelona",
+    1,
+    17,
+    48,
+    50
+   ],
+   [
+    "Real Madrid",
+    2,
+    17,
+    40,
+    30
+   ],
+   [
+    "Ath Madrid",
+    3,
+    17,
+    35,
+    15
+   ],
+   [
+    "Betis",
+    4,
+    16,
+    31,
+    5
+   ],
+   [
+    "Sevilla",
+    5,
+    16,
+    26,
+    5
+   ],
+   [
+    "Sociedad",
+    6,
+    17,
+    25,
+    -6
+   ],
+   [
+    "Ath Bilbao",
+    7,
+    16,
+    24,
+    9
+   ],
+   [
+    "Villarreal",
+    8,
+    16,
+    24,
+    6
+   ],
+   [
+    "Alaves",
+    9,
+    16,
+    21,
+    1
+   ],
+   [
+    "Santander",
+    10,
+    16,
+    21,
+    -11
+   ],
+   [
+    "La Coruna",
+    11,
+    16,
+    19,
+    -4
+   ],
+   [
+    "Osasuna",
+    12,
+    16,
+    19,
+    -13
+   ],
+   [
+    "Espanol",
+    13,
+    16,
+    18,
+    0
+   ],
+   [
+    "Vallecano",
+    14,
+    16,
+    18,
+    -12
+   ],
+   [
+    "Valencia",
+    15,
+    16,
+    17,
+    -8
+   ],
+   [
+    "Celta",
+    16,
+    16,
+    14,
+    -5
+   ],
+   [
+    "Levante",
+    17,
+    16,
+    13,
+    -8
+   ],
+   [
+    "Getafe",
+    18,
+    16,
+    13,
+    -18
+   ],
+   [
+    "Elche",
+    19,
+    16,
+    12,
+    -9
+   ],
+   [
+    "Malaga",
+    20,
+    16,
+    5,
+    -27
    ]
   ]
  }
