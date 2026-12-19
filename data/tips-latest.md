@@ -1,6 +1,6 @@
 # Betting-tips (1X2 / BTTS / O-U 2.5)
 
-Uppdaterad: 2026-12-19T13:03:08.5977837+01:00
+Uppdaterad: 2026-12-19T14:24:14.6501373+01:00
 
 ## Modelltraffsakerhet (2026/27, rolling backtest)
 - **1X2:** 48.3% (3345/6925)
@@ -273,7 +273,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-20 Valencia vs Espanol (LL) | O/U 2.5 | UNDER 2.5 | 1.76 | Ej varde | 1.94 | 500 kr -> +380 kr (1:0.76, EV -22 kr) | 54.3% / 56.8% | - |
 | 2026-12-20 Celta vs Ath Madrid (LL) | 1X2 | 2 | 2.11 | Ej varde | 2.26 | 500 kr -> +555 kr (1:1.11, EV -18 kr) | 45.7% / 47.4% | X @ 3.6 |
 | 2026-12-20 Celta vs Ath Madrid (LL) | O/U 2.5 | UNDER 2.5 | 1.88 | Ej varde | 1.98 | 500 kr -> +440 kr (1:0.88, EV -9 kr) | 52.2% / 53.2% | - |
-| 2026-12-20 Vallecano vs Malaga (LL) | 1X2 | 1 | 1.63 | Ej varde | 1.64 | 500 kr -> +315 kr (1:0.63, EV +13 kr) | 62.9% / 61.4% | - |
+| 2026-12-20 Vallecano vs Malaga (LL) | 1X2 | 1 | 1.63 | Ej varde | 1.7 | 500 kr -> +315 kr (1:0.63, EV -4 kr) | 60.9% / 61.4% | - |
 | 2026-12-20 Vallecano vs Malaga (LL) | O/U 2.5 | OVER 2.5 | 1.71 | Ej varde | 1.84 | 500 kr -> +355 kr (1:0.71, EV -11 kr) | 57.2% / 58.5% | - |
 | 2026-12-20 La Coruna vs Real Madrid (LL) | 1X2 | 2 | 1.24 | Ej varde | 1.28 | 500 kr -> +120 kr (1:0.24, EV +1 kr) | 80.8% / 80.7% | - |
 | 2026-12-20 La Coruna vs Real Madrid (LL) | O/U 2.5 | OVER 2.5 | 1.32 | Ej varde | 1.5 | 500 kr -> +160 kr (1:0.32, EV -25 kr) | 72.0% / 75.8% | - |
@@ -343,17 +343,17 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-20 Santa Clara vs Guimaraes (PT) | O/U 2.5 | UNDER 2.5 | 1.7 | Ej varde | 1.88 | 500 kr -> +350 kr (1:0.7, EV -23 kr) | 56.1% / 58.8% | - |
 | 2026-12-20 Panathinaikos vs Iraklis (GR) | 1X2 | 1 | 1.16 | Ej varde | 1.28 | 500 kr -> +80 kr (1:0.16, EV -9 kr) | 84.6% / 86.2% | - |
 | 2026-12-20 Panathinaikos vs Iraklis (GR) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2026-12-20 Hannover vs Kaiserslautern (BL2) | 1X2 | 1 | 2.2 | Ej varde | 2.45 | 500 kr -> +600 kr (1:1.2, EV -14 kr) | 44.2% / 45.5% | - |
+| 2026-12-20 Hannover vs Kaiserslautern (BL2) | 1X2 | 1 | 2.2 | Ej varde | 2.46 | 500 kr -> +600 kr (1:1.2, EV -16 kr) | 44.0% / 45.5% | - |
 | 2026-12-20 Hannover vs Kaiserslautern (BL2) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2026-12-20 Heidenheim vs Braunschweig (BL2) | 1X2 | 1 | 1.86 | Ej varde | 2.09 | 500 kr -> +430 kr (1:0.86, EV -19 kr) | 51.7% / 53.8% | - |
+| 2026-12-20 Heidenheim vs Braunschweig (BL2) | 1X2 | 1 | 1.86 | Ej varde | 2.08 | 500 kr -> +430 kr (1:0.86, EV -15 kr) | 52.1% / 53.8% | - |
 | 2026-12-20 Heidenheim vs Braunschweig (BL2) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-20 OFI Crete vs Kalamata (GR) | 1X2 | 1 | 1.82 | Ej varde | 2.06 | 500 kr -> +410 kr (1:0.82, EV -21 kr) | 52.7% / 54.9% | - |
 | 2026-12-20 OFI Crete vs Kalamata (GR) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2026-12-20 Darmstadt vs Greuther Furth (BL2) | 1X2 | 1 | 2.3 | Ej varde | 2.54 | 500 kr -> +650 kr (1:1.3, EV -9 kr) | 42.7% / 43.5% | - |
+| 2026-12-20 Darmstadt vs Greuther Furth (BL2) | 1X2 | 1 | 2.3 | Ej varde | 2.55 | 500 kr -> +650 kr (1:1.3, EV -11 kr) | 42.5% / 43.5% | - |
 | 2026-12-20 Darmstadt vs Greuther Furth (BL2) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-20 Ath Bilbao vs Betis (LL) | 1X2 | 1 | 2.02 | Ej varde | 2.03 | 500 kr -> +510 kr (1:1.02, EV +13 kr) | 50.7% / 49.5% | - |
 | 2026-12-20 Ath Bilbao vs Betis (LL) | O/U 2.5 | OVER 2.5 | 1.7 | Ej varde | 1.88 | 500 kr -> +350 kr (1:0.7, EV -23 kr) | 56.1% / 58.8% | - |
-| 2026-12-20 Albacete vs Mallorca (LL2) | 1X2 | 1 | 2.55 | Ej varde | 2.72 | 500 kr -> +775 kr (1:1.55, EV -17 kr) | 37.9% / 39.2% | - |
+| 2026-12-20 Albacete vs Mallorca (LL2) | 1X2 | 1 | 2.55 | Ej varde | 2.79 | 500 kr -> +775 kr (1:1.55, EV -28 kr) | 37.0% / 39.2% | - |
 | 2026-12-20 Albacete vs Mallorca (LL2) | O/U 2.5 | UNDER 2.5 | 1.74 | Ej varde | 1.97 | 500 kr -> +370 kr (1:0.74, EV -36 kr) | 53.3% / 57.5% | - |
 | 2026-12-20 Tenerife vs Oviedo (LL2) | 1X2 | 1 | 2.35 | Ej varde | 2.51 | 500 kr -> +675 kr (1:1.35, EV -16 kr) | 41.2% / 42.5% | - |
 | 2026-12-20 Tenerife vs Oviedo (LL2) | O/U 2.5 | UNDER 2.5 | 1.58 | Ej varde | 1.79 | 500 kr -> +290 kr (1:0.58, EV -35 kr) | 58.9% / 63.3% | - |
