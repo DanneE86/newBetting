@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:05:04.458Z",
+  "updatedAt": "2026-12-19T17:07:02.209Z",
   "leagues": {
     "PL": {
       "name": "Premier League",
@@ -12,7 +12,7 @@
     "EL1": {
       "name": "League One",
       "history": "fd-main",
-      "upcoming": 50
+      "upcoming": 41
     },
     "LL": {
       "name": "La Liga",
@@ -21,7 +21,7 @@
     "LL2": {
       "name": "LaLiga 2",
       "history": "fd-main",
-      "upcoming": 21
+      "upcoming": 20
     },
     "SA": {
       "name": "Serie A",
@@ -30,7 +30,7 @@
     "SB": {
       "name": "Serie B",
       "history": "fd-main",
-      "upcoming": 27
+      "upcoming": 22
     },
     "BL": {
       "name": "Bundesliga",
@@ -153,14 +153,14 @@
     "GR": {
       "name": "Super League",
       "history": "fd-main",
-      "upcoming": 12
+      "upcoming": 11
     },
     "HR": {
       "name": "HNL",
       "history": "tsdb",
-      "historyMatches": 274,
+      "historyMatches": 275,
       "callsNow": 20,
-      "upcoming": 2
+      "upcoming": 1
     },
     "JP1": {
       "name": "J1 League",
@@ -202,12 +202,12 @@
     "BE": {
       "name": "Pro League",
       "history": "fd-main",
-      "upcoming": 17
+      "upcoming": 16
     },
     "SC": {
       "name": "Premiership",
       "history": "fd-main",
-      "upcoming": 30
+      "upcoming": 26
     },
     "SAU": {
       "name": "Saudi Pro League",
