@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:40:50.6027809+01:00",
+  "updatedAt": "2026-12-19T20:08:29.0815730+01:00",
   "markets": [
     "1X2",
     "BTTS",
@@ -1419,8 +1419,8 @@
         "tested": 240,
         "correct": 133,
         "rate": 0.5542,
-        "expectedRate": 0.5427,
-        "zVsExpected": 0.37,
+        "expectedRate": 0.5428,
+        "zVsExpected": 0.36,
         "byPick": {
           "1": {
             "tested": 170,
@@ -1549,8 +1549,8 @@
         "tested": 162,
         "correct": 82,
         "rate": 0.5062,
-        "expectedRate": 0.4549,
-        "zVsExpected": 1.32,
+        "expectedRate": 0.4547,
+        "zVsExpected": 1.33,
         "byPick": {
           "1": {
             "tested": 130,
@@ -2199,7 +2199,7 @@
         "tested": 509,
         "correct": 233,
         "rate": 0.4578,
-        "expectedRate": 0.4533,
+        "expectedRate": 0.4534,
         "zVsExpected": 0.2,
         "byPick": {
           "1": {
@@ -2394,8 +2394,8 @@
         "tested": 133,
         "correct": 76,
         "rate": 0.5714,
-        "expectedRate": 0.5399,
-        "zVsExpected": 0.76,
+        "expectedRate": 0.5403,
+        "zVsExpected": 0.75,
         "byPick": {
           "1": {
             "tested": 88,
@@ -9142,7 +9142,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-12T10:14:21.5873841Z",
-        "ageH": 175.5
+        "ageH": 176.9
       }
     },
     {
@@ -9167,18 +9167,18 @@
         },
         "1X2": {
           "pick": "1",
-          "confidence": 0.802,
+          "confidence": 0.778,
           "probs": {
-            "home": 0.802,
-            "draw": 0.128,
-            "away": 0.069
+            "home": 0.778,
+            "draw": 0.138,
+            "away": 0.084
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.602,
-          "pYes": 0.602,
+          "confidence": 0.617,
+          "pYes": 0.617,
           "source": "dc"
         },
         "CARDS": {
@@ -9234,26 +9234,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.7903,
-          "draw": 0.1336,
-          "away": 0.0761,
-          "over25": 0.7842,
-          "btts": 0.6096,
-          "lambdaHome": 3.17,
-          "lambdaAway": 0.99,
+          "home": 0.7648,
+          "draw": 0.1436,
+          "away": 0.0917,
+          "over25": 0.7841,
+          "btts": 0.6354,
+          "lambdaHome": 3.08,
+          "lambdaAway": 1.08,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.6883,
-          "draw": 0.1844,
-          "away": 0.1273,
-          "over25": 0.6879,
-          "btts": 0.6023
+          "home": 0.6755,
+          "draw": 0.1894,
+          "away": 0.1351,
+          "over25": 0.6878,
+          "btts": 0.6152
         },
         "data": {
-          "home": 0.8024,
-          "draw": 0.1284,
-          "away": 0.0692,
+          "home": 0.7782,
+          "draw": 0.1382,
+          "away": 0.0835,
           "source": "dc"
         },
         "marketLed": null,
@@ -9354,28 +9354,28 @@
       "match": "Al Ahli vs Al Diriyah",
       "tips": {
         "OU25": {
-          "confidence": 0.652,
+          "confidence": 0.667,
           "usedPlayerAttack": false,
           "expGoals": 2.9,
-          "pOver": 0.652,
+          "pOver": 0.667,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "1",
-          "confidence": 0.626,
+          "confidence": 0.659,
           "probs": {
-            "home": 0.626,
-            "draw": 0.208,
-            "away": 0.166
+            "home": 0.659,
+            "draw": 0.193,
+            "away": 0.148
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.629,
-          "pYes": 0.629,
+          "confidence": 0.63,
+          "pYes": 0.63,
           "source": "dc"
         },
         "CARDS": {
@@ -9431,26 +9431,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.6031,
-          "draw": 0.2143,
-          "away": 0.1826,
-          "over25": 0.6926,
-          "btts": 0.6548,
-          "lambdaHome": 2.33,
-          "lambdaAway": 1.25,
+          "home": 0.637,
+          "draw": 0.1995,
+          "away": 0.1634,
+          "over25": 0.7138,
+          "btts": 0.6561,
+          "lambdaHome": 2.47,
+          "lambdaAway": 1.22,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.579,
-          "draw": 0.2227,
-          "away": 0.1983,
-          "over25": 0.6701,
-          "btts": 0.6061
+          "home": 0.596,
+          "draw": 0.2153,
+          "away": 0.1887,
+          "over25": 0.6807,
+          "btts": 0.6068
         },
         "data": {
-          "home": 0.626,
-          "draw": 0.2081,
-          "away": 0.1659,
+          "home": 0.659,
+          "draw": 0.1931,
+          "away": 0.148,
           "source": "dc"
         },
         "marketLed": null,
@@ -9807,21 +9807,21 @@
       "match": "Al Qadsiah vs Al Shabab",
       "tips": {
         "OU25": {
-          "confidence": 0.701,
+          "confidence": 0.696,
           "usedPlayerAttack": false,
           "expGoals": 3.31,
-          "pOver": 0.701,
+          "pOver": 0.696,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "1",
-          "confidence": 0.661,
+          "confidence": 0.647,
           "probs": {
-            "home": 0.661,
-            "draw": 0.185,
-            "away": 0.154
+            "home": 0.647,
+            "draw": 0.189,
+            "away": 0.164
           },
           "source": "dc"
         },
@@ -9884,26 +9884,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.6489,
-          "draw": 0.1885,
-          "away": 0.1626,
-          "over25": 0.7608,
-          "btts": 0.6934,
-          "lambdaHome": 2.66,
-          "lambdaAway": 1.33,
+          "home": 0.6347,
+          "draw": 0.1927,
+          "away": 0.1727,
+          "over25": 0.7543,
+          "btts": 0.6942,
+          "lambdaHome": 2.6,
+          "lambdaAway": 1.35,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.5915,
-          "draw": 0.2098,
-          "away": 0.1987,
-          "over25": 0.6671,
-          "btts": 0.6648
+          "home": 0.5844,
+          "draw": 0.2119,
+          "away": 0.2037,
+          "over25": 0.6638,
+          "btts": 0.6652
         },
         "data": {
-          "home": 0.6607,
-          "draw": 0.1852,
-          "away": 0.1541,
+          "home": 0.6467,
+          "draw": 0.1894,
+          "away": 0.1638,
           "source": "dc"
         },
         "marketLed": null,
@@ -16054,9 +16054,9 @@
           "knownTeams": true
         },
         "blended": {
-          "home": 0.4322,
-          "draw": 0.2601,
-          "away": 0.3077,
+          "home": 0.4405,
+          "draw": 0.2479,
+          "away": 0.3116,
           "over25": 0.5894,
           "btts": 0.5339
         },
@@ -16087,27 +16087,13 @@
           ],
           "overround1x2": 0.0318,
           "fair": {
-            "home": 0.4322,
-            "draw": 0.2601,
-            "away": 0.3077,
+            "home": 0.4405,
+            "draw": 0.2479,
+            "away": 0.3116,
             "over25": 0.5894,
             "under25": 0.4106
           },
-          "learned": {
-            "applied": [
-              "liga-kalibrering"
-            ],
-            "before": [
-              0.4405,
-              0.2479,
-              0.3116
-            ],
-            "after": [
-              0.4322,
-              0.2601,
-              0.3077
-            ]
-          }
+          "learned": null
         },
         "valueBets": [],
         "verdicts": {
@@ -16116,18 +16102,18 @@
             "pick": "1",
             "odds": 2.2,
             "bookmaker": "Coolbet",
-            "p": 0.4322,
-            "ev": -0.0492,
+            "p": 0.4405,
+            "ev": -0.0309,
             "fairSource": "pinnacle",
-            "minOdds": 2.39,
+            "minOdds": 2.34,
             "value": false,
             "riskReward": {
               "stake": 500,
               "win": 600,
               "ratio": 1.2,
               "breakEven": 0.4545,
-              "edge": -0.0224,
-              "evSek": -25
+              "edge": -0.014,
+              "evSek": -15
             }
           },
           "draw": {
@@ -16135,18 +16121,18 @@
             "pick": "X",
             "odds": 3.85,
             "bookmaker": "Coolbet",
-            "p": 0.2601,
-            "ev": 0.0015,
+            "p": 0.2479,
+            "ev": -0.0457,
             "fairSource": "pinnacle",
-            "minOdds": 3.96,
+            "minOdds": 4.16,
             "value": false,
             "riskReward": {
               "stake": 500,
               "win": 1425,
               "ratio": 2.85,
               "breakEven": 0.2597,
-              "edge": 0.0004,
-              "evSek": 1
+              "edge": -0.0119,
+              "evSek": -23
             }
           },
           "away": {
@@ -16154,18 +16140,18 @@
             "pick": "2",
             "odds": 3.25,
             "bookmaker": "Unibet (SE)",
-            "p": 0.3077,
-            "ev": 0,
+            "p": 0.3116,
+            "ev": 0.0128,
             "fairSource": "pinnacle",
-            "minOdds": 3.35,
+            "minOdds": 3.31,
             "value": false,
             "riskReward": {
               "stake": 500,
               "win": 1125,
               "ratio": 2.25,
               "breakEven": 0.3077,
-              "edge": 0,
-              "evSek": 0
+              "edge": 0.0039,
+              "evSek": 6
             }
           },
           "over25": {
@@ -16365,6 +16351,10 @@
           "value": 134401477,
           "players": 28
         }
+      },
+      "oddsStale": {
+        "oddsAt": "2026-12-19T11:29:20.0325833Z",
+        "ageH": 7.7
       }
     },
     {
@@ -20055,10 +20045,6 @@
           "value": 9020119,
           "players": 25
         }
-      },
-      "oddsStale": {
-        "oddsAt": "2026-12-12T10:14:21.5873841Z",
-        "ageH": 175.5
       }
     },
     {
@@ -21264,7 +21250,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-19T11:29:20.0325833Z",
-        "ageH": 6.2
+        "ageH": 7.7
       }
     },
     {
@@ -23848,7 +23834,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-19T11:29:20.0325833Z",
-        "ageH": 6.2
+        "ageH": 7.7
       }
     },
     {
@@ -24391,7 +24377,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-12T10:14:21.5873841Z",
-        "ageH": 175.5
+        "ageH": 176.9
       }
     },
     {
@@ -26644,10 +26630,6 @@
           "value": 33075632,
           "players": 24
         }
-      },
-      "oddsStale": {
-        "oddsAt": "2026-12-12T10:14:21.5873841Z",
-        "ageH": 175.5
       }
     },
     {
@@ -27091,7 +27073,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-19T11:37:08.706Z",
-        "ageH": 6.1
+        "ageH": 7.5
       }
     },
     {
@@ -35767,7 +35749,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-19T11:37:08.706Z",
-        "ageH": 6.1
+        "ageH": 7.5
       }
     },
     {
@@ -36705,7 +36687,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-12T10:14:21.5873841Z",
-        "ageH": 175.5
+        "ageH": 176.9
       }
     },
     {
@@ -37196,7 +37178,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-12T10:14:21.5873841Z",
-        "ageH": 175.5
+        "ageH": 176.9
       }
     },
     {
@@ -37832,9 +37814,9 @@
           "knownTeams": true
         },
         "blended": {
-          "home": 0.8594,
-          "draw": 0.093,
-          "away": 0.0476,
+          "home": 0.8514,
+          "draw": 0.0944,
+          "away": 0.0543,
           "over25": 0.8068,
           "btts": 0.5849
         },
@@ -37864,27 +37846,13 @@
           ],
           "overround1x2": null,
           "fair": {
-            "home": 0.8594,
-            "draw": 0.093,
-            "away": 0.0476,
+            "home": 0.8514,
+            "draw": 0.0944,
+            "away": 0.0543,
             "over25": 0.8068,
             "under25": 0.1932
           },
-          "learned": {
-            "applied": [
-              "liga-kalibrering"
-            ],
-            "before": [
-              0.8514,
-              0.0944,
-              0.0543
-            ],
-            "after": [
-              0.8594,
-              0.093,
-              0.0476
-            ]
-          }
+          "learned": null
         },
         "valueBets": [],
         "verdicts": {
@@ -37893,18 +37861,18 @@
             "pick": "1",
             "odds": 1.08,
             "bookmaker": "Unibet (SE)",
-            "p": 0.8594,
-            "ev": -0.0719,
+            "p": 0.8514,
+            "ev": -0.0805,
             "fairSource": "snitt av 12 bolag",
-            "minOdds": 1.23,
+            "minOdds": 1.24,
             "value": false,
             "riskReward": {
               "stake": 500,
               "win": 40,
               "ratio": 0.08,
               "breakEven": 0.9259,
-              "edge": -0.0666,
-              "evSek": -36
+              "edge": -0.0746,
+              "evSek": -40
             }
           },
           "draw": {
@@ -37912,18 +37880,18 @@
             "pick": "X",
             "odds": 11,
             "bookmaker": "Nordic Bet",
-            "p": 0.093,
-            "ev": 0.0234,
+            "p": 0.0944,
+            "ev": 0.038,
             "fairSource": "snitt av 12 bolag",
-            "minOdds": 11.29,
+            "minOdds": 11.13,
             "value": false,
             "riskReward": {
               "stake": 500,
               "win": 5000,
               "ratio": 10,
               "breakEven": 0.0909,
-              "edge": 0.0021,
-              "evSek": 12
+              "edge": 0.0035,
+              "evSek": 19
             },
             "reason": "odds över 3,5 (skräll)"
           },
@@ -37932,18 +37900,18 @@
             "pick": "2",
             "odds": 25,
             "bookmaker": "Nordic Bet",
-            "p": 0.0476,
-            "ev": 0.19,
+            "p": 0.0543,
+            "ev": 0.3572,
             "fairSource": "snitt av 12 bolag",
-            "minOdds": 22.06,
+            "minOdds": 19.35,
             "value": false,
             "riskReward": {
               "stake": 500,
               "win": 12000,
               "ratio": 24,
               "breakEven": 0.04,
-              "edge": 0.0076,
-              "evSek": 95
+              "edge": 0.0143,
+              "evSek": 179
             },
             "reason": "odds över 3,5 (skräll)"
           },
@@ -38245,6 +38213,10 @@
           "value": 24903693,
           "players": 24
         }
+      },
+      "oddsStale": {
+        "oddsAt": "2026-12-12T10:14:21.5873841Z",
+        "ageH": 176.9
       }
     },
     {
@@ -38772,7 +38744,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-12T10:14:21.5873841Z",
-        "ageH": 175.5
+        "ageH": 176.9
       }
     },
     {
@@ -46582,7 +46554,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-12T10:14:21.5873841Z",
-        "ageH": 175.5
+        "ageH": 176.9
       }
     },
     {
@@ -49627,9 +49599,9 @@
           "knownTeams": true
         },
         "blended": {
-          "home": 0.4911,
-          "draw": 0.266,
-          "away": 0.2429,
+          "home": 0.4749,
+          "draw": 0.2712,
+          "away": 0.2539,
           "over25": 0.4909,
           "btts": 0.5423
         },
@@ -49659,27 +49631,13 @@
           ],
           "overround1x2": 0.0476,
           "fair": {
-            "home": 0.4911,
-            "draw": 0.266,
-            "away": 0.2429,
+            "home": 0.4749,
+            "draw": 0.2712,
+            "away": 0.2539,
             "over25": 0.4909,
             "under25": 0.5091
           },
-          "learned": {
-            "applied": [
-              "liga-kalibrering"
-            ],
-            "before": [
-              0.4749,
-              0.2712,
-              0.2539
-            ],
-            "after": [
-              0.4911,
-              0.266,
-              0.2429
-            ]
-          }
+          "learned": null
         },
         "valueBets": [],
         "verdicts": {
@@ -49688,18 +49646,18 @@
             "pick": "1",
             "odds": 1.98,
             "bookmaker": "Betsson",
-            "p": 0.4911,
-            "ev": -0.0276,
+            "p": 0.4749,
+            "ev": -0.0596,
             "fairSource": "pinnacle",
-            "minOdds": 2.1,
+            "minOdds": 2.17,
             "value": false,
             "riskReward": {
               "stake": 500,
               "win": 490,
               "ratio": 0.98,
               "breakEven": 0.5051,
-              "edge": -0.014,
-              "evSek": -14
+              "edge": -0.0301,
+              "evSek": -30
             }
           },
           "draw": {
@@ -49707,18 +49665,18 @@
             "pick": "X",
             "odds": 3.3,
             "bookmaker": "Betsson",
-            "p": 0.266,
-            "ev": -0.122,
+            "p": 0.2712,
+            "ev": -0.1051,
             "fairSource": "pinnacle",
-            "minOdds": 3.88,
+            "minOdds": 3.8,
             "value": false,
             "riskReward": {
               "stake": 500,
               "win": 1150,
               "ratio": 2.3,
               "breakEven": 0.303,
-              "edge": -0.037,
-              "evSek": -61
+              "edge": -0.0318,
+              "evSek": -53
             }
           },
           "away": {
@@ -49726,18 +49684,18 @@
             "pick": "2",
             "odds": 3.7,
             "bookmaker": "Betsson",
-            "p": 0.2429,
-            "ev": -0.1014,
+            "p": 0.2539,
+            "ev": -0.0606,
             "fairSource": "pinnacle",
-            "minOdds": 4.25,
+            "minOdds": 4.06,
             "value": false,
             "riskReward": {
               "stake": 500,
               "win": 1350,
               "ratio": 2.7,
               "breakEven": 0.2703,
-              "edge": -0.0274,
-              "evSek": -51
+              "edge": -0.0164,
+              "evSek": -30
             }
           },
           "over25": {
@@ -50935,7 +50893,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-19T11:37:08.706Z",
-        "ageH": 6.1
+        "ageH": 7.5
       }
     },
     {
@@ -51837,7 +51795,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-19T11:37:08.706Z",
-        "ageH": 6.1
+        "ageH": 7.5
       }
     },
     {
@@ -52324,7 +52282,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-19T11:37:08.706Z",
-        "ageH": 6.1
+        "ageH": 7.5
       }
     },
     {
@@ -53399,7 +53357,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-19T11:37:08.706Z",
-        "ageH": 6.1
+        "ageH": 7.5
       }
     },
     {
@@ -54797,7 +54755,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-19T11:37:08.706Z",
-        "ageH": 6.1
+        "ageH": 7.5
       }
     },
     {
@@ -55805,7 +55763,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-19T11:37:08.706Z",
-        "ageH": 6.1
+        "ageH": 7.5
       }
     },
     {
@@ -56244,7 +56202,7 @@
       },
       "oddsStale": {
         "oddsAt": "2026-12-19T11:37:08.706Z",
-        "ageH": 6.1
+        "ageH": 7.5
       }
     },
     {
@@ -60919,28 +60877,28 @@
       "match": "Al Riyadh vs Al Hilal",
       "tips": {
         "OU25": {
-          "confidence": 0.63,
+          "confidence": 0.653,
           "usedPlayerAttack": false,
           "expGoals": 2.8,
-          "pOver": 0.63,
+          "pOver": 0.653,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "2",
-          "confidence": 0.786,
+          "confidence": 0.808,
           "probs": {
-            "home": 0.063,
-            "draw": 0.151,
-            "away": 0.786
+            "home": 0.057,
+            "draw": 0.136,
+            "away": 0.808
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.516,
-          "pYes": 0.516,
+          "confidence": 0.52,
+          "pYes": 0.52,
           "source": "dc"
         },
         "CARDS": {
@@ -60996,26 +60954,26 @@
         "oddsAt": "2026-12-19T17:26:10.2334290Z",
         "oddsSrc": "api",
         "dc": {
-          "home": 0.0577,
-          "draw": 0.1457,
-          "away": 0.7966,
-          "over25": 0.6597,
-          "btts": 0.4642,
+          "home": 0.0518,
+          "draw": 0.1305,
+          "away": 0.8178,
+          "over25": 0.693,
+          "btts": 0.4709,
           "lambdaHome": 0.67,
-          "lambdaAway": 2.73,
+          "lambdaAway": 2.9,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.1527,
-          "draw": 0.1884,
-          "away": 0.6589,
-          "over25": 0.6137,
-          "btts": 0.4777
+          "home": 0.1497,
+          "draw": 0.1808,
+          "away": 0.6695,
+          "over25": 0.6303,
+          "btts": 0.481
         },
         "data": {
-          "home": 0.0631,
-          "draw": 0.1514,
-          "away": 0.7855,
+          "home": 0.0567,
+          "draw": 0.1357,
+          "away": 0.8076,
           "source": "dc"
         },
         "marketLed": null,
@@ -61641,28 +61599,28 @@
       "match": "Al Ittihad vs Al Shabab",
       "tips": {
         "OU25": {
-          "confidence": 0.628,
+          "confidence": 0.626,
           "usedPlayerAttack": false,
           "expGoals": 2.8,
-          "pOver": 0.628,
+          "pOver": 0.626,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "1",
-          "confidence": 0.469,
+          "confidence": 0.479,
           "probs": {
-            "home": 0.469,
-            "draw": 0.248,
-            "away": 0.283
+            "home": 0.479,
+            "draw": 0.246,
+            "away": 0.275
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.64,
-          "pYes": 0.64,
+          "confidence": 0.637,
+          "pYes": 0.637,
           "source": "dc"
         },
         "CARDS": {
@@ -61718,26 +61676,26 @@
         "oddsAt": "2026-12-19T17:26:10.2334290Z",
         "oddsSrc": "api",
         "dc": {
-          "home": 0.4498,
-          "draw": 0.2505,
-          "away": 0.2997,
-          "over25": 0.6562,
-          "btts": 0.6723,
-          "lambdaHome": 1.87,
-          "lambdaAway": 1.51,
+          "home": 0.4598,
+          "draw": 0.2483,
+          "away": 0.2919,
+          "over25": 0.6531,
+          "btts": 0.6673,
+          "lambdaHome": 1.88,
+          "lambdaAway": 1.48,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.4759,
-          "draw": 0.2408,
-          "away": 0.2833,
-          "over25": 0.5703,
-          "btts": 0.6302
+          "home": 0.4809,
+          "draw": 0.2397,
+          "away": 0.2794,
+          "over25": 0.5687,
+          "btts": 0.6278
         },
         "data": {
-          "home": 0.4687,
-          "draw": 0.2484,
-          "away": 0.2829,
+          "home": 0.4785,
+          "draw": 0.2461,
+          "away": 0.2754,
           "source": "dc"
         },
         "marketLed": null,
@@ -85315,28 +85273,28 @@
       "match": "Al Ettifaq vs Al Fayha",
       "tips": {
         "OU25": {
-          "confidence": 0.541,
+          "confidence": 0.532,
           "usedPlayerAttack": false,
           "expGoals": 2.47,
-          "pOver": 0.541,
+          "pOver": 0.532,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "1",
-          "confidence": 0.467,
+          "confidence": 0.453,
           "probs": {
-            "home": 0.467,
-            "draw": 0.28,
-            "away": 0.254
+            "home": 0.453,
+            "draw": 0.282,
+            "away": 0.264
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.577,
-          "pYes": 0.577,
+          "confidence": 0.572,
+          "pYes": 0.572,
           "source": "dc"
         },
         "CARDS": {
@@ -85392,26 +85350,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.4433,
-          "draw": 0.2831,
-          "away": 0.2736,
-          "over25": 0.5205,
-          "btts": 0.5675,
-          "lambdaHome": 1.57,
+          "home": 0.4299,
+          "draw": 0.2855,
+          "away": 0.2846,
+          "over25": 0.5078,
+          "btts": 0.559,
+          "lambdaHome": 1.51,
           "lambdaAway": 1.19,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.4673,
-          "draw": 0.2665,
-          "away": 0.2662,
-          "over25": 0.5041,
-          "btts": 0.5352
+          "home": 0.4606,
+          "draw": 0.2677,
+          "away": 0.2717,
+          "over25": 0.4977,
+          "btts": 0.531
         },
         "data": {
-          "home": 0.4668,
-          "draw": 0.2796,
-          "away": 0.2535,
+          "home": 0.4534,
+          "draw": 0.2824,
+          "away": 0.2641,
           "source": "dc"
         },
         "marketLed": null,
@@ -85512,28 +85470,28 @@
       "match": "Al Kholood vs Al Hazem",
       "tips": {
         "OU25": {
-          "confidence": 0.624,
+          "confidence": 0.61,
           "usedPlayerAttack": false,
           "expGoals": 2.46,
-          "pOver": 0.624,
+          "pOver": 0.61,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "1",
-          "confidence": 0.565,
+          "confidence": 0.53,
           "probs": {
-            "home": 0.565,
-            "draw": 0.232,
-            "away": 0.203
+            "home": 0.53,
+            "draw": 0.243,
+            "away": 0.227
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.622,
-          "pYes": 0.622,
+          "confidence": 0.618,
+          "pYes": 0.618,
           "source": "dc"
         },
         "CARDS": {
@@ -85589,26 +85547,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.5437,
-          "draw": 0.2371,
-          "away": 0.2192,
-          "over25": 0.6501,
-          "btts": 0.6433,
-          "lambdaHome": 2.07,
-          "lambdaAway": 1.28,
+          "home": 0.5083,
+          "draw": 0.2467,
+          "away": 0.245,
+          "over25": 0.6288,
+          "btts": 0.6368,
+          "lambdaHome": 1.94,
+          "lambdaAway": 1.31,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.5158,
-          "draw": 0.239,
-          "away": 0.2452,
-          "over25": 0.6205,
-          "btts": 0.5786
+          "home": 0.4981,
+          "draw": 0.2439,
+          "away": 0.258,
+          "over25": 0.6098,
+          "btts": 0.5753
         },
         "data": {
-          "home": 0.5649,
-          "draw": 0.2324,
-          "away": 0.2027,
+          "home": 0.5301,
+          "draw": 0.2427,
+          "away": 0.2272,
           "source": "dc"
         },
         "marketLed": null,
@@ -85911,28 +85869,28 @@
       "match": "Al Ittihad vs Al Taawoun",
       "tips": {
         "OU25": {
-          "confidence": 0.575,
+          "confidence": 0.581,
           "usedPlayerAttack": false,
           "expGoals": 2.37,
-          "pOver": 0.575,
+          "pOver": 0.581,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "1",
-          "confidence": 0.554,
+          "confidence": 0.576,
           "probs": {
-            "home": 0.554,
-            "draw": 0.25,
-            "away": 0.196
+            "home": 0.576,
+            "draw": 0.241,
+            "away": 0.183
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.589,
-          "pYes": 0.589,
+          "confidence": 0.588,
+          "pYes": 0.588,
           "source": "dc"
         },
         "CARDS": {
@@ -85988,26 +85946,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.5251,
-          "draw": 0.257,
-          "away": 0.218,
-          "over25": 0.5742,
-          "btts": 0.5877,
-          "lambdaHome": 1.85,
-          "lambdaAway": 1.14,
+          "home": 0.5471,
+          "draw": 0.2482,
+          "away": 0.2046,
+          "over25": 0.5836,
+          "btts": 0.5864,
+          "lambdaHome": 1.92,
+          "lambdaAway": 1.11,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.5414,
-          "draw": 0.2478,
-          "away": 0.2108,
-          "over25": 0.5373,
-          "btts": 0.5571
+          "home": 0.5524,
+          "draw": 0.2435,
+          "away": 0.2041,
+          "over25": 0.5419,
+          "btts": 0.5564
         },
         "data": {
-          "home": 0.5543,
-          "draw": 0.2501,
-          "away": 0.1956,
+          "home": 0.576,
+          "draw": 0.2409,
+          "away": 0.1831,
           "source": "dc"
         },
         "marketLed": null,
@@ -86387,28 +86345,30 @@
       "match": "Abha vs Al Fateh",
       "tips": {
         "OU25": {
-          "confidence": 0.612,
+          "confidence": 0.576,
           "usedPlayerAttack": false,
           "expGoals": 1.7,
-          "pOver": 0.388,
+          "pOver": 0.424,
           "usedXg": true,
           "pick": "UNDER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "X",
-          "confidence": 0.358,
+          "confidence": 0.337,
           "probs": {
-            "home": 0.324,
-            "draw": 0.358,
-            "away": 0.318
+            "home": 0.348,
+            "draw": 0.337,
+            "away": 0.315
           },
-          "source": "dc"
+          "source": "dc",
+          "drawRule": "nara",
+          "drawNote": "Kryss: X ligger inom 6 %-enheter från favoriten – där slår X lika ofta och betalar bättre (backtest)"
         },
         "BTTS": {
           "pick": "NEJ",
-          "confidence": 0.528,
-          "pYes": 0.472,
+          "confidence": 0.502,
+          "pYes": 0.498,
           "source": "dc"
         },
         "CARDS": {
@@ -86464,26 +86424,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.3094,
-          "draw": 0.3576,
-          "away": 0.333,
-          "over25": 0.2917,
-          "btts": 0.3907,
-          "lambdaHome": 0.92,
-          "lambdaAway": 0.96,
+          "home": 0.3326,
+          "draw": 0.3371,
+          "away": 0.3303,
+          "over25": 0.343,
+          "btts": 0.4339,
+          "lambdaHome": 1.04,
+          "lambdaAway": 1.03,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.3598,
-          "draw": 0.3069,
-          "away": 0.3333,
-          "over25": 0.3302,
-          "btts": 0.3974
+          "home": 0.3714,
+          "draw": 0.2966,
+          "away": 0.3319,
+          "over25": 0.3559,
+          "btts": 0.419
         },
         "data": {
-          "home": 0.3244,
-          "draw": 0.3578,
-          "away": 0.3178,
+          "home": 0.3484,
+          "draw": 0.3368,
+          "away": 0.3148,
           "source": "dc"
         },
         "marketLed": null,
@@ -86584,28 +86544,28 @@
       "match": "Al Nassr vs Al Hilal",
       "tips": {
         "OU25": {
-          "confidence": 0.57,
+          "confidence": 0.584,
           "usedPlayerAttack": false,
           "expGoals": 3.48,
-          "pOver": 0.57,
+          "pOver": 0.584,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "2",
-          "confidence": 0.411,
+          "confidence": 0.439,
           "probs": {
-            "home": 0.314,
-            "draw": 0.275,
-            "away": 0.411
+            "home": 0.296,
+            "draw": 0.265,
+            "away": 0.439
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.6,
-          "pYes": 0.6,
+          "confidence": 0.607,
+          "pYes": 0.607,
           "source": "dc"
         },
         "CARDS": {
@@ -86661,26 +86621,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.2973,
-          "draw": 0.2737,
-          "away": 0.429,
-          "over25": 0.5666,
-          "btts": 0.6063,
-          "lambdaHome": 1.33,
-          "lambdaAway": 1.63,
+          "home": 0.2795,
+          "draw": 0.2633,
+          "away": 0.4572,
+          "over25": 0.5887,
+          "btts": 0.6176,
+          "lambdaHome": 1.32,
+          "lambdaAway": 1.73,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.3586,
-          "draw": 0.2524,
-          "away": 0.3891,
-          "over25": 0.6138,
-          "btts": 0.6228
+          "home": 0.3496,
+          "draw": 0.2472,
+          "away": 0.4032,
+          "over25": 0.6249,
+          "btts": 0.6285
         },
         "data": {
-          "home": 0.314,
-          "draw": 0.2752,
-          "away": 0.4108,
+          "home": 0.2958,
+          "draw": 0.2654,
+          "away": 0.4388,
           "source": "dc"
         },
         "marketLed": null,
@@ -87917,28 +87877,28 @@
       "match": "Neom SC vs Al Ahli",
       "tips": {
         "OU25": {
-          "confidence": 0.606,
+          "confidence": 0.605,
           "usedPlayerAttack": false,
           "expGoals": 2.86,
-          "pOver": 0.606,
+          "pOver": 0.605,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "2",
-          "confidence": 0.536,
+          "confidence": 0.531,
           "probs": {
-            "home": 0.22,
-            "draw": 0.245,
-            "away": 0.536
+            "home": 0.225,
+            "draw": 0.244,
+            "away": 0.531
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.606,
-          "pYes": 0.606,
+          "confidence": 0.607,
+          "pYes": 0.607,
           "source": "dc"
         },
         "CARDS": {
@@ -87994,26 +87954,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.2074,
-          "draw": 0.2411,
-          "away": 0.5515,
-          "over25": 0.6223,
-          "btts": 0.6174,
-          "lambdaHome": 1.19,
-          "lambdaAway": 2.02,
+          "home": 0.2127,
+          "draw": 0.2407,
+          "away": 0.5466,
+          "over25": 0.6212,
+          "btts": 0.6178,
+          "lambdaHome": 1.2,
+          "lambdaAway": 2,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.2796,
-          "draw": 0.2361,
-          "away": 0.4844,
-          "over25": 0.5957,
-          "btts": 0.5913
+          "home": 0.2822,
+          "draw": 0.2359,
+          "away": 0.4819,
+          "over25": 0.5951,
+          "btts": 0.5914
         },
         "data": {
-          "home": 0.2195,
-          "draw": 0.2445,
-          "away": 0.5361,
+          "home": 0.225,
+          "draw": 0.244,
+          "away": 0.531,
           "source": "dc"
         },
         "marketLed": null,
@@ -89751,18 +89711,18 @@
         },
         "1X2": {
           "pick": "1",
-          "confidence": 0.802,
+          "confidence": 0.778,
           "probs": {
-            "home": 0.802,
-            "draw": 0.128,
-            "away": 0.069
+            "home": 0.778,
+            "draw": 0.138,
+            "away": 0.084
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.602,
-          "pYes": 0.602,
+          "confidence": 0.617,
+          "pYes": 0.617,
           "source": "dc"
         },
         "CARDS": {
@@ -89818,26 +89778,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.7903,
-          "draw": 0.1336,
-          "away": 0.0761,
-          "over25": 0.7842,
-          "btts": 0.6096,
-          "lambdaHome": 3.17,
-          "lambdaAway": 0.99,
+          "home": 0.7648,
+          "draw": 0.1436,
+          "away": 0.0917,
+          "over25": 0.7841,
+          "btts": 0.6354,
+          "lambdaHome": 3.08,
+          "lambdaAway": 1.08,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.6883,
-          "draw": 0.1844,
-          "away": 0.1273,
-          "over25": 0.6879,
-          "btts": 0.6023
+          "home": 0.6755,
+          "draw": 0.1894,
+          "away": 0.1351,
+          "over25": 0.6878,
+          "btts": 0.6152
         },
         "data": {
-          "home": 0.8024,
-          "draw": 0.1284,
-          "away": 0.0692,
+          "home": 0.7782,
+          "draw": 0.1382,
+          "away": 0.0835,
           "source": "dc"
         },
         "marketLed": null,
@@ -90670,28 +90630,28 @@
       "match": "Al Diriyah vs Al Shabab",
       "tips": {
         "OU25": {
-          "confidence": 0.636,
+          "confidence": 0.628,
           "usedPlayerAttack": false,
           "expGoals": 2.59,
-          "pOver": 0.636,
+          "pOver": 0.628,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "1",
-          "confidence": 0.393,
+          "confidence": 0.387,
           "probs": {
-            "home": 0.393,
-            "draw": 0.251,
-            "away": 0.356
+            "home": 0.387,
+            "draw": 0.252,
+            "away": 0.361
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.649,
-          "pYes": 0.649,
+          "confidence": 0.643,
+          "pYes": 0.643,
           "source": "dc"
         },
         "CARDS": {
@@ -90747,26 +90707,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.3835,
-          "draw": 0.2514,
-          "away": 0.3651,
-          "over25": 0.668,
-          "btts": 0.6872,
-          "lambdaHome": 1.74,
-          "lambdaAway": 1.7,
+          "home": 0.3776,
+          "draw": 0.2524,
+          "away": 0.37,
+          "over25": 0.6565,
+          "btts": 0.6777,
+          "lambdaHome": 1.7,
+          "lambdaAway": 1.68,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.3861,
-          "draw": 0.2477,
-          "away": 0.3662,
-          "over25": 0.545,
-          "btts": 0.6179
+          "home": 0.3832,
+          "draw": 0.2482,
+          "away": 0.3686,
+          "over25": 0.5392,
+          "btts": 0.6131
         },
         "data": {
-          "home": 0.393,
-          "draw": 0.2513,
-          "away": 0.3558,
+          "home": 0.387,
+          "draw": 0.2523,
+          "away": 0.3606,
           "source": "dc"
         },
         "marketLed": null,
@@ -91738,28 +91698,28 @@
       "match": "Al Faisaly vs Al Riyadh",
       "tips": {
         "OU25": {
-          "confidence": 0.536,
+          "confidence": 0.547,
           "usedPlayerAttack": false,
           "expGoals": 2.13,
-          "pOver": 0.536,
+          "pOver": 0.547,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "1",
-          "confidence": 0.458,
+          "confidence": 0.446,
           "probs": {
-            "home": 0.458,
-            "draw": 0.283,
-            "away": 0.26
+            "home": 0.446,
+            "draw": 0.278,
+            "away": 0.276
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.574,
-          "pYes": 0.574,
+          "confidence": 0.583,
+          "pYes": 0.583,
           "source": "dc"
         },
         "CARDS": {
@@ -91815,26 +91775,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.4409,
-          "draw": 0.285,
-          "away": 0.2741,
-          "over25": 0.5139,
-          "btts": 0.5628,
+          "home": 0.429,
+          "draw": 0.2801,
+          "away": 0.2909,
+          "over25": 0.5305,
+          "btts": 0.5771,
           "lambdaHome": 1.55,
-          "lambdaAway": 1.18,
+          "lambdaAway": 1.25,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.4515,
-          "draw": 0.2675,
-          "away": 0.281,
-          "over25": 0.4907,
-          "btts": 0.5099
+          "home": 0.4455,
+          "draw": 0.2651,
+          "away": 0.2894,
+          "over25": 0.499,
+          "btts": 0.5171
         },
         "data": {
-          "home": 0.4575,
-          "draw": 0.2826,
-          "away": 0.2598,
+          "home": 0.4458,
+          "draw": 0.2782,
+          "away": 0.2761,
           "source": "dc"
         },
         "marketLed": null,
@@ -100040,28 +100000,28 @@
       "match": "Al Fayha vs Neom SC",
       "tips": {
         "OU25": {
-          "confidence": 0.523,
+          "confidence": 0.506,
           "usedPlayerAttack": false,
           "expGoals": 2.45,
-          "pOver": 0.523,
+          "pOver": 0.506,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "2",
-          "confidence": 0.406,
+          "confidence": 0.407,
           "probs": {
-            "home": 0.3,
-            "draw": 0.294,
-            "away": 0.406
+            "home": 0.295,
+            "draw": 0.298,
+            "away": 0.407
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.567,
-          "pYes": 0.567,
+          "confidence": 0.554,
+          "pYes": 0.554,
           "source": "dc"
         },
         "CARDS": {
@@ -100117,26 +100077,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.2877,
-          "draw": 0.2925,
-          "away": 0.4198,
-          "over25": 0.493,
-          "btts": 0.55,
-          "lambdaHome": 1.18,
-          "lambdaAway": 1.47,
+          "home": 0.2825,
+          "draw": 0.2965,
+          "away": 0.421,
+          "over25": 0.4672,
+          "btts": 0.5281,
+          "lambdaHome": 1.12,
+          "lambdaAway": 1.42,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.3304,
-          "draw": 0.2662,
-          "away": 0.4034,
-          "over25": 0.4996,
-          "btts": 0.5369
+          "home": 0.3278,
+          "draw": 0.2682,
+          "away": 0.404,
+          "over25": 0.4866,
+          "btts": 0.5259
         },
         "data": {
-          "home": 0.3001,
-          "draw": 0.2938,
-          "away": 0.4061,
+          "home": 0.2948,
+          "draw": 0.2979,
+          "away": 0.4073,
           "source": "dc"
         },
         "marketLed": null,
@@ -100237,28 +100197,28 @@
       "match": "Al Kholood vs Al Ittihad",
       "tips": {
         "OU25": {
-          "confidence": 0.614,
+          "confidence": 0.621,
           "usedPlayerAttack": false,
           "expGoals": 2.75,
-          "pOver": 0.614,
+          "pOver": 0.621,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "2",
-          "confidence": 0.437,
+          "confidence": 0.458,
           "probs": {
-            "home": 0.307,
-            "draw": 0.257,
-            "away": 0.437
+            "home": 0.292,
+            "draw": 0.25,
+            "away": 0.458
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.63,
-          "pYes": 0.63,
+          "confidence": 0.632,
+          "pYes": 0.632,
           "source": "dc"
         },
         "CARDS": {
@@ -100314,26 +100274,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.2966,
-          "draw": 0.2555,
-          "away": 0.4479,
-          "over25": 0.6356,
-          "btts": 0.6567,
-          "lambdaHome": 1.46,
-          "lambdaAway": 1.82,
+          "home": 0.2819,
+          "draw": 0.249,
+          "away": 0.4691,
+          "over25": 0.6452,
+          "btts": 0.6594,
+          "lambdaHome": 1.44,
+          "lambdaAway": 1.89,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.3381,
-          "draw": 0.2434,
-          "away": 0.4186,
-          "over25": 0.6055,
-          "btts": 0.611
+          "home": 0.3307,
+          "draw": 0.2401,
+          "away": 0.4292,
+          "over25": 0.6103,
+          "btts": 0.6124
         },
         "data": {
-          "home": 0.3068,
-          "draw": 0.2566,
-          "away": 0.4366,
+          "home": 0.292,
+          "draw": 0.2503,
+          "away": 0.4577,
           "source": "dc"
         },
         "marketLed": null,
@@ -100434,28 +100394,28 @@
       "match": "Al Fateh vs Al Nassr",
       "tips": {
         "OU25": {
-          "confidence": 0.61,
+          "confidence": 0.612,
           "usedPlayerAttack": false,
           "expGoals": 2.54,
-          "pOver": 0.61,
+          "pOver": 0.612,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "2",
-          "confidence": 0.697,
+          "confidence": 0.695,
           "probs": {
-            "home": 0.109,
-            "draw": 0.195,
-            "away": 0.697
+            "home": 0.112,
+            "draw": 0.194,
+            "away": 0.695
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.555,
-          "pYes": 0.555,
+          "confidence": 0.557,
+          "pYes": 0.557,
           "source": "dc"
         },
         "CARDS": {
@@ -100511,26 +100471,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.1027,
-          "draw": 0.1906,
-          "away": 0.7067,
-          "over25": 0.6294,
-          "btts": 0.53,
-          "lambdaHome": 0.85,
+          "home": 0.1056,
+          "draw": 0.1899,
+          "away": 0.7045,
+          "over25": 0.6313,
+          "btts": 0.5337,
+          "lambdaHome": 0.86,
           "lambdaAway": 2.4,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.1635,
-          "draw": 0.213,
-          "away": 0.6235,
-          "over25": 0.5924,
-          "btts": 0.532
+          "home": 0.165,
+          "draw": 0.2126,
+          "away": 0.6224,
+          "over25": 0.5934,
+          "btts": 0.5338
         },
         "data": {
-          "home": 0.1086,
-          "draw": 0.1946,
-          "away": 0.6968,
+          "home": 0.1116,
+          "draw": 0.1939,
+          "away": 0.6945,
           "source": "dc"
         },
         "marketLed": null,
@@ -101028,28 +100988,28 @@
       "match": "Al Khaleej vs Al Taawoun",
       "tips": {
         "OU25": {
-          "confidence": 0.58,
+          "confidence": 0.581,
           "usedPlayerAttack": false,
           "expGoals": 2.1,
-          "pOver": 0.58,
+          "pOver": 0.581,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
-          "pick": "2",
-          "confidence": 0.374,
+          "pick": "1",
+          "confidence": 0.392,
           "probs": {
-            "home": 0.353,
-            "draw": 0.273,
-            "away": 0.374
+            "home": 0.392,
+            "draw": 0.27,
+            "away": 0.339
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.609,
-          "pYes": 0.609,
+          "confidence": 0.61,
+          "pYes": 0.61,
           "source": "dc"
         },
         "CARDS": {
@@ -101105,26 +101065,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.3309,
-          "draw": 0.2724,
-          "away": 0.3967,
-          "over25": 0.5816,
-          "btts": 0.6215,
-          "lambdaHome": 1.44,
-          "lambdaAway": 1.59,
+          "home": 0.3686,
+          "draw": 0.2702,
+          "away": 0.3612,
+          "over25": 0.5845,
+          "btts": 0.6239,
+          "lambdaHome": 1.53,
+          "lambdaAway": 1.51,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.3803,
-          "draw": 0.2619,
-          "away": 0.3578,
-          "over25": 0.5359,
-          "btts": 0.5555
+          "home": 0.3991,
+          "draw": 0.2608,
+          "away": 0.3401,
+          "over25": 0.5374,
+          "btts": 0.5567
         },
         "data": {
-          "home": 0.3533,
-          "draw": 0.2731,
-          "away": 0.3736,
+          "home": 0.3918,
+          "draw": 0.2697,
+          "away": 0.3385,
           "source": "dc"
         },
         "marketLed": null,
@@ -101225,28 +101185,28 @@
       "match": "Al Faisaly vs Al Hilal",
       "tips": {
         "OU25": {
-          "confidence": 0.639,
+          "confidence": 0.662,
           "usedPlayerAttack": false,
           "expGoals": 2.89,
-          "pOver": 0.639,
+          "pOver": 0.662,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "2",
-          "confidence": 0.755,
+          "confidence": 0.792,
           "probs": {
-            "home": 0.081,
-            "draw": 0.164,
-            "away": 0.755
+            "home": 0.066,
+            "draw": 0.142,
+            "away": 0.792
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.546,
-          "pYes": 0.546,
+          "confidence": 0.542,
+          "pYes": 0.542,
           "source": "dc"
         },
         "CARDS": {
@@ -101302,26 +101262,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.0747,
-          "draw": 0.1587,
-          "away": 0.7666,
-          "over25": 0.6727,
-          "btts": 0.5144,
-          "lambdaHome": 0.78,
-          "lambdaAway": 2.68,
+          "home": 0.061,
+          "draw": 0.1367,
+          "away": 0.8023,
+          "over25": 0.7072,
+          "btts": 0.5082,
+          "lambdaHome": 0.75,
+          "lambdaAway": 2.9,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.1565,
-          "draw": 0.1949,
-          "away": 0.6486,
-          "over25": 0.6342,
-          "btts": 0.545
+          "home": 0.1497,
+          "draw": 0.1839,
+          "away": 0.6664,
+          "over25": 0.6514,
+          "btts": 0.5419
         },
         "data": {
-          "home": 0.0809,
-          "draw": 0.1639,
-          "away": 0.7552,
+          "home": 0.0663,
+          "draw": 0.1416,
+          "away": 0.7922,
           "source": "dc"
         },
         "marketLed": null,
@@ -101422,28 +101382,28 @@
       "match": "Al Ahli vs Al Diriyah",
       "tips": {
         "OU25": {
-          "confidence": 0.652,
+          "confidence": 0.667,
           "usedPlayerAttack": false,
           "expGoals": 2.9,
-          "pOver": 0.652,
+          "pOver": 0.667,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "1",
-          "confidence": 0.626,
+          "confidence": 0.659,
           "probs": {
-            "home": 0.626,
-            "draw": 0.208,
-            "away": 0.166
+            "home": 0.659,
+            "draw": 0.193,
+            "away": 0.148
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.629,
-          "pYes": 0.629,
+          "confidence": 0.63,
+          "pYes": 0.63,
           "source": "dc"
         },
         "CARDS": {
@@ -101499,26 +101459,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.6031,
-          "draw": 0.2143,
-          "away": 0.1826,
-          "over25": 0.6926,
-          "btts": 0.6548,
-          "lambdaHome": 2.33,
-          "lambdaAway": 1.25,
+          "home": 0.637,
+          "draw": 0.1995,
+          "away": 0.1634,
+          "over25": 0.7138,
+          "btts": 0.6561,
+          "lambdaHome": 2.47,
+          "lambdaAway": 1.22,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.579,
-          "draw": 0.2227,
-          "away": 0.1983,
-          "over25": 0.6701,
-          "btts": 0.6061
+          "home": 0.596,
+          "draw": 0.2153,
+          "away": 0.1887,
+          "over25": 0.6807,
+          "btts": 0.6068
         },
         "data": {
-          "home": 0.626,
-          "draw": 0.2081,
-          "away": 0.1659,
+          "home": 0.659,
+          "draw": 0.1931,
+          "away": 0.148,
           "source": "dc"
         },
         "marketLed": null,
@@ -101619,28 +101579,28 @@
       "match": "Al Riyadh vs Al Ettifaq",
       "tips": {
         "OU25": {
-          "confidence": 0.531,
+          "confidence": 0.541,
           "usedPlayerAttack": false,
           "expGoals": 2.22,
-          "pOver": 0.531,
+          "pOver": 0.541,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "2",
-          "confidence": 0.397,
+          "confidence": 0.387,
           "probs": {
-            "home": 0.312,
-            "draw": 0.291,
-            "away": 0.397
+            "home": 0.328,
+            "draw": 0.285,
+            "away": 0.387
           },
           "source": "dc"
         },
         "BTTS": {
           "pick": "JA",
-          "confidence": 0.573,
-          "pYes": 0.573,
+          "confidence": 0.581,
+          "pYes": 0.581,
           "source": "dc"
         },
         "CARDS": {
@@ -101696,26 +101656,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.2953,
-          "draw": 0.2898,
-          "away": 0.4149,
-          "over25": 0.5056,
-          "btts": 0.5607,
-          "lambdaHome": 1.22,
-          "lambdaAway": 1.48,
+          "home": 0.3107,
+          "draw": 0.2843,
+          "away": 0.405,
+          "over25": 0.5219,
+          "btts": 0.5737,
+          "lambdaHome": 1.28,
+          "lambdaAway": 1.49,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.3382,
-          "draw": 0.263,
-          "away": 0.3988,
-          "over25": 0.4742,
-          "btts": 0.484
+          "home": 0.3459,
+          "draw": 0.2602,
+          "away": 0.3939,
+          "over25": 0.4823,
+          "btts": 0.4905
         },
         "data": {
-          "home": 0.312,
-          "draw": 0.2913,
-          "away": 0.3967,
+          "home": 0.3279,
+          "draw": 0.2854,
+          "away": 0.3868,
           "source": "dc"
         },
         "marketLed": null,
@@ -102042,30 +102002,28 @@
       "match": "Al Hazem vs Abha",
       "tips": {
         "OU25": {
-          "confidence": 0.59,
+          "confidence": 0.557,
           "usedPlayerAttack": false,
           "expGoals": 1.8,
-          "pOver": 0.41,
+          "pOver": 0.443,
           "usedXg": true,
           "pick": "UNDER 2.5",
           "source": "dc"
         },
         "1X2": {
-          "pick": "X",
-          "confidence": 0.342,
+          "pick": "1",
+          "confidence": 0.416,
           "probs": {
-            "home": 0.396,
-            "draw": 0.342,
+            "home": 0.416,
+            "draw": 0.323,
             "away": 0.262
           },
-          "source": "dc",
-          "drawRule": "nara",
-          "drawNote": "Kryss: X ligger inom 6 %-enheter från favoriten – där slår X lika ofta och betalar bättre (backtest)"
+          "source": "dc"
         },
         "BTTS": {
-          "pick": "NEJ",
-          "confidence": 0.513,
-          "pYes": 0.487,
+          "pick": "JA",
+          "confidence": 0.51,
+          "pYes": 0.51,
           "source": "dc"
         },
         "CARDS": {
@@ -102121,26 +102079,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.3766,
-          "draw": 0.3442,
-          "away": 0.2792,
-          "over25": 0.3233,
-          "btts": 0.4152,
-          "lambdaHome": 1.09,
-          "lambdaAway": 0.91,
+          "home": 0.3962,
+          "draw": 0.325,
+          "away": 0.2789,
+          "over25": 0.3713,
+          "btts": 0.4528,
+          "lambdaHome": 1.21,
+          "lambdaAway": 0.97,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.4168,
-          "draw": 0.3004,
-          "away": 0.2828,
-          "over25": 0.3773,
-          "btts": 0.415
+          "home": 0.4266,
+          "draw": 0.2907,
+          "away": 0.2826,
+          "over25": 0.4012,
+          "btts": 0.4338
         },
         "data": {
-          "home": 0.3956,
-          "draw": 0.342,
-          "away": 0.2624,
+          "home": 0.4157,
+          "draw": 0.3225,
+          "away": 0.2617,
           "source": "dc"
         },
         "marketLed": null,
@@ -103640,21 +103598,21 @@
       "match": "Al Qadsiah vs Al Shabab",
       "tips": {
         "OU25": {
-          "confidence": 0.701,
+          "confidence": 0.696,
           "usedPlayerAttack": false,
           "expGoals": 3.31,
-          "pOver": 0.701,
+          "pOver": 0.696,
           "usedXg": true,
           "pick": "OVER 2.5",
           "source": "dc"
         },
         "1X2": {
           "pick": "1",
-          "confidence": 0.661,
+          "confidence": 0.647,
           "probs": {
-            "home": 0.661,
-            "draw": 0.185,
-            "away": 0.154
+            "home": 0.647,
+            "draw": 0.189,
+            "away": 0.164
           },
           "source": "dc"
         },
@@ -103717,26 +103675,26 @@
         "oddsAt": null,
         "oddsSrc": null,
         "dc": {
-          "home": 0.6489,
-          "draw": 0.1885,
-          "away": 0.1626,
-          "over25": 0.7608,
-          "btts": 0.6934,
-          "lambdaHome": 2.66,
-          "lambdaAway": 1.33,
+          "home": 0.6347,
+          "draw": 0.1927,
+          "away": 0.1727,
+          "over25": 0.7543,
+          "btts": 0.6942,
+          "lambdaHome": 2.6,
+          "lambdaAway": 1.35,
           "knownTeams": true
         },
         "blended": {
-          "home": 0.5915,
-          "draw": 0.2098,
-          "away": 0.1987,
-          "over25": 0.6671,
-          "btts": 0.6648
+          "home": 0.5844,
+          "draw": 0.2119,
+          "away": 0.2037,
+          "over25": 0.6638,
+          "btts": 0.6652
         },
         "data": {
-          "home": 0.6607,
-          "draw": 0.1852,
-          "away": 0.1541,
+          "home": 0.6467,
+          "draw": 0.1894,
+          "away": 0.1638,
           "source": "dc"
         },
         "marketLed": null,
@@ -131562,6 +131520,564 @@
           "players": 23
         }
       }
+    },
+    {
+      "date": "2027-01-09",
+      "kickoffUtc": "2027-01-09T17:45:00.000Z",
+      "league": "ED",
+      "round": "Matchday 18",
+      "home": "Zwolle",
+      "away": "Utrecht",
+      "match": "Zwolle vs Utrecht",
+      "tips": {
+        "1X2": {
+          "pick": "2",
+          "confidence": 0.428,
+          "probs": {
+            "home": 0.302,
+            "draw": 0.27,
+            "away": 0.428
+          }
+        },
+        "BTTS": {
+          "pick": null,
+          "confidence": null,
+          "pYes": null
+        },
+        "OU25": {
+          "pick": null,
+          "confidence": null,
+          "pOver": null
+        },
+        "CARDS": {
+          "line": 3.5,
+          "pick": "UNDER 3.5",
+          "pOver": {
+            "3.5": 0.442,
+            "4.5": 0.271,
+            "5.5": 0.145
+          },
+          "confidence": 0.558,
+          "expCards": 3.33,
+          "lambdaHome": 1.5,
+          "lambdaAway": 1.84,
+          "leagueAvg": 3.46,
+          "dataTo": "2026-12-18",
+          "referee": null,
+          "dispersion": 11.6,
+          "pBoth": 0.7
+        },
+        "BOTH_CARDS": {
+          "pick": "JA",
+          "pYes": 0.7,
+          "confidence": 0.7
+        }
+      },
+      "tipScore": 0.428,
+      "marketOnly": true,
+      "dataSource": "dc",
+      "marketSource": "snitt av 1 bolag",
+      "note": "1X2 ur lagmodellen (Dixon-Coles) - inget eget modelltips for matchen, oddsen bara vardefacit",
+      "pro": {
+        "match": "Zwolle vs Utrecht",
+        "date": "2027-01-09",
+        "league": "ED",
+        "kickoffUtc": "2027-01-09T17:45:00.000Z",
+        "oddsAt": "2026-12-19T11:37:08.706Z",
+        "oddsSrc": "op",
+        "dc": {
+          "home": 0.2819,
+          "draw": 0.2678,
+          "away": 0.4503,
+          "over25": 0.5741,
+          "btts": 0.5982,
+          "lambdaHome": 1.3,
+          "lambdaAway": 1.69,
+          "knownTeams": true
+        },
+        "blended": {
+          "home": 0.292,
+          "draw": 0.2689,
+          "away": 0.4391,
+          "over25": 0.5741,
+          "btts": 0.5982
+        },
+        "data": {
+          "home": 0.3023,
+          "draw": 0.2702,
+          "away": 0.4275,
+          "source": "dc"
+        },
+        "marketLed": null,
+        "market": {
+          "fairSource": "OddsPortal-snitt",
+          "fairSourceOu": null,
+          "minEv": 0.08,
+          "booksCount": 1,
+          "myBooks": [
+            "OddsPortal (snitt)"
+          ],
+          "overround1x2": null,
+          "fair": {
+            "home": 0.2995,
+            "draw": 0.2772,
+            "away": 0.4232,
+            "over25": null,
+            "under25": null
+          },
+          "learned": {
+            "applied": [
+              "liga-kalibrering"
+            ],
+            "before": [
+              0.3105,
+              0.263,
+              0.4265
+            ],
+            "after": [
+              0.2995,
+              0.2772,
+              0.4232
+            ]
+          }
+        },
+        "valueBets": [],
+        "verdicts": {
+          "home": {
+            "market": "1X2",
+            "pick": "1",
+            "odds": 3.05,
+            "bookmaker": "OddsPortal (snitt)",
+            "p": 0.2995,
+            "ev": -0.0864,
+            "fairSource": "OddsPortal-snitt",
+            "minOdds": 3.61,
+            "value": false,
+            "riskReward": {
+              "stake": 500,
+              "win": 1025,
+              "ratio": 2.05,
+              "breakEven": 0.3279,
+              "edge": -0.0283,
+              "evSek": -43
+            }
+          },
+          "draw": {
+            "market": "1X2",
+            "pick": "X",
+            "odds": 3.6,
+            "bookmaker": "OddsPortal (snitt)",
+            "p": 0.2772,
+            "ev": -0.002,
+            "fairSource": "OddsPortal-snitt",
+            "minOdds": 3.9,
+            "value": false,
+            "riskReward": {
+              "stake": 500,
+              "win": 1300,
+              "ratio": 2.6,
+              "breakEven": 0.2778,
+              "edge": -0.0006,
+              "evSek": -1
+            },
+            "reason": "odds över 3,5 (skräll)"
+          },
+          "away": {
+            "market": "1X2",
+            "pick": "2",
+            "odds": 2.22,
+            "bookmaker": "OddsPortal (snitt)",
+            "p": 0.4232,
+            "ev": -0.0604,
+            "fairSource": "OddsPortal-snitt",
+            "minOdds": 2.56,
+            "value": false,
+            "riskReward": {
+              "stake": 500,
+              "win": 610,
+              "ratio": 1.22,
+              "breakEven": 0.4505,
+              "edge": -0.0272,
+              "evSek": -30
+            }
+          }
+        },
+        "odds": {
+          "home": 3.05,
+          "draw": 3.6,
+          "away": 2.22,
+          "over25": null,
+          "under25": null
+        },
+        "oddsBooks": {
+          "home": "OddsPortal (snitt)",
+          "draw": "OddsPortal (snitt)",
+          "away": "OddsPortal (snitt)",
+          "over25": null,
+          "under25": null
+        },
+        "rest": {
+          "home": {
+            "lastMatch": "2026-12-20",
+            "restDays": 20,
+            "matches7d": 0,
+            "matches14d": 0,
+            "congested": false
+          },
+          "away": {
+            "lastMatch": "2026-12-19",
+            "restDays": 21,
+            "matches7d": 0,
+            "matches14d": 0,
+            "congested": false
+          }
+        },
+        "availability": {
+          "alpha": 0,
+          "home": {
+            "source": "ingen spelardata",
+            "attackFactor": 1,
+            "missingShare": 0,
+            "players": []
+          },
+          "away": {
+            "source": "ingen spelardata",
+            "attackFactor": 1,
+            "missingShare": 0,
+            "players": []
+          }
+        }
+      },
+      "referee": null,
+      "keyAbsences": {
+        "lastMatch": {
+          "home": "2026-12-12",
+          "away": "2026-12-12"
+        },
+        "home": [],
+        "away": []
+      },
+      "teamElo": {
+        "home": {
+          "elo": 1468,
+          "rank": 14,
+          "country": "NED"
+        },
+        "away": {
+          "elo": 1584,
+          "rank": 7,
+          "country": "NED"
+        }
+      },
+      "squadValue": {
+        "home": {
+          "value": 24903693,
+          "players": 24
+        },
+        "away": {
+          "value": 46837284,
+          "players": 30
+        }
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "kickoffUtc": "2027-01-09T19:00:00.000Z",
+      "league": "ED",
+      "round": "Matchday 18",
+      "home": "Willem II",
+      "away": "Ajax",
+      "match": "Willem II vs Ajax",
+      "tips": {
+        "1X2": {
+          "pick": "2",
+          "confidence": 0.677,
+          "probs": {
+            "home": 0.117,
+            "draw": 0.206,
+            "away": 0.677
+          }
+        },
+        "BTTS": {
+          "pick": null,
+          "confidence": null,
+          "pYes": null
+        },
+        "OU25": {
+          "pick": null,
+          "confidence": null,
+          "pOver": null
+        },
+        "CARDS": {
+          "line": 3.5,
+          "pick": "UNDER 3.5",
+          "pOver": {
+            "3.5": 0.424,
+            "4.5": 0.255,
+            "5.5": 0.133
+          },
+          "confidence": 0.576,
+          "expCards": 3.24,
+          "lambdaHome": 1.56,
+          "lambdaAway": 1.67,
+          "leagueAvg": 3.46,
+          "dataTo": "2026-12-18",
+          "referee": null,
+          "dispersion": 11.6,
+          "pBoth": 0.69
+        },
+        "BOTH_CARDS": {
+          "pick": "JA",
+          "pYes": 0.69,
+          "confidence": 0.69
+        }
+      },
+      "tipScore": 0.677,
+      "marketOnly": true,
+      "dataSource": "dc",
+      "marketSource": "snitt av 1 bolag",
+      "note": "1X2 ur lagmodellen (Dixon-Coles) - inget eget modelltips for matchen, oddsen bara vardefacit",
+      "pro": {
+        "match": "Willem II vs Ajax",
+        "date": "2027-01-09",
+        "league": "ED",
+        "kickoffUtc": "2027-01-09T19:00:00.000Z",
+        "oddsAt": "2026-12-19T11:37:08.706Z",
+        "oddsSrc": "op",
+        "dc": {
+          "home": 0.1119,
+          "draw": 0.2032,
+          "away": 0.6849,
+          "over25": 0.5879,
+          "btts": 0.4972,
+          "lambdaHome": 0.8,
+          "lambdaAway": 2.25,
+          "knownTeams": true
+        },
+        "blended": {
+          "home": 0.1144,
+          "draw": 0.2046,
+          "away": 0.681,
+          "over25": 0.5879,
+          "btts": 0.4972
+        },
+        "data": {
+          "home": 0.1168,
+          "draw": 0.2064,
+          "away": 0.6768,
+          "source": "dc"
+        },
+        "marketLed": null,
+        "market": {
+          "fairSource": "OddsPortal-snitt",
+          "fairSourceOu": null,
+          "minEv": 0.08,
+          "booksCount": 1,
+          "myBooks": [
+            "OddsPortal (snitt)"
+          ],
+          "overround1x2": null,
+          "fair": {
+            "home": 0.0576,
+            "draw": 0.135,
+            "away": 0.8074,
+            "over25": null,
+            "under25": null
+          },
+          "learned": {
+            "applied": [
+              "liga-kalibrering"
+            ],
+            "before": [
+              0.0661,
+              0.135,
+              0.7989
+            ],
+            "after": [
+              0.0576,
+              0.135,
+              0.8074
+            ]
+          }
+        },
+        "valueBets": [],
+        "verdicts": {
+          "home": {
+            "market": "1X2",
+            "pick": "1",
+            "odds": 14.5,
+            "bookmaker": "OddsPortal (snitt)",
+            "p": 0.0576,
+            "ev": -0.1641,
+            "fairSource": "OddsPortal-snitt",
+            "minOdds": 18.74,
+            "value": false,
+            "riskReward": {
+              "stake": 500,
+              "win": 6750,
+              "ratio": 13.5,
+              "breakEven": 0.069,
+              "edge": -0.0113,
+              "evSek": -82
+            },
+            "reason": "odds över 3,5 (skräll)"
+          },
+          "draw": {
+            "market": "1X2",
+            "pick": "X",
+            "odds": 7.1,
+            "bookmaker": "OddsPortal (snitt)",
+            "p": 0.135,
+            "ev": -0.0416,
+            "fairSource": "OddsPortal-snitt",
+            "minOdds": 8.01,
+            "value": false,
+            "riskReward": {
+              "stake": 500,
+              "win": 3050,
+              "ratio": 6.1,
+              "breakEven": 0.1408,
+              "edge": -0.0059,
+              "evSek": -21
+            },
+            "reason": "odds över 3,5 (skräll)"
+          },
+          "away": {
+            "market": "1X2",
+            "pick": "2",
+            "odds": 1.2,
+            "bookmaker": "OddsPortal (snitt)",
+            "p": 0.8074,
+            "ev": -0.0312,
+            "fairSource": "OddsPortal-snitt",
+            "minOdds": 1.34,
+            "value": false,
+            "riskReward": {
+              "stake": 500,
+              "win": 100,
+              "ratio": 0.2,
+              "breakEven": 0.8333,
+              "edge": -0.026,
+              "evSek": -16
+            }
+          }
+        },
+        "odds": {
+          "home": 14.5,
+          "draw": 7.1,
+          "away": 1.2,
+          "over25": null,
+          "under25": null
+        },
+        "oddsBooks": {
+          "home": "OddsPortal (snitt)",
+          "draw": "OddsPortal (snitt)",
+          "away": "OddsPortal (snitt)",
+          "over25": null,
+          "under25": null
+        },
+        "rest": {
+          "home": {
+            "lastMatch": "2026-12-13",
+            "restDays": 27,
+            "matches7d": 0,
+            "matches14d": 0,
+            "congested": false
+          },
+          "away": {
+            "lastMatch": "2026-12-20",
+            "restDays": 20,
+            "matches7d": 0,
+            "matches14d": 0,
+            "congested": false
+          }
+        },
+        "availability": {
+          "alpha": 0,
+          "home": {
+            "source": "ingen spelardata",
+            "attackFactor": 1,
+            "missingShare": 0,
+            "players": []
+          },
+          "away": {
+            "source": "ingen spelardata",
+            "attackFactor": 1,
+            "missingShare": 0,
+            "players": []
+          }
+        }
+      },
+      "referee": null,
+      "keyAbsences": {
+        "lastMatch": {
+          "home": "2026-12-18",
+          "away": "2026-12-13"
+        },
+        "home": [],
+        "away": [
+          {
+            "id": 1617161,
+            "name": "Jorthy Mokio",
+            "starts": 5,
+            "of": 8,
+            "status": "injured",
+            "pStart": null,
+            "share": 0.06,
+            "goals": 3,
+            "assists": 2,
+            "lastMin": 0,
+            "injury": {
+              "name": null,
+              "expectedReturn": "Late April 2027",
+              "source": "FotMob"
+            }
+          },
+          {
+            "id": 798062,
+            "name": "Owen Wijndal",
+            "starts": 5,
+            "of": 8,
+            "status": "injured",
+            "pStart": null,
+            "share": 0.03,
+            "goals": 0,
+            "assists": 1,
+            "lastMin": 0,
+            "injury": {
+              "name": null,
+              "expectedReturn": "Out for season",
+              "source": "FotMob"
+            }
+          }
+        ]
+      },
+      "keyNotes": [
+        "Ajax: Jorthy Mokio (3 mål, 2 assist, 6 % av anfallet) skadad, åter Late April 2027 (FotMob)",
+        "Ajax: Owen Wijndal (1 assist) skadad, åter Out for season (FotMob)"
+      ],
+      "teamElo": {
+        "home": {
+          "elo": 1393,
+          "rank": 22,
+          "country": "NED"
+        },
+        "away": {
+          "elo": 1702,
+          "rank": 3,
+          "country": "NED"
+        }
+      },
+      "squadValue": {
+        "home": {
+          "value": 22379347,
+          "players": 29
+        },
+        "away": {
+          "value": 200283338,
+          "players": 27
+        }
+      }
     }
   ],
   "edgeBoards": {
@@ -132438,7 +132954,7 @@
     "source": "the-odds-api.com v4"
   },
   "proMeta": {
-    "updatedAt": "2026-12-19T17:41:25.976Z",
+    "updatedAt": "2026-12-19T19:09:03.731Z",
     "config": {
       "dcWeight": 0.5,
       "dcWeight1x2": 1,
@@ -132513,7 +133029,7 @@
       },
       "AR": {
         "trainMatches": 1328,
-        "homeAdvantage": 1.251,
+        "homeAdvantage": 1.244,
         "rho": -0.08,
         "params": {
           "xi": 0.0025,
@@ -132530,7 +133046,7 @@
       },
       "MLS": {
         "trainMatches": 1306,
-        "homeAdvantage": 1.26,
+        "homeAdvantage": 1.256,
         "rho": 0.01,
         "params": {
           "xi": 0.004,
@@ -132581,7 +133097,7 @@
       },
       "NO": {
         "trainMatches": 623,
-        "homeAdvantage": 1.259,
+        "homeAdvantage": 1.268,
         "rho": 0.01,
         "params": {
           "xi": 0.004,
@@ -132632,7 +133148,7 @@
       },
       "EK": {
         "trainMatches": 774,
-        "homeAdvantage": 1.188,
+        "homeAdvantage": 1.196,
         "rho": -0.07,
         "params": {
           "xi": 0.0015,
@@ -132649,7 +133165,7 @@
       },
       "DK": {
         "trainMatches": 486,
-        "homeAdvantage": 1.191,
+        "homeAdvantage": 1.193,
         "rho": -0.14,
         "params": {
           "xi": 0.0025,
@@ -132952,7 +133468,7 @@
       },
       "COL": {
         "trainMatches": 865,
-        "homeAdvantage": 1.33,
+        "homeAdvantage": 1.335,
         "rho": -0.06,
         "params": {
           "xi": 0.0025,
@@ -132986,7 +133502,7 @@
       },
       "KR": {
         "trainMatches": 456,
-        "homeAdvantage": 1.08,
+        "homeAdvantage": 1.063,
         "rho": -0.12,
         "params": {
           "xi": 0.004,
@@ -133139,8 +133655,8 @@
       },
       "SAU": {
         "trainMatches": 439,
-        "homeAdvantage": 1.102,
-        "rho": -0.14,
+        "homeAdvantage": 1.113,
+        "rho": -0.13,
         "params": {
           "xi": 0.004,
           "shrink": 2,
@@ -133523,10 +134039,10 @@
       },
       "NO": {
         "n": 480,
-        "rpsDc": 0.2009,
+        "rpsDc": 0.201,
         "rpsPinnacleClose": 0.1933,
         "rpsSharpClose": 0.1936,
-        "rpsDcOnSharp": 0.2022,
+        "rpsDcOnSharp": 0.2023,
         "sharpCloseSources": {
           "pinnacle": 206,
           "betfair": 248
@@ -133707,7 +134223,7 @@
         },
         "brierOuDc": null,
         "brierOuPinnacleClose": null,
-        "brierBttsDc": 0.2403,
+        "brierBttsDc": 0.2404,
         "bets": {
           "n": 0,
           "profit": 0,
@@ -135205,7 +135721,7 @@
       },
       "SAU": {
         "n": 385,
-        "rpsDc": 0.1768,
+        "rpsDc": 0.1767,
         "rpsPinnacleClose": null,
         "rpsSharpClose": null,
         "rpsDcOnSharp": null,
@@ -135387,7 +135903,7 @@
       "MLS": {
         "vsOpening": {
           "n": 88,
-          "logLossDc": 0.9816,
+          "logLossDc": 0.9814,
           "logLossMarket": 0.9587,
           "bestW": 0,
           "testMarket": 0.8995,
@@ -135444,16 +135960,16 @@
       "NO": {
         "vsOpening": {
           "n": 60,
-          "logLossDc": 0.9159,
+          "logLossDc": 0.9186,
           "logLossMarket": 0.9004,
           "bestW": 0.5,
           "testMarket": 0.7954,
-          "testBlend": 0.8122,
+          "testBlend": 0.8146,
           "modelAddsInfo": false
         },
         "vsClosing": {
           "n": 480,
-          "logLossDc": 0.942,
+          "logLossDc": 0.9424,
           "logLossMarket": 0.9176,
           "bestW": 0,
           "testMarket": 0.9248,
@@ -135501,16 +136017,16 @@
       "EK": {
         "vsOpening": {
           "n": 70,
-          "logLossDc": 1.0041,
+          "logLossDc": 1.0037,
           "logLossMarket": 0.9952,
           "bestW": 0.5,
           "testMarket": 1.0351,
-          "testBlend": 1.0422,
+          "testBlend": 1.0419,
           "modelAddsInfo": false
         },
         "vsClosing": {
           "n": 468,
-          "logLossDc": 1.0552,
+          "logLossDc": 1.0551,
           "logLossMarket": 1.0433,
           "bestW": 0.1,
           "testMarket": 1.0103,

@@ -297916,8 +297916,170 @@
           }
         }
       ]
+    },
+    "2027-01-09|ED|Zwolle|Utrecht": {
+      "league": "ED",
+      "date": "2027-01-09",
+      "match": "Zwolle vs Utrecht",
+      "kickoffUtc": "2027-01-09T17:45:00.000Z",
+      "first": {
+        "at": "2026-12-19T19:09:03.772Z",
+        "odds": {
+          "home": 3.05,
+          "draw": 3.6,
+          "away": 2.22,
+          "over25": null,
+          "under25": null
+        },
+        "books": {
+          "home": "OddsPortal (snitt)",
+          "draw": "OddsPortal (snitt)",
+          "away": "OddsPortal (snitt)",
+          "over25": null,
+          "under25": null
+        },
+        "fair": {
+          "home": 0.2995,
+          "draw": 0.2772,
+          "away": 0.4232,
+          "over25": null,
+          "under25": null
+        },
+        "fairSource": "OddsPortal-snitt",
+        "fairSourceOu": null,
+        "oddsAt": "2026-12-19T11:37:08.706Z"
+      },
+      "last": {
+        "at": "2026-12-19T19:09:03.772Z",
+        "odds": {
+          "home": 3.05,
+          "draw": 3.6,
+          "away": 2.22,
+          "over25": null,
+          "under25": null
+        },
+        "books": {
+          "home": "OddsPortal (snitt)",
+          "draw": "OddsPortal (snitt)",
+          "away": "OddsPortal (snitt)",
+          "over25": null,
+          "under25": null
+        },
+        "fair": {
+          "home": 0.2995,
+          "draw": 0.2772,
+          "away": 0.4232,
+          "over25": null,
+          "under25": null
+        },
+        "fairSource": "OddsPortal-snitt",
+        "fairSourceOu": null,
+        "oddsAt": "2026-12-19T11:37:08.706Z"
+      },
+      "snapshots": 1,
+      "points": [
+        {
+          "at": "2026-12-19T11:37:08.706Z",
+          "src": "op",
+          "odds": {
+            "home": 3.05,
+            "draw": 3.6,
+            "away": 2.22,
+            "over25": null,
+            "under25": null
+          },
+          "fair": {
+            "home": 0.2995,
+            "draw": 0.2772,
+            "away": 0.4232,
+            "over25": null,
+            "under25": null
+          }
+        }
+      ]
+    },
+    "2027-01-09|ED|Willem II|Ajax": {
+      "league": "ED",
+      "date": "2027-01-09",
+      "match": "Willem II vs Ajax",
+      "kickoffUtc": "2027-01-09T19:00:00.000Z",
+      "first": {
+        "at": "2026-12-19T19:09:03.772Z",
+        "odds": {
+          "home": 14.5,
+          "draw": 7.1,
+          "away": 1.2,
+          "over25": null,
+          "under25": null
+        },
+        "books": {
+          "home": "OddsPortal (snitt)",
+          "draw": "OddsPortal (snitt)",
+          "away": "OddsPortal (snitt)",
+          "over25": null,
+          "under25": null
+        },
+        "fair": {
+          "home": 0.0576,
+          "draw": 0.135,
+          "away": 0.8074,
+          "over25": null,
+          "under25": null
+        },
+        "fairSource": "OddsPortal-snitt",
+        "fairSourceOu": null,
+        "oddsAt": "2026-12-19T11:37:08.706Z"
+      },
+      "last": {
+        "at": "2026-12-19T19:09:03.772Z",
+        "odds": {
+          "home": 14.5,
+          "draw": 7.1,
+          "away": 1.2,
+          "over25": null,
+          "under25": null
+        },
+        "books": {
+          "home": "OddsPortal (snitt)",
+          "draw": "OddsPortal (snitt)",
+          "away": "OddsPortal (snitt)",
+          "over25": null,
+          "under25": null
+        },
+        "fair": {
+          "home": 0.0576,
+          "draw": 0.135,
+          "away": 0.8074,
+          "over25": null,
+          "under25": null
+        },
+        "fairSource": "OddsPortal-snitt",
+        "fairSourceOu": null,
+        "oddsAt": "2026-12-19T11:37:08.706Z"
+      },
+      "snapshots": 1,
+      "points": [
+        {
+          "at": "2026-12-19T11:37:08.706Z",
+          "src": "op",
+          "odds": {
+            "home": 14.5,
+            "draw": 7.1,
+            "away": 1.2,
+            "over25": null,
+            "under25": null
+          },
+          "fair": {
+            "home": 0.0576,
+            "draw": 0.135,
+            "away": 0.8074,
+            "over25": null,
+            "under25": null
+          }
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-19T17:41:26.019Z",
+  "updatedAt": "2026-12-19T19:09:03.772Z",
   "note": "first = forsta sedda odds, last = senaste fore avspark (proxy for stangning dar closing saknas). Nyckel: datum|liga|hemma|borta."
 }

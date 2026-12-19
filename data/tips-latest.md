@@ -1,6 +1,6 @@
 # Betting-tips (1X2 / BTTS / O-U 2.5)
 
-Uppdaterad: 2026-12-19T18:40:50.6027809+01:00
+Uppdaterad: 2026-12-19T20:08:29.0815730+01:00
 
 ## Modelltraffsakerhet (2026/27, rolling backtest)
 - **1X2:** 48.3% (3345/6928)
@@ -119,7 +119,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-19 Empoli vs Sampdoria (SB) | O/U 2.5 | UNDER 2.5 | 1.51 | Ej varde | 1.74 | 500 kr -> +255 kr (1:0.51, EV -43 kr) | 60.6% / 66.2% | - |
 | 2026-12-19 Ascoli vs Modena (SB) | 1X2 | 2 | 2.2 | Ej varde | 2.37 | 500 kr -> +600 kr (1:1.2, EV -21 kr) | 43.5% / 45.5% | - |
 | 2026-12-19 Ascoli vs Modena (SB) | O/U 2.5 | UNDER 2.5 | 1.97 | Ej varde | 2.05 | 500 kr -> +485 kr (1:0.97, EV -5 kr) | 50.3% / 50.8% | - |
-| 2026-12-19 Schalke 04 vs M'gladbach (BL) | 1X2 | 1 | 2.2 | Ej varde | 2.39 | 500 kr -> +600 kr (1:1.2, EV -25 kr) | 43.2% / 45.5% | - |
+| 2026-12-19 Schalke 04 vs M'gladbach (BL) | 1X2 | 1 | 2.2 | Ej varde | 2.34 | 500 kr -> +600 kr (1:1.2, EV -15 kr) | 44.0% / 45.5% | - |
 | 2026-12-19 Schalke 04 vs M'gladbach (BL) | O/U 2.5 | OVER 2.5 | 1.63 | Ej varde | 1.79 | 500 kr -> +315 kr (1:0.63, EV -20 kr) | 58.9% / 61.4% | - |
 | 2026-12-19 Alverca vs Gil Vicente (PT) | 1X2 | 1 | 2.35 | Ej varde | 2.57 | 500 kr -> +675 kr (1:1.35, EV -27 kr) | 40.2% / 42.5% | - |
 | 2026-12-19 Alverca vs Gil Vicente (PT) | O/U 2.5 | UNDER 2.5 | 1.7 | Ej varde | 1.86 | 500 kr -> +350 kr (1:0.7, EV -20 kr) | 56.5% / 58.8% | - |
@@ -213,7 +213,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-20 Cambuur vs Groningen (ED) | O/U 2.5 | OVER 2.5 | 1.43 | Ej varde | 1.64 | 500 kr -> +215 kr (1:0.43, EV -29 kr) | 65.9% / 69.9% | - |
 | 2026-12-20 Getafe vs Levante (LL) | 1X2 | 1 | 2.5 | Ej varde | 2.67 | 500 kr -> +750 kr (1:1.5, EV -17 kr) | 38.6% / 40.0% | - |
 | 2026-12-20 Getafe vs Levante (LL) | O/U 2.5 | UNDER 2.5 | 1.63 | Ej varde | 1.82 | 500 kr -> +315 kr (1:0.63, EV -30 kr) | 57.7% / 61.4% | - |
-| 2026-12-20 PSV Eindhoven vs Zwolle (ED) | 1X2 | 1 | 1.08 | Ej varde | 1.23 | 500 kr -> +40 kr (1:0.08, EV -36 kr) | 85.9% / 92.6% | - |
+| 2026-12-20 PSV Eindhoven vs Zwolle (ED) | 1X2 | 1 | 1.08 | Ej varde | 1.24 | 500 kr -> +40 kr (1:0.08, EV -40 kr) | 85.1% / 92.6% | - |
 | 2026-12-20 PSV Eindhoven vs Zwolle (ED) | O/U 2.5 | OVER 2.5 | 1.16 | Ej varde | 1.34 | 500 kr -> +80 kr (1:0.16, EV -32 kr) | 80.7% / 86.2% | - |
 | 2026-12-20 Go Ahead Eagles vs Ajax (ED) | 1X2 | 2 | 1.68 | Ej varde | 1.84 | 500 kr -> +340 kr (1:0.68, EV -19 kr) | 57.3% / 59.5% | - |
 | 2026-12-20 Go Ahead Eagles vs Ajax (ED) | O/U 2.5 | OVER 2.5 | 1.32 | Ej varde | 1.52 | 500 kr -> +160 kr (1:0.32, EV -31 kr) | 71.1% / 75.8% | - |
@@ -259,7 +259,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-20 Aberdeen vs Celtic (SC) | O/U 2.5 | OVER 2.5 | 1.44 | Ej varde | 1.66 | 500 kr -> +220 kr (1:0.44, EV -29 kr) | 65.4% / 69.4% | - |
 | 2026-12-20 Rangers vs Hearts (SC) | 1X2 | 1 | 1.57 | Ej varde | 1.72 | 500 kr -> +285 kr (1:0.57, EV -29 kr) | 60.0% / 63.7% | - |
 | 2026-12-20 Rangers vs Hearts (SC) | O/U 2.5 | OVER 2.5 | 1.5 | Ej varde | 1.74 | 500 kr -> +250 kr (1:0.5, EV -33 kr) | 62.3% / 66.7% | - |
-| 2026-12-20 Estrela vs Maritimo (PT) | 1X2 | 1 | 1.98 | Ej varde | 2.1 | 500 kr -> +490 kr (1:0.98, EV -14 kr) | 49.1% / 50.5% | - |
+| 2026-12-20 Estrela vs Maritimo (PT) | 1X2 | 1 | 1.98 | Ej varde | 2.17 | 500 kr -> +490 kr (1:0.98, EV -30 kr) | 47.5% / 50.5% | - |
 | 2026-12-20 Estrela vs Maritimo (PT) | O/U 2.5 | UNDER 2.5 | 1.82 | Ej varde | 2.03 | 500 kr -> +410 kr (1:0.82, EV -37 kr) | 50.9% / 54.9% | - |
 | 2026-12-20 Nacional vs Moreirense (PT) | 1X2 | 1 | 2.5 | Ej varde | 2.75 | 500 kr -> +750 kr (1:1.5, EV -30 kr) | 37.6% / 40.0% | - |
 | 2026-12-20 Nacional vs Moreirense (PT) | O/U 2.5 | UNDER 2.5 | 1.57 | Ej varde | 1.76 | 500 kr -> +285 kr (1:0.57, EV -31 kr) | 59.7% / 63.7% | - |
@@ -581,7 +581,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2027-01-08 Perth Glory FC vs Macarthur FC (AUS) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2027-01-08 Central Coast Mariners FC vs Western Sydney Wanderers FC (AUS) | 1X2 | 2 | - | Inga odds | - | - | - | - |
 | 2027-01-08 Central Coast Mariners FC vs Western Sydney Wanderers FC (AUS) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2027-01-08 Al Khaleej vs Al Taawoun (SAU) | 1X2 | 2 | - | Inga odds | - | - | - | - |
+| 2027-01-08 Al Khaleej vs Al Taawoun (SAU) | 1X2 | 1 | - | Inga odds | - | - | - | - |
 | 2027-01-08 Al Khaleej vs Al Taawoun (SAU) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2027-01-08 Al Faisaly vs Al Hilal (SAU) | 1X2 | 2 | - | Inga odds | - | - | - | - |
 | 2027-01-08 Al Faisaly vs Al Hilal (SAU) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
@@ -591,7 +591,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2027-01-09 Al Riyadh vs Al Ettifaq (SAU) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2027-01-09 Newcastle Jets vs Auckland FC (AUS) | 1X2 | 1 | - | Inga odds | - | - | - | - |
 | 2027-01-09 Newcastle Jets vs Auckland FC (AUS) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2027-01-09 Al Hazem vs Abha (SAU) | 1X2 | X | - | Inga odds | - | - | - | - |
+| 2027-01-09 Al Hazem vs Abha (SAU) | 1X2 | 1 | - | Inga odds | - | - | - | - |
 | 2027-01-09 Al Hazem vs Abha (SAU) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
 | 2027-01-09 Notts County vs Leyton Orient (EL1) | 1X2 | 1 | - | Inga odds | - | - | - | - |
 | 2027-01-09 Notts County vs Leyton Orient (EL1) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
@@ -785,6 +785,10 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2027-01-08 Twente vs For Sittard (ED) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
 | 2027-01-09 Sparta Rotterdam vs Excelsior (ED) | 1X2 | 1 | 2.38 | Ej varde | 2.76 | 500 kr -> +690 kr (1:1.38, EV -33 kr) | 39.2% / 42.0% | - |
 | 2027-01-09 Sparta Rotterdam vs Excelsior (ED) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2027-01-09 Zwolle vs Utrecht (ED) | 1X2 | 2 | 2.22 | Ej varde | 2.56 | 500 kr -> +610 kr (1:1.22, EV -30 kr) | 42.3% / 45.1% | - |
+| 2027-01-09 Zwolle vs Utrecht (ED) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2027-01-09 Willem II vs Ajax (ED) | 1X2 | 2 | 1.2 | Ej varde | 1.34 | 500 kr -> +100 kr (1:0.2, EV -16 kr) | 80.7% / 83.3% | - |
+| 2027-01-09 Willem II vs Ajax (ED) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
 
 Varde = forvantad avkastning >= 3 % till dagens odds. BTTS saknar odds.
 
@@ -802,7 +806,7 @@ Facit = Pinnacles odds utan marginal. Pris = basta odds hos unibet_se, leovegas_
 | MLS | 1077 | 0.2169 | 0.212 | - | - | - | - (0) |
 | JP1 | 569 | 0.2164 | 0.212 | - | - | - | - (0) |
 | AS | 480 | 0.2162 | 0.2126 | - | - | - | - (0) |
-| NO | 480 | 0.2022 | 0.1936 | - | - | - | - (0) |
+| NO | 480 | 0.2023 | 0.1936 | - | - | - | - (0) |
 | BR | 760 | 0.2013 | 0.1956 | - | - | - | - (0) |
 | MX | 503 | 0.2098 | 0.2039 | - | - | - | - (0) |
 | EK | 468 | 0.2237 | 0.2202 | - | - | - | - (0) |
@@ -831,7 +835,7 @@ Facit = Pinnacles odds utan marginal. Pris = basta odds hos unibet_se, leovegas_
 | CAN | 183 | 0.2016 | - | - | - | - | - (0) |
 | CZ | 359 | 0.2146 | - | - | - | - | - (0) |
 | HR | 222 | 0.2091 | - | - | - | - | - (0) |
-| SAU | 385 | 0.1768 | - | - | - | - | - (0) |
+| SAU | 385 | 0.1767 | - | - | - | - | - (0) |
 | AUS | 151 | 0.235 | - | - | - | - | - (0) |
 
 Spel = EV >= 0.03. Lagre RPS/Brier = battre. Positiv CLV = slog stangningsoddset. Detaljer: data/reports/pro-evaluation.json
