@@ -257,6 +257,10 @@ test('Stryktipset: hänglås per match – låst går inte att ändra, Generera 
   // Låst fördelning är bara läsbar: inga knappar eller rutor (2026-12-12)
   await expect(r3.locator('.sb-defall.is-locked')).toHaveCount(1);
   await expect(r3.locator('.sb-defall button, .sb-defall input')).toHaveCount(0);
+  // Låst: stapeln är grå, inte grön/blå (användaren 2026-12-19)
+  const farger = await r3.locator('.sb-defall-seg').evaluateAll((els) => els.map((el) => getComputedStyle(el).backgroundColor));
+  expect(farger.length).toBeGreaterThanOrEqual(1);
+  for (const f of farger) expect(f).toMatch(/^color\(srgb/); // gråblandningen, inte de rena färgerna
 
   // Låsa upp: går att ändra igen
   await r3.locator('.sb-seal').click();
