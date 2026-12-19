@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T10:11:11.454Z",
+  "fetchedAt": "2026-12-19T11:24:58.068Z",
   "source": "https://bolldata.se",
   "note": "Crawl-delay 100 s respekterad",
   "pages": {
@@ -4964,8 +4964,8 @@
             "team": "Hammarby",
             "values": {
               "SM": 30,
-              "FP": 5430,
-              "LFP": 4203,
+              "FP": 5431,
+              "LFP": 4206,
               "LFP%": 77.4
             }
           },
@@ -5085,9 +5085,9 @@
             "team": "Västerås SK",
             "values": {
               "SM": 30,
-              "FP": 4474,
-              "LFP": 3107,
-              "LFP%": 69.4
+              "FP": 4472,
+              "LFP": 3108,
+              "LFP%": 69.5
             }
           },
           {
@@ -6183,9 +6183,9 @@
             "values": {
               "SM": 30,
               "AMB": 56,
-              "PL": 714,
+              "PL": 715,
               "AMB/90": 1.87,
-              "PL/90": 23.8
+              "PL/90": 23.83
             }
           },
           {
@@ -6351,9 +6351,9 @@
             "values": {
               "SM": 30,
               "AMB": 48,
-              "PL": 354,
+              "PL": 355,
               "AMB/90": 1.6,
-              "PL/90": 11.8
+              "PL/90": 11.83
             }
           },
           {
@@ -6652,13 +6652,13 @@
             "team": "Hammarby",
             "values": {
               "SM": 30,
-              "OD": 2070,
+              "OD": 2083,
               "VOD%": 53.3,
-              "DD": 1739,
+              "DD": 1753,
               "VDD%": 19.8,
-              "LD": 708,
-              "VLD%": 52.7,
-              "VD%": 41.5
+              "LD": 713,
+              "VLD%": 52.6,
+              "VD%": 41.4
             }
           },
           {
@@ -6742,11 +6742,11 @@
             "team": "Västerås SK",
             "values": {
               "SM": 30,
-              "OD": 1633,
+              "OD": 1647,
               "VOD%": 45.5,
-              "DD": 1793,
-              "VDD%": 20.9,
-              "LD": 1080,
+              "DD": 1806,
+              "VDD%": 20.7,
+              "LD": 1085,
               "VLD%": 50,
               "VD%": 37.8
             }
@@ -6931,8 +6931,8 @@
             "team": "Degerfors",
             "values": {
               "SM": 30,
-              "ÅE": 2706,
-              "ÅE/M": 90.2
+              "ÅE": 2705,
+              "ÅE/M": 90.17
             }
           },
           {
@@ -6941,8 +6941,8 @@
             "team": "Västerås SK",
             "values": {
               "SM": 30,
-              "ÅE": 2682,
-              "ÅE/M": 89.4
+              "ÅE": 2683,
+              "ÅE/M": 89.43
             }
           },
           {
@@ -6971,8 +6971,8 @@
             "team": "Hammarby",
             "values": {
               "SM": 30,
-              "ÅE": 2624,
-              "ÅE/M": 87.47
+              "ÅE": 2626,
+              "ÅE/M": 87.53
             }
           },
           {
@@ -8751,8 +8751,8 @@
             "team": "Västerås SK",
             "values": {
               "SM": 30,
-              "OFF": 53,
-              "OPM": 1.77
+              "OFF": 54,
+              "OPM": 1.8
             }
           },
           {
@@ -8821,8 +8821,8 @@
             "team": "Hammarby",
             "values": {
               "SM": 30,
-              "OFF": 39,
-              "OPM": 1.3
+              "OFF": 38,
+              "OPM": 1.27
             }
           },
           {
@@ -12746,6 +12746,18 @@
             }
           },
           {
+            "id": "20802",
+            "name": "H. Skoglund",
+            "team": "Hammarby",
+            "values": {
+              "SM": 29,
+              "MIN": 2690,
+              "PP": 306,
+              "PP%": 72.5,
+              "PP/90": 10.24
+            }
+          },
+          {
             "id": "20911",
             "name": "R. Yeboah",
             "team": "IFK Göteborg",
@@ -12755,18 +12767,6 @@
               "PP": 148,
               "PP%": 60.1,
               "PP/90": 10.21
-            }
-          },
-          {
-            "id": "20802",
-            "name": "H. Skoglund",
-            "team": "Hammarby",
-            "values": {
-              "SM": 29,
-              "MIN": 2690,
-              "PP": 305,
-              "PP%": 72.5,
-              "PP/90": 10.2
             }
           }
         ]
@@ -13097,12 +13097,12 @@
             "values": {
               "SM": 28,
               "MIN": 2365,
-              "OD": 261,
-              "VOD%": 46,
-              "DD": 106,
-              "VDD%": 18.9,
-              "D": 568,
-              "VD%": 38.9
+              "OD": 265,
+              "VOD%": 45.7,
+              "DD": 108,
+              "VDD%": 18.5,
+              "D": 575,
+              "VD%": 38.6
             }
           },
           {
@@ -13127,12 +13127,12 @@
             "values": {
               "SM": 29,
               "MIN": 2690,
-              "OD": 142,
-              "VOD%": 49.3,
-              "DD": 297,
-              "VDD%": 20.9,
-              "D": 549,
-              "VD%": 34.2
+              "OD": 143,
+              "VOD%": 49,
+              "DD": 299,
+              "VDD%": 20.7,
+              "D": 552,
+              "VD%": 34.1
             }
           },
           {
@@ -13151,6 +13151,21 @@
             }
           },
           {
+            "id": "20587",
+            "name": "M. Diagne",
+            "team": "Västerås SK",
+            "values": {
+              "SM": 30,
+              "MIN": 2818,
+              "OD": 181,
+              "VOD%": 53,
+              "DD": 234,
+              "VDD%": 23.9,
+              "D": 530,
+              "VD%": 39.2
+            }
+          },
+          {
             "id": "20443",
             "name": "M. Lindberg",
             "team": "Sirius",
@@ -13163,21 +13178,6 @@
               "VDD%": 24.9,
               "D": 526,
               "VD%": 41.6
-            }
-          },
-          {
-            "id": "20587",
-            "name": "M. Diagne",
-            "team": "Västerås SK",
-            "values": {
-              "SM": 30,
-              "MIN": 2818,
-              "OD": 179,
-              "VOD%": 53.6,
-              "DD": 229,
-              "VDD%": 24.5,
-              "D": 523,
-              "VD%": 39.6
             }
           },
           {
@@ -13337,11 +13337,11 @@
             "values": {
               "SM": 29,
               "MIN": 2386,
-              "OD": 405,
+              "OD": 407,
               "VOD%": 60.7,
               "DD": 41,
               "VDD%": 9.8,
-              "D": 474,
+              "D": 476,
               "VD%": 54
             }
           },
@@ -13361,18 +13361,18 @@
             }
           },
           {
-            "id": "20853",
-            "name": "R. Ascone",
-            "team": "Halmstad",
+            "id": "20795",
+            "name": "P. Abraham",
+            "team": "Hammarby",
             "values": {
-              "SM": 28,
-              "MIN": 2384,
-              "OD": 165,
-              "VOD%": 50.9,
-              "DD": 198,
-              "VDD%": 24.2,
-              "D": 468,
-              "VD%": 38.2
+              "SM": 30,
+              "MIN": 2463,
+              "OD": 254,
+              "VOD%": 48.4,
+              "DD": 111,
+              "VDD%": 13.5,
+              "D": 472,
+              "VD%": 36.2
             }
           }
         ]
@@ -13784,8 +13784,8 @@
             "values": {
               "SM": 29,
               "MIN": 2802,
-              "ÅE": 417,
-              "ÅE/90": 13.39
+              "ÅE": 418,
+              "ÅE/90": 13.43
             }
           },
           {
@@ -14150,27 +14150,12 @@
             "values": {
               "SM": 17,
               "MIN": 1554,
-              "SH": 47,
-              "SH/90": 2.72,
+              "SH": 48,
+              "SH/90": 2.78,
               "HA": 1,
               "HA%": 2.1,
               "xHA": 0.39,
               "xHA%": 0.8
-            }
-          },
-          {
-            "id": "20642",
-            "name": "J. Beck",
-            "team": "Elfsborg",
-            "values": {
-              "SM": 26,
-              "MIN": 2064,
-              "SH": 46,
-              "SH/90": 2.01,
-              "HA": 0,
-              "HA%": 0,
-              "xHA": 0,
-              "xHA%": 0
             }
           },
           {
@@ -14182,6 +14167,21 @@
               "MIN": 1608,
               "SH": 45,
               "SH/90": 2.52,
+              "HA": 0,
+              "HA%": 0,
+              "xHA": 0,
+              "xHA%": 0
+            }
+          },
+          {
+            "id": "20642",
+            "name": "J. Beck",
+            "team": "Elfsborg",
+            "values": {
+              "SM": 26,
+              "MIN": 2064,
+              "SH": 45,
+              "SH/90": 1.96,
               "HA": 0,
               "HA%": 0,
               "xHA": 0,
@@ -14681,8 +14681,8 @@
               "MIN": 2365,
               "VF": 55,
               "VF/90": 2.09,
-              "OF": 47,
-              "OF/90": 1.79
+              "OF": 46,
+              "OF/90": 1.75
             }
           },
           {
@@ -14733,8 +14733,8 @@
               "MIN": 2463,
               "VF": 46,
               "VF/90": 1.68,
-              "OF": 35,
-              "OF/90": 1.28
+              "OF": 36,
+              "OF/90": 1.32
             }
           },
           {
@@ -15427,8 +15427,8 @@
             "values": {
               "SM": 28,
               "MIN": 2365,
-              "OFF": 15,
-              "OFF/90": 0.57
+              "OFF": 16,
+              "OFF/90": 0.61
             }
           },
           {
@@ -15473,17 +15473,6 @@
               "MIN": 987,
               "OFF": 10,
               "OFF/90": 0.91
-            }
-          },
-          {
-            "id": "20795",
-            "name": "P. Abraham",
-            "team": "Hammarby",
-            "values": {
-              "SM": 30,
-              "MIN": 2463,
-              "OFF": 9,
-              "OFF/90": 0.33
             }
           },
           {
@@ -15550,6 +15539,17 @@
               "MIN": 2169,
               "OFF": 8,
               "OFF/90": 0.33
+            }
+          },
+          {
+            "id": "20795",
+            "name": "P. Abraham",
+            "team": "Hammarby",
+            "values": {
+              "SM": 30,
+              "MIN": 2463,
+              "OFF": 8,
+              "OFF/90": 0.29
             }
           },
           {
@@ -18235,8 +18235,8 @@
         "tabell 15 | L&G/90": 7.36,
         "tabell 18 | SM": 29,
         "tabell 18 | MIN": 2802,
-        "tabell 18 | ÅE": 417,
-        "tabell 18 | ÅE/90": 13.39,
+        "tabell 18 | ÅE": 418,
+        "tabell 18 | ÅE/90": 13.43,
         "tabell 28 | SM": 29,
         "tabell 28 | MIN": 2802,
         "tabell 28 | DP": 1739,
@@ -18274,12 +18274,12 @@
       "stats": {
         "tabell 16 | SM": 30,
         "tabell 16 | MIN": 2818,
-        "tabell 16 | OD": 179,
-        "tabell 16 | VOD%": 53.6,
-        "tabell 16 | DD": 229,
-        "tabell 16 | VDD%": 24.5,
-        "tabell 16 | D": 523,
-        "tabell 16 | VD%": 39.6,
+        "tabell 16 | OD": 181,
+        "tabell 16 | VOD%": 53,
+        "tabell 16 | DD": 234,
+        "tabell 16 | VDD%": 23.9,
+        "tabell 16 | D": 530,
+        "tabell 16 | VD%": 39.2,
         "tabell 21 | SM": 30,
         "tabell 21 | MIN": 2818,
         "tabell 21 | VF": 63,
@@ -18330,22 +18330,22 @@
         "tabell 8 | MC/90": 2.36,
         "tabell 16 | SM": 28,
         "tabell 16 | MIN": 2365,
-        "tabell 16 | OD": 261,
-        "tabell 16 | VOD%": 46,
-        "tabell 16 | DD": 106,
-        "tabell 16 | VDD%": 18.9,
-        "tabell 16 | D": 568,
-        "tabell 16 | VD%": 38.9,
+        "tabell 16 | OD": 265,
+        "tabell 16 | VOD%": 45.7,
+        "tabell 16 | DD": 108,
+        "tabell 16 | VDD%": 18.5,
+        "tabell 16 | D": 575,
+        "tabell 16 | VD%": 38.6,
         "tabell 21 | SM": 28,
         "tabell 21 | MIN": 2365,
         "tabell 21 | VF": 55,
         "tabell 21 | VF/90": 2.09,
-        "tabell 21 | OF": 47,
-        "tabell 21 | OF/90": 1.79,
+        "tabell 21 | OF": 46,
+        "tabell 21 | OF/90": 1.75,
         "tabell 24 | SM": 28,
         "tabell 24 | MIN": 2365,
-        "tabell 24 | OFF": 15,
-        "tabell 24 | OFF/90": 0.57,
+        "tabell 24 | OFF": 16,
+        "tabell 24 | OFF/90": 0.61,
         "tabell 27 | SM": 28,
         "tabell 27 | MIN": 2365,
         "tabell 27 | OP": 949,
@@ -18713,8 +18713,8 @@
         "tabell 17 | NP%": 63.2,
         "tabell 19 | SM": 17,
         "tabell 19 | MIN": 1554,
-        "tabell 19 | SH": 47,
-        "tabell 19 | SH/90": 2.72,
+        "tabell 19 | SH": 48,
+        "tabell 19 | SH/90": 2.78,
         "tabell 19 | HA": 1,
         "tabell 19 | HA%": 2.1,
         "tabell 19 | xHA": 0.39,
@@ -18761,8 +18761,8 @@
         "tabell 13 | SP/90": 0.22,
         "tabell 19 | SM": 26,
         "tabell 19 | MIN": 2064,
-        "tabell 19 | SH": 46,
-        "tabell 19 | SH/90": 2.01,
+        "tabell 19 | SH": 45,
+        "tabell 19 | SH/90": 1.96,
         "tabell 19 | HA": 0,
         "tabell 19 | HA%": 0,
         "tabell 19 | xHA": 0,
@@ -20226,11 +20226,11 @@
         "tabell 7 | SA/90": 2.19,
         "tabell 16 | SM": 29,
         "tabell 16 | MIN": 2386,
-        "tabell 16 | OD": 405,
+        "tabell 16 | OD": 407,
         "tabell 16 | VOD%": 60.7,
         "tabell 16 | DD": 41,
         "tabell 16 | VDD%": 9.8,
-        "tabell 16 | D": 474,
+        "tabell 16 | D": 476,
         "tabell 16 | VD%": 54,
         "tabell 19 | SM": 29,
         "tabell 19 | MIN": 2386,
@@ -20294,20 +20294,28 @@
         "tabell 8 | MIN": 2463,
         "tabell 8 | MC": 74,
         "tabell 8 | MC/90": 2.7,
+        "tabell 16 | SM": 30,
+        "tabell 16 | MIN": 2463,
+        "tabell 16 | OD": 254,
+        "tabell 16 | VOD%": 48.4,
+        "tabell 16 | DD": 111,
+        "tabell 16 | VDD%": 13.5,
+        "tabell 16 | D": 472,
+        "tabell 16 | VD%": 36.2,
         "tabell 21 | SM": 30,
         "tabell 21 | MIN": 2463,
         "tabell 21 | VF": 46,
         "tabell 21 | VF/90": 1.68,
-        "tabell 21 | OF": 35,
-        "tabell 21 | OF/90": 1.28,
+        "tabell 21 | OF": 36,
+        "tabell 21 | OF/90": 1.32,
         "tabell 23 | SM": 30,
         "tabell 23 | MIN": 2463,
         "tabell 23 | S": 1,
         "tabell 23 | M": 0,
         "tabell 24 | SM": 30,
         "tabell 24 | MIN": 2463,
-        "tabell 24 | OFF": 9,
-        "tabell 24 | OFF/90": 0.33,
+        "tabell 24 | OFF": 8,
+        "tabell 24 | OFF/90": 0.29,
         "tabell 27 | SM": 30,
         "tabell 27 | MIN": 2463,
         "tabell 27 | OP": 1232,
@@ -20382,17 +20390,17 @@
       "stats": {
         "tabell 14 | SM": 29,
         "tabell 14 | MIN": 2690,
-        "tabell 14 | PP": 305,
+        "tabell 14 | PP": 306,
         "tabell 14 | PP%": 72.5,
-        "tabell 14 | PP/90": 10.2,
+        "tabell 14 | PP/90": 10.24,
         "tabell 16 | SM": 29,
         "tabell 16 | MIN": 2690,
-        "tabell 16 | OD": 142,
-        "tabell 16 | VOD%": 49.3,
-        "tabell 16 | DD": 297,
-        "tabell 16 | VDD%": 20.9,
-        "tabell 16 | D": 549,
-        "tabell 16 | VD%": 34.2,
+        "tabell 16 | OD": 143,
+        "tabell 16 | VOD%": 49,
+        "tabell 16 | DD": 299,
+        "tabell 16 | VDD%": 20.7,
+        "tabell 16 | D": 552,
+        "tabell 16 | VD%": 34.1,
         "tabell 28 | SM": 29,
         "tabell 28 | MIN": 2690,
         "tabell 28 | DP": 1729,
@@ -20809,14 +20817,6 @@
         "tabell 7 | SA": 29,
         "tabell 7 | SA/T": 0.16,
         "tabell 7 | SA/90": 1.09,
-        "tabell 16 | SM": 28,
-        "tabell 16 | MIN": 2384,
-        "tabell 16 | OD": 165,
-        "tabell 16 | VOD%": 50.9,
-        "tabell 16 | DD": 198,
-        "tabell 16 | VDD%": 24.2,
-        "tabell 16 | D": 468,
-        "tabell 16 | VD%": 38.2,
         "tabell 19 | SM": 28,
         "tabell 19 | MIN": 2384,
         "tabell 19 | SH": 49,
@@ -21709,8 +21709,8 @@
         "tabell 19 | LP": 16005,
         "tabell 19 | P%": 87.3,
         "tabell 20 | SM": 30,
-        "tabell 20 | FP": 5430,
-        "tabell 20 | LFP": 4203,
+        "tabell 20 | FP": 5431,
+        "tabell 20 | LFP": 4206,
         "tabell 20 | LFP%": 77.4,
         "tabell 21 | SM": 30,
         "tabell 21 | P": 18329,
@@ -21735,9 +21735,9 @@
         "tabell 25 | BI(%)": 61.3,
         "tabell 26 | SM": 30,
         "tabell 26 | AMB": 56,
-        "tabell 26 | PL": 714,
+        "tabell 26 | PL": 715,
         "tabell 26 | AMB/90": 1.87,
-        "tabell 26 | PL/90": 23.8,
+        "tabell 26 | PL/90": 23.83,
         "tabell 27 | SM": 30,
         "tabell 27 | IM": 25,
         "tabell 27 | HN": 12,
@@ -21745,16 +21745,16 @@
         "tabell 27 | MCE": 177,
         "tabell 27 | MCE/M": 5.9,
         "tabell 28 | SM": 30,
-        "tabell 28 | OD": 2070,
+        "tabell 28 | OD": 2083,
         "tabell 28 | VOD%": 53.3,
-        "tabell 28 | DD": 1739,
+        "tabell 28 | DD": 1753,
         "tabell 28 | VDD%": 19.8,
-        "tabell 28 | LD": 708,
-        "tabell 28 | VLD%": 52.7,
-        "tabell 28 | VD%": 41.5,
+        "tabell 28 | LD": 713,
+        "tabell 28 | VLD%": 52.6,
+        "tabell 28 | VD%": 41.4,
         "tabell 29 | SM": 30,
-        "tabell 29 | ÅE": 2624,
-        "tabell 29 | ÅE/M": 87.47,
+        "tabell 29 | ÅE": 2626,
+        "tabell 29 | ÅE/M": 87.53,
         "tabell 30 | SM": 30,
         "tabell 30 | HF": 201,
         "tabell 30 | HE": 83,
@@ -21796,8 +21796,8 @@
         "tabell 36 | S": 4,
         "tabell 36 | M": 3,
         "tabell 37 | SM": 30,
-        "tabell 37 | OFF": 39,
-        "tabell 37 | OPM": 1.3
+        "tabell 37 | OFF": 38,
+        "tabell 37 | OPM": 1.27
       }
     },
     {
@@ -22399,9 +22399,9 @@
         "tabell 19 | LP": 10841,
         "tabell 19 | P%": 82.3,
         "tabell 20 | SM": 30,
-        "tabell 20 | FP": 4474,
-        "tabell 20 | LFP": 3107,
-        "tabell 20 | LFP%": 69.4,
+        "tabell 20 | FP": 4472,
+        "tabell 20 | LFP": 3108,
+        "tabell 20 | LFP%": 69.5,
         "tabell 21 | SM": 30,
         "tabell 21 | P": 13176,
         "tabell 21 | NP": 118,
@@ -22425,9 +22425,9 @@
         "tabell 25 | BI(%)": 48.2,
         "tabell 26 | SM": 30,
         "tabell 26 | AMB": 48,
-        "tabell 26 | PL": 354,
+        "tabell 26 | PL": 355,
         "tabell 26 | AMB/90": 1.6,
-        "tabell 26 | PL/90": 11.8,
+        "tabell 26 | PL/90": 11.83,
         "tabell 27 | SM": 30,
         "tabell 27 | IM": 41,
         "tabell 27 | HN": 12,
@@ -22435,16 +22435,16 @@
         "tabell 27 | MCE": 279,
         "tabell 27 | MCE/M": 9.3,
         "tabell 28 | SM": 30,
-        "tabell 28 | OD": 1633,
+        "tabell 28 | OD": 1647,
         "tabell 28 | VOD%": 45.5,
-        "tabell 28 | DD": 1793,
-        "tabell 28 | VDD%": 20.9,
-        "tabell 28 | LD": 1080,
+        "tabell 28 | DD": 1806,
+        "tabell 28 | VDD%": 20.7,
+        "tabell 28 | LD": 1085,
         "tabell 28 | VLD%": 50,
         "tabell 28 | VD%": 37.8,
         "tabell 29 | SM": 30,
-        "tabell 29 | ÅE": 2682,
-        "tabell 29 | ÅE/M": 89.4,
+        "tabell 29 | ÅE": 2683,
+        "tabell 29 | ÅE/M": 89.43,
         "tabell 30 | SM": 30,
         "tabell 30 | HF": 142,
         "tabell 30 | HE": 156,
@@ -22486,8 +22486,8 @@
         "tabell 36 | S": 4,
         "tabell 36 | M": 1,
         "tabell 37 | SM": 30,
-        "tabell 37 | OFF": 53,
-        "tabell 37 | OPM": 1.77
+        "tabell 37 | OFF": 54,
+        "tabell 37 | OPM": 1.8
       }
     },
     {
@@ -24973,8 +24973,8 @@
         "tabell 28 | VLD%": 43.7,
         "tabell 28 | VD%": 36.5,
         "tabell 29 | SM": 30,
-        "tabell 29 | ÅE": 2706,
-        "tabell 29 | ÅE/M": 90.2,
+        "tabell 29 | ÅE": 2705,
+        "tabell 29 | ÅE/M": 90.17,
         "tabell 30 | SM": 30,
         "tabell 30 | HF": 139,
         "tabell 30 | HE": 160,

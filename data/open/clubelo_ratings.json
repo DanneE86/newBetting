@@ -1,201 +1,194 @@
 {
-    "updatedAt":  "2026-12-12T11:13:12.5233711+01:00",
+    "updatedAt":  "2026-12-19T12:27:08.2092104+01:00",
     "source":  "http://clubelo.com/ENG",
     "teamCount":  45,
     "teams":  [
                   {
                       "name":  "Arsenal",
                       "clubEloName":  "Arsenal",
-                      "elo":  2022.7,
+                      "elo":  2025.7,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Man City",
                       "clubEloName":  "Man City",
-                      "elo":  1990.9,
+                      "elo":  1989.5,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Liverpool",
                       "clubEloName":  "Liverpool",
-                      "elo":  1930.4,
-                      "level":  1,
-                      "source":  "clubelo-json"
-                  },
-                  {
-                      "name":  "Brighton",
-                      "clubEloName":  "Brighton",
-                      "elo":  1886.8,
+                      "elo":  1931.9,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Aston Villa",
                       "clubEloName":  "Aston Villa",
-                      "elo":  1886.7,
+                      "elo":  1891.3,
+                      "level":  1,
+                      "source":  "clubelo-json"
+                  },
+                  {
+                      "name":  "Brighton",
+                      "clubEloName":  "Brighton",
+                      "elo":  1887.5,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Chelsea",
                       "clubEloName":  "Chelsea",
-                      "elo":  1877.6,
-                      "level":  1,
-                      "source":  "clubelo-json"
-                  },
-                  {
-                      "name":  "Bournemouth",
-                      "clubEloName":  "Bournemouth",
-                      "elo":  1872.6,
+                      "elo":  1880.1,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Brentford",
                       "clubEloName":  "Brentford",
-                      "elo":  1867.9,
+                      "elo":  1874.2,
+                      "level":  1,
+                      "source":  "clubelo-json"
+                  },
+                  {
+                      "name":  "Bournemouth",
+                      "clubEloName":  "Bournemouth",
+                      "elo":  1864.1,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Newcastle",
                       "clubEloName":  "Newcastle",
-                      "elo":  1853.8,
-                      "level":  1,
-                      "source":  "clubelo-json"
-                  },
-                  {
-                      "name":  "Man United",
-                      "clubEloName":  "Man United",
-                      "elo":  1831.2,
+                      "elo":  1858.8,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Leeds",
                       "clubEloName":  "Leeds",
-                      "elo":  1826.5,
+                      "elo":  1828.8,
+                      "level":  1,
+                      "source":  "clubelo-json"
+                  },
+                  {
+                      "name":  "Man United",
+                      "clubEloName":  "Man United",
+                      "elo":  1826,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Tottenham",
                       "clubEloName":  "Tottenham",
-                      "elo":  1823.7,
+                      "elo":  1815.2,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Everton",
                       "clubEloName":  "Everton",
-                      "elo":  1816.4,
+                      "elo":  1815.1,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Nott\u0027m Forest",
                       "clubEloName":  "Forest",
-                      "elo":  1799.4,
-                      "level":  1,
-                      "source":  "clubelo-json"
-                  },
-                  {
-                      "name":  "Fulham",
-                      "clubEloName":  "Fulham",
-                      "elo":  1799.4,
+                      "elo":  1798.5,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Crystal Palace",
                       "clubEloName":  "Crystal Palace",
-                      "elo":  1785.8,
+                      "elo":  1793,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
-                      "name":  "Wolves",
-                      "clubEloName":  "Wolves",
-                      "elo":  1729.2,
-                      "level":  2,
+                      "name":  "Fulham",
+                      "clubEloName":  "Fulham",
+                      "elo":  1791.7,
+                      "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "West Ham",
                       "clubEloName":  "West Ham",
-                      "elo":  1726.5,
+                      "elo":  1728.4,
+                      "level":  2,
+                      "source":  "clubelo-json"
+                  },
+                  {
+                      "name":  "Wolves",
+                      "clubEloName":  "Wolves",
+                      "elo":  1725.8,
                       "level":  2,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Sunderland",
                       "clubEloName":  "Sunderland",
-                      "elo":  1722.3,
+                      "elo":  1719,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Southampton",
                       "clubEloName":  "Southampton",
-                      "elo":  1707.1,
+                      "elo":  1696.4,
                       "level":  2,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Coventry",
                       "clubEloName":  "Coventry",
-                      "elo":  1704.2,
-                      "level":  1,
-                      "source":  "clubelo-json"
-                  },
-                  {
-                      "name":  "Ipswich",
-                      "clubEloName":  "Ipswich",
-                      "elo":  1688.2,
+                      "elo":  1696,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Hull",
                       "clubEloName":  "Hull",
-                      "elo":  1682.4,
+                      "elo":  1691.8,
+                      "level":  1,
+                      "source":  "clubelo-json"
+                  },
+                  {
+                      "name":  "Ipswich",
+                      "clubEloName":  "Ipswich",
+                      "elo":  1681.6,
                       "level":  1,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Middlesbrough",
                       "clubEloName":  "Middlesbrough",
-                      "elo":  1673.7,
+                      "elo":  1677.8,
                       "level":  2,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "Birmingham",
                       "clubEloName":  "Birmingham",
-                      "elo":  1638.5,
+                      "elo":  1642.8,
                       "level":  2,
                       "source":  "clubelo-json"
                   },
                   {
                       "name":  "West Brom",
                       "clubEloName":  "West Brom",
-                      "elo":  1637,
-                      "level":  null,
-                      "source":  "clubelo-html"
-                  },
-                  {
-                      "name":  "Wrexham",
-                      "clubEloName":  "Wrexham",
-                      "elo":  1632,
+                      "elo":  1638,
                       "level":  null,
                       "source":  "clubelo-html"
                   },
                   {
                       "name":  "Norwich",
                       "clubEloName":  "Norwich",
-                      "elo":  1631,
+                      "elo":  1630,
                       "level":  null,
                       "source":  "clubelo-html"
                   },
@@ -207,50 +200,50 @@
                       "source":  "clubelo-html"
                   },
                   {
-                      "name":  "Burnley",
-                      "clubEloName":  "Burnley",
-                      "elo":  1624,
+                      "name":  "Wrexham",
+                      "clubEloName":  "Wrexham",
+                      "elo":  1626,
                       "level":  null,
                       "source":  "clubelo-html"
                   },
                   {
                       "name":  "Millwall",
                       "clubEloName":  "Millwall",
-                      "elo":  1614,
+                      "elo":  1616,
+                      "level":  null,
+                      "source":  "clubelo-html"
+                  },
+                  {
+                      "name":  "Burnley",
+                      "clubEloName":  "Burnley",
+                      "elo":  1616,
                       "level":  null,
                       "source":  "clubelo-html"
                   },
                   {
                       "name":  "Swansea",
                       "clubEloName":  "Swansea",
-                      "elo":  1612,
+                      "elo":  1611,
                       "level":  null,
                       "source":  "clubelo-html"
                   },
                   {
                       "name":  "Stoke",
                       "clubEloName":  "Stoke",
-                      "elo":  1593,
+                      "elo":  1597,
                       "level":  null,
                       "source":  "clubelo-html"
                   },
                   {
                       "name":  "QPR",
                       "clubEloName":  "QPR",
-                      "elo":  1591,
+                      "elo":  1594,
                       "level":  null,
                       "source":  "clubelo-html"
                   },
                   {
                       "name":  "Blackburn",
                       "clubEloName":  "Blackburn",
-                      "elo":  1590,
-                      "level":  null,
-                      "source":  "clubelo-html"
-                  },
-                  {
-                      "name":  "Portsmouth",
-                      "clubEloName":  "Portsmouth",
                       "elo":  1582,
                       "level":  null,
                       "source":  "clubelo-html"
@@ -258,35 +251,42 @@
                   {
                       "name":  "Leicester",
                       "clubEloName":  "Leicester",
-                      "elo":  1577,
+                      "elo":  1576,
+                      "level":  null,
+                      "source":  "clubelo-html"
+                  },
+                  {
+                      "name":  "Portsmouth",
+                      "clubEloName":  "Portsmouth",
+                      "elo":  1576,
                       "level":  null,
                       "source":  "clubelo-html"
                   },
                   {
                       "name":  "Luton",
                       "clubEloName":  "Luton",
-                      "elo":  1576,
-                      "level":  null,
-                      "source":  "clubelo-html"
-                  },
-                  {
-                      "name":  "Oxford",
-                      "clubEloName":  "Oxford",
-                      "elo":  1554,
+                      "elo":  1563,
                       "level":  null,
                       "source":  "clubelo-html"
                   },
                   {
                       "name":  "Derby",
                       "clubEloName":  "Derby",
-                      "elo":  1553,
+                      "elo":  1559,
+                      "level":  null,
+                      "source":  "clubelo-html"
+                  },
+                  {
+                      "name":  "Oxford",
+                      "clubEloName":  "Oxford",
+                      "elo":  1551,
                       "level":  null,
                       "source":  "clubelo-html"
                   },
                   {
                       "name":  "Bristol City",
                       "clubEloName":  "Bristol City",
-                      "elo":  1545,
+                      "elo":  1542,
                       "level":  null,
                       "source":  "clubelo-html"
                   },
@@ -300,14 +300,14 @@
                   {
                       "name":  "Preston",
                       "clubEloName":  "Preston",
-                      "elo":  1531,
+                      "elo":  1526,
                       "level":  null,
                       "source":  "clubelo-html"
                   },
                   {
                       "name":  "Watford",
                       "clubEloName":  "Watford",
-                      "elo":  1514,
+                      "elo":  1510,
                       "level":  null,
                       "source":  "clubelo-html"
                   },
