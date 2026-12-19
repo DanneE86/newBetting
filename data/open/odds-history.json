@@ -297196,6 +297196,20 @@
             "over25": 0.5504,
             "under25": 0.4496
           }
+        },
+        {
+          "at": "2026-12-19T11:37:08.706Z",
+          "src": "op",
+          "odds": {
+            "home": 3,
+            "draw": 3.6,
+            "away": 2.25
+          },
+          "fair": {
+            "home": 0.3158,
+            "draw": 0.2632,
+            "away": 0.4211
+          }
         }
       ]
     },
@@ -297276,6 +297290,20 @@
             "away": 0.277,
             "over25": 0.7202,
             "under25": 0.2798
+          }
+        },
+        {
+          "at": "2026-12-19T11:37:08.706Z",
+          "src": "op",
+          "odds": {
+            "home": 1.8,
+            "draw": 4.6,
+            "away": 3.8
+          },
+          "fair": {
+            "home": 0.5362,
+            "draw": 0.2098,
+            "away": 0.254
           }
         }
       ]
@@ -297358,6 +297386,20 @@
             "over25": 0.6478,
             "under25": 0.3522
           }
+        },
+        {
+          "at": "2026-12-19T11:37:08.706Z",
+          "src": "op",
+          "odds": {
+            "home": 1.58,
+            "draw": 4.35,
+            "away": 5.15
+          },
+          "fair": {
+            "home": 0.5988,
+            "draw": 0.2175,
+            "away": 0.1837
+          }
         }
       ]
     },
@@ -297439,6 +297481,20 @@
             "over25": 0.7226,
             "under25": 0.2774
           }
+        },
+        {
+          "at": "2026-12-19T11:37:08.706Z",
+          "src": "op",
+          "odds": {
+            "home": 1.7,
+            "draw": 4.4,
+            "away": 4.25
+          },
+          "fair": {
+            "home": 0.5598,
+            "draw": 0.2163,
+            "away": 0.2239
+          }
         }
       ]
     },
@@ -297519,6 +297575,20 @@
             "away": 0.5752,
             "over25": 0.7202,
             "under25": 0.2798
+          }
+        },
+        {
+          "at": "2026-12-19T11:37:08.706Z",
+          "src": "op",
+          "odds": {
+            "home": 4.35,
+            "draw": 4.5,
+            "away": 1.65
+          },
+          "fair": {
+            "home": 0.2172,
+            "draw": 0.21,
+            "away": 0.5727
           }
         }
       ]
@@ -297765,8 +297835,89 @@
           }
         }
       ]
+    },
+    "2027-01-09|ED|Sparta Rotterdam|Excelsior": {
+      "league": "ED",
+      "date": "2027-01-09",
+      "match": "Sparta Rotterdam vs Excelsior",
+      "kickoffUtc": "2027-01-09T15:30:00.000Z",
+      "first": {
+        "at": "2026-12-19T17:41:26.019Z",
+        "odds": {
+          "home": 2.38,
+          "draw": 3.7,
+          "away": 2.78,
+          "over25": null,
+          "under25": null
+        },
+        "books": {
+          "home": "OddsPortal (snitt)",
+          "draw": "OddsPortal (snitt)",
+          "away": "OddsPortal (snitt)",
+          "over25": null,
+          "under25": null
+        },
+        "fair": {
+          "home": 0.3922,
+          "draw": 0.2714,
+          "away": 0.3364,
+          "over25": null,
+          "under25": null
+        },
+        "fairSource": "OddsPortal-snitt",
+        "fairSourceOu": null,
+        "oddsAt": "2026-12-19T11:37:08.706Z"
+      },
+      "last": {
+        "at": "2026-12-19T17:41:26.019Z",
+        "odds": {
+          "home": 2.38,
+          "draw": 3.7,
+          "away": 2.78,
+          "over25": null,
+          "under25": null
+        },
+        "books": {
+          "home": "OddsPortal (snitt)",
+          "draw": "OddsPortal (snitt)",
+          "away": "OddsPortal (snitt)",
+          "over25": null,
+          "under25": null
+        },
+        "fair": {
+          "home": 0.3922,
+          "draw": 0.2714,
+          "away": 0.3364,
+          "over25": null,
+          "under25": null
+        },
+        "fairSource": "OddsPortal-snitt",
+        "fairSourceOu": null,
+        "oddsAt": "2026-12-19T11:37:08.706Z"
+      },
+      "snapshots": 1,
+      "points": [
+        {
+          "at": "2026-12-19T11:37:08.706Z",
+          "src": "op",
+          "odds": {
+            "home": 2.38,
+            "draw": 3.7,
+            "away": 2.78,
+            "over25": null,
+            "under25": null
+          },
+          "fair": {
+            "home": 0.3922,
+            "draw": 0.2714,
+            "away": 0.3364,
+            "over25": null,
+            "under25": null
+          }
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-19T17:36:31.063Z",
+  "updatedAt": "2026-12-19T17:41:26.019Z",
   "note": "first = forsta sedda odds, last = senaste fore avspark (proxy for stangning dar closing saknas). Nyckel: datum|liga|hemma|borta."
 }

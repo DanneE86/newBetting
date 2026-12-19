@@ -1,6 +1,6 @@
 # Daily Scanner — 2026-12-19
 
-Körd 2026-12-19T17:36:47.083Z · data från 2026-12-19T18:35:55.8579161+01:00 · 326 matcher inom 7 dagar
+Körd 2026-12-19T17:41:41.824Z · data från 2026-12-19T18:40:50.6027809+01:00 · 338 matcher inom 7 dagar
 
 ## Kandidater (rankade)
 

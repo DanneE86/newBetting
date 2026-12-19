@@ -1,6 +1,6 @@
 # Betting-tips (1X2 / BTTS / O-U 2.5)
 
-Uppdaterad: 2026-12-19T18:35:55.8579161+01:00
+Uppdaterad: 2026-12-19T18:40:50.6027809+01:00
 
 ## Modelltraffsakerhet (2026/27, rolling backtest)
 - **1X2:** 48.3% (3345/6928)
@@ -163,7 +163,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-19 Excelsior vs AZ Alkmaar (ED) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-19 For Sittard vs Sparta Rotterdam (ED) | 1X2 | 1 | 2.35 | Ej varde | 2.52 | 500 kr -> +675 kr (1:1.35, EV -9 kr) | 41.8% / 42.5% | - |
 | 2026-12-19 For Sittard vs Sparta Rotterdam (ED) | O/U 2.5 | OVER 2.5 | 1.5 | Ej varde | 1.73 | 500 kr -> +250 kr (1:0.5, EV -31 kr) | 62.5% / 66.7% | - |
-| 2026-12-19 Bochum vs Magdeburg (BL2) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2026-12-19 Bochum vs Magdeburg (BL2) | 1X2 | 1 | 2.48 | Ej varde | 2.71 | 500 kr -> +740 kr (1:1.48, EV -5 kr) | 39.9% / 40.3% | - |
 | 2026-12-19 Bochum vs Magdeburg (BL2) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-19 Millwall vs Charlton (CH) | 1X2 | 1 | - | Inga odds | - | - | - | - |
 | 2026-12-19 Millwall vs Charlton (CH) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
@@ -203,7 +203,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-20 Tenerife vs Oviedo (LL2) | O/U 2.5 | UNDER 2.5 | 1.55 | Ej varde | 1.78 | 500 kr -> +275 kr (1:0.55, EV -41 kr) | 59.3% / 64.5% | - |
 | 2026-12-20 Albacete vs Mallorca (LL2) | 1X2 | 1 | 2.7 | Ej varde | 2.95 | 500 kr -> +850 kr (1:1.7, EV -28 kr) | 35.0% / 37.0% | - |
 | 2026-12-20 Albacete vs Mallorca (LL2) | O/U 2.5 | UNDER 2.5 | 1.76 | Ej varde | 1.98 | 500 kr -> +380 kr (1:0.76, EV -33 kr) | 53.0% / 56.8% | - |
-| 2026-12-20 Dinamo Zagreb vs Hajduk Split (HR) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2026-12-20 Dinamo Zagreb vs Hajduk Split (HR) | 1X2 | 1 | 1.48 | Ej varde | 1.68 | 500 kr -> +240 kr (1:0.48, EV -22 kr) | 64.5% / 67.6% | - |
 | 2026-12-20 Dinamo Zagreb vs Hajduk Split (HR) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-20 Ath Bilbao vs Betis (LL) | 1X2 | 1 | 2.02 | Ej varde | 2.03 | 500 kr -> +510 kr (1:1.02, EV +13 kr) | 50.7% / 49.5% | - |
 | 2026-12-20 Ath Bilbao vs Betis (LL) | O/U 2.5 | OVER 2.5 | 1.68 | Ej varde | 1.88 | 500 kr -> +340 kr (1:0.68, EV -29 kr) | 56.1% / 59.5% | - |
@@ -263,29 +263,29 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-20 Estrela vs Maritimo (PT) | O/U 2.5 | UNDER 2.5 | 1.82 | Ej varde | 2.03 | 500 kr -> +410 kr (1:0.82, EV -37 kr) | 50.9% / 54.9% | - |
 | 2026-12-20 Nacional vs Moreirense (PT) | 1X2 | 1 | 2.5 | Ej varde | 2.75 | 500 kr -> +750 kr (1:1.5, EV -30 kr) | 37.6% / 40.0% | - |
 | 2026-12-20 Nacional vs Moreirense (PT) | O/U 2.5 | UNDER 2.5 | 1.57 | Ej varde | 1.76 | 500 kr -> +285 kr (1:0.57, EV -31 kr) | 59.7% / 63.7% | - |
-| 2026-12-20 Heidenheim vs Braunschweig (BL2) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2026-12-20 Heidenheim vs Braunschweig (BL2) | 1X2 | 1 | 1.86 | Ej varde | 2.08 | 500 kr -> +430 kr (1:0.86, EV -15 kr) | 52.1% / 53.8% | - |
 | 2026-12-20 Heidenheim vs Braunschweig (BL2) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-20 Palermo vs Virtus Entella (SB) | 1X2 | 1 | 1.5 | Ej varde | 1.58 | 500 kr -> +250 kr (1:0.5, EV -9 kr) | 65.4% / 66.7% | - |
 | 2026-12-20 Palermo vs Virtus Entella (SB) | O/U 2.5 | OVER 2.5 | 1.73 | Ej varde | 1.93 | 500 kr -> +365 kr (1:0.73, EV -29 kr) | 54.4% / 57.8% | - |
-| 2026-12-20 Darmstadt vs Greuther Furth (BL2) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2026-12-20 Darmstadt vs Greuther Furth (BL2) | 1X2 | 1 | 2.3 | Ej varde | 2.55 | 500 kr -> +650 kr (1:1.3, EV -11 kr) | 42.5% / 43.5% | - |
 | 2026-12-20 Darmstadt vs Greuther Furth (BL2) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2026-12-20 Hannover vs Kaiserslautern (BL2) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2026-12-20 Hannover vs Kaiserslautern (BL2) | 1X2 | 1 | 2.2 | Ej varde | 2.46 | 500 kr -> +600 kr (1:1.2, EV -16 kr) | 44.0% / 45.5% | - |
 | 2026-12-20 Hannover vs Kaiserslautern (BL2) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-20 Standard vs Anderlecht (BE) | 1X2 | 1 | 3.4 | Ej varde | 3.72 | 500 kr -> +1200 kr (1:2.4, EV -28 kr) | 27.8% / 29.4% | - |
 | 2026-12-20 Standard vs Anderlecht (BE) | O/U 2.5 | OVER 2.5 | 1.67 | Ej varde | 1.86 | 500 kr -> +335 kr (1:0.67, EV -26 kr) | 56.8% / 59.9% | - |
-| 2026-12-20 Aris vs AEK (GR) | 1X2 | 2 | - | Inga odds | - | - | - | - |
+| 2026-12-20 Aris vs AEK (GR) | 1X2 | 2 | 1.9 | Ej varde | 2.12 | 500 kr -> +450 kr (1:0.9, EV -16 kr) | 51.0% / 52.6% | - |
 | 2026-12-20 Aris vs AEK (GR) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-20 St. Gilloise vs Club Brugge (BE) | 1X2 | 1 | 2.22 | Ej varde | 2.37 | 500 kr -> +610 kr (1:1.22, EV -16 kr) | 43.6% / 45.1% | - |
 | 2026-12-20 St. Gilloise vs Club Brugge (BE) | O/U 2.5 | OVER 2.5 | 1.56 | Ej varde | 1.73 | 500 kr -> +280 kr (1:0.56, EV -24 kr) | 61.0% / 64.1% | - |
 | 2026-12-20 St Truiden vs Kortrijk (BE) | 1X2 | 1 | 1.41 | Ej varde | 1.51 | 500 kr -> +205 kr (1:0.41, EV -17 kr) | 68.4% / 70.9% | - |
 | 2026-12-20 St Truiden vs Kortrijk (BE) | O/U 2.5 | OVER 2.5 | 1.43 | Ej varde | 1.64 | 500 kr -> +215 kr (1:0.43, EV -29 kr) | 65.9% / 69.9% | - |
-| 2026-12-20 Olympiakos vs Panetolikos (GR) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2026-12-20 Olympiakos vs Panetolikos (GR) | 1X2 | 1 | 1.08 | Ej varde | 1.22 | 500 kr -> +40 kr (1:0.08, EV -21 kr) | 88.7% / 92.6% | - |
 | 2026-12-20 Olympiakos vs Panetolikos (GR) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-20 Santa Clara vs Guimaraes (PT) | 1X2 | 1 | 2.5 | Ej varde | 2.75 | 500 kr -> +750 kr (1:1.5, EV -31 kr) | 37.5% / 40.0% | - |
 | 2026-12-20 Santa Clara vs Guimaraes (PT) | O/U 2.5 | UNDER 2.5 | 1.66 | Ej varde | 1.86 | 500 kr -> +330 kr (1:0.66, EV -31 kr) | 56.5% / 60.2% | - |
-| 2026-12-20 OFI Crete vs Kalamata (GR) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2026-12-20 OFI Crete vs Kalamata (GR) | 1X2 | 1 | 1.82 | Ej varde | 2.03 | 500 kr -> +410 kr (1:0.82, EV -15 kr) | 53.3% / 54.9% | - |
 | 2026-12-20 OFI Crete vs Kalamata (GR) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2026-12-20 Panathinaikos vs Iraklis (GR) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2026-12-20 Panathinaikos vs Iraklis (GR) | 1X2 | 1 | 1.16 | Ej varde | 1.31 | 500 kr -> +80 kr (1:0.16, EV -21 kr) | 82.5% / 86.2% | - |
 | 2026-12-20 Panathinaikos vs Iraklis (GR) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-20 Castellon vs Granada (LL2) | 1X2 | 1 | 1.41 | Ej varde | 1.5 | 500 kr -> +205 kr (1:0.41, EV -14 kr) | 68.9% / 70.9% | - |
 | 2026-12-20 Castellon vs Granada (LL2) | O/U 2.5 | OVER 2.5 | 1.65 | Ej varde | 1.83 | 500 kr -> +325 kr (1:0.65, EV -26 kr) | 57.4% / 60.6% | - |
@@ -319,7 +319,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-22 Sp Lisbon vs Estoril (PT) | O/U 2.5 | OVER 2.5 | 1.34 | Ej varde | 1.56 | 500 kr -> +170 kr (1:0.34, EV -35 kr) | 69.5% / 74.6% | - |
 | 2026-12-22 Sp Braga vs Academico Viseu (PT) | 1X2 | 1 | 1.43 | Ej varde | 1.44 | 500 kr -> +215 kr (1:0.43, EV +14 kr) | 71.8% / 69.9% | - |
 | 2026-12-22 Sp Braga vs Academico Viseu (PT) | O/U 2.5 | OVER 2.5 | 1.71 | Ej varde | 1.88 | 500 kr -> +355 kr (1:0.71, EV -21 kr) | 56.0% / 58.5% | - |
-| 2026-12-23 Olympiakos vs AEK (GR) | 1X2 | X | - | Inga odds | - | - | - | - |
+| 2026-12-23 Olympiakos vs AEK (GR) | 1X2 | X | 3.35 | Ej varde | 3.49 | 500 kr -> +1175 kr (1:2.35, EV +20 kr) | 31.0% / 29.8% | - |
 | 2026-12-23 Olympiakos vs AEK (GR) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-26 Stevenage vs Reading (EL1) | 1X2 | 2 | 2.08 | Ej varde | 2.09 | 500 kr -> +540 kr (1:1.08, EV +13 kr) | 49.3% / 48.1% | - |
 | 2026-12-26 Stevenage vs Reading (EL1) | O/U 2.5 | UNDER 2.5 | 1.74 | Ej varde | 2.1 | 500 kr -> +370 kr (1:0.74, EV -64 kr) | 50.1% / 57.5% | - |
@@ -383,7 +383,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-27 Mechelen vs Waregem (BE) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-27 Gent vs Antwerp (BE) | 1X2 | 1 | - | Inga odds | - | - | - | - |
 | 2026-12-27 Gent vs Antwerp (BE) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2026-12-27 Adelaide United FC vs Central Coast Mariners FC (AUS) | 1X2 | 2 | - | Inga odds | - | - | - | - |
+| 2026-12-27 Adelaide United FC vs Central Coast Mariners FC (AUS) | 1X2 | 2 | 5 | Ej varde | 5.74 | 500 kr -> +2000 kr (1:4, EV -29 kr) | 18.8% / 20.0% | - |
 | 2026-12-27 Adelaide United FC vs Central Coast Mariners FC (AUS) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-27 Sampdoria vs Verona (SB) | 1X2 | X | - | Inga odds | - | - | - | - |
 | 2026-12-27 Sampdoria vs Verona (SB) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
@@ -397,7 +397,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-27 Melbourne City FC vs Auckland FC (AUS) | O/U 2.5 | OVER 2.5 | 1.75 | Ej varde | 2.06 | 500 kr -> +375 kr (1:0.75, EV -40 kr) | 52.6% / 57.1% | - |
 | 2026-12-27 Virtus Entella vs Benevento (SB) | 1X2 | X | - | Inga odds | - | - | - | - |
 | 2026-12-27 Virtus Entella vs Benevento (SB) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
-| 2026-12-27 Hearts vs Hibernian (SC) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2026-12-27 Hearts vs Hibernian (SC) | 1X2 | 1 | 1.58 | Ej varde | 1.84 | 500 kr -> +290 kr (1:0.58, EV -35 kr) | 58.9% / 63.3% | - |
 | 2026-12-27 Hearts vs Hibernian (SC) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-27 Mantova vs Padova (SB) | 1X2 | 1 | - | Inga odds | - | - | - | - |
 | 2026-12-27 Mantova vs Padova (SB) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
@@ -407,7 +407,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-28 Porto vs Nacional (PT) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-28 Gil Vicente vs Arouca (PT) | 1X2 | 1 | - | Inga odds | - | - | - | - |
 | 2026-12-28 Gil Vicente vs Arouca (PT) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
-| 2026-12-28 Sydney FC vs Macarthur FC (AUS) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2026-12-28 Sydney FC vs Macarthur FC (AUS) | 1X2 | 1 | 1.86 | Ej varde | 2.13 | 500 kr -> +430 kr (1:0.86, EV -27 kr) | 50.8% / 53.8% | - |
 | 2026-12-28 Sydney FC vs Macarthur FC (AUS) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-28 Maritimo vs Sp Braga (PT) | 1X2 | 2 | - | Inga odds | - | - | - | - |
 | 2026-12-28 Maritimo vs Sp Braga (PT) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
@@ -427,7 +427,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-29 Casa Pia vs Famalicao (PT) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-29 Reading vs Peterboro (EL1) | 1X2 | 1 | - | Inga odds | - | - | - | - |
 | 2026-12-29 Reading vs Peterboro (EL1) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2026-12-29 Melbourne Victory vs Wellington Phoenix (AUS) | 1X2 | 2 | - | Inga odds | - | - | - | - |
+| 2026-12-29 Melbourne Victory vs Wellington Phoenix (AUS) | 1X2 | 2 | 3.45 | Ej varde | 4 | 500 kr -> +1225 kr (1:2.45, EV -34 kr) | 27.0% / 29.0% | - |
 | 2026-12-29 Melbourne Victory vs Wellington Phoenix (AUS) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-29 Benfica vs Sp Lisbon (PT) | 1X2 | 1 | - | Inga odds | - | - | - | - |
 | 2026-12-29 Benfica vs Sp Lisbon (PT) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
@@ -465,7 +465,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-31 Central Coast Mariners FC vs Melbourne City FC (AUS) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-31 Al Ittihad vs Al Taawoun (SAU) | 1X2 | 1 | - | Inga odds | - | - | - | - |
 | 2026-12-31 Al Ittihad vs Al Taawoun (SAU) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2027-01-01 Western Sydney Wanderers FC vs Macarthur FC (AUS) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2027-01-01 Western Sydney Wanderers FC vs Macarthur FC (AUS) | 1X2 | 1 | 1.86 | Ej varde | 2.13 | 500 kr -> +430 kr (1:0.86, EV -27 kr) | 50.8% / 53.8% | - |
 | 2027-01-01 Western Sydney Wanderers FC vs Macarthur FC (AUS) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2027-01-01 Abha vs Al Fateh (SAU) | 1X2 | X | - | Inga odds | - | - | - | - |
 | 2027-01-01 Abha vs Al Fateh (SAU) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
@@ -655,13 +655,13 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2027-01-09 Sudtirol vs Benevento (SB) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
 | 2027-01-09 Arezzo vs Verona (SB) | 1X2 | 2 | - | Inga odds | - | - | - | - |
 | 2027-01-09 Arezzo vs Verona (SB) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2027-01-09 Kalamata vs Olympiakos (GR) | 1X2 | 2 | - | Inga odds | - | - | - | - |
+| 2027-01-09 Kalamata vs Olympiakos (GR) | 1X2 | 2 | 1.25 | Ej varde | 1.38 | 500 kr -> +125 kr (1:0.25, EV -8 kr) | 78.6% / 80.0% | - |
 | 2027-01-09 Kalamata vs Olympiakos (GR) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2027-01-09 Iraklis vs Volos NFC (GR) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2027-01-09 Iraklis vs Volos NFC (GR) | 1X2 | 1 | 1.95 | Ej varde | 2.33 | 500 kr -> +475 kr (1:0.95, EV -47 kr) | 46.5% / 51.3% | - |
 | 2027-01-09 Iraklis vs Volos NFC (GR) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2027-01-09 Levadeiakos vs OFI Crete (GR) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2027-01-09 Levadeiakos vs OFI Crete (GR) | 1X2 | 1 | 2.48 | Ej varde | 3.05 | 500 kr -> +740 kr (1:1.48, EV -61 kr) | 35.4% / 40.3% | - |
 | 2027-01-09 Levadeiakos vs OFI Crete (GR) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2027-01-09 AEK vs Atromitos (GR) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2027-01-09 AEK vs Atromitos (GR) | 1X2 | 1 | 1.21 | Ej varde | 1.37 | 500 kr -> +105 kr (1:0.21, EV -20 kr) | 79.4% / 82.6% | - |
 | 2027-01-09 AEK vs Atromitos (GR) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-26 Bolton vs Burnley (CH) | 1X2 | 1 | 2.48 | **VARDE** | 2.38 | 500 kr -> +740 kr (1:1.48, EV +37 kr) | 43.3% / 40.3% | - |
 | 2026-12-26 Bolton vs Burnley (CH) | O/U 2.5 | - | 2.22 | Ej varde | 2.47 | 500 kr -> +610 kr (1:1.22, EV -28 kr) | 42.5% / 45.1% | - |
@@ -761,6 +761,30 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2027-01-09 Paderborn vs RB Leipzig (BL) | O/U 2.5 | - | 3.42 | Ej varde | 3.86 | 500 kr -> +1210 kr (1:2.42, EV -22 kr) | 28.0% / 29.2% | - |
 | 2027-01-09 M'gladbach vs Bayern Munich (BL) | 1X2 | 2 | 1.28 | Ej varde | 1.41 | 500 kr -> +140 kr (1:0.28, EV -32 kr) | 73.1% / 78.1% | - |
 | 2027-01-09 M'gladbach vs Bayern Munich (BL) | O/U 2.5 | - | 3.85 | Ej varde | 4.35 | 500 kr -> +1425 kr (1:2.85, EV -22 kr) | 24.9% / 26.0% | - |
+| 2026-12-29 Tottenham vs Brighton (PL) | 1X2 | 2 | 2.48 | Ej varde | 2.82 | 500 kr -> +740 kr (1:1.48, EV -24 kr) | 38.4% / 40.3% | - |
+| 2026-12-29 Tottenham vs Brighton (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2026-12-29 Hull vs Leeds (PL) | 1X2 | X | 3.65 | Ej varde | 4.29 | 500 kr -> +1325 kr (1:2.65, EV -40 kr) | 25.2% / 27.4% | - |
+| 2026-12-29 Hull vs Leeds (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2026-12-29 Everton vs Man City (PL) | 1X2 | 2 | 1.67 | Ej varde | 1.91 | 500 kr -> +335 kr (1:0.67, EV -27 kr) | 56.7% / 59.9% | - |
+| 2026-12-29 Everton vs Man City (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2026-12-30 Newcastle vs Nott'm Forest (PL) | 1X2 | 1 | 2 | Ej varde | 2.33 | 500 kr -> +500 kr (1:1, EV -35 kr) | 46.5% / 50.0% | - |
+| 2026-12-30 Newcastle vs Nott'm Forest (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2026-12-30 Aston Villa vs Liverpool (PL) | 1X2 | 2 | 2.15 | Ej varde | 2.47 | 500 kr -> +575 kr (1:1.15, EV -28 kr) | 43.9% / 46.5% | - |
+| 2026-12-30 Aston Villa vs Liverpool (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2026-12-30 Ipswich vs Chelsea (PL) | 1X2 | 2 | 1.71 | Ej varde | 1.97 | 500 kr -> +355 kr (1:0.71, EV -29 kr) | 55.0% / 58.5% | - |
+| 2026-12-30 Ipswich vs Chelsea (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2027-01-02 Brighton vs Man United (PL) | 1X2 | 1 | 1.7 | Ej varde | 1.97 | 500 kr -> +350 kr (1:0.7, EV -33 kr) | 54.9% / 58.8% | - |
+| 2027-01-02 Brighton vs Man United (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2027-01-02 Liverpool vs Coventry (PL) | 1X2 | 1 | 1.29 | Ej varde | 1.49 | 500 kr -> +145 kr (1:0.29, EV -30 kr) | 72.9% / 77.5% | - |
+| 2027-01-02 Liverpool vs Coventry (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2027-01-02 Sunderland vs Hull (PL) | 1X2 | X | 3.35 | Ej varde | 3.92 | 500 kr -> +1175 kr (1:2.35, EV -38 kr) | 27.6% / 29.8% | - |
+| 2027-01-02 Sunderland vs Hull (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2027-01-02 Bournemouth vs Aston Villa (PL) | 1X2 | 1 | 2.18 | Ej varde | 2.52 | 500 kr -> +590 kr (1:1.18, EV -31 kr) | 43.0% / 45.9% | - |
+| 2027-01-02 Bournemouth vs Aston Villa (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2027-01-08 Twente vs For Sittard (ED) | 1X2 | 1 | 1.27 | Ej varde | 1.44 | 500 kr -> +135 kr (1:0.27, EV -23 kr) | 75.1% / 78.7% | - |
+| 2027-01-08 Twente vs For Sittard (ED) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2027-01-09 Sparta Rotterdam vs Excelsior (ED) | 1X2 | 1 | 2.38 | Ej varde | 2.76 | 500 kr -> +690 kr (1:1.38, EV -33 kr) | 39.2% / 42.0% | - |
+| 2027-01-09 Sparta Rotterdam vs Excelsior (ED) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
 
 Varde = forvantad avkastning >= 3 % till dagens odds. BTTS saknar odds.
 
