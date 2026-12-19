@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T10:37:05.267Z",
+ "updatedAt": "2026-12-19T17:53:22.451Z",
  "league": "COL",
  "fotmobId": 274,
  "source": "FotMob",
@@ -121,12 +121,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Cruciate ligament tear",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1097612,
@@ -404,7 +399,7 @@
      "id": 747221,
      "name": "Maximiliano Lovera",
      "role": "midfielders",
-     "position": "CAM,LM,LW",
+     "position": "CAM,LW,LM",
      "number": 17,
      "age": 27,
      "born": "1999-03-09",
@@ -531,7 +526,10 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "A few weeks"
+     }
     },
     {
      "id": 71550,
@@ -556,7 +554,7 @@
      "id": 1454807,
      "name": "Luis Palacios",
      "role": "attackers",
-     "position": "RW,RM,RB,CM",
+     "position": "RW,RB,RM,CM",
      "number": 14,
      "age": 25,
      "born": "2001-04-10",
@@ -686,7 +684,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Pablo Repetto",
@@ -697,77 +695,77 @@
     "71550": {
      "name": "Hugo Rodallega",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "197456": {
      "name": "Emanuel Olivera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "207474": {
      "name": "Daniel Torres",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "282162": {
      "name": "Helibelton Palacios",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "282301": {
      "name": "Christian Mafla",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "491242": {
      "name": "Alexis Zapata",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "520959": {
      "name": "Andrés Mosquera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "579659": {
      "name": "Omar Fernández",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "643523": {
      "name": "Jeison Angulo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "643524": {
      "name": "Juan Quintero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "675918": {
      "name": "Kevin Balanta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "747221": {
      "name": "Maximiliano Lovera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "800063": {
      "name": "Jáder Obrian",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "835409": {
      "name": "Nahuel Lautaro Bustos",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "845721": {
      "name": "Mateo Puerta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "879813": {
      "name": "Andrés Amaya",
@@ -777,62 +775,62 @@
     "1054274": {
      "name": "Yílmar Velásquez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1097612": {
      "name": "Víctor Moreno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1200713": {
      "name": "Emerson Rodríguez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1202617": {
      "name": "Ewil Murillo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1236305": {
      "name": "Iván Scarpeta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1345056": {
      "name": "Franco Fagúndez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1350735": {
      "name": "Weimar Asprilla",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1422890": {
      "name": "Jhojan Torres",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1433005": {
      "name": "Juan Espitia",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1454807": {
      "name": "Luis Palacios",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1572864": {
      "name": "Kilian Toscano",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1717427": {
      "name": "Marlon Balanta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1760436": {
      "name": "Yan Vega",
@@ -842,42 +840,42 @@
     "1763615": {
      "name": "Carlos Nemocón",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1783646": {
      "name": "Martín Palacios",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2035397": {
      "name": "Jimmy Carvajal",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2035418": {
      "name": "Jhojan Zúñiga",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2035440": {
      "name": "Cristhian Portocarrero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2097596": {
      "name": "Jean Caicedo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2105021": {
      "name": "Emiliano Contreras",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2323023": {
      "name": "Jhon Tenorio",
      "firstSeen": "2026-10-04",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": [
@@ -1113,25 +1111,6 @@
      }
     },
     {
-     "id": 2492067,
-     "name": "Eddie Mina",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 36,
-     "age": 18,
-     "born": "2008-02-27",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1680046,
      "name": "Luis Escorcia",
      "role": "defenders",
@@ -1142,44 +1121,6 @@
      "country": "Colombia",
      "height": null,
      "value": 598322,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2429730,
-     "name": "Eider Carrillo",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": null,
-     "age": 17,
-     "born": "2009-01-12",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2013238,
-     "name": "Yon Rodallega",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": null,
-     "age": 18,
-     "born": "2008-06-21",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1227,12 +1168,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Torn knee ligaments",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 207617,
@@ -1305,25 +1241,6 @@
      "country": "Colombia",
      "height": null,
      "value": 2164646,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1846400,
-     "name": "Luis Maturana",
-     "role": "midfielders",
-     "position": "CAM",
-     "number": 18,
-     "age": 17,
-     "born": "2009-07-20",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -1466,25 +1383,6 @@
      "injury": null
     },
     {
-     "id": 1783631,
-     "name": "Gerónimo Mancilla",
-     "role": "attackers",
-     "position": "CB",
-     "number": 17,
-     "age": 17,
-     "born": "2008-12-29",
-     "country": "Colombia",
-     "height": null,
-     "value": 825552,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1512606,
      "name": "John Montaño",
      "role": "attackers",
@@ -1562,7 +1460,7 @@
     },
     {
      "id": 1369540,
-     "name": "Juan Córdoba",
+     "name": "J. Córdoba",
      "role": "attackers",
      "position": "RW",
      "number": 70,
@@ -1578,28 +1476,9 @@
      "yellow": 0,
      "red": 0,
      "injury": null
-    },
-    {
-     "id": 2013236,
-     "name": "Heider Vallecilla",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 80,
-     "age": 19,
-     "born": "2007-11-27",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Luis Perea",
@@ -1610,132 +1489,132 @@
     "51360": {
      "name": "Jackson Martínez",
      "firstSeen": "2026-11-04",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "207617": {
      "name": "Juan Quintero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "245171": {
      "name": "Didier Moreno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "279016": {
      "name": "Frank Fabra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "281545": {
      "name": "Baldomero Perlaza",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "394824": {
      "name": "Salvador Ichazo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "425610": {
      "name": "Eder Chaux",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "496944": {
      "name": "Yony González",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "725051": {
      "name": "Daniel Cataño",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "851912": {
      "name": "Diego Moreno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "922887": {
      "name": "Jeison Medina",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "971613": {
      "name": "Hayen Palacios",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1015282": {
      "name": "Esneyder Mena",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1075450": {
      "name": "Agustín Martegani",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1093120": {
      "name": "Joaquín Varela",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1200724": {
      "name": "Carlos Lucumí",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1241614": {
      "name": "Enzo Larrosa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1350531": {
      "name": "Alfonso Simarra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1357423": {
      "name": "Kevin Mantilla",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1369540": {
-     "name": "Juan Córdoba",
+     "name": "J. Córdoba",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1396258": {
      "name": "Léider Berrío",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1512606": {
      "name": "John Montaño",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1536731": {
      "name": "Andrés Dávila",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1680046": {
      "name": "Luis Escorcia",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1755507": {
      "name": "Halam Loboa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1775298": {
      "name": "Jhan Mena",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1783631": {
      "name": "Gerónimo Mancilla",
@@ -1745,7 +1624,7 @@
     "1816841": {
      "name": "Simón Romero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1846400": {
      "name": "Luis Maturana",
@@ -1755,12 +1634,12 @@
     "1934818": {
      "name": "Keiner Klinger",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1937621": {
      "name": "Nivaldo Hernandez",
      "firstSeen": "2026-10-04",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2013236": {
      "name": "Heider Vallecilla",
@@ -1775,7 +1654,7 @@
     "2221951": {
      "name": "Anderson Murillo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2429730": {
      "name": "Eider Carrillo",
@@ -1788,7 +1667,44 @@
      "lastSeen": "2026-12-12"
     }
    },
-   "left": []
+   "left": [
+    {
+     "id": "1783631",
+     "name": "Gerónimo Mancilla",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1846400",
+     "name": "Luis Maturana",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2013236",
+     "name": "Heider Vallecilla",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2013238",
+     "name": "Yon Rodallega",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2429730",
+     "name": "Eider Carrillo",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2492067",
+     "name": "Eddie Mina",
+     "firstSeen": "2026-12-04",
+     "lastSeen": "2026-12-12"
+    }
+   ]
   },
   "Atlético Nacional": {
    "fotmobName": "Atlético Nacional",
@@ -1996,44 +1912,6 @@
      "country": "Colombia",
      "height": 174,
      "value": 814900,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2395595,
-     "name": "Jhan Moreno",
-     "role": "defenders",
-     "position": "CB",
-     "number": 38,
-     "age": 17,
-     "born": "2009-07-20",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2402372,
-     "name": "Jhoan Quesada",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 40,
-     "age": 19,
-     "born": "2007-04-21",
-     "country": "Colombia",
-     "height": 181,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -2445,25 +2323,6 @@
      "injury": null
     },
     {
-     "id": 2386175,
-     "name": "Edwin Echeverria",
-     "role": "attackers",
-     "position": "RW",
-     "number": 39,
-     "age": 17,
-     "born": "2009-03-05",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 962075,
      "name": "Ian Poveda",
      "role": "attackers",
@@ -2482,11 +2341,11 @@
      "red": 0,
      "injury": {
       "typeId": "121",
-      "expectedReturn": "Early December 2026"
+      "expectedReturn": "Mid December 2026"
      }
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Lucas González",
@@ -2497,147 +2356,147 @@
     "164684": {
      "name": "James Rodríguez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "174813": {
      "name": "Milton Casco",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "177507": {
      "name": "Edwin Cardona",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "206758": {
      "name": "Franco Armani",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "207383": {
      "name": "William Tesillo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "320618": {
      "name": "Mateus Uribe",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "452368": {
      "name": "Cristian Arango",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "579660": {
      "name": "Alfredo Morelos",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "677249": {
      "name": "Marlos Moreno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "922875": {
      "name": "Jorman Campuzano",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "925847": {
      "name": "Andrés Román",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "942987": {
      "name": "Andrés Sarmiento",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "962075": {
      "name": "Ian Poveda",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1053717": {
      "name": "Andrés Reyes",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1139171": {
      "name": "César Haydar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1199834": {
      "name": "Juan Zapata",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1400295": {
      "name": "Elías Cabrera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1433031": {
      "name": "Samuel Velásquez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1433036": {
      "name": "Luis Marquínez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1439545": {
      "name": "Kevin Parra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1445699": {
      "name": "Yeicar Perlaza",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1460577": {
      "name": "Nicolás Rodríguez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1712392": {
      "name": "Elkin Rivero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1714945": {
      "name": "Edimer Zea",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1783367": {
      "name": "Juan Rosa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1798773": {
      "name": "Juan Rengifo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1813504": {
      "name": "Andrés Marín",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1895028": {
      "name": "Matías Lozano",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1899835": {
      "name": "Xavi Rios",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1899836": {
      "name": "Robinson García",
@@ -2647,22 +2506,22 @@
     "1910334": {
      "name": "Neider Parra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2031373": {
      "name": "José Escorcia",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2223017": {
      "name": "Simon Rojas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2325552": {
      "name": "Emanuel Benitez",
      "firstSeen": "2026-10-04",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2386175": {
      "name": "Edwin Echeverria",
@@ -2686,6 +2545,24 @@
      "name": "Robinson García",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "2386175",
+     "name": "Edwin Echeverria",
+     "firstSeen": "2026-10-20",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2395595",
+     "name": "Jhan Moreno",
+     "firstSeen": "2026-10-22",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2402372",
+     "name": "Jhoan Quesada",
+     "firstSeen": "2026-10-25",
+     "lastSeen": "2026-12-12"
     }
    ]
   },
@@ -3246,7 +3123,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Hernán Herrera",
@@ -3257,147 +3134,147 @@
     "50111": {
      "name": "Dayro Moreno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "344121": {
      "name": "Andrés Correa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "466647": {
      "name": "Juan Nieto",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "496939": {
      "name": "Daniel Londoño",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "521250": {
      "name": "Michael Barrios",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "627218": {
      "name": "Andrés Roa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "933010": {
      "name": "Jáider Riquett",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1028609": {
      "name": "Edwin Torres",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1031648": {
      "name": "Andrés Colorado",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1053718": {
      "name": "Jaime Alvarado",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1334537": {
      "name": "Pipe Gómez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1337860": {
      "name": "Juan Patiño",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1381137": {
      "name": "Juan Cuesta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1407228": {
      "name": "Jefry Zapata",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1416691": {
      "name": "Jesús Camargo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1432966": {
      "name": "Efraín Navarro",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1433076": {
      "name": "Jorge Cardona",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1433152": {
      "name": "Joan Parra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1440055": {
      "name": "Mateo Zuleta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1461830": {
      "name": "Esteban Gallego",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1512745": {
      "name": "Jader Quiñónes",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1605747": {
      "name": "Juan Castaño",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1724714": {
      "name": "Hian Rincon",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1775296": {
      "name": "Tomas García",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1783368": {
      "name": "Jorman Beltrán",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1901108": {
      "name": "Daniel Marmolejo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1904080": {
      "name": "Mathias Gonzalez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1905214": {
      "name": "Rafael Acuña",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1931420": {
      "name": "Helieyker Guzman",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": []
@@ -3690,10 +3567,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "Mid December 2026"
-     }
+     "injury": null
     },
     {
      "id": 2035165,
@@ -3851,7 +3725,7 @@
      "id": 1813505,
      "name": "Adrián Murillo",
      "role": "attackers",
-     "position": "Attacker",
+     "position": "LB",
      "number": 5,
      "age": 20,
      "born": "2006-06-18",
@@ -3946,7 +3820,7 @@
      "id": 1190851,
      "name": "Emerson Batalla",
      "role": "attackers",
-     "position": "RW,LW,LM,CAM,ST,CM",
+     "position": "RW,LW,ST,LM,CAM,CM",
      "number": 17,
      "age": 25,
      "born": "2001-06-30",
@@ -3959,10 +3833,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "A few weeks"
-     }
+     "injury": null
     },
     {
      "id": 412815,
@@ -3984,7 +3855,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Pablo Peirano",
@@ -4000,152 +3871,152 @@
     "72994": {
      "name": "Diego Novoa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "323438": {
      "name": "Fredy Hinestroza",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "412815": {
      "name": "Luciano Pons",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "466633": {
      "name": "Fabry Castro",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "496760": {
      "name": "Víctor Cantillo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "615929": {
      "name": "Fabián Sambueza",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "629672": {
      "name": "Jhon Salazar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "643529": {
      "name": "Luis Vásquez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "739740": {
      "name": "Nilson Castrillón",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "802799": {
      "name": "Kevin Londoño",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "861556": {
      "name": "Omar Albornoz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "921607": {
      "name": "Leonardo Flores",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "921860": {
      "name": "Martín Rea",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1054273": {
      "name": "Brandon Caicedo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1071475": {
      "name": "José Ortiz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1190851": {
      "name": "Emerson Batalla",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1195101": {
      "name": "Cristopher Fiermarín",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1221306": {
      "name": "Carlos Romaña",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1319785": {
      "name": "Aldair Gutiérrez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1343211": {
      "name": "Aldair Zárate",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1387848": {
      "name": "Felix Charrupí",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1403967": {
      "name": "Juan Camilo Mosquera",
      "firstSeen": "2026-10-25",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1562699": {
      "name": "José García",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1626757": {
      "name": "Nilzo Ramírez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1804872": {
      "name": "Luis Matheus",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1813505": {
      "name": "Adrián Murillo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1910272": {
      "name": "Santiago Velásquez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2019432": {
      "name": "Emmanuel Largacha",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2035165": {
      "name": "Keyson Quinto",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2431627": {
      "name": "Andres Gomez",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": [
@@ -4211,25 +4082,6 @@
      "country": "Colombia",
      "height": null,
      "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1683414,
-     "name": "Carlos Sarabia",
-     "role": "defenders",
-     "position": "RWB,RB",
-     "number": 2,
-     "age": 21,
-     "born": "2005-06-13",
-     "country": "Colombia",
-     "height": 182,
-     "value": 807391,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4375,25 +4227,6 @@
      }
     },
     {
-     "id": 1353445,
-     "name": "Alex Moreno",
-     "role": "defenders",
-     "position": "CB",
-     "number": 29,
-     "age": 24,
-     "born": "2002-01-25",
-     "country": "Colombia",
-     "height": 185,
-     "value": 354517,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1353655,
      "name": "Jhomier Guerrero",
      "role": "defenders",
@@ -4478,7 +4311,7 @@
      "role": "midfielders",
      "position": "CM,LM,ST,CAM",
      "number": 14,
-     "age": 39,
+     "age": 40,
      "born": "1986-12-13",
      "country": "Colombia",
      "height": 175,
@@ -4568,44 +4401,6 @@
      "injury": null
     },
     {
-     "id": 51334,
-     "name": "Carlos Darwin Quintero",
-     "role": "midfielders",
-     "position": "CAM",
-     "number": 25,
-     "age": 39,
-     "born": "1987-09-19",
-     "country": "Colombia",
-     "height": 164,
-     "value": 238475,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1130854,
-     "name": "Stiven Vega",
-     "role": "midfielders",
-     "position": "CM,CDM",
-     "number": 28,
-     "age": 28,
-     "born": "1998-05-22",
-     "country": "Colombia",
-     "height": 176,
-     "value": 296673,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1746303,
      "name": "Sebastián Viveros",
      "role": "midfielders",
@@ -4616,44 +4411,6 @@
      "country": "Ecuador",
      "height": null,
      "value": 922911,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1136606,
-     "name": "Leonai",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 55,
-     "age": 31,
-     "born": "1995-04-28",
-     "country": "Brazil",
-     "height": 176,
-     "value": 339852,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2493797,
-     "name": "Merlin Riascos",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": null,
-     "age": 17,
-     "born": "2009-01-26",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4739,28 +4496,6 @@
      "injury": null
     },
     {
-     "id": 560956,
-     "name": "Santiago Giordana",
-     "role": "attackers",
-     "position": "ST",
-     "number": 32,
-     "age": 31,
-     "born": "1995-05-03",
-     "country": "Argentina",
-     "height": 181,
-     "value": 293229,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "14",
-      "expectedReturn": "Unknown"
-     }
-    },
-    {
      "id": 1732590,
      "name": "Sebastián Mosquera",
      "role": "attackers",
@@ -4780,7 +4515,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Alberto Gamero",
@@ -4801,47 +4536,47 @@
     "95546": {
      "name": "David Silva",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "113984": {
      "name": "Danovis Banguero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "155066": {
      "name": "Juan Cuadrado",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "262597": {
      "name": "Javier Burrai",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "282254": {
      "name": "Stiven Barreiro",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "304875": {
      "name": "Rodrigo Ureña",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "344139": {
      "name": "Jorge Arias",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "410434": {
      "name": "Rodrigo Contreras",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "496937": {
      "name": "Sergio Mosquera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "560956": {
      "name": "Santiago Giordana",
@@ -4851,17 +4586,17 @@
     "731805": {
      "name": "Leonardo Castro",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "977773": {
      "name": "Andrey Estupiñán",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1130853": {
      "name": "Andrés Llinás",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1130854": {
      "name": "Stiven Vega",
@@ -4876,17 +4611,17 @@
     "1266136": {
      "name": "Daniel Ruiz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1310086": {
      "name": "Francisco Chaverra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1341009": {
      "name": "Julián Angulo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1353445": {
      "name": "Alex Moreno",
@@ -4896,17 +4631,17 @@
     "1353655": {
      "name": "Jhomier Guerrero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1403320": {
      "name": "Mateo García",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1433081": {
      "name": "James Aguirre",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1683414": {
      "name": "Carlos Sarabia",
@@ -4916,22 +4651,22 @@
     "1732590": {
      "name": "Sebastián Mosquera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1746303": {
      "name": "Sebastián Viveros",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1772540": {
      "name": "Sebastián Valencia",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1797280": {
      "name": "Samuel Martín",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1897641": {
      "name": "David Rodríguez",
@@ -4941,17 +4676,17 @@
     "2035148": {
      "name": "Cristian Uparela",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2035162": {
      "name": "Yeiner Romero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2119824": {
      "name": "Jhostin Diaz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2493797": {
      "name": "Merlin Riascos",
@@ -4967,10 +4702,52 @@
      "lastSeen": "2026-09-29"
     },
     {
+     "id": "51334",
+     "name": "Carlos Darwin Quintero",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "560956",
+     "name": "Santiago Giordana",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1130854",
+     "name": "Stiven Vega",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1136606",
+     "name": "Leonai",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1353445",
+     "name": "Alex Moreno",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1683414",
+     "name": "Carlos Sarabia",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
      "id": "1897641",
      "name": "David Rodríguez",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "2493797",
+     "name": "Merlin Riascos",
+     "firstSeen": "2026-12-12",
+     "lastSeen": "2026-12-12"
     }
    ]
   },
@@ -5175,7 +4952,7 @@
      "role": "defenders",
      "position": "RB",
      "number": 26,
-     "age": 29,
+     "age": 30,
      "born": "1996-12-14",
      "country": "Colombia",
      "height": 173,
@@ -5457,7 +5234,7 @@
      "red": 0,
      "injury": {
       "typeId": "130",
-      "expectedReturn": "Early December 2026"
+      "expectedReturn": "Mid December 2026"
      }
     },
     {
@@ -5594,7 +5371,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "David González",
@@ -5605,62 +5382,62 @@
     "50345": {
      "name": "Adrián Ramos",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "423024": {
      "name": "Jhon Murillo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "425781": {
      "name": "Rafael Carrascal",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "425810": {
      "name": "Luis Quiñones",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "492639": {
      "name": "Dany Rosero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "643686": {
      "name": "Jean",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "726362": {
      "name": "Edson Tortolero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "727084": {
      "name": "Yhorman Hurtado",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "851057": {
      "name": "Cristian Tovar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "879810": {
      "name": "Marlon Torres",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "924269": {
      "name": "Yeison Guzmán",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "950570": {
      "name": "Omar Bertel",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1042106": {
      "name": "Jorge Valencia",
@@ -5670,67 +5447,67 @@
     "1054270": {
      "name": "Nicolás Hernández",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1130737": {
      "name": "Brayan Córdoba",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1236377": {
      "name": "Tomás Ángel",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1249636": {
      "name": "Marcos Mina",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1386697": {
      "name": "Jan Lucumí",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1463603": {
      "name": "Juan Montoya",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1513180": {
      "name": "Yani Quintero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1532240": {
      "name": "Josen Escobar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1552326": {
      "name": "Brayan Correa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1590304": {
      "name": "Yojan Garcés",
      "firstSeen": "2026-10-04",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1648059": {
      "name": "Mateo Castillo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1709861": {
      "name": "José Cavadía",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1732963": {
      "name": "Jhon Palacios",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1744375": {
      "name": "Kevin Angulo",
@@ -5740,37 +5517,37 @@
     "1751996": {
      "name": "Juan Aponzá",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1897460": {
      "name": "Jhordy Camacho",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1928983": {
      "name": "Camilo Amú",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1975880": {
      "name": "Alejandro Benítez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2019795": {
      "name": "Duvan Mina",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2020261": {
      "name": "Johán Balanta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2491169": {
      "name": "Damián Zapata",
      "firstSeen": "2026-12-04",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": [
@@ -5791,7 +5568,7 @@
   "Deportivo Cali": {
    "fotmobName": "Deportivo Cali",
    "fotmobId": 6387,
-   "coach": "Rafael Dudamel",
+   "coach": null,
    "players": [
     {
      "id": 116920,
@@ -5804,25 +5581,6 @@
      "country": "Peru",
      "height": 188,
      "value": 437507,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1663302,
-     "name": "Alejandro Rojo",
-     "role": "keepers",
-     "position": "GK",
-     "number": 32,
-     "age": 20,
-     "born": "2006-06-13",
-     "country": "Spain",
-     "height": 185,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6196,25 +5954,6 @@
      "injury": null
     },
     {
-     "id": 1838701,
-     "name": "Santiago Colonia",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 20,
-     "age": 19,
-     "born": "2007-03-09",
-     "country": "USA",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 658135,
      "name": "Nicolás Benedetti",
      "role": "midfielders",
@@ -6424,7 +6163,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Rafael Dudamel",
@@ -6435,117 +6174,117 @@
     "116920": {
      "name": "Pedro Gallese",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "166648": {
      "name": "Carlos Bacca",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "206227": {
      "name": "Avilés Hurtado",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "207520": {
      "name": "Gustavo Cuéllar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "281530": {
      "name": "José Moya",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "282156": {
      "name": "Daniel Giraldo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "486453": {
      "name": "Juan Dinenno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "495825": {
      "name": "Eduard Bello",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "496855": {
      "name": "Edwin Velasco",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "630859": {
      "name": "Fabián Viáfara",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "658135": {
      "name": "Nicolás Benedetti",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "797871": {
      "name": "Emanuel Reynoso",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1105327": {
      "name": "Steven Rodríguez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1280284": {
      "name": "Fernando Álvarez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1289117": {
      "name": "Leyser Chaverra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1302803": {
      "name": "José Caldera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1332390": {
      "name": "Alexis Manyoma",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1335180": {
      "name": "Kalazan Suárez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1353341": {
      "name": "Ronaldo Pájaro",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1353754": {
      "name": "Juan Tello",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1433044": {
      "name": "Johan Martínez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1513661": {
      "name": "Alejandro Rodríguez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1640741": {
      "name": "Keimer Sandoval",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1663302": {
      "name": "Alejandro Rojo",
@@ -6555,7 +6294,7 @@
     "1783537": {
      "name": "Mateo Benítez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1838701": {
      "name": "Santiago Colonia",
@@ -6565,40 +6304,53 @@
     "1921047": {
      "name": "Kevin Suárez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1938726": {
      "name": "Santiago Mondragón",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1975876": {
      "name": "Santiago Vallecilla",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1997632": {
      "name": "Juan Gómez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1997635": {
      "name": "Santiago Martínez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2119819": {
      "name": "Matías Botero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2156672": {
      "name": "Miguel Correa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
-   "left": []
+   "left": [
+    {
+     "id": "1663302",
+     "name": "Alejandro Rojo",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1838701",
+     "name": "Santiago Colonia",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    }
+   ]
   },
   "Deportes Tolima": {
    "fotmobName": "Tolima",
@@ -6616,25 +6368,6 @@
      "country": "Brazil",
      "height": 191,
      "value": 444810,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2035439,
-     "name": "Juan Covilla",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 12,
-     "age": 18,
-     "born": "2008-09-21",
-     "country": "Colombia",
-     "height": 181,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6673,25 +6406,6 @@
      "country": "Colombia",
      "height": 193,
      "value": 146164,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2131095,
-     "name": "Anderson Ibargüen",
-     "role": "defenders",
-     "position": "Defender",
-     "number": null,
-     "age": 19,
-     "born": "2007-11-28",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6787,63 +6501,6 @@
      "country": "Colombia",
      "height": 172,
      "value": 232833,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1200384,
-     "name": "Junior Hernández",
-     "role": "defenders",
-     "position": "LB,LW,LWB",
-     "number": 20,
-     "age": 27,
-     "born": "1999-04-05",
-     "country": "Colombia",
-     "height": 172,
-     "value": 614688,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2001628,
-     "name": "Santiago Cabezas",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 25,
-     "age": 19,
-     "born": "2007-09-26",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1928999,
-     "name": "Nilder Zapata",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 26,
-     "age": 18,
-     "born": "2008-07-20",
-     "country": "Colombia",
-     "height": 179,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -6967,25 +6624,6 @@
      "injury": null
     },
     {
-     "id": 1932209,
-     "name": "Erik Alvarez",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 13,
-     "age": 18,
-     "born": "2008-02-11",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1028441,
      "name": "Homer Martínez",
      "role": "midfielders",
@@ -7044,25 +6682,6 @@
       "typeId": "87",
       "expectedReturn": "Doubtful"
      }
-    },
-    {
-     "id": 801008,
-     "name": "Brayan Rovira",
-     "role": "midfielders",
-     "position": "CDM,CM,CB",
-     "number": 80,
-     "age": 30,
-     "born": "1996-12-02",
-     "country": "Colombia",
-     "height": 182,
-     "value": 338406,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
     },
     {
      "id": 1341010,
@@ -7179,44 +6798,6 @@
      "injury": null
     },
     {
-     "id": 1808099,
-     "name": "Yimar Parra",
-     "role": "attackers",
-     "position": "CAM",
-     "number": 21,
-     "age": 19,
-     "born": "2007-01-21",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2101216,
-     "name": "Santiago Urrutia",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 22,
-     "age": 19,
-     "born": "2007-06-26",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1337886,
      "name": "Adrián Parra",
      "role": "attackers",
@@ -7291,47 +6872,9 @@
      "yellow": 0,
      "red": 0,
      "injury": null
-    },
-    {
-     "id": 2352966,
-     "name": "Gustavo Moreno",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 34,
-     "age": 19,
-     "born": "2007-10-05",
-     "country": "Colombia",
-     "height": 190,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2458413,
-     "name": "Breiner Cotes",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 35,
-     "age": 18,
-     "born": "2008-04-08",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Sebastián Oliveros",
@@ -7350,17 +6893,17 @@
     "319677": {
      "name": "Neto",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "617622": {
      "name": "Yordan Osorio",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "797357": {
      "name": "Miguel Ortega",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "801008": {
      "name": "Brayan Rovira",
@@ -7370,47 +6913,47 @@
     "830518": {
      "name": "Cristian Arrieta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "840964": {
      "name": "Ever Valencia",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "925846": {
      "name": "Jader Valencia",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "930398": {
      "name": "Edwar López",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "950571": {
      "name": "Luis Sandoval",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1020112": {
      "name": "Sebastián Guzmán",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1028441": {
      "name": "Homer Martínez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1037137": {
      "name": "Luis Sánchez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1106037": {
      "name": "Anderson Angulo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1200384": {
      "name": "Junior Hernández",
@@ -7420,62 +6963,62 @@
     "1248700": {
      "name": "Cristian Trujillo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1337886": {
      "name": "Adrián Parra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1341010": {
      "name": "Jorge Hurtado",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1362307": {
      "name": "Jherson Mosquera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1387849": {
      "name": "Daniel Pedrozo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1393526": {
      "name": "Gali Balanta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1435543": {
      "name": "Juan Mera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1438665": {
      "name": "Jan Ángulo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1461049": {
      "name": "Shean Barbosa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1603853": {
      "name": "Sergio Aguayo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1634837": {
      "name": "Kelvin Flórez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1721733": {
      "name": "Victor Reyes",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1797646": {
      "name": "Michael Martínez",
@@ -7490,12 +7033,12 @@
     "1816032": {
      "name": "Yoimar Moreno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1900256": {
      "name": "Néifer Sánchez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1928999": {
      "name": "Nilder Zapata",
@@ -7505,7 +7048,7 @@
     "1930909": {
      "name": "Santiago Joven",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1932209": {
      "name": "Erik Alvarez",
@@ -7545,10 +7088,76 @@
    },
    "left": [
     {
+     "id": "801008",
+     "name": "Brayan Rovira",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1200384",
+     "name": "Junior Hernández",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
      "id": "1797646",
      "name": "Michael Martínez",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "1808099",
+     "name": "Yimar Parra",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1928999",
+     "name": "Nilder Zapata",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1932209",
+     "name": "Erik Alvarez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2001628",
+     "name": "Santiago Cabezas",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2035439",
+     "name": "Juan Covilla",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2101216",
+     "name": "Santiago Urrutia",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2131095",
+     "name": "Anderson Ibargüen",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2352966",
+     "name": "Gustavo Moreno",
+     "firstSeen": "2026-10-20",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2458413",
+     "name": "Breiner Cotes",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-12-12"
     }
    ]
   },
@@ -7805,25 +7414,6 @@
      "injury": null
     },
     {
-     "id": 2035480,
-     "name": "Jairo Castellanos",
-     "role": "midfielders",
-     "position": "CM",
-     "number": 6,
-     "age": 21,
-     "born": "2005-06-02",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1512761,
      "name": "Jader Manyoma",
      "role": "midfielders",
@@ -7916,10 +7506,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "30",
-      "expectedReturn": "Early December 2026"
-     }
+     "injury": null
     },
     {
      "id": 1451002,
@@ -7957,10 +7544,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "30",
-      "expectedReturn": "Early December 2026"
-     }
+     "injury": null
     },
     {
      "id": 466581,
@@ -7973,25 +7557,6 @@
      "country": "Colombia",
      "height": 188,
      "value": 268543,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1898434,
-     "name": "Hassler Beltrán",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": null,
-     "age": 20,
-     "born": "2006-02-04",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -8120,7 +7685,7 @@
      "role": "attackers",
      "position": "ST",
      "number": 32,
-     "age": 33,
+     "age": 34,
      "born": "1992-12-17",
      "country": "Colombia",
      "height": 180,
@@ -8134,7 +7699,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Nicolás Chiesa",
@@ -8145,62 +7710,62 @@
     "198569": {
      "name": "Hernán Lópes",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "312307": {
      "name": "Mauricio Duarte",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "466581": {
      "name": "Neneco",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "466632": {
      "name": "Víctor Mejía",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "496777": {
      "name": "Jhonathan Agudelo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "696593": {
      "name": "Sebastián Támara",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "930222": {
      "name": "Gustavo Torres",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1016459": {
      "name": "Lucas Ríos",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1078010": {
      "name": "Juan Ramírez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1130913": {
      "name": "Brayan Montaño",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1215717": {
      "name": "Diego Calcaterra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1253514": {
      "name": "Léider Berdugo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1335215": {
      "name": "Diego Ceballos",
@@ -8210,17 +7775,17 @@
     "1363231": {
      "name": "Kevin Londoño",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1436838": {
      "name": "Marlon Carabali",
      "firstSeen": "2026-10-25",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1451002": {
      "name": "Samir Mayo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1471057": {
      "name": "Joao Abonía",
@@ -8230,27 +7795,27 @@
     "1512647": {
      "name": "Jhon Quiñónes",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1512761": {
      "name": "Jader Manyoma",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1526707": {
      "name": "Jaime Peralta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1566626": {
      "name": "Kevin Tamayo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1580399": {
      "name": "Jesús Díaz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1606813": {
      "name": "Marlon Carabalí",
@@ -8260,22 +7825,22 @@
     "1606820": {
      "name": "Federico Abadía",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1888173": {
      "name": "Cristian Cordoba",
      "firstSeen": "2026-10-22",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1896338": {
      "name": "Dayan Pérez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1897214": {
      "name": "Breyner Rodríguez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1898434": {
      "name": "Hassler Beltrán",
@@ -8285,17 +7850,17 @@
     "1901689": {
      "name": "Leison Ochoa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1902739": {
      "name": "Diego Muñoz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2028125": {
      "name": "Santiago Vásquez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2035480": {
      "name": "Jairo Castellanos",
@@ -8305,7 +7870,7 @@
     "2437289": {
      "name": "Tobías Sánchez",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": [
@@ -8326,6 +7891,18 @@
      "name": "Marlon Carabalí",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-10-24"
+    },
+    {
+     "id": "1898434",
+     "name": "Hassler Beltrán",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2035480",
+     "name": "Jairo Castellanos",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-12-12"
     }
    ]
   },
@@ -8563,25 +8140,6 @@
      "injury": null
     },
     {
-     "id": 1819530,
-     "name": "Gabriel Cadavid",
-     "role": "defenders",
-     "position": "CB",
-     "number": 33,
-     "age": 19,
-     "born": "2007-04-26",
-     "country": "Colombia",
-     "height": 182,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 764267,
      "name": "Iván Rojas",
      "role": "midfielders",
@@ -8703,25 +8261,6 @@
      "number": 27,
      "age": 19,
      "born": "2007-01-10",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1933480,
-     "name": "Juan Quintero",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": null,
-     "age": 19,
-     "born": "2007-08-01",
      "country": "Colombia",
      "height": null,
      "value": null,
@@ -8889,7 +8428,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Flavio Robatto",
@@ -8900,17 +8439,17 @@
     "205863": {
      "name": "Andrés Mosquera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "407911": {
      "name": "Andrés Ricaurte",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "496862": {
      "name": "Frank Lozano",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "504322": {
      "name": "Matías Ramírez",
@@ -8920,72 +8459,72 @@
     "625756": {
      "name": "John García",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "629492": {
      "name": "Juan Roa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "764267": {
      "name": "Iván Rojas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1021589": {
      "name": "Ricardo Márquez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1032046": {
      "name": "Sebastián Rodríguez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1108612": {
      "name": "Junior Noguera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1231910": {
      "name": "Luis Vásquez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1333447": {
      "name": "Jhon Meléndez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1345064": {
      "name": "John Ontaneda",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1359916": {
      "name": "Anthony Vásquez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1393528": {
      "name": "Jorge Soto",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1423261": {
      "name": "Dylan Lozano",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1432878": {
      "name": "Matias Ramirez",
      "firstSeen": "2026-10-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1434854": {
      "name": "Juan Ávalo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1434855": {
      "name": "Héctor Arango",
@@ -8995,17 +8534,17 @@
     "1434856": {
      "name": "Nicolás Lara",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1435327": {
      "name": "Fabián Charales",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1437368": {
      "name": "Andrés Carreño",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1446694": {
      "name": "Andrés Salazar",
@@ -9015,12 +8554,12 @@
     "1556344": {
      "name": "Javier Mena",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1622462": {
      "name": "Eduar Arízalas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1819530": {
      "name": "Gabriel Cadavid",
@@ -9030,17 +8569,17 @@
     "1897625": {
      "name": "Carlos Londoño",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1897627": {
      "name": "Tomás Blandón",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1899321": {
      "name": "Alberto Higgins",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1933480": {
      "name": "Juan Quintero",
@@ -9050,12 +8589,12 @@
     "1933481": {
      "name": "Juan Hurtado",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2102249": {
      "name": "Emanuel Betancur",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": [
@@ -9076,6 +8615,18 @@
      "name": "Andrés Salazar",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "1819530",
+     "name": "Gabriel Cadavid",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1933480",
+     "name": "Juan Quintero",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
     }
    ]
   },
@@ -9370,25 +8921,6 @@
      "injury": null
     },
     {
-     "id": 793928,
-     "name": "Kelvin Osorio",
-     "role": "midfielders",
-     "position": "CDM,CAM,LW",
-     "number": 33,
-     "age": 33,
-     "born": "1993-10-29",
-     "country": "Colombia",
-     "height": 181,
-     "value": 248857,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 205957,
      "name": "Yorleys Mena Palacios",
      "role": "attackers",
@@ -9424,10 +8956,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "Early December 2026"
-     }
+     "injury": null
     },
     {
      "id": 1971345,
@@ -9485,28 +9014,9 @@
      "yellow": 0,
      "red": 0,
      "injury": null
-    },
-    {
-     "id": 763962,
-     "name": "Jhon Vásquez",
-     "role": "attackers",
-     "position": "RW,LW,ST,CAM",
-     "number": 95,
-     "age": 31,
-     "born": "1995-02-12",
-     "country": "Colombia",
-     "height": 176,
-     "value": 300304,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "José Luis García",
@@ -9525,7 +9035,7 @@
     "205957": {
      "name": "Yorleys Mena Palacios",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "307477": {
      "name": "Francisco Meza",
@@ -9560,7 +9070,7 @@
     "981043": {
      "name": "Daniel Mantilla",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1021584": {
      "name": "Luis Miranda",
@@ -9575,7 +9085,7 @@
     "1171062": {
      "name": "Juan Castilla",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1248699": {
      "name": "Léider Riascos",
@@ -9600,17 +9110,17 @@
     "1357404": {
      "name": "Néider Ospina",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1432978": {
      "name": "Joel Contreras",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1477855": {
      "name": "Juan Pertúz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1529863": {
      "name": "Brandon Churi",
@@ -9620,27 +9130,27 @@
     "1564151": {
      "name": "Juan Ramírez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1634973": {
      "name": "Jhojan Escobar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1641131": {
      "name": "Marlon Sierra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1706655": {
      "name": "Eyder Restrepo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1706656": {
      "name": "Roameth Romaña",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1727515": {
      "name": "Luis Marimón",
@@ -9650,17 +9160,17 @@
     "1765463": {
      "name": "Kevin Rincón",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1782101": {
      "name": "Juan Loaiza",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1821566": {
      "name": "Julián Beltrán",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1897437": {
      "name": "Víctor Vidal",
@@ -9670,32 +9180,32 @@
     "1923390": {
      "name": "Victor Vidal",
      "firstSeen": "2026-10-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1971345": {
      "name": "Carlos Córdoba",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2028124": {
      "name": "Anderson Garay",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2028127": {
      "name": "Alisson Sánchez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2099243": {
      "name": "Emilio Pardo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2428589": {
      "name": "Kleyman Ochoa",
      "firstSeen": "2026-11-04",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": [
@@ -9710,6 +9220,18 @@
      "name": "Jimmy Medranda",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-04"
+    },
+    {
+     "id": "763962",
+     "name": "Jhon Vásquez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "793928",
+     "name": "Kelvin Osorio",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
     },
     {
      "id": "834670",
@@ -9785,44 +9307,6 @@
    "coach": "Ricardo Valiño",
    "players": [
     {
-     "id": 644833,
-     "name": "Wuilker Fariñez",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 28,
-     "born": "1998-02-15",
-     "country": "Venezuela",
-     "height": 180,
-     "value": 750335,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1755931,
-     "name": "Juan Carrasco",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 12,
-     "age": 19,
-     "born": "2007-02-08",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1844158,
      "name": "Simón Zapata",
      "role": "keepers",
@@ -9880,44 +9364,6 @@
      "injury": null
     },
     {
-     "id": 2332408,
-     "name": "Esteban Valencia",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 3,
-     "age": 0,
-     "born": null,
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1179027,
-     "name": "Mateo Rodas",
-     "role": "defenders",
-     "position": "CB",
-     "number": 4,
-     "age": 28,
-     "born": "1998-01-11",
-     "country": "Colombia",
-     "height": 186,
-     "value": 250758,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1716446,
      "name": "Miguel Amaya",
      "role": "defenders",
@@ -9928,25 +9374,6 @@
      "country": "Colombia",
      "height": 183,
      "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1371883,
-     "name": "Miguel Pernía",
-     "role": "defenders",
-     "position": "LB,LM,LWB,CB",
-     "number": 13,
-     "age": 26,
-     "born": "2000-11-01",
-     "country": "Venezuela",
-     "height": 177,
-     "value": 313752,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -9976,25 +9403,6 @@
       "typeId": "87",
       "expectedReturn": "Unknown"
      }
-    },
-    {
-     "id": 1132896,
-     "name": "Joan Castro",
-     "role": "defenders",
-     "position": "RB,CB",
-     "number": 20,
-     "age": 29,
-     "born": "1997-01-13",
-     "country": "Colombia",
-     "height": 176,
-     "value": 253139,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
     },
     {
      "id": 1742599,
@@ -10092,25 +9500,6 @@
      "injury": null
     },
     {
-     "id": 1762503,
-     "name": "Mateo Santamaria",
-     "role": "midfielders",
-     "position": "CAM",
-     "number": 14,
-     "age": 21,
-     "born": "2005-09-03",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1620502,
      "name": "Fabian Chaverra",
      "role": "midfielders",
@@ -10178,25 +9567,6 @@
      "country": "Uruguay",
      "height": null,
      "value": 947509,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1108882,
-     "name": "Diego Duarte",
-     "role": "attackers",
-     "position": "ST,LW,RW",
-     "number": 9,
-     "age": 24,
-     "born": "2002-04-08",
-     "country": "Paraguay",
-     "height": 176,
-     "value": 493071,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -10301,7 +9671,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Ricardo Valiño",
@@ -10312,12 +9682,12 @@
     "496854": {
      "name": "Larry Vásquez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "574842": {
      "name": "Facundo Boné",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "644833": {
      "name": "Wuilker Fariñez",
@@ -10327,17 +9697,17 @@
     "681635": {
      "name": "Cristian Dájome",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "863939": {
      "name": "Yulián Gómez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "924153": {
      "name": "Johan Caballero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1108882": {
      "name": "Diego Duarte",
@@ -10357,7 +9727,7 @@
     "1209406": {
      "name": "Carlos Vivas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1238233": {
      "name": "Dannovi Quiñones",
@@ -10367,12 +9737,12 @@
     "1249745": {
      "name": "Rubén Manjarrés",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1328559": {
      "name": "Agustín Irazoque",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1331247": {
      "name": "Sebastián Giraldo",
@@ -10387,7 +9757,7 @@
     "1433067": {
      "name": "Dewar Victoria",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1590304": {
      "name": "Yojan Garcés",
@@ -10397,22 +9767,22 @@
     "1606730": {
      "name": "Fabricio Sanguinetti",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1620502": {
      "name": "Fabian Chaverra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1716446": {
      "name": "Miguel Amaya",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1742599": {
      "name": "Ronaldo Julio",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1755931": {
      "name": "Juan Carrasco",
@@ -10422,7 +9792,7 @@
     "1759804": {
      "name": "Yeider García",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1762503": {
      "name": "Mateo Santamaria",
@@ -10432,27 +9802,27 @@
     "1844158": {
      "name": "Simón Zapata",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1886618": {
      "name": "Kevin Cataño",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1891664": {
      "name": "Emilio Gutiérrez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2190278": {
      "name": "Emanuel Arboleda",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2303315": {
      "name": "Jhon Palomeque",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2332408": {
      "name": "Esteban Valencia",
@@ -10461,6 +9831,30 @@
     }
    },
    "left": [
+    {
+     "id": "644833",
+     "name": "Wuilker Fariñez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1108882",
+     "name": "Diego Duarte",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1132896",
+     "name": "Joan Castro",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1179027",
+     "name": "Mateo Rodas",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
     {
      "id": "1238233",
      "name": "Dannovi Quiñones",
@@ -10474,10 +9868,34 @@
      "lastSeen": "2026-09-29"
     },
     {
+     "id": "1371883",
+     "name": "Miguel Pernía",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
      "id": "1590304",
      "name": "Yojan Garcés",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "1755931",
+     "name": "Juan Carrasco",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1762503",
+     "name": "Mateo Santamaria",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2332408",
+     "name": "Esteban Valencia",
+     "firstSeen": "2026-10-04",
+     "lastSeen": "2026-12-12"
     }
    ]
   },
@@ -10497,25 +9915,6 @@
      "country": "Uruguay",
      "height": 187,
      "value": 1078799,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2035411,
-     "name": "Danny Castro",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 12,
-     "age": 20,
-     "born": "2006-03-07",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -10775,25 +10174,6 @@
      "injury": null
     },
     {
-     "id": 1248701,
-     "name": "Kevin Pérez",
-     "role": "midfielders",
-     "position": "CAM,LW,RW,LM",
-     "number": 18,
-     "age": 29,
-     "born": "1997-07-18",
-     "country": "Colombia",
-     "height": 170,
-     "value": 398923,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1437346,
      "name": "Jannenson Sarmiento",
      "role": "midfielders",
@@ -10816,7 +10196,7 @@
      "id": 1031796,
      "name": "Jesús Rivas",
      "role": "midfielders",
-     "position": "CDM,CM,RM,LW,CAM",
+     "position": "CDM,RM,LW,CAM,CM",
      "number": 22,
      "age": 29,
      "born": "1997-04-06",
@@ -10908,6 +10288,25 @@
      "injury": null
     },
     {
+     "id": 1248701,
+     "name": "Kevin Pérez",
+     "role": "attackers",
+     "position": "LW,CAM,RW,LM",
+     "number": 18,
+     "age": 29,
+     "born": "1997-07-18",
+     "country": "Colombia",
+     "height": 170,
+     "value": 398923,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
      "id": 576037,
      "name": "Francisco Fydriszewski",
      "role": "attackers",
@@ -10965,25 +10364,6 @@
      "injury": null
     },
     {
-     "id": 98220,
-     "name": "Teófilo Gutiérrez",
-     "role": "attackers",
-     "position": "ST,CAM",
-     "number": 29,
-     "age": 41,
-     "born": "1985-05-17",
-     "country": "Colombia",
-     "height": 181,
-     "value": 318856,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 972467,
      "name": "Cristian Barrios",
      "role": "attackers",
@@ -11022,7 +10402,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Sebastián Viera",
@@ -11042,97 +10422,97 @@
     "196484": {
      "name": "Luis Muriel",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "244298": {
      "name": "Yimmi Chará",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "279007": {
      "name": "Jefersson Martínez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "344059": {
      "name": "Harold Rivera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "490025": {
      "name": "Guillermo Celis",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "576037": {
      "name": "Francisco Fydriszewski",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "727086": {
      "name": "Juan Ríos",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "888637": {
      "name": "Déiber Caicedo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "921771": {
      "name": "Yeison Suárez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "952530": {
      "name": "Edwin Herrera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "972467": {
      "name": "Cristian Barrios",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1000532": {
      "name": "Guillermo Paiva",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1031796": {
      "name": "Jesús Rivas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1032047": {
      "name": "Mauro Silveira",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1033148": {
      "name": "Jean Pestaña",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1186360": {
      "name": "Pablo Ortíz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1188381": {
      "name": "Fabián Ángel",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1225452": {
      "name": "Bryan Castrillón",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1248701": {
      "name": "Kevin Pérez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1350530": {
      "name": "Jaime Acosta",
@@ -11142,22 +10522,22 @@
     "1371032": {
      "name": "Daniel Rivera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1414103": {
      "name": "Jermein Peña",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1437346": {
      "name": "Jannenson Sarmiento",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1527100": {
      "name": "Joel Canchimbo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1825762": {
      "name": "Fabián Correa",
@@ -11167,17 +10547,17 @@
     "1893754": {
      "name": "Dilan Villarreal",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1896747": {
      "name": "Carlos Pérez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1911026": {
      "name": "Daniel Socarras",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1920537": {
      "name": "Andrés Shmalbach",
@@ -11197,6 +10577,12 @@
    },
    "left": [
     {
+     "id": "98220",
+     "name": "Teófilo Gutiérrez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
      "id": "1350530",
      "name": "Jaime Acosta",
      "firstSeen": "2026-09-28",
@@ -11213,6 +10599,12 @@
      "name": "Andrés Shmalbach",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "2035411",
+     "name": "Danny Castro",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
     },
     {
      "id": "2035433",
@@ -11252,7 +10644,7 @@
      "role": "keepers",
      "position": "GK",
      "number": 1,
-     "age": 32,
+     "age": 33,
      "born": "1993-12-18",
      "country": "Colombia",
      "height": 187,
@@ -11342,25 +10734,6 @@
      "injury": null
     },
     {
-     "id": 2189226,
-     "name": "Jeronimo Pimentel",
-     "role": "defenders",
-     "position": "Defender",
-     "number": null,
-     "age": 18,
-     "born": "2008-09-26",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1513187,
      "name": "Sander Navarro",
      "role": "defenders",
@@ -11437,44 +10810,6 @@
      "injury": null
     },
     {
-     "id": 1681899,
-     "name": "Andrés Aedo",
-     "role": "defenders",
-     "position": "RB,CDM,CB,CM",
-     "number": 6,
-     "age": 22,
-     "born": "2004-02-23",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1433091,
-     "name": "Jaime Díaz",
-     "role": "defenders",
-     "position": "RB",
-     "number": 22,
-     "age": 26,
-     "born": "2000-03-25",
-     "country": "Colombia",
-     "height": null,
-     "value": 205114,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1706613,
      "name": "Arlen Banguero",
      "role": "defenders",
@@ -11532,46 +10867,8 @@
      "injury": null
     },
     {
-     "id": 1899839,
-     "name": "Faiber Arroyo",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": null,
-     "age": 0,
-     "born": null,
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1664819,
-     "name": "Jeison Mena",
-     "role": "midfielders",
-     "position": "CAM",
-     "number": null,
-     "age": 24,
-     "born": "2002-09-16",
-     "country": "Colombia",
-     "height": 181,
-     "value": 201319,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1189217,
-     "name": "Juan Díaz",
+     "name": "J. Díaz",
      "role": "midfielders",
      "position": "CM,CDM",
      "number": null,
@@ -11580,6 +10877,25 @@
      "country": "Colombia",
      "height": 183,
      "value": 371533,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2189226,
+     "name": "Jeronimo Pimentel",
+     "role": "midfielders",
+     "position": "Midfielder",
+     "number": null,
+     "age": 18,
+     "born": "2008-09-26",
+     "country": "Colombia",
+     "height": null,
+     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -11627,25 +10943,6 @@
      "injury": null
     },
     {
-     "id": 1895030,
-     "name": "Jhon Romana",
-     "role": "midfielders",
-     "position": "LW",
-     "number": 15,
-     "age": 21,
-     "born": "2005-10-25",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1433072,
      "name": "Santiago Mera",
      "role": "midfielders",
@@ -11665,27 +10962,8 @@
      "injury": null
     },
     {
-     "id": 887658,
-     "name": "Juan Peñaloza",
-     "role": "midfielders",
-     "position": "CB",
-     "number": 23,
-     "age": 26,
-     "born": "2000-05-03",
-     "country": "Colombia",
-     "height": 170,
-     "value": 314066,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 2263213,
-     "name": "Jesus Cardenas",
+     "name": "Jesús Cárdenas",
      "role": "midfielders",
      "position": "CM",
      "number": 28,
@@ -11722,25 +11000,6 @@
      "injury": null
     },
     {
-     "id": 1897459,
-     "name": "Jesús Campo",
-     "role": "attackers",
-     "position": "LW",
-     "number": null,
-     "age": 18,
-     "born": "2008-05-11",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 2028089,
      "name": "Luis Carabalí",
      "role": "attackers",
@@ -11749,25 +11008,6 @@
      "age": 19,
      "born": "2007-09-21",
      "country": "Venezuela",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1897456,
-     "name": "Óscar Caicedo",
-     "role": "attackers",
-     "position": "RW",
-     "number": null,
-     "age": 20,
-     "born": "2006-03-24",
-     "country": "Colombia",
      "height": null,
      "value": null,
      "rating": null,
@@ -11803,7 +11043,7 @@
      "role": "attackers",
      "position": "ST",
      "number": 9,
-     "age": 26,
+     "age": 27,
      "born": "1999-12-14",
      "country": "Colombia",
      "height": null,
@@ -11827,44 +11067,6 @@
      "country": "Colombia",
      "height": 170,
      "value": 232373,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1273584,
-     "name": "Yaliston Martínez",
-     "role": "attackers",
-     "position": "LW",
-     "number": 13,
-     "age": 26,
-     "born": "2000-05-03",
-     "country": "Colombia",
-     "height": 173,
-     "value": 321958,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1895031,
-     "name": "Julián Castillo",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 19,
-     "age": 20,
-     "born": "2006-07-18",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -11912,7 +11114,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Jhon Gómez",
@@ -11923,17 +11125,17 @@
     "244905": {
      "name": "Yesús Cabrera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "264977": {
      "name": "Jefferson Mena",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "617594": {
      "name": "Sebastián Salazar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "887658": {
      "name": "Juan Peñaloza",
@@ -11943,22 +11145,22 @@
     "1020110": {
      "name": "Sebastián Palma",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1054271": {
      "name": "Cristian Blanco",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1054277": {
      "name": "David Agudelo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1136456": {
      "name": "Delio Ramírez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1139113": {
      "name": "Luis Quintero",
@@ -11966,9 +11168,9 @@
      "lastSeen": "2026-09-29"
     },
     "1189217": {
-     "name": "Juan Díaz",
+     "name": "J. Díaz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1253155": {
      "name": "Junior Palacios",
@@ -11983,42 +11185,42 @@
     "1339699": {
      "name": "Jacobo Pimentel",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1356354": {
      "name": "Felipe Cifuentes",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1358430": {
      "name": "Rogerio Caicedo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1364136": {
      "name": "Cristián Mosquera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1411518": {
      "name": "Isaac Camargo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1413885": {
      "name": "Jhonier Alomía",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1416603": {
      "name": "Daniel Polanco",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1433072": {
      "name": "Santiago Mera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1433091": {
      "name": "Jaime Díaz",
@@ -12028,22 +11230,22 @@
     "1466686": {
      "name": "Estiven Sarria",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1513187": {
      "name": "Sander Navarro",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1634975": {
      "name": "Alejandro Maya",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1638973": {
      "name": "Camilo Quiceno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1664819": {
      "name": "Jeison Mena",
@@ -12063,7 +11265,7 @@
     "1706613": {
      "name": "Arlen Banguero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1821941": {
      "name": "Anyelo Saldaña",
@@ -12088,7 +11290,7 @@
     "1897458": {
      "name": "Branndon Zapata",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1897459": {
      "name": "Jesús Campo",
@@ -12103,25 +11305,31 @@
     "1900119": {
      "name": "Mateo Gómez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2028089": {
      "name": "Luis Carabalí",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2189226": {
      "name": "Jeronimo Pimentel",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2263213": {
-     "name": "Jesus Cardenas",
+     "name": "Jesús Cárdenas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": [
+    {
+     "id": "887658",
+     "name": "Juan Peñaloza",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
     {
      "id": "1139113",
      "name": "Luis Quintero",
@@ -12135,6 +11343,30 @@
      "lastSeen": "2026-09-29"
     },
     {
+     "id": "1273584",
+     "name": "Yaliston Martínez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1433091",
+     "name": "Jaime Díaz",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1664819",
+     "name": "Jeison Mena",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1681899",
+     "name": "Andrés Aedo",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
      "id": "1691290",
      "name": "Sebastián Viveros",
      "firstSeen": "2026-09-28",
@@ -12145,6 +11377,36 @@
      "name": "Anyelo Saldaña",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "1895030",
+     "name": "Jhon Romana",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1895031",
+     "name": "Julián Castillo",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1897456",
+     "name": "Óscar Caicedo",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1897459",
+     "name": "Jesús Campo",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1899839",
+     "name": "Faiber Arroyo",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
     }
    ]
   },
@@ -12164,25 +11426,6 @@
      "country": "Colombia",
      "height": null,
      "value": 333336,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 281984,
-     "name": "Johan Wallens",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 34,
-     "born": "1992-08-03",
-     "country": "Colombia",
-     "height": 190,
-     "value": 269883,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -12325,25 +11568,6 @@
      "injury": null
     },
     {
-     "id": 971619,
-     "name": "Israel Alba",
-     "role": "defenders",
-     "position": "RB,RM,RWB",
-     "number": 23,
-     "age": 31,
-     "born": "1995-05-06",
-     "country": "Colombia",
-     "height": 178,
-     "value": 266139,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1215013,
      "name": "Eduard Banguero",
      "role": "defenders",
@@ -12420,63 +11644,6 @@
      "injury": null
     },
     {
-     "id": 1353352,
-     "name": "Yilson Rosales",
-     "role": "defenders",
-     "position": "RB,RWB,RM",
-     "number": 60,
-     "age": 26,
-     "born": "2000-12-09",
-     "country": "Colombia",
-     "height": 183,
-     "value": 313527,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2445994,
-     "name": "Leimar Luna",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": null,
-     "age": 16,
-     "born": "2010-01-20",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1339060,
-     "name": "Ever Meza",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 6,
-     "age": 26,
-     "born": "2000-07-21",
-     "country": "Colombia",
-     "height": null,
-     "value": 315801,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1134076,
      "name": "Jhair Castillo",
      "role": "midfielders",
@@ -12515,44 +11682,6 @@
      "injury": null
     },
     {
-     "id": 1350532,
-     "name": "Carlos Esparragoza",
-     "role": "midfielders",
-     "position": "CM,CDM,CAM",
-     "number": 15,
-     "age": 27,
-     "born": "1999-03-06",
-     "country": "Colombia",
-     "height": 178,
-     "value": 264520,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1813495,
-     "name": "Lucas Villa Valencia",
-     "role": "midfielders",
-     "position": "CAM",
-     "number": 20,
-     "age": 19,
-     "born": "2006-12-25",
-     "country": "Colombia",
-     "height": 183,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1350020,
      "name": "Fabián Cantillo",
      "role": "midfielders",
@@ -12572,44 +11701,6 @@
      "injury": null
     },
     {
-     "id": 1537629,
-     "name": "Yeiner Londoño",
-     "role": "midfielders",
-     "position": "RM",
-     "number": 27,
-     "age": 26,
-     "born": "2000-11-10",
-     "country": "Colombia",
-     "height": null,
-     "value": 342293,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1756468,
-     "name": "Jeison Osorio",
-     "role": "midfielders",
-     "position": "RM",
-     "number": 28,
-     "age": 19,
-     "born": "2006-12-30",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 2037336,
      "name": "Jean Rojas",
      "role": "midfielders",
@@ -12620,25 +11711,6 @@
      "country": "Colombia",
      "height": 178,
      "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 934315,
-     "name": "Wiston Fernández",
-     "role": "midfielders",
-     "position": "CM,CAM,RW,CDM",
-     "number": 55,
-     "age": 28,
-     "born": "1998-01-04",
-     "country": "Uruguay",
-     "height": 182,
-     "value": 267518,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -12674,25 +11746,6 @@
      "number": null,
      "age": 20,
      "born": "2006-03-27",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1800294,
-     "name": "Eudy Pérez",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 4,
-     "age": 20,
-     "born": "2006-05-08",
      "country": "Colombia",
      "height": null,
      "value": null,
@@ -12743,25 +11796,6 @@
      "injury": null
     },
     {
-     "id": 2458414,
-     "name": "Kevin Cordoba",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 16,
-     "age": 19,
-     "born": "2007-12-07",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 101434,
      "name": "Felipe Pardo",
      "role": "attackers",
@@ -12786,30 +11820,11 @@
      "role": "attackers",
      "position": "ST",
      "number": 18,
-     "age": 26,
+     "age": 27,
      "born": "1999-12-13",
      "country": "Colombia",
      "height": 184,
      "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1897240,
-     "name": "Francesco Fiorelli",
-     "role": "attackers",
-     "position": "ST",
-     "number": 19,
-     "age": 21,
-     "born": "2004-12-20",
-     "country": "Uruguay",
-     "height": null,
-     "value": 338231,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -12829,25 +11844,6 @@
      "country": "Colombia",
      "height": null,
      "value": 276160,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1763672,
-     "name": "Jhon Valoyes",
-     "role": "attackers",
-     "position": "CM",
-     "number": 30,
-     "age": 17,
-     "born": "2009-03-19",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -12895,7 +11891,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Flabio Torres",
@@ -12906,12 +11902,12 @@
     "101434": {
      "name": "Felipe Pardo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "187324": {
      "name": "Pedro Franco",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "281984": {
      "name": "Johan Wallens",
@@ -12921,12 +11917,12 @@
     "496867": {
      "name": "Deinner Quiñónes",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "834686": {
      "name": "Juan Chaverra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "934315": {
      "name": "Wiston Fernández",
@@ -12941,27 +11937,27 @@
     "1031643": {
      "name": "Kevin Moreno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1107548": {
      "name": "Misael Martínez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1134076": {
      "name": "Jhair Castillo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1215013": {
      "name": "Eduard Banguero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1279157": {
      "name": "Jesús Figueroa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1339060": {
      "name": "Ever Meza",
@@ -12971,7 +11967,7 @@
     "1350020": {
      "name": "Fabián Cantillo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1350532": {
      "name": "Carlos Esparragoza",
@@ -12986,22 +11982,22 @@
     "1404375": {
      "name": "Cristian Vergara",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1432967": {
      "name": "Jesús Muñoz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1473800": {
      "name": "Juan Viveros",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1531184": {
      "name": "Jhildrey Lasso",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1537629": {
      "name": "Yeiner Londoño",
@@ -13011,27 +12007,27 @@
     "1683587": {
      "name": "Leyner Palacios",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1692289": {
      "name": "Antonio Simancas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1693017": {
      "name": "Sebastián Quiñones",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1706922": {
      "name": "Eduar Esteban",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1724711": {
      "name": "Charly Villegas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1756468": {
      "name": "Jeison Osorio",
@@ -13051,7 +12047,7 @@
     "1800326": {
      "name": "Josy Pérez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1813495": {
      "name": "Lucas Villa Valencia",
@@ -13066,27 +12062,27 @@
     "1928450": {
      "name": "Joseb Mosquera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1966341": {
      "name": "Samuel Nieto",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2028084": {
      "name": "Howenn Rada",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2037336": {
      "name": "Jean Rojas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2221964": {
      "name": "Brayan Viafara",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2445994": {
      "name": "Leimar Luna",
@@ -13099,7 +12095,92 @@
      "lastSeen": "2026-12-12"
     }
    },
-   "left": []
+   "left": [
+    {
+     "id": "281984",
+     "name": "Johan Wallens",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "934315",
+     "name": "Wiston Fernández",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "971619",
+     "name": "Israel Alba",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1339060",
+     "name": "Ever Meza",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1350532",
+     "name": "Carlos Esparragoza",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1353352",
+     "name": "Yilson Rosales",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1537629",
+     "name": "Yeiner Londoño",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1756468",
+     "name": "Jeison Osorio",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1763672",
+     "name": "Jhon Valoyes",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1800294",
+     "name": "Eudy Pérez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1813495",
+     "name": "Lucas Villa Valencia",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1897240",
+     "name": "Francesco Fiorelli",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2445994",
+     "name": "Leimar Luna",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2458414",
+     "name": "Kevin Cordoba",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-12-12"
+    }
+   ]
   },
   "Deportivo Pereira": {
    "fotmobName": "Deportivo Pereira",
@@ -13145,25 +12226,6 @@
      "injury": null
     },
     {
-     "id": 1838242,
-     "name": "Samuel Atehortua",
-     "role": "keepers",
-     "position": "GK",
-     "number": 41,
-     "age": 19,
-     "born": "2007-03-05",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1789126,
      "name": "Jorge Martínez",
      "role": "keepers",
@@ -13171,25 +12233,6 @@
      "number": 44,
      "age": 20,
      "born": "2006-04-29",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1938730,
-     "name": "Jhoan Murillo",
-     "role": "defenders",
-     "position": "Defender",
-     "number": null,
-     "age": 20,
-     "born": "2006-11-04",
      "country": "Colombia",
      "height": null,
      "value": null,
@@ -13345,44 +12388,6 @@
      "country": "Colombia",
      "height": 174,
      "value": 286325,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1893983,
-     "name": "Jared Rodríguez",
-     "role": "defenders",
-     "position": "CB",
-     "number": 40,
-     "age": 19,
-     "born": "2007-09-17",
-     "country": "Guatemala",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1838248,
-     "name": "Josseph Mosquera",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": null,
-     "age": 17,
-     "born": "2009-06-08",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -13563,44 +12568,6 @@
      "injury": null
     },
     {
-     "id": 1893984,
-     "name": "Juan Belalcazar",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 38,
-     "age": 18,
-     "born": "2008-06-21",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2458569,
-     "name": "Brayam Castañeda",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 88,
-     "age": 20,
-     "born": "2006-02-12",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1610385,
      "name": "Jhonny Jordán",
      "role": "attackers",
@@ -13608,25 +12575,6 @@
      "number": null,
      "age": 25,
      "born": "2001-01-03",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1938732,
-     "name": "Juan Urrea",
-     "role": "attackers",
-     "position": "CM",
-     "number": null,
-     "age": 20,
-     "born": "2006-06-02",
      "country": "Colombia",
      "height": null,
      "value": null,
@@ -13770,28 +12718,9 @@
      "yellow": 0,
      "red": 0,
      "injury": null
-    },
-    {
-     "id": 1829856,
-     "name": "Andrés Calderón",
-     "role": "attackers",
-     "position": "ST",
-     "number": 31,
-     "age": 18,
-     "born": "2008-10-28",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Arturo Reyes",
@@ -13806,117 +12735,117 @@
     "8780": {
      "name": "Marco Pérez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "274514": {
      "name": "Danilo Ortiz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "299093": {
      "name": "Ánderson Plata",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "831043": {
      "name": "Walmer Pacheco",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "921719": {
      "name": "Yimy Gómez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "930613": {
      "name": "Jordy Monroy",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "952312": {
      "name": "Ederson Moreno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1031649": {
      "name": "Richard Rentería",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1249741": {
      "name": "Fabio Delgado",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1286381": {
      "name": "Sebastián Acosta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1312350": {
      "name": "Yúber Quiñones",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1433008": {
      "name": "Eber Moreno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1437157": {
      "name": "Tobías Bovone",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1439532": {
      "name": "Luis Mosquera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1451126": {
      "name": "Jhon Largacha",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1455431": {
      "name": "Sebastián Urrea",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1477842": {
      "name": "Jorge Bermúdez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1523232": {
      "name": "Juan Betancourth",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1562641": {
      "name": "Santiago Aguilar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1605591": {
      "name": "Nicolás Rengifo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1610385": {
      "name": "Jhonny Jordán",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1694366": {
      "name": "Miguel Palacios",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1789126": {
      "name": "Jorge Martínez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1829856": {
      "name": "Andrés Calderón",
@@ -13926,7 +12855,7 @@
     "1838239": {
      "name": "Santiago Álzate",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1838242": {
      "name": "Samuel Atehortua",
@@ -13936,12 +12865,12 @@
     "1838245": {
      "name": "Jhon Montoya",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1838246": {
      "name": "Miguel Aguirre",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1838248": {
      "name": "Josseph Mosquera",
@@ -13961,7 +12890,7 @@
     "1938729": {
      "name": "Juan Morales",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1938730": {
      "name": "Jhoan Murillo",
@@ -13976,7 +12905,7 @@
     "1944864": {
      "name": "Manuel Diaz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2458569": {
      "name": "Brayam Castañeda",
@@ -13984,7 +12913,56 @@
      "lastSeen": "2026-12-12"
     }
    },
-   "left": []
+   "left": [
+    {
+     "id": "1829856",
+     "name": "Andrés Calderón",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1838242",
+     "name": "Samuel Atehortua",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1838248",
+     "name": "Josseph Mosquera",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1893983",
+     "name": "Jared Rodríguez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1893984",
+     "name": "Juan Belalcazar",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1938730",
+     "name": "Jhoan Murillo",
+     "firstSeen": "2026-10-20",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "1938732",
+     "name": "Juan Urrea",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2458569",
+     "name": "Brayam Castañeda",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-12-12"
+    }
+   ]
   },
   "Deportivo Pasto": {
    "fotmobName": "Deportivo Pasto",
@@ -14016,7 +12994,7 @@
      "role": "keepers",
      "position": "GK",
      "number": 24,
-     "age": 18,
+     "age": 19,
      "born": "2007-12-13",
      "country": "Colombia",
      "height": 185,
@@ -14429,7 +13407,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Diego Merino",
@@ -14545,17 +13523,17 @@
     "1433110": {
      "name": "Jonathan Perlaza",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1433111": {
      "name": "William Ordóñez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1513184": {
      "name": "Ederson Cabezas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1626780": {
      "name": "David Guerrero",
@@ -14565,102 +13543,102 @@
     "1766572": {
      "name": "Patrick Preciado",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1789709": {
      "name": "Hervin Goyes",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1895868": {
      "name": "Luis Marquínez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1897628": {
      "name": "Frank Martínez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1927679": {
      "name": "Heiler Moreno",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2119637": {
      "name": "Didier Chillambo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2180445": {
      "name": "Kevin Santacruz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2189273": {
      "name": "Eder Gómez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2233372": {
      "name": "Michael Mosquera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2338455": {
      "name": "Tomás Blandón",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2445922": {
      "name": "Samuel Portes",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2445924": {
      "name": "Juan Revollo",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2445925": {
      "name": "Luis Medina",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2445952": {
      "name": "Yinier Perea",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2445953": {
      "name": "Jose Solarte",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2445954": {
      "name": "Edgar Garcia",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2445963": {
      "name": "Sebastian Duran",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2445976": {
      "name": "Ruben Quiroz",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2445978": {
      "name": "Juan Arboleda",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2445979": {
      "name": "Juan Quintero",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": [
@@ -14993,7 +13971,7 @@
      "red": 0,
      "injury": {
       "typeId": "14",
-      "expectedReturn": "Early December 2026"
+      "expectedReturn": "Unknown"
      }
     },
     {
@@ -15187,10 +14165,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "115",
-      "expectedReturn": "Early December 2026"
-     }
+     "injury": null
     },
     {
      "id": 310483,
@@ -15250,7 +14225,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Hubert Bodhert",
@@ -15270,12 +14245,12 @@
     "310483": {
      "name": "Darwin López",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "317122": {
      "name": "Andrés Rentería",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "319884": {
      "name": "Cristian Álvarez",
@@ -15290,7 +14265,7 @@
     "622915": {
      "name": "Yan Mosquera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "857772": {
      "name": "Diego Martínez",
@@ -15300,7 +14275,7 @@
     "950973": {
      "name": "Rafael Bustamante",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "978132": {
      "name": "Jerson Malagón",
@@ -15310,7 +14285,7 @@
     "1028700": {
      "name": "Jáder Maza",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1111056": {
      "name": "Duván Rodríguez",
@@ -15320,17 +14295,17 @@
     "1137459": {
      "name": "Nicolás Giraldo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1331593": {
      "name": "Johar Mejía",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1348856": {
      "name": "Royscer Colpa",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1356526": {
      "name": "Juan Franco",
@@ -15340,12 +14315,12 @@
     "1382532": {
      "name": "Santiago Cubides",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1416590": {
      "name": "Carlos Cantillo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1432983": {
      "name": "Faber Gil",
@@ -15355,7 +14330,7 @@
     "1433009": {
      "name": "Franklin Mosquera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1433010": {
      "name": "Edwin Martínez",
@@ -15375,62 +14350,62 @@
     "1512740": {
      "name": "Esteban Beltrán",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1604063": {
      "name": "Johan Hinestroza",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1682220": {
      "name": "Juan Arcila",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1888097": {
      "name": "Jonathan Lovera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1929088": {
      "name": "Faber Garcia",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1929090": {
      "name": "Diego Zuluaga",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2028077": {
      "name": "Carlos Ochoa",
      "firstSeen": "2026-11-27",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2028080": {
      "name": "Elio López",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2028081": {
      "name": "Moisés Flórez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2035473": {
      "name": "Gildardo Ramírez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2127566": {
      "name": "Ronal Pérez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2358537": {
      "name": "José Yañez",
      "firstSeen": "2026-10-20",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": [
@@ -15603,25 +14578,6 @@
      "injury": null
     },
     {
-     "id": 937974,
-     "name": "Jonathan Marulanda",
-     "role": "defenders",
-     "position": "RB",
-     "number": 4,
-     "age": 31,
-     "born": "1995-11-21",
-     "country": "Colombia",
-     "height": 178,
-     "value": 224044,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1790250,
      "name": "Jeferson Medina",
      "role": "defenders",
@@ -15774,25 +14730,6 @@
      "injury": null
     },
     {
-     "id": 425805,
-     "name": "Leonardo Pico",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 14,
-     "age": 35,
-     "born": "1991-10-04",
-     "country": "Colombia",
-     "height": 180,
-     "value": 288152,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1604109,
      "name": "Kevin Balanta",
      "role": "midfielders",
@@ -15803,25 +14740,6 @@
      "country": "Colombia",
      "height": null,
      "value": 516191,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2164852,
-     "name": "Julián Candelo",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 21,
-     "age": 18,
-     "born": "2008-04-10",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -15850,25 +14768,6 @@
      "injury": null
     },
     {
-     "id": 2443688,
-     "name": "Juan Albarnoz",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 31,
-     "age": 19,
-     "born": "2007-02-23",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 2395596,
      "name": "Armando Larrans",
      "role": "midfielders",
@@ -15876,25 +14775,6 @@
      "number": 33,
      "age": 19,
      "born": "2007-03-28",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2458418,
-     "name": "Daniel Gomez",
-     "role": "midfielders",
-     "position": "Midfielder",
-     "number": 36,
-     "age": 0,
-     "born": null,
      "country": "Colombia",
      "height": null,
      "value": null,
@@ -16155,28 +15035,9 @@
      "yellow": 0,
      "red": 0,
      "injury": null
-    },
-    {
-     "id": 2458417,
-     "name": "Nicolás Corredor",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 38,
-     "age": 22,
-     "born": "2004-05-14",
-     "country": "Colombia",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:53:22.451Z",
    "coachHistory": [
     {
      "name": "Diego Arias",
@@ -16192,17 +15053,17 @@
     "529477": {
      "name": "Sebastián Herrera",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "783600": {
      "name": "Mariano Vázquez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "885505": {
      "name": "Ítalo Montaño",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "937974": {
      "name": "Jonathan Marulanda",
@@ -16212,92 +15073,92 @@
     "980609": {
      "name": "Jhon Velásquez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1086412": {
      "name": "Franco Pulicastro",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1132536": {
      "name": "Yesid Díaz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1206589": {
      "name": "Williams Barlasina",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1248443": {
      "name": "Jhonier Blanco",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1251278": {
      "name": "David Ramírez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1253556": {
      "name": "Juan Castillo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1292388": {
      "name": "Jhon Balanta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1335223": {
      "name": "Sebastián Navarro",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1343323": {
      "name": "Jhon Solís",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1391709": {
      "name": "Teun Wilke",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1520739": {
      "name": "Santiago Cuero",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1543758": {
      "name": "Jhonier Salas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1604109": {
      "name": "Kevin Balanta",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1610384": {
      "name": "Michael Barragán",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1610967": {
      "name": "Cristian Santander",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1635203": {
      "name": "Joan Cajares",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1682123": {
      "name": "Andy Batioja",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1783496": {
      "name": "Edwin Cabezas",
@@ -16307,37 +15168,37 @@
     "1790250": {
      "name": "Jeferson Medina",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1793882": {
      "name": "Brandón Mejía",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1795352": {
      "name": "Richardson Rivas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1838233": {
      "name": "Santiago Vivas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1897422": {
      "name": "Julio Sinisterra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1910744": {
      "name": "Andrés Copete",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1969042": {
      "name": "Juan David Garcia",
      "firstSeen": "2026-10-04",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2164852": {
      "name": "Julián Candelo",
@@ -16357,7 +15218,7 @@
     "2395596": {
      "name": "Armando Larrans",
      "firstSeen": "2026-10-22",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2443688": {
      "name": "Juan Albarnoz",
@@ -16377,10 +15238,28 @@
    },
    "left": [
     {
+     "id": "425805",
+     "name": "Leonardo Pico",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "937974",
+     "name": "Jonathan Marulanda",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
+    },
+    {
      "id": "1783496",
      "name": "Edwin Cabezas",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "2164852",
+     "name": "Julián Candelo",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-12"
     },
     {
      "id": "2164853",
@@ -16393,6 +15272,24 @@
      "name": "Adrian Mosquera",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "2443688",
+     "name": "Juan Albarnoz",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2458417",
+     "name": "Nicolás Corredor",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-12-12"
+    },
+    {
+     "id": "2458418",
+     "name": "Daniel Gomez",
+     "firstSeen": "2026-11-27",
+     "lastSeen": "2026-12-12"
     }
    ]
   }

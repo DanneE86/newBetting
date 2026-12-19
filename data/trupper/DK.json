@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T10:37:05.267Z",
+ "updatedAt": "2026-12-19T17:56:37.575Z",
  "league": "DK",
  "fotmobId": 46,
  "source": "FotMob",
@@ -146,7 +146,7 @@
      "id": 722207,
      "name": "Rasmus Kristensen",
      "role": "defenders",
-     "position": "CB,RB,RWB,RW",
+     "position": "CB,RB,RWB,RW,RM",
      "number": 5,
      "age": 29,
      "born": "1997-07-11",
@@ -292,10 +292,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "6",
-      "expectedReturn": "Day to day"
-     }
+     "injury": null
     },
     {
      "id": 1646398,
@@ -320,7 +317,7 @@
      "id": 1482728,
      "name": "Kjell Wätjen",
      "role": "midfielders",
-     "position": "CDM,CAM,CM,LW,LWB",
+     "position": "CDM,CAM,CM,LWB",
      "number": 29,
      "age": 20,
      "born": "2006-02-16",
@@ -523,12 +520,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "31/12/2026",
-      "name": "Knee injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1328716,
@@ -572,7 +564,7 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:56:37.575Z",
    "coachHistory": [
     {
      "name": "Mike Tullberg",
@@ -583,147 +575,147 @@
     "408570": {
      "name": "Andreas Maxsø",
      "firstSeen": "2026-09-29",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "436075": {
      "name": "Mikael Uhre",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "532743": {
      "name": "Philip Billing",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "616170": {
      "name": "Martin Erlić",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "659018": {
      "name": "Mads Bech",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "722207": {
      "name": "Rasmus Kristensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "768860": {
      "name": "Magnus Jensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "841966": {
      "name": "Elías Ólafsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "861811": {
      "name": "Júnior Brumado",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "925345": {
      "name": "Hyun-Seok Hong",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "956176": {
      "name": "Nordin Bakker",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "960491": {
      "name": "Mileta Rajović",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1026781": {
      "name": "Gue-Sung Cho",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1206284": {
      "name": "Ovie Ejeheri",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1272272": {
      "name": "Pedro Bravo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1273298": {
      "name": "Victor Bak",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1328716": {
      "name": "Friday Etim",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1354997": {
      "name": "David Martínez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1386749": {
      "name": "Mark Ugboh",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1477417": {
      "name": "Denil Castillo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1482728": {
      "name": "Kjell Wätjen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1525187": {
      "name": "Ousmane Diao",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1531099": {
      "name": "Mikel Gogorza",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1539232": {
      "name": "Stanley Iheanacho",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1575131": {
      "name": "Alamari Djabi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1601931": {
      "name": "Beni Junior",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1646398": {
      "name": "Sofus Johannesen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1687775": {
      "name": "Abdou Aziz Ndiaye",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1692794": {
      "name": "Julius Emefile",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2357933": {
      "name": "Joseph Okuaghare",
@@ -762,10 +754,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": "6",
-      "expectedReturn": "Late December 2026"
-     }
+     "injury": null
     },
     {
      "id": 316847,
@@ -885,25 +874,6 @@
      "injury": null
     },
     {
-     "id": 1641118,
-     "name": "Kenay Myrie",
-     "role": "defenders",
-     "position": "RM",
-     "number": 18,
-     "age": 20,
-     "born": "2006-09-06",
-     "country": "Costa Rica",
-     "height": 188,
-     "value": 1472830,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
      "id": 1337765,
      "name": "Junnosuke Suzuki",
      "role": "defenders",
@@ -926,9 +896,9 @@
      "id": 566681,
      "name": "Birger Meling",
      "role": "defenders",
-     "position": "LB,LWB,RB",
+     "position": "LB,LWB,RB,RM",
      "number": 24,
-     "age": 31,
+     "age": 32,
      "born": "1994-12-17",
      "country": "Norway",
      "height": 173,
@@ -967,7 +937,7 @@
      "id": 261936,
      "name": "Mohamed Elyounoussi",
      "role": "midfielders",
-     "position": "CAM,RW,LW,RM,CM,ST",
+     "position": "CAM,RW,LW,ST,RM,CM",
      "number": 10,
      "age": 32,
      "born": "1994-08-04",
@@ -986,7 +956,7 @@
      "id": 1244640,
      "name": "Rodrigo Huescas",
      "role": "midfielders",
-     "position": "RWB,RB",
+     "position": "RWB,RM,RB",
      "number": 13,
      "age": 23,
      "born": "2003-09-18",
@@ -998,6 +968,25 @@
      "assists": 0,
      "penalties": 0,
      "yellow": 2,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1641118,
+     "name": "Kenay Myrie",
+     "role": "midfielders",
+     "position": "RM,RB",
+     "number": 18,
+     "age": 20,
+     "born": "2006-09-06",
+     "country": "Costa Rica",
+     "height": 188,
+     "value": 1472830,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
      "red": 0,
      "injury": null
     },
@@ -1043,7 +1032,7 @@
      "id": 1593435,
      "name": "Hunor Németh",
      "role": "midfielders",
-     "position": "CM,CDM,CAM,RW",
+     "position": "CDM,CAM,CM,RW",
      "number": 28,
      "age": 19,
      "born": "2007-03-16",
@@ -1152,17 +1141,15 @@
      "yellow": 0,
      "red": 0,
      "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Calf injury",
-      "source": "Transfermarkt"
+      "typeId": "6",
+      "expectedReturn": "Early January 2027"
      }
     },
     {
      "id": 1494913,
      "name": "Robert",
      "role": "attackers",
-     "position": "LW,CAM,LM",
+     "position": "LW,LM,CAM",
      "number": 16,
      "age": 21,
      "born": "2005-04-13",
@@ -1216,7 +1203,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:56:37.575Z",
    "coachHistory": [
     {
      "name": "Bo Svensson",
@@ -1227,122 +1214,122 @@
     "170218": {
      "name": "Thomas Delaney",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "261936": {
      "name": "Mohamed Elyounoussi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "313981": {
      "name": "Andreas Cornelius",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "316847": {
      "name": "Rúnar Rúnarsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "509349": {
      "name": "Asger Sørensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "566681": {
      "name": "Birger Meling",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "628816": {
      "name": "Felix Beijmo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "775246": {
      "name": "Mads Madsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "823209": {
      "name": "Marcos López",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "836797": {
      "name": "Alex Král",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "875306": {
      "name": "Magnus Mattsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1042347": {
      "name": "Diant Ramaj",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1244640": {
      "name": "Rodrigo Huescas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1320887": {
      "name": "William Clem",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1337765": {
      "name": "Junnosuke Suzuki",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1394951": {
      "name": "Thapelo Maseko",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1494913": {
      "name": "Robert",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1509069": {
      "name": "Viktor Daðason",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1591669": {
      "name": "Ákos Markgráf",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1593435": {
      "name": "Hunor Németh",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1618860": {
      "name": "Maher Carrizo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1641118": {
      "name": "Kenay Myrie",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1830731": {
      "name": "Tobias Breum-Harild",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1901848": {
      "name": "Geovanni Vianney",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": []
@@ -1622,12 +1609,7 @@
      "penalties": 0,
      "yellow": 5,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "01/02/2027",
-      "name": "Chest injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1172556,
@@ -1848,7 +1830,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:56:37.575Z",
    "coachHistory": [
     {
      "name": "Nickolai Lund",
@@ -1859,127 +1841,127 @@
     "165547": {
      "name": "Jeppe Grønning",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "754437": {
      "name": "Daniel Anyembe",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "934964": {
      "name": "Tim Freriks",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "937078": {
      "name": "Valgeir Lunddal",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "952304": {
      "name": "Lucas Lund Pedersen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1034139": {
      "name": "Oliver Bundgaard Kristensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1050895": {
      "name": "Žan Zaletel",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1172556": {
      "name": "Ruben Kristensen Alte",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1179673": {
      "name": "Mads Søndergaard",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1251762": {
      "name": "Roald Mitchell",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1276685": {
      "name": "Lasso Coulibaly",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1312559": {
      "name": "Dorian Hanza",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1333333": {
      "name": "Kasper Kiilerich",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1353002": {
      "name": "Asker Beck",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1382135": {
      "name": "Charly Horneman",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1401331": {
      "name": "Sami Jalal Karchoud",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1517340": {
      "name": "Lukas Kirkegaard",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1524650": {
      "name": "Yonis Njoh",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1562725": {
      "name": "Frederik Damkjer",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1593370": {
      "name": "Hjalte Bidstrup",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1841026": {
      "name": "Adam Kleis-Kristoffersen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1861009": {
      "name": "Philip Keller",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1896633": {
      "name": "Emil Monrad",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1905639": {
      "name": "Giulio",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2019796": {
      "name": "Mohamed Riahi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": []
@@ -2069,7 +2051,7 @@
      "id": 180465,
      "name": "Peter Ankersen",
      "role": "defenders",
-     "position": "CB,RB,RM",
+     "position": "CB,RM,RB",
      "number": 2,
      "age": 36,
      "born": "1990-09-22",
@@ -2240,7 +2222,7 @@
      "id": 1666791,
      "name": "Justin Janssen",
      "role": "midfielders",
-     "position": "CM,CDM",
+     "position": "CM,CDM,CB",
      "number": 18,
      "age": 20,
      "born": "2006-07-25",
@@ -2259,7 +2241,7 @@
      "id": 1777651,
      "name": "Malte Heyde",
      "role": "midfielders",
-     "position": "CM",
+     "position": "CM,CDM",
      "number": 21,
      "age": 19,
      "born": "2007-02-18",
@@ -2392,7 +2374,7 @@
      "id": 1272436,
      "name": "Ibrahim Adel",
      "role": "attackers",
-     "position": "LW,CAM,ST,CM,RW",
+     "position": "LW,CAM,ST,RW,CM",
      "number": 14,
      "age": 25,
      "born": "2001-04-23",
@@ -2525,7 +2507,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:56:37.575Z",
    "coachHistory": [
     {
      "name": "Jens Olsen",
@@ -2536,72 +2518,72 @@
     "180465": {
      "name": "Peter Ankersen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "320668": {
      "name": "Carljohan Eriksson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "338405": {
      "name": "Jakob Busk",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "350528": {
      "name": "Andreas Hansen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "502717": {
      "name": "Tobias Salquist",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "683894": {
      "name": "Mark Brink",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "776594": {
      "name": "Victor Nelsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "803342": {
      "name": "Nicklas Røjkjær",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "917779": {
      "name": "Ola Solbakken",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1117908": {
      "name": "Alexander Lind",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1186437": {
      "name": "Runar Robinsønn Norheim",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1272436": {
      "name": "Ibrahim Adel",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1579475": {
      "name": "Noah Markmann",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1584045": {
      "name": "Souleymane Alio",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1615926": {
      "name": "Araphat Mohammed",
@@ -2611,72 +2593,72 @@
     "1666791": {
      "name": "Justin Janssen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1713875": {
      "name": "Stephen Acquah",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1713876": {
      "name": "Villum Berthelsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1717547": {
      "name": "Juho Lähteenmäki",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1717551": {
      "name": "Markus Walker",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1735791": {
      "name": "Hjalte Boe Rasmussen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1777651": {
      "name": "Malte Heyde",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1785785": {
      "name": "Prince Junior",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1819456": {
      "name": "Victor Gustafsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1819927": {
      "name": "Villads Rutkjær",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1823243": {
      "name": "Andreas Soendenbroe",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1881339": {
      "name": "Lamine Sadio",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1928559": {
      "name": "Mouekeinga Kone",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2087550": {
      "name": "William Faber",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": [
@@ -2852,7 +2834,7 @@
      "id": 401004,
      "name": "Jordi Vanlerberghe",
      "role": "defenders",
-     "position": "CB",
+     "position": "CB,RB",
      "number": 30,
      "age": 30,
      "born": "1996-06-27",
@@ -3140,7 +3122,7 @@
      "id": 1717020,
      "name": "Jacob Ambæk",
      "role": "attackers",
-     "position": "ST",
+     "position": "ST,CAM",
      "number": 38,
      "age": 18,
      "born": "2008-03-28",
@@ -3175,7 +3157,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:56:37.575Z",
    "coachHistory": [
     {
      "name": "Thomas Nørgaard",
@@ -3186,127 +3168,127 @@
     "62329": {
      "name": "Patrick Mortensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "74169": {
      "name": "Daniel Wass",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "401004": {
      "name": "Jordi Vanlerberghe",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "630672": {
      "name": "Patrick Pentz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "742332": {
      "name": "Bartosz Slisz",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "769673": {
      "name": "Emmanuel Dennis",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "777069": {
      "name": "Adrian Kappenberger",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "788379": {
      "name": "Mats Köhlert",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "861992": {
      "name": "Marko Divković",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "949266": {
      "name": "Mads Frøkjær-Jensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "962024": {
      "name": "Luis Binks",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1024169": {
      "name": "Frederik Alves Ibsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1069402": {
      "name": "Oliver Villadsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1099641": {
      "name": "Casper Winther",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1165444": {
      "name": "Filip Bundgaard",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1190711": {
      "name": "Gavin Beavers",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1389698": {
      "name": "Max Ejdum",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1432615": {
      "name": "Marcus Younis",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1451137": {
      "name": "Sho Fukuda",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1575143": {
      "name": "Olti Hyseni",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1663161": {
      "name": "Christopher Olivier",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1681833": {
      "name": "Lukas Larsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1717020": {
      "name": "Jacob Ambæk",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1830727": {
      "name": "Oskar Fenger",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1950851": {
      "name": "Raphael Canut",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": []
@@ -3504,12 +3486,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Knock",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1836181,
@@ -3642,12 +3619,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Knock",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1653810,
@@ -3824,12 +3796,7 @@
      "penalties": 0,
      "yellow": 1,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Ankle injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1881331,
@@ -3870,7 +3837,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:56:37.575Z",
    "coachHistory": [
     {
      "name": "Thomas Thomasberg",
@@ -3881,142 +3848,142 @@
     "47532": {
      "name": "Martin Hansen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "180283": {
      "name": "Fredrik Ulvestad",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "199818": {
      "name": "Rasmus Falk",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "429581": {
      "name": "Ulrik Yttergård Jenssen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "440324": {
      "name": "Viljar Myhra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "666957": {
      "name": "Jay-Roy Grot",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "844432": {
      "name": "Jann-Fiete Arp",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "860545": {
      "name": "Peter Therkildsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "921546": {
      "name": "Adam Sørensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "965327": {
      "name": "Alexander Ahl Holmström",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1127584": {
      "name": "James Gomez",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1255833": {
      "name": "Mikkel Rakneberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1261804": {
      "name": "Topi Keskinen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1261814": {
      "name": "Ismahila Ouédraogo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1274568": {
      "name": "Anssi Suhonen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1288333": {
      "name": "Jona Niemiec",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1305769": {
      "name": "Christian Gammelgaard",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1338994": {
      "name": "Noah Ganaus",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1418385": {
      "name": "Marcus McCoy",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1571179": {
      "name": "Julian Pauli",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1645915": {
      "name": "William Martin",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1653810": {
      "name": "Nikolaj Juul-Sandberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1661169": {
      "name": "Julius Askou",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1692417": {
      "name": "Magnus Andersen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1735770": {
      "name": "Marcus Eskildsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1813670": {
      "name": "Vitus Friis",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1836181": {
      "name": "Adam Amrani",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1881331": {
      "name": "Lasse Legolas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": []
@@ -4043,7 +4010,10 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "6",
+      "expectedReturn": "Early January 2027"
+     }
     },
     {
      "id": 855890,
@@ -4081,7 +4051,10 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": "130",
+      "expectedReturn": "Late December 2026"
+     }
     },
     {
      "id": 371728,
@@ -4302,7 +4275,7 @@
      "id": 787031,
      "name": "Gift Links",
      "role": "midfielders",
-     "position": "LWB,RM,LM,RWB",
+     "position": "RM,LWB,LM,RWB",
      "number": 11,
      "age": 28,
      "born": "1998-10-02",
@@ -4413,12 +4386,7 @@
      "penalties": 0,
      "yellow": 2,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Knock",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1258304,
@@ -4576,7 +4544,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:56:37.575Z",
    "coachHistory": [
     {
      "name": "Jakob Poulsen",
@@ -4587,142 +4555,142 @@
     "25329": {
      "name": "Jesper Hansen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "274334": {
      "name": "Jens Jønsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "289237": {
      "name": "Daníel Grétarsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "371728": {
      "name": "Frederik Tingager",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "392809": {
      "name": "Nicolai Poulsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "586712": {
      "name": "Tobias Mølgaard",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "641597": {
      "name": "Janni Serra",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "723695": {
      "name": "Mikael Anderson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "742410": {
      "name": "Markus Solbakken",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "787031": {
      "name": "Gift Links",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "848352": {
      "name": "Callum McCowatt",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "855890": {
      "name": "Mads Hedenstad Christiansen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "941579": {
      "name": "Kevin Yakob",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "954929": {
      "name": "Sebastian Jørgensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "962074": {
      "name": "Colin Rösler",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "981047": {
      "name": "Tobias Bech",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1025560": {
      "name": "Magnus Knudsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1026834": {
      "name": "Rasmus Carstensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1053293": {
      "name": "Kristian Arnstad",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1096495": {
      "name": "Eric Kahl",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1258304": {
      "name": "Jacob Andersen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1637630": {
      "name": "Luka Callø",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1645317": {
      "name": "Frederik Emmery",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1653997": {
      "name": "Stefen Tchamche",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1735790": {
      "name": "Oskar Haugstrup",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1759271": {
      "name": "Tómas Kristjánsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1843410": {
      "name": "James Bogere",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2093305": {
      "name": "Mouhammade Camara",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": []
@@ -5325,7 +5293,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:56:37.575Z",
    "coachHistory": [
     {
      "name": "Niki Zimling",
@@ -5336,102 +5304,102 @@
     "142208": {
      "name": "Matej Delač",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "161937": {
      "name": "Victor Pálsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "288832": {
      "name": "Jakob Bonde",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "529645": {
      "name": "Frederik Brandhof",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "652278": {
      "name": "Adrian Justinussen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "821101": {
      "name": "Andreas Bruus",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "842807": {
      "name": "Ole Kolskogen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "884906": {
      "name": "Dennis Smarsch",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1103794": {
      "name": "Christian Vestergaard",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1164982": {
      "name": "Anders Hoff",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1179167": {
      "name": "Ivan Miličević",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1188035": {
      "name": "Jimi Tauriainen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1188049": {
      "name": "Kelvin Ehibhatiomhan",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1193683": {
      "name": "Julius Madsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1385819": {
      "name": "Adam Herdonsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1433735": {
      "name": "Alagie Saine",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1434456": {
      "name": "Seniko Doua",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1489961": {
      "name": "Julius Körkkö",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1511009": {
      "name": "Karlo Lusavec",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1609552": {
      "name": "Omar Jarju",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1635490": {
      "name": "Oscar Mandrup",
@@ -5441,57 +5409,57 @@
     "1639458": {
      "name": "Fallou Sene",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1643765": {
      "name": "Anton Mandrup",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1669408": {
      "name": "Abdul Moro",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1669515": {
      "name": "John Batigi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1729323": {
      "name": "Yamirou Ouorou",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1804003": {
      "name": "Mikkel Kupijbida",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1910146": {
      "name": "Valassina Diomande",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1916547": {
      "name": "Abdoulaye Gouba",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1946610": {
      "name": "Anestis Tricholidis",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2189374": {
      "name": "Ismaila Ceesay",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2263510": {
      "name": "Kingsley Bimpong",
      "firstSeen": "2026-10-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": [
@@ -5525,12 +5493,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Knock",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1791160,
@@ -6073,7 +6036,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:56:37.575Z",
    "coachHistory": [
     {
      "name": "Rasmus Bertelsen",
@@ -6084,142 +6047,142 @@
     "172768": {
      "name": "Daniel Høegh",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "215495": {
      "name": "Jannich Storch",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "302176": {
      "name": "Paul Izzo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "437889": {
      "name": "Kasper Junker",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "525592": {
      "name": "Frederik Lauenborg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "553554": {
      "name": "Mathias Greve",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "560853": {
      "name": "Wessel Dammers",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "630488": {
      "name": "Warren Caddy",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "838494": {
      "name": "John Björkengren",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "937242": {
      "name": "Martin André Sjølstad",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "942363": {
      "name": "Nikolas Dyhr",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1116945": {
      "name": "Mohamed Sankoh",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1131988": {
      "name": "Lucas Lissens",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1184685": {
      "name": "Elies Mahmoud",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1239553": {
      "name": "Axel Henriksson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1255796": {
      "name": "Nikolai Hopland",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1415942": {
      "name": "Oliver Jones",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1451493": {
      "name": "Sabil Hansen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1463682": {
      "name": "Laurits Raun Pedersen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1515220": {
      "name": "Amady Camara",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1560738": {
      "name": "Benjamin Örn",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1614318": {
      "name": "Mike Themsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1756868": {
      "name": "Cyril Edudzi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1780090": {
      "name": "Simon Stüker",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1791160": {
      "name": "Mert Demirci",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1792258": {
      "name": "Ousseynou Fall Seck",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1800982": {
      "name": "Hector Lux",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1988823": {
      "name": "Felix Sommer",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": []
@@ -6303,12 +6266,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Knock",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1124127,
@@ -6700,7 +6658,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:56:37.575Z",
    "coachHistory": [
     {
      "name": "Morten Dahm Kjærgaard",
@@ -6711,122 +6669,122 @@
     "34099": {
      "name": "Thomas Mikkelsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "438618": {
      "name": "Jens Martin Gammelby",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "814349": {
      "name": "Andreas Poulsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "865687": {
      "name": "Kristian Kirkegaard",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "927874": {
      "name": "Mads Larsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1027551": {
      "name": "Rami Al Hajj",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1083852": {
      "name": "Pontus Rödin",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1123627": {
      "name": "Maël de Gevigney",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1124127": {
      "name": "Robin Østrøm",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1169301": {
      "name": "Sofus Berger",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1170034": {
      "name": "Melker Jonsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1183836": {
      "name": "Mads Freundlich",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1185327": {
      "name": "Pedro Ganchas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1273309": {
      "name": "Alexander Busch",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1307944": {
      "name": "Aske Andrésen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1311196": {
      "name": "Oliver Ross",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1467240": {
      "name": "Villads Westh",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1523758": {
      "name": "Lucas Riisgaard",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1637975": {
      "name": "Julius Nielsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1661265": {
      "name": "Alexander Madsen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1735712": {
      "name": "Mikkel Øxenberg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1777761": {
      "name": "Bastian Holm",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1881633": {
      "name": "William Kirk",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "2097033": {
      "name": "William Loekke Moeller",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": []
@@ -6932,12 +6890,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Knock",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1340075,
@@ -6975,12 +6928,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Knock",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1664205,
@@ -7328,7 +7276,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:56:37.575Z",
    "coachHistory": [
     {
      "name": "Mikkel Jespersen",
@@ -7339,127 +7287,127 @@
     "359361": {
      "name": "Frederik Gytkjær",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "539586": {
      "name": "Mathias Hebo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "543295": {
      "name": "Jens Jakob Thomasen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "623169": {
      "name": "Oskar Buur",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "670409": {
      "name": "Arttu Hoskonen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "752839": {
      "name": "Nemanja Nedić",
      "firstSeen": "2026-11-04",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "860799": {
      "name": "Oskar Snorre",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "975446": {
      "name": "Simon Colyn",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1093043": {
      "name": "Ísak Thorvaldsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1201769": {
      "name": "Jonathan Ægidius",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1218237": {
      "name": "Lauge Sandgrav",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1282005": {
      "name": "Zidan Sertdemir",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1290433": {
      "name": "Sanders Ngabo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1296347": {
      "name": "Daníel Kristjánsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1340075": {
      "name": "Cornelius Allen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1353490": {
      "name": "Munashe Garananga",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1434859": {
      "name": "Renzo Tytens",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1436893": {
      "name": "Mikkel Fischer",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1436905": {
      "name": "Gustav Fraulo",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1437455": {
      "name": "William Steindorsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1529648": {
      "name": "Diego Kochen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1532203": {
      "name": "Jón Símonarson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1537807": {
      "name": "Markus Anderson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1642365": {
      "name": "Oliver Höjer",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1664205": {
      "name": "Davíd Aronsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": []
@@ -7551,7 +7499,7 @@
      "role": "defenders",
      "position": "RB,RWB,RM",
      "number": 3,
-     "age": 28,
+     "age": 29,
      "born": "1997-12-13",
      "country": "Denmark",
      "height": 182,
@@ -7812,12 +7760,7 @@
      "penalties": 0,
      "yellow": 1,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Hamstring injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 307537,
@@ -8051,7 +7994,7 @@
      "injury": null
     }
    ],
-   "fetchedAt": "2026-12-12T10:37:05.267Z",
+   "fetchedAt": "2026-12-19T17:56:37.575Z",
    "coachHistory": [
     {
      "name": "Fatah Abdirahman",
@@ -8066,147 +8009,147 @@
     "307537": {
      "name": "Andreas Oggesen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "360091": {
      "name": "Nicolai Flø",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "491440": {
      "name": "Stefan Velkov",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "659281": {
      "name": "Alexander Munksgaard",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "839130": {
      "name": "Rasmus Vinderslev",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "852424": {
      "name": "Brynjar Ingi Bjarnason",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "864989": {
      "name": "Lirim Qamili",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "878832": {
      "name": "Maxime Soulas",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "937010": {
      "name": "Rúnar Sigurgeirsson",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "949273": {
      "name": "Jacob Steen Christensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1012607": {
      "name": "Ebube Duru",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1034138": {
      "name": "Tobias Klysner",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1044032": {
      "name": "Marcus Bundgaard",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1047036": {
      "name": "Teodor Berg Haltvik",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1053732": {
      "name": "Dalton Wilkins",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1068863": {
      "name": "Sefer Emini",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1073462": {
      "name": "Nick Shinton",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1089478": {
      "name": "Mathias Olesen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1136487": {
      "name": "Osaze De Rosario",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1202104": {
      "name": "Matthew Hoppe",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1367264": {
      "name": "Bubacarr Tambedou",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1403017": {
      "name": "Gustav Wagner",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1403060": {
      "name": "Anders Bergholt",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1410697": {
      "name": "Berkant Bayrak",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1573232": {
      "name": "David Boison",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1576706": {
      "name": "Pachanga Kristensen",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1622055": {
      "name": "Ismaïl Seydi",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1644469": {
      "name": "Mohamed Cherif",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1737694": {
      "name": "Omran Khattar",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     },
     "1812229": {
      "name": "Elias Hjort-Pedersen",
@@ -8216,7 +8159,7 @@
     "1816682": {
      "name": "Anders Hoeg",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-12"
+     "lastSeen": "2026-12-19"
     }
    },
    "left": [

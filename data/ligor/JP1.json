@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T10:37:05.267Z",
+ "updatedAt": "2026-12-19T18:05:12.360Z",
  "league": "JP1",
  "fotmobId": 223,
  "name": "J. League",
@@ -11,27 +11,27 @@
    "fotmobName": "FC Tokyo",
    "fotmobId": 4399,
    "group": null,
-   "played": 18,
-   "won": 12,
-   "drawn": 5,
+   "played": 20,
+   "won": 13,
+   "drawn": 6,
    "lost": 1,
-   "goals": "40-11",
-   "gd": 29,
-   "pts": 41
+   "goals": "43-12",
+   "gd": 31,
+   "pts": 45
   },
   {
    "rank": 2,
-   "team": "Machida",
-   "fotmobName": "Machida Zelvia",
-   "fotmobId": 194011,
+   "team": "Sanfrecce Hiroshima",
+   "fotmobName": "Sanfrecce Hiroshima",
+   "fotmobId": 6224,
    "group": null,
-   "played": 18,
-   "won": 10,
-   "drawn": 7,
-   "lost": 1,
-   "goals": "37-13",
-   "gd": 24,
-   "pts": 37
+   "played": 20,
+   "won": 11,
+   "drawn": 5,
+   "lost": 4,
+   "goals": "44-19",
+   "gd": 25,
+   "pts": 38
   },
   {
    "rank": 3,
@@ -39,69 +39,69 @@
    "fotmobName": "Kashiwa Reysol",
    "fotmobId": 8699,
    "group": null,
-   "played": 17,
+   "played": 20,
    "won": 12,
-   "drawn": 1,
-   "lost": 4,
-   "goals": "35-22",
-   "gd": 13,
-   "pts": 37
+   "drawn": 2,
+   "lost": 6,
+   "goals": "35-27",
+   "gd": 8,
+   "pts": 38
   },
   {
    "rank": 4,
+   "team": "Machida",
+   "fotmobName": "Machida Zelvia",
+   "fotmobId": 194011,
+   "group": null,
+   "played": 20,
+   "won": 10,
+   "drawn": 7,
+   "lost": 3,
+   "goals": "37-15",
+   "gd": 22,
+   "pts": 37
+  },
+  {
+   "rank": 5,
    "team": "Vissel Kobe",
    "fotmobName": "Vissel Kobe",
    "fotmobId": 4688,
    "group": null,
-   "played": 18,
-   "won": 10,
+   "played": 19,
+   "won": 11,
    "drawn": 3,
    "lost": 5,
-   "goals": "30-20",
-   "gd": 10,
-   "pts": 33
-  },
-  {
-   "rank": 5,
-   "team": "Sanfrecce Hiroshima",
-   "fotmobName": "Sanfrecce Hiroshima",
-   "fotmobId": 6224,
-   "group": null,
-   "played": 18,
-   "won": 9,
-   "drawn": 5,
-   "lost": 4,
-   "goals": "37-18",
-   "gd": 19,
-   "pts": 32
+   "goals": "32-21",
+   "gd": 11,
+   "pts": 36
   },
   {
    "rank": 6,
-   "team": "Yokohama F. Marinos",
-   "fotmobName": "Yokohama F.Marinos",
-   "fotmobId": 6581,
-   "group": null,
-   "played": 18,
-   "won": 6,
-   "drawn": 10,
-   "lost": 2,
-   "goals": "26-19",
-   "gd": 7,
-   "pts": 28
-  },
-  {
-   "rank": 7,
    "team": "Kawasaki Frontale",
    "fotmobName": "Kawasaki Frontale",
    "fotmobId": 6304,
    "group": null,
-   "played": 18,
-   "won": 8,
+   "played": 20,
+   "won": 10,
    "drawn": 4,
    "lost": 6,
-   "goals": "32-28",
-   "gd": 4,
-   "pts": 28
+   "goals": "39-28",
+   "gd": 11,
+   "pts": 34
+  },
+  {
+   "rank": 7,
+   "team": "Yokohama F. Marinos",
+   "fotmobName": "Yokohama F.Marinos",
+   "fotmobId": 6581,
+   "group": null,
+   "played": 20,
+   "won": 7,
+   "drawn": 10,
+   "lost": 3,
+   "goals": "28-21",
+   "gd": 7,
+   "pts": 31
   },
   {
    "rank": 8,
@@ -109,13 +109,13 @@
    "fotmobName": "Kashima Antlers",
    "fotmobId": 4397,
    "group": null,
-   "played": 17,
-   "won": 7,
+   "played": 20,
+   "won": 9,
    "drawn": 4,
-   "lost": 6,
-   "goals": "33-29",
+   "lost": 7,
+   "goals": "37-33",
    "gd": 4,
-   "pts": 25
+   "pts": 31
   },
   {
    "rank": 9,
@@ -123,97 +123,97 @@
    "fotmobName": "Fagiano Okayama FC",
    "fotmobId": 164739,
    "group": null,
-   "played": 18,
+   "played": 20,
    "won": 7,
-   "drawn": 4,
-   "lost": 7,
-   "goals": "21-24",
-   "gd": -3,
-   "pts": 25
+   "drawn": 5,
+   "lost": 8,
+   "goals": "22-29",
+   "gd": -7,
+   "pts": 26
   },
   {
    "rank": 10,
-   "team": "Urawa Reds",
-   "fotmobName": "Urawa Red Diamonds",
-   "fotmobId": 6244,
-   "group": null,
-   "played": 18,
-   "won": 7,
-   "drawn": 3,
-   "lost": 8,
-   "goals": "26-34",
-   "gd": -8,
-   "pts": 24
-  },
-  {
-   "rank": 11,
    "team": "Kyoto",
    "fotmobName": "Kyoto Sanga FC",
    "fotmobId": 8542,
    "group": null,
-   "played": 17,
-   "won": 6,
-   "drawn": 4,
-   "lost": 7,
-   "goals": "25-26",
-   "gd": -1,
-   "pts": 22
-  },
-  {
-   "rank": 12,
-   "team": "Nagoya Grampus",
-   "fotmobName": "Nagoya Grampus",
-   "fotmobId": 8006,
-   "group": null,
-   "played": 18,
-   "won": 6,
+   "played": 19,
+   "won": 7,
    "drawn": 4,
    "lost": 8,
-   "goals": "18-24",
-   "gd": -6,
-   "pts": 22
+   "goals": "31-30",
+   "gd": 1,
+   "pts": 25
   },
   {
-   "rank": 13,
-   "team": "Shimizu S-Pulse",
-   "fotmobName": "Shimizu S-Pulse",
-   "fotmobId": 4426,
-   "group": null,
-   "played": 19,
-   "won": 6,
-   "drawn": 4,
-   "lost": 9,
-   "goals": "17-30",
-   "gd": -13,
-   "pts": 22
-  },
-  {
-   "rank": 14,
+   "rank": 11,
    "team": "Gamba Osaka",
    "fotmobName": "Gamba Osaka",
    "fotmobId": 6582,
    "group": null,
-   "played": 18,
-   "won": 4,
+   "played": 20,
+   "won": 6,
    "drawn": 7,
    "lost": 7,
-   "goals": "19-26",
-   "gd": -7,
-   "pts": 19
+   "goals": "21-26",
+   "gd": -5,
+   "pts": 25
   },
   {
-   "rank": 15,
+   "rank": 12,
    "team": "Chiba",
    "fotmobName": "JEF United Chiba",
    "fotmobId": 9756,
    "group": null,
-   "played": 18,
-   "won": 5,
+   "played": 20,
+   "won": 7,
    "drawn": 4,
    "lost": 9,
-   "goals": "22-31",
-   "gd": -9,
-   "pts": 19
+   "goals": "26-32",
+   "gd": -6,
+   "pts": 25
+  },
+  {
+   "rank": 13,
+   "team": "Urawa Reds",
+   "fotmobName": "Urawa Red Diamonds",
+   "fotmobId": 6244,
+   "group": null,
+   "played": 20,
+   "won": 7,
+   "drawn": 4,
+   "lost": 9,
+   "goals": "27-38",
+   "gd": -11,
+   "pts": 25
+  },
+  {
+   "rank": 14,
+   "team": "Nagoya Grampus",
+   "fotmobName": "Nagoya Grampus",
+   "fotmobId": 8006,
+   "group": null,
+   "played": 20,
+   "won": 6,
+   "drawn": 5,
+   "lost": 9,
+   "goals": "19-29",
+   "gd": -10,
+   "pts": 23
+  },
+  {
+   "rank": 15,
+   "team": "Shimizu S-Pulse",
+   "fotmobName": "Shimizu S-Pulse",
+   "fotmobId": 4426,
+   "group": null,
+   "played": 20,
+   "won": 6,
+   "drawn": 5,
+   "lost": 9,
+   "goals": "18-31",
+   "gd": -13,
+   "pts": 23
   },
   {
    "rank": 16,
@@ -221,13 +221,13 @@
    "fotmobName": "Mito Hollyhock",
    "fotmobId": 162195,
    "group": null,
-   "played": 18,
+   "played": 20,
    "won": 5,
-   "drawn": 4,
+   "drawn": 6,
    "lost": 9,
-   "goals": "17-28",
+   "goals": "18-29",
    "gd": -11,
-   "pts": 19
+   "pts": 21
   },
   {
    "rank": 17,
@@ -235,12 +235,12 @@
    "fotmobName": "Cerezo Osaka",
    "fotmobId": 4692,
    "group": null,
-   "played": 19,
+   "played": 20,
    "won": 4,
    "drawn": 7,
-   "lost": 8,
-   "goals": "21-37",
-   "gd": -16,
+   "lost": 9,
+   "goals": "21-38",
+   "gd": -17,
    "pts": 19
   },
   {
@@ -249,12 +249,12 @@
    "fotmobName": "Tokyo Verdy",
    "fotmobId": 6223,
    "group": null,
-   "played": 19,
+   "played": 20,
    "won": 4,
    "drawn": 6,
-   "lost": 9,
-   "goals": "14-28",
-   "gd": -14,
+   "lost": 10,
+   "goals": "15-30",
+   "gd": -15,
    "pts": 18
   },
   {
@@ -263,13 +263,13 @@
    "fotmobName": "V-Varen Nagasaki",
    "fotmobId": 194016,
    "group": null,
-   "played": 18,
+   "played": 20,
    "won": 3,
-   "drawn": 6,
-   "lost": 9,
-   "goals": "20-27",
-   "gd": -7,
-   "pts": 15
+   "drawn": 7,
+   "lost": 10,
+   "goals": "21-29",
+   "gd": -8,
+   "pts": 16
   },
   {
    "rank": 20,
@@ -277,13 +277,13 @@
    "fotmobName": "Avispa Fukuoka",
    "fotmobId": 8270,
    "group": null,
-   "played": 18,
+   "played": 20,
    "won": 2,
-   "drawn": 2,
-   "lost": 14,
-   "goals": "15-30",
-   "gd": -15,
-   "pts": 8
+   "drawn": 3,
+   "lost": 15,
+   "goals": "17-34",
+   "gd": -17,
+   "pts": 9
   }
  ],
  "tableHistory": {
@@ -2415,6 +2415,148 @@
     18,
     8,
     -15
+   ]
+  ],
+  "2026-12-19": [
+   [
+    "FC Tokyo",
+    1,
+    20,
+    45,
+    31
+   ],
+   [
+    "Sanfrecce Hiroshima",
+    2,
+    20,
+    38,
+    25
+   ],
+   [
+    "Kashiwa Reysol",
+    3,
+    20,
+    38,
+    8
+   ],
+   [
+    "Machida",
+    4,
+    20,
+    37,
+    22
+   ],
+   [
+    "Vissel Kobe",
+    5,
+    19,
+    36,
+    11
+   ],
+   [
+    "Kawasaki Frontale",
+    6,
+    20,
+    34,
+    11
+   ],
+   [
+    "Yokohama F. Marinos",
+    7,
+    20,
+    31,
+    7
+   ],
+   [
+    "Kashima Antlers",
+    8,
+    20,
+    31,
+    4
+   ],
+   [
+    "Okayama",
+    9,
+    20,
+    26,
+    -7
+   ],
+   [
+    "Kyoto",
+    10,
+    19,
+    25,
+    1
+   ],
+   [
+    "Gamba Osaka",
+    11,
+    20,
+    25,
+    -5
+   ],
+   [
+    "Chiba",
+    12,
+    20,
+    25,
+    -6
+   ],
+   [
+    "Urawa Reds",
+    13,
+    20,
+    25,
+    -11
+   ],
+   [
+    "Nagoya Grampus",
+    14,
+    20,
+    23,
+    -10
+   ],
+   [
+    "Shimizu S-Pulse",
+    15,
+    20,
+    23,
+    -13
+   ],
+   [
+    "Mito",
+    16,
+    20,
+    21,
+    -11
+   ],
+   [
+    "Cerezo Osaka",
+    17,
+    20,
+    19,
+    -17
+   ],
+   [
+    "Verdy",
+    18,
+    20,
+    18,
+    -15
+   ],
+   [
+    "V-Varen Nagasaki",
+    19,
+    20,
+    16,
+    -8
+   ],
+   [
+    "Avispa Fukuoka",
+    20,
+    20,
+    9,
+    -17
    ]
   ]
  }
