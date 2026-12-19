@@ -1,874 +1,24 @@
 {
-  "date": "2026-12-12",
-  "startedAt": "2026-12-12T10:33:16.287Z",
-  "finishedAt": "2026-12-12T10:33:17.132Z",
-  "dataUpdatedAt": "2026-12-12T11:28:45.8929210+01:00",
+  "date": "2026-12-19",
+  "startedAt": "2026-12-19T12:08:29.617Z",
+  "finishedAt": "2026-12-19T12:08:30.418Z",
+  "dataUpdatedAt": "2026-12-19T13:03:08.5977837+01:00",
   "days": 7,
-  "poolSize": 458,
+  "poolSize": 349,
   "summary": {
-    "bet": 6,
-    "wait": 1,
+    "bet": 7,
+    "wait": 0,
     "noBet": 0
   },
   "record": {
-    "bets": 27,
-    "settled": 19,
-    "open": 8,
-    "won": 9,
-    "hitRate": 0.474,
-    "roi": 0.466
+    "bets": 34,
+    "settled": 24,
+    "open": 10,
+    "won": 11,
+    "hitRate": 0.458,
+    "roi": 0.437
   },
   "matches": [
-    {
-      "match": "Cremonese vs Carrarese",
-      "home": "Cremonese",
-      "away": "Carrarese",
-      "league": "SB",
-      "date": "2026-12-13",
-      "kickoffUtc": "2026-12-13T14:00Z",
-      "marketOnly": false,
-      "why": [
-        "värde EV 10 %",
-        "skarpt facit"
-      ],
-      "football": {
-        "home": {
-          "elo": 1531,
-          "eloSource": "internal",
-          "form": "LLWWWLLWDD",
-          "played": 16,
-          "ppg": 1.25,
-          "venuePlayed": 7,
-          "venueWinRate": 0.2857,
-          "gfPg": 0.8571,
-          "gaPg": 1,
-          "bttsRate": 0.2857,
-          "over25Rate": 0.2857,
-          "xg": {
-            "source": "shots-proxy",
-            "xGpg": 1.114,
-            "xGApg": 1.284
-          },
-          "attackIndex": null
-        },
-        "away": {
-          "elo": 1487.8,
-          "eloSource": "internal",
-          "form": "WLWLLWWWWW",
-          "played": 16,
-          "ppg": 1.5625,
-          "venuePlayed": 7,
-          "venueWinRate": 0.4286,
-          "gfPg": 1,
-          "gaPg": 1,
-          "bttsRate": 0.2857,
-          "over25Rate": 0.2857,
-          "xg": {
-            "source": "shots-proxy",
-            "xGpg": 1.112,
-            "xGApg": 0.938
-          },
-          "attackIndex": null
-        },
-        "missing": [
-          "ClubElo saknas (intern Elo)"
-        ]
-      },
-      "research": {
-        "lineupStatus": "none",
-        "lineupSource": null,
-        "homeFormation": null,
-        "awayFormation": null,
-        "homeStarters": [],
-        "awayStarters": [],
-        "keyOuts": {
-          "home": 0,
-          "away": 0
-        },
-        "notes": [],
-        "assumptions": [
-          "Elvor ej bekräftade – antar ordinarie startelva"
-        ]
-      },
-      "quant": {
-        "available": true,
-        "projectedGoals": {
-          "home": 1.3,
-          "away": 1.01,
-          "total": 2.31
-        },
-        "markets": {
-          "home": {
-            "p": 0.427,
-            "fair": 2.34
-          },
-          "draw": {
-            "p": 0.338,
-            "fair": 2.96
-          },
-          "away": {
-            "p": 0.236,
-            "fair": 4.24
-          },
-          "over15": {
-            "p": 0.671,
-            "fair": 1.49
-          },
-          "over25": {
-            "p": 0.463,
-            "fair": 2.16
-          },
-          "over35": {
-            "p": 0.203,
-            "fair": 4.93
-          },
-          "btts": {
-            "p": 0.451,
-            "fair": 2.22
-          },
-          "under25": {
-            "p": 0.537,
-            "fair": 1.86
-          },
-          "bttsNo": {
-            "p": 0.549,
-            "fair": 1.82
-          }
-        },
-        "teamTotals": {
-          "homeOver05": 0.727,
-          "homeOver15": 0.373,
-          "awayOver05": 0.636,
-          "awayOver15": 0.268
-        },
-        "asianHandicap": {
-          "homeMinus15": 0.197
-        },
-        "assumptions": [
-          "Dixon-Coles (lagstyrka + hemmafördel) blandat 50/50 med Elo/form/xG-modellen",
-          "Poisson för målmarknader"
-        ],
-        "uncertainties": [
-          "ClubElo saknas (intern Elo)",
-          "elvor okända"
-        ],
-        "confidence": "HIGH"
-      },
-      "market": {
-        "available": true,
-        "fairSource": "pinnacle",
-        "booksCount": 21,
-        "rows": [
-          {
-            "market": "1X2",
-            "pick": "1",
-            "key": "home",
-            "modelP": 0.427,
-            "fairModel": 2.34,
-            "marketP": 0.427,
-            "book": 2.2,
-            "bookmaker": "Coolbet",
-            "implied": 0.455,
-            "edgeModel": -0.028,
-            "ev": -0.0616,
-            "minOdds": 2.42,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "1X2",
-            "pick": "X",
-            "key": "draw",
-            "modelP": 0.338,
-            "fairModel": 2.96,
-            "marketP": 0.338,
-            "book": 3.25,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.308,
-            "edgeModel": 0.03,
-            "ev": 0.0978,
-            "minOdds": 3.05,
-            "value": true,
-            "reason": null
-          },
-          {
-            "market": "1X2",
-            "pick": "2",
-            "key": "away",
-            "modelP": 0.236,
-            "fairModel": 4.24,
-            "marketP": 0.236,
-            "book": 3.65,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.274,
-            "edgeModel": -0.038,
-            "ev": -0.1397,
-            "minOdds": 4.38,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "OU25",
-            "pick": "Över 2.5",
-            "key": "over25",
-            "modelP": 0.463,
-            "fairModel": 2.16,
-            "marketP": 0.463,
-            "book": 2.03,
-            "bookmaker": "Coolbet",
-            "implied": 0.493,
-            "edgeModel": -0.03,
-            "ev": -0.0606,
-            "minOdds": 2.27,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "OU25",
-            "pick": "Under 2.5",
-            "key": "under25",
-            "modelP": 0.537,
-            "fairModel": 1.86,
-            "marketP": 0.537,
-            "book": 1.76,
-            "bookmaker": "Coolbet",
-            "implied": 0.568,
-            "edgeModel": -0.031,
-            "ev": -0.0544,
-            "minOdds": 1.96,
-            "value": false,
-            "reason": null
-          }
-        ],
-        "candidates": [
-          {
-            "market": "1X2",
-            "pick": "X",
-            "key": "draw",
-            "modelP": 0.338,
-            "fairModel": 2.96,
-            "marketP": 0.338,
-            "book": 3.25,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.308,
-            "edgeModel": 0.03,
-            "ev": 0.0978,
-            "minOdds": 3.05,
-            "value": true,
-            "reason": null
-          }
-        ]
-      },
-      "devil": {
-        "attacks": [],
-        "fragile": [
-          "Elvor inte släppta – rotation/skador kan ändra caset"
-        ],
-        "kill": [
-          "X: oddset faller under 3.05",
-          "bekräftad elva utan nyckelspelare"
-        ],
-        "residual": "Still plausible"
-      },
-      "head": {
-        "verdict": "BET",
-        "confidence": "MEDIUM",
-        "best": {
-          "market": "1X2",
-          "pick": "X",
-          "book": 3.25,
-          "bookmaker": "Unibet (SE)",
-          "fair": 2.96,
-          "minOdds": 3.05,
-          "ev": 0.0978,
-          "modelP": 0.338
-        },
-        "why": [
-          "X @ 3.25 (Unibet (SE)) har EV 10 % mot pinnacle."
-        ],
-        "risks": [
-          "Elvor inte släppta – rotation/skador kan ändra caset"
-        ],
-        "changeIf": [
-          "X: oddset faller under 3.05",
-          "bekräftad elva utan nyckelspelare"
-        ]
-      }
-    },
-    {
-      "match": "Kalamata vs Panetolikos",
-      "home": "Kalamata",
-      "away": "Panetolikos",
-      "league": "GR",
-      "date": "2026-12-12",
-      "kickoffUtc": "2026-12-12T15:00Z",
-      "marketOnly": false,
-      "why": [
-        "värde EV 7 %",
-        "skarpt facit"
-      ],
-      "football": {
-        "home": {
-          "elo": 1500.5,
-          "eloSource": "internal",
-          "form": "WLWWLDDLDW",
-          "played": 13,
-          "ppg": 1.2308,
-          "venuePlayed": 7,
-          "venueWinRate": 0.4286,
-          "gfPg": 1.8571,
-          "gaPg": 1.5714,
-          "bttsRate": 0.7143,
-          "over25Rate": 0.5714,
-          "xg": {
-            "source": "shots-proxy",
-            "xGpg": 1.188,
-            "xGApg": 1.388
-          },
-          "attackIndex": null
-        },
-        "away": {
-          "elo": 1427.8,
-          "eloSource": "internal",
-          "form": "LLLLLLLWLW",
-          "played": 13,
-          "ppg": 1.1538,
-          "venuePlayed": 6,
-          "venueWinRate": 0.1667,
-          "gfPg": 0.3333,
-          "gaPg": 2.6667,
-          "bttsRate": 0,
-          "over25Rate": 0.6667,
-          "xg": {
-            "source": "shots-proxy",
-            "xGpg": 0.789,
-            "xGApg": 1.511
-          },
-          "attackIndex": null
-        },
-        "missing": [
-          "ClubElo saknas (intern Elo)"
-        ]
-      },
-      "research": {
-        "lineupStatus": "none",
-        "lineupSource": null,
-        "homeFormation": null,
-        "awayFormation": null,
-        "homeStarters": [],
-        "awayStarters": [],
-        "keyOuts": {
-          "home": 0,
-          "away": 0
-        },
-        "notes": [],
-        "assumptions": [
-          "Elvor ej bekräftade – antar ordinarie startelva"
-        ]
-      },
-      "quant": {
-        "available": true,
-        "projectedGoals": {
-          "home": 1.63,
-          "away": 0.94,
-          "total": 2.57
-        },
-        "markets": {
-          "home": {
-            "p": 0.473,
-            "fair": 2.11
-          },
-          "draw": {
-            "p": 0.305,
-            "fair": 3.28
-          },
-          "away": {
-            "p": 0.222,
-            "fair": 4.51
-          },
-          "over15": {
-            "p": 0.727,
-            "fair": 1.38
-          },
-          "over25": {
-            "p": 0.489,
-            "fair": 2.05
-          },
-          "over35": {
-            "p": 0.257,
-            "fair": 3.88
-          },
-          "btts": {
-            "p": 0.461,
-            "fair": 2.17
-          },
-          "under25": {
-            "p": 0.511,
-            "fair": 1.96
-          },
-          "bttsNo": {
-            "p": 0.539,
-            "fair": 1.86
-          }
-        },
-        "teamTotals": {
-          "homeOver05": 0.804,
-          "homeOver15": 0.485,
-          "awayOver05": 0.609,
-          "awayOver15": 0.242
-        },
-        "asianHandicap": {
-          "homeMinus15": 0.288
-        },
-        "assumptions": [
-          "Dixon-Coles (lagstyrka + hemmafördel) blandat 50/50 med Elo/form/xG-modellen",
-          "Poisson för målmarknader"
-        ],
-        "uncertainties": [
-          "ClubElo saknas (intern Elo)",
-          "elvor okända"
-        ],
-        "confidence": "HIGH"
-      },
-      "market": {
-        "available": true,
-        "fairSource": "pinnacle",
-        "booksCount": 19,
-        "rows": [
-          {
-            "market": "1X2",
-            "pick": "1",
-            "key": "home",
-            "modelP": 0.473,
-            "fairModel": 2.11,
-            "marketP": 0.473,
-            "book": 2.02,
-            "bookmaker": "Betsson",
-            "implied": 0.495,
-            "edgeModel": -0.022,
-            "ev": -0.0447,
-            "minOdds": 2.18,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "1X2",
-            "pick": "X",
-            "key": "draw",
-            "modelP": 0.305,
-            "fairModel": 3.28,
-            "marketP": 0.305,
-            "book": 3.5,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.286,
-            "edgeModel": 0.019,
-            "ev": 0.0686,
-            "minOdds": 3.38,
-            "value": true,
-            "reason": null
-          },
-          {
-            "market": "1X2",
-            "pick": "2",
-            "key": "away",
-            "modelP": 0.222,
-            "fairModel": 4.5,
-            "marketP": 0.222,
-            "book": 4,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.25,
-            "edgeModel": -0.028,
-            "ev": -0.1129,
-            "minOdds": 4.65,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "OU25",
-            "pick": "Över 2.5",
-            "key": "over25",
-            "modelP": 0.489,
-            "fairModel": 2.04,
-            "marketP": 0.472,
-            "book": 2.08,
-            "bookmaker": "Betsson",
-            "implied": 0.481,
-            "edgeModel": 0.008,
-            "ev": -0.0181,
-            "minOdds": 2.23,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "OU25",
-            "pick": "Under 2.5",
-            "key": "under25",
-            "modelP": 0.511,
-            "fairModel": 1.96,
-            "marketP": 0.528,
-            "book": 1.78,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.562,
-            "edgeModel": -0.051,
-            "ev": -0.0603,
-            "minOdds": 1.99,
-            "value": false,
-            "reason": null
-          }
-        ],
-        "candidates": [
-          {
-            "market": "1X2",
-            "pick": "X",
-            "key": "draw",
-            "modelP": 0.305,
-            "fairModel": 3.28,
-            "marketP": 0.305,
-            "book": 3.5,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.286,
-            "edgeModel": 0.019,
-            "ev": 0.0686,
-            "minOdds": 3.38,
-            "value": true,
-            "reason": null
-          }
-        ]
-      },
-      "devil": {
-        "attacks": [],
-        "fragile": [
-          "X @ 3.5: hög varians, långt oddsintervall",
-          "Elvor inte släppta – rotation/skador kan ändra caset"
-        ],
-        "kill": [
-          "X: oddset faller under 3.38",
-          "bekräftad elva utan nyckelspelare"
-        ],
-        "residual": "Still plausible"
-      },
-      "head": {
-        "verdict": "BET",
-        "confidence": "MEDIUM",
-        "best": {
-          "market": "1X2",
-          "pick": "X",
-          "book": 3.5,
-          "bookmaker": "Unibet (SE)",
-          "fair": 3.28,
-          "minOdds": 3.38,
-          "ev": 0.0686,
-          "modelP": 0.305
-        },
-        "why": [
-          "X @ 3.5 (Unibet (SE)) har EV 7 % mot pinnacle."
-        ],
-        "risks": [
-          "X @ 3.5: hög varians, långt oddsintervall",
-          "Elvor inte släppta – rotation/skador kan ändra caset"
-        ],
-        "changeIf": [
-          "X: oddset faller under 3.38",
-          "bekräftad elva utan nyckelspelare"
-        ]
-      }
-    },
-    {
-      "match": "Lazio vs Roma",
-      "home": "Lazio",
-      "away": "Roma",
-      "league": "SA",
-      "date": "2026-12-13",
-      "kickoffUtc": "2026-12-13T11:30:00Z",
-      "marketOnly": false,
-      "why": [
-        "värde EV 6 %",
-        "skarpt facit"
-      ],
-      "football": {
-        "home": {
-          "elo": 1621.1,
-          "eloSource": "internal",
-          "form": "WWWWWWDWWD",
-          "played": 14,
-          "ppg": 2.5714,
-          "venuePlayed": 7,
-          "venueWinRate": 0.7143,
-          "gfPg": 2.1429,
-          "gaPg": 1,
-          "bttsRate": 0.7143,
-          "over25Rate": 0.8571,
-          "xg": {
-            "source": "shots-proxy",
-            "xGpg": 1.709,
-            "xGApg": 1.569
-          },
-          "attackIndex": null
-        },
-        "away": {
-          "elo": 1664.2,
-          "eloSource": "internal",
-          "form": "DDWDWWWWWL",
-          "played": 14,
-          "ppg": 2.3571,
-          "venuePlayed": 7,
-          "venueWinRate": 0.5714,
-          "gfPg": 2.7143,
-          "gaPg": 1,
-          "bttsRate": 0.4286,
-          "over25Rate": 0.5714,
-          "xg": {
-            "source": "shots-proxy",
-            "xGpg": 2.206,
-            "xGApg": 1.465
-          },
-          "attackIndex": null
-        },
-        "missing": [
-          "ClubElo saknas (intern Elo)"
-        ]
-      },
-      "research": {
-        "lineupStatus": "none",
-        "lineupSource": null,
-        "homeFormation": null,
-        "awayFormation": null,
-        "homeStarters": [],
-        "awayStarters": [],
-        "keyOuts": {
-          "home": 0,
-          "away": 0
-        },
-        "notes": [],
-        "assumptions": [
-          "Elvor ej bekräftade – antar ordinarie startelva"
-        ]
-      },
-      "quant": {
-        "available": true,
-        "projectedGoals": {
-          "home": 1.26,
-          "away": 1.6,
-          "total": 2.86
-        },
-        "markets": {
-          "home": {
-            "p": 0.227,
-            "fair": 4.41
-          },
-          "draw": {
-            "p": 0.269,
-            "fair": 3.72
-          },
-          "away": {
-            "p": 0.504,
-            "fair": 1.98
-          },
-          "over15": {
-            "p": 0.779,
-            "fair": 1.28
-          },
-          "over25": {
-            "p": 0.589,
-            "fair": 1.7
-          },
-          "over35": {
-            "p": 0.321,
-            "fair": 3.11
-          },
-          "btts": {
-            "p": 0.602,
-            "fair": 1.66
-          },
-          "under25": {
-            "p": 0.411,
-            "fair": 2.43
-          },
-          "bttsNo": {
-            "p": 0.398,
-            "fair": 2.51
-          }
-        },
-        "teamTotals": {
-          "homeOver05": 0.716,
-          "homeOver15": 0.359,
-          "awayOver05": 0.798,
-          "awayOver15": 0.475
-        },
-        "asianHandicap": {
-          "homeMinus15": 0.127
-        },
-        "assumptions": [
-          "Dixon-Coles (lagstyrka + hemmafördel) blandat 50/50 med Elo/form/xG-modellen",
-          "Poisson för målmarknader"
-        ],
-        "uncertainties": [
-          "ClubElo saknas (intern Elo)",
-          "elvor okända"
-        ],
-        "confidence": "HIGH"
-      },
-      "market": {
-        "available": true,
-        "fairSource": "pinnacle",
-        "booksCount": 25,
-        "rows": [
-          {
-            "market": "1X2",
-            "pick": "1",
-            "key": "home",
-            "modelP": 0.227,
-            "fairModel": 4.41,
-            "marketP": 0.227,
-            "book": 3.55,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.282,
-            "edgeModel": -0.055,
-            "ev": -0.1957,
-            "minOdds": 4.55,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "1X2",
-            "pick": "X",
-            "key": "draw",
-            "modelP": 0.269,
-            "fairModel": 3.72,
-            "marketP": 0.269,
-            "book": 3.9,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.256,
-            "edgeModel": 0.013,
-            "ev": 0.0496,
-            "minOdds": 3.83,
-            "value": true,
-            "reason": null
-          },
-          {
-            "market": "1X2",
-            "pick": "2",
-            "key": "away",
-            "modelP": 0.504,
-            "fairModel": 1.98,
-            "marketP": 0.504,
-            "book": 2.1,
-            "bookmaker": "Coolbet",
-            "implied": 0.476,
-            "edgeModel": 0.028,
-            "ev": 0.059,
-            "minOdds": 2.05,
-            "value": true,
-            "reason": null
-          },
-          {
-            "market": "OU25",
-            "pick": "Över 2.5",
-            "key": "over25",
-            "modelP": 0.589,
-            "fairModel": 1.7,
-            "marketP": 0.589,
-            "book": 1.63,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.613,
-            "edgeModel": -0.024,
-            "ev": -0.0406,
-            "minOdds": 1.79,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "OU25",
-            "pick": "Under 2.5",
-            "key": "under25",
-            "modelP": 0.411,
-            "fairModel": 2.43,
-            "marketP": 0.411,
-            "book": 2.36,
-            "bookmaker": "Betsson",
-            "implied": 0.424,
-            "edgeModel": -0.013,
-            "ev": -0.0291,
-            "minOdds": 2.56,
-            "value": false,
-            "reason": null
-          }
-        ],
-        "candidates": [
-          {
-            "market": "1X2",
-            "pick": "X",
-            "key": "draw",
-            "modelP": 0.269,
-            "fairModel": 3.72,
-            "marketP": 0.269,
-            "book": 3.9,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.256,
-            "edgeModel": 0.013,
-            "ev": 0.0496,
-            "minOdds": 3.83,
-            "value": true,
-            "reason": null
-          },
-          {
-            "market": "1X2",
-            "pick": "2",
-            "key": "away",
-            "modelP": 0.504,
-            "fairModel": 1.98,
-            "marketP": 0.504,
-            "book": 2.1,
-            "bookmaker": "Coolbet",
-            "implied": 0.476,
-            "edgeModel": 0.028,
-            "ev": 0.059,
-            "minOdds": 2.05,
-            "value": true,
-            "reason": null
-          }
-        ]
-      },
-      "devil": {
-        "attacks": [],
-        "fragile": [
-          "X @ 3.9: hög varians, långt oddsintervall",
-          "Elvor inte släppta – rotation/skador kan ändra caset"
-        ],
-        "kill": [
-          "X: oddset faller under 3.83",
-          "2: oddset faller under 2.05",
-          "bekräftad elva utan nyckelspelare"
-        ],
-        "residual": "Still plausible"
-      },
-      "head": {
-        "verdict": "BET",
-        "confidence": "MEDIUM",
-        "best": {
-          "market": "1X2",
-          "pick": "2",
-          "book": 2.1,
-          "bookmaker": "Coolbet",
-          "fair": 1.98,
-          "minOdds": 2.05,
-          "ev": 0.059,
-          "modelP": 0.504
-        },
-        "why": [
-          "2 @ 2.1 (Coolbet) har EV 6 % mot pinnacle."
-        ],
-        "risks": [
-          "X @ 3.9: hög varians, långt oddsintervall",
-          "Elvor inte släppta – rotation/skador kan ändra caset"
-        ],
-        "changeIf": [
-          "X: oddset faller under 3.83",
-          "2: oddset faller under 2.05",
-          "bekräftad elva utan nyckelspelare"
-        ]
-      }
-    },
     {
       "match": "Freiburg vs Stuttgart",
       "home": "Freiburg",
@@ -876,18 +26,18 @@
       "league": "BL",
       "date": "2026-12-19",
       "kickoffUtc": "2026-12-20T14:30:00Z",
-      "marketOnly": true,
+      "marketOnly": false,
       "why": [
-        "värde EV 8 %",
+        "värde EV 11 %",
         "skarpt facit"
       ],
       "football": {
         "home": {
-          "elo": 1561.5,
+          "elo": 1571.7,
           "eloSource": "internal",
-          "form": "WDWLLWWWDD",
-          "played": 12,
-          "ppg": 2,
+          "form": "DWLLWWWDDW",
+          "played": 13,
+          "ppg": 2.0769,
           "venuePlayed": 7,
           "venueWinRate": 0.5714,
           "gfPg": 2.4286,
@@ -896,17 +46,17 @@
           "over25Rate": 0.7143,
           "xg": {
             "source": "shots-proxy",
-            "xGpg": 1.597,
-            "xGApg": 1.102
+            "xGpg": 1.671,
+            "xGApg": 1.154
           },
           "attackIndex": null
         },
         "away": {
-          "elo": 1548.9,
+          "elo": 1553.9,
           "eloSource": "internal",
-          "form": "LLWLLWWDDL",
-          "played": 12,
-          "ppg": 1.1667,
+          "form": "LWLLWWDDLW",
+          "played": 13,
+          "ppg": 1.3077,
           "venuePlayed": 7,
           "venueWinRate": 0.2857,
           "gfPg": 1.4286,
@@ -915,8 +65,8 @@
           "over25Rate": 0.5714,
           "xg": {
             "source": "shots-proxy",
-            "xGpg": 1.462,
-            "xGApg": 1.731
+            "xGpg": 1.509,
+            "xGApg": 1.605
           },
           "attackIndex": null
         },
@@ -943,898 +93,56 @@
       "quant": {
         "available": true,
         "projectedGoals": {
-          "home": 1.91,
-          "away": 1.5,
-          "total": 3.41
-        },
-        "markets": {
-          "home": {
-            "p": 0.485,
-            "fair": 2.06
-          },
-          "draw": {
-            "p": 0.229,
-            "fair": 4.37
-          },
-          "away": {
-            "p": 0.286,
-            "fair": 3.5
-          },
-          "over15": {
-            "p": 0.854,
-            "fair": 1.17
-          },
-          "over25": {
-            "p": 0.663,
-            "fair": 1.51
-          },
-          "over35": {
-            "p": 0.444,
-            "fair": 2.25
-          },
-          "btts": {
-            "p": 0.667,
-            "fair": 1.5
-          },
-          "under25": {
-            "p": 0.337,
-            "fair": 2.96
-          },
-          "bttsNo": {
-            "p": 0.333,
-            "fair": 3
-          }
-        },
-        "teamTotals": {
-          "homeOver05": 0.852,
-          "homeOver15": 0.569,
-          "awayOver05": 0.777,
-          "awayOver15": 0.442
-        },
-        "asianHandicap": {
-          "homeMinus15": 0.265
-        },
-        "assumptions": [
-          "Dixon-Coles (lagstyrka + hemmafördel) blandat 50/50 med Elo/form/xG-modellen",
-          "Poisson för målmarknader"
-        ],
-        "uncertainties": [
-          "ClubElo saknas (intern Elo)",
-          "elvor okända"
-        ],
-        "confidence": "HIGH"
-      },
-      "market": {
-        "available": true,
-        "fairSource": "pinnacle",
-        "booksCount": 17,
-        "rows": [
-          {
-            "market": "1X2",
-            "pick": "1",
-            "key": "home",
-            "modelP": 0.485,
-            "fairModel": 2.06,
-            "marketP": 0.442,
-            "book": 2.16,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.463,
-            "edgeModel": 0.022,
-            "ev": -0.0464,
-            "minOdds": 2.34,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "1X2",
-            "pick": "X",
-            "key": "draw",
-            "modelP": 0.229,
-            "fairModel": 4.37,
-            "marketP": 0.269,
-            "book": 4,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.25,
-            "edgeModel": -0.021,
-            "ev": 0.0769,
-            "minOdds": 3.83,
-            "value": true,
-            "reason": null
-          },
-          {
-            "market": "1X2",
-            "pick": "2",
-            "key": "away",
-            "modelP": 0.286,
-            "fairModel": 3.5,
-            "marketP": 0.289,
-            "book": 3.2,
-            "bookmaker": "Betsson",
-            "implied": 0.313,
-            "edgeModel": -0.027,
-            "ev": -0.0743,
-            "minOdds": 3.57,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "OU25",
-            "pick": "Över 2.5",
-            "key": "over25",
-            "modelP": 0.663,
-            "fairModel": 1.51,
-            "marketP": 0.64,
-            "book": 1.49,
-            "bookmaker": "Betsson",
-            "implied": 0.671,
-            "edgeModel": -0.008,
-            "ev": -0.0471,
-            "minOdds": 1.69,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "OU25",
-            "pick": "Under 2.5",
-            "key": "under25",
-            "modelP": 0.337,
-            "fairModel": 2.97,
-            "marketP": 0.36,
-            "book": 2.65,
-            "bookmaker": "Betsson",
-            "implied": 0.377,
-            "edgeModel": -0.04,
-            "ev": -0.0448,
-            "minOdds": 3,
-            "value": false,
-            "reason": null
-          }
-        ],
-        "candidates": [
-          {
-            "market": "1X2",
-            "pick": "X",
-            "key": "draw",
-            "modelP": 0.229,
-            "fairModel": 4.37,
-            "marketP": 0.269,
-            "book": 4,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.25,
-            "edgeModel": -0.021,
-            "ev": 0.0769,
-            "minOdds": 3.83,
-            "value": true,
-            "reason": null
-          }
-        ]
-      },
-      "devil": {
-        "attacks": [
-          "Matchen är 8 dagar bort – tidiga linjer rör sig mycket; värdet måste finnas kvar närmare avspark."
-        ],
-        "fragile": [
-          "Egna modellen (23 %) är lägre än marknaden (27 %) på X",
-          "X @ 4: hög varians, långt oddsintervall",
-          "Elvor inte släppta – rotation/skador kan ändra caset"
-        ],
-        "kill": [
-          "X: oddset faller under 3.83",
-          "värdet är borta när du scannar igen 1–2 dagar före",
-          "bekräftad elva utan nyckelspelare"
-        ],
-        "residual": "Weakened"
-      },
-      "head": {
-        "verdict": "WAIT",
-        "confidence": "LOW",
-        "best": {
-          "market": "1X2",
-          "pick": "X",
-          "book": 4,
-          "bookmaker": "Unibet (SE)",
-          "fair": 3.72,
-          "minOdds": 3.83,
-          "ev": 0.0769,
-          "modelP": 0.229
-        },
-        "why": [
-          "X @ 4 (Unibet (SE)) har EV 8 % mot pinnacle.",
-          "Caset är försvagat – kör scannern igen närmare avspark (elvor, aktuella odds)."
-        ],
-        "risks": [
-          "Matchen är 8 dagar bort – tidiga linjer rör sig mycket; värdet måste finnas kvar närmare avspark.",
-          "Egna modellen (23 %) är lägre än marknaden (27 %) på X",
-          "X @ 4: hög varians, långt oddsintervall",
-          "Elvor inte släppta – rotation/skador kan ändra caset"
-        ],
-        "changeIf": [
-          "X: oddset faller under 3.83",
-          "värdet är borta när du scannar igen 1–2 dagar före",
-          "bekräftad elva utan nyckelspelare"
-        ]
-      }
-    },
-    {
-      "match": "Lyon vs Marseille",
-      "home": "Lyon",
-      "away": "Marseille",
-      "league": "L1",
-      "date": "2026-12-13",
-      "kickoffUtc": "2026-12-13T19:45:00Z",
-      "marketOnly": false,
-      "why": [
-        "värde EV 6 %",
-        "skarpt facit"
-      ],
-      "football": {
-        "home": {
-          "elo": 1583.7,
-          "eloSource": "internal",
-          "form": "DWLWLWLWLW",
-          "played": 13,
-          "ppg": 1.7692,
-          "venuePlayed": 6,
-          "venueWinRate": 0.6667,
-          "gfPg": 2.1667,
-          "gaPg": 1,
-          "bttsRate": 0.6667,
-          "over25Rate": 0.6667,
-          "xg": {
-            "source": "shots-proxy",
-            "xGpg": 1.223,
-            "xGApg": 1.305
-          },
-          "attackIndex": null
-        },
-        "away": {
-          "elo": 1584.2,
-          "eloSource": "internal",
-          "form": "LLWWWWWLWW",
-          "played": 13,
-          "ppg": 1.8462,
-          "venuePlayed": 6,
-          "venueWinRate": 0.6667,
-          "gfPg": 1.8333,
-          "gaPg": 1,
-          "bttsRate": 0.3333,
-          "over25Rate": 0.3333,
-          "xg": {
-            "source": "shots-proxy",
-            "xGpg": 1.577,
-            "xGApg": 1.879
-          },
-          "attackIndex": null
-        },
-        "missing": [
-          "ClubElo saknas (intern Elo)"
-        ]
-      },
-      "research": {
-        "lineupStatus": "none",
-        "lineupSource": null,
-        "homeFormation": null,
-        "awayFormation": null,
-        "homeStarters": [],
-        "awayStarters": [],
-        "keyOuts": {
-          "home": 0,
-          "away": 0
-        },
-        "notes": [],
-        "assumptions": [
-          "Elvor ej bekräftade – antar ordinarie startelva"
-        ]
-      },
-      "quant": {
-        "available": true,
-        "projectedGoals": {
-          "home": 1.85,
+          "home": 1.96,
           "away": 1.49,
-          "total": 3.34
+          "total": 3.45
         },
         "markets": {
           "home": {
-            "p": 0.435,
-            "fair": 2.3
+            "p": 0.464,
+            "fair": 2.16
           },
           "draw": {
-            "p": 0.278,
-            "fair": 3.6
+            "p": 0.277,
+            "fair": 3.61
           },
           "away": {
-            "p": 0.287,
-            "fair": 3.48
+            "p": 0.259,
+            "fair": 3.86
           },
           "over15": {
-            "p": 0.846,
-            "fair": 1.18
+            "p": 0.859,
+            "fair": 1.16
           },
           "over25": {
-            "p": 0.561,
-            "fair": 1.78
+            "p": 0.601,
+            "fair": 1.66
           },
           "over35": {
-            "p": 0.428,
-            "fair": 2.33
+            "p": 0.453,
+            "fair": 2.21
           },
           "btts": {
-            "p": 0.595,
-            "fair": 1.68
+            "p": 0.637,
+            "fair": 1.57
           },
           "under25": {
-            "p": 0.439,
-            "fair": 2.28
+            "p": 0.399,
+            "fair": 2.5
           },
           "bttsNo": {
-            "p": 0.405,
-            "fair": 2.47
+            "p": 0.363,
+            "fair": 2.75
           }
         },
         "teamTotals": {
-          "homeOver05": 0.843,
-          "homeOver15": 0.552,
+          "homeOver05": 0.859,
+          "homeOver15": 0.583,
           "awayOver05": 0.775,
           "awayOver15": 0.439
         },
         "asianHandicap": {
-          "homeMinus15": 0.254
-        },
-        "assumptions": [
-          "Dixon-Coles (lagstyrka + hemmafördel) blandat 50/50 med Elo/form/xG-modellen",
-          "Poisson för målmarknader"
-        ],
-        "uncertainties": [
-          "ClubElo saknas (intern Elo)",
-          "elvor okända"
-        ],
-        "confidence": "HIGH"
-      },
-      "market": {
-        "available": true,
-        "fairSource": "pinnacle",
-        "booksCount": 22,
-        "rows": [
-          {
-            "market": "1X2",
-            "pick": "1",
-            "key": "home",
-            "modelP": 0.435,
-            "fairModel": 2.3,
-            "marketP": 0.435,
-            "book": 2.2,
-            "bookmaker": "Coolbet",
-            "implied": 0.455,
-            "edgeModel": -0.02,
-            "ev": -0.0431,
-            "minOdds": 2.37,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "1X2",
-            "pick": "X",
-            "key": "draw",
-            "modelP": 0.278,
-            "fairModel": 3.6,
-            "marketP": 0.278,
-            "book": 3.8,
-            "bookmaker": "LeoVegas (SE)",
-            "implied": 0.263,
-            "edgeModel": 0.015,
-            "ev": 0.0555,
-            "minOdds": 3.71,
-            "value": true,
-            "reason": null
-          },
-          {
-            "market": "1X2",
-            "pick": "2",
-            "key": "away",
-            "modelP": 0.287,
-            "fairModel": 3.48,
-            "marketP": 0.287,
-            "book": 3.45,
-            "bookmaker": "LeoVegas (SE)",
-            "implied": 0.29,
-            "edgeModel": -0.003,
-            "ev": -0.0088,
-            "minOdds": 3.59,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "OU25",
-            "pick": "Över 2.5",
-            "key": "over25",
-            "modelP": 0.561,
-            "fairModel": 1.78,
-            "marketP": 0.561,
-            "book": 1.75,
-            "bookmaker": "Coolbet",
-            "implied": 0.571,
-            "edgeModel": -0.01,
-            "ev": -0.019,
-            "minOdds": 1.88,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "OU25",
-            "pick": "Under 2.5",
-            "key": "under25",
-            "modelP": 0.439,
-            "fairModel": 2.28,
-            "marketP": 0.439,
-            "book": 2.23,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.448,
-            "edgeModel": -0.009,
-            "ev": -0.0201,
-            "minOdds": 2.39,
-            "value": false,
-            "reason": null
-          }
-        ],
-        "candidates": [
-          {
-            "market": "1X2",
-            "pick": "X",
-            "key": "draw",
-            "modelP": 0.278,
-            "fairModel": 3.6,
-            "marketP": 0.278,
-            "book": 3.8,
-            "bookmaker": "LeoVegas (SE)",
-            "implied": 0.263,
-            "edgeModel": 0.015,
-            "ev": 0.0555,
-            "minOdds": 3.71,
-            "value": true,
-            "reason": null
-          }
-        ]
-      },
-      "devil": {
-        "attacks": [],
-        "fragile": [
-          "X @ 3.8: hög varians, långt oddsintervall",
-          "Elvor inte släppta – rotation/skador kan ändra caset"
-        ],
-        "kill": [
-          "X: oddset faller under 3.71",
-          "bekräftad elva utan nyckelspelare"
-        ],
-        "residual": "Still plausible"
-      },
-      "head": {
-        "verdict": "BET",
-        "confidence": "MEDIUM",
-        "best": {
-          "market": "1X2",
-          "pick": "X",
-          "book": 3.8,
-          "bookmaker": "LeoVegas (SE)",
-          "fair": 3.6,
-          "minOdds": 3.71,
-          "ev": 0.0555,
-          "modelP": 0.278
-        },
-        "why": [
-          "X @ 3.8 (LeoVegas (SE)) har EV 6 % mot pinnacle."
-        ],
-        "risks": [
-          "X @ 3.8: hög varians, långt oddsintervall",
-          "Elvor inte släppta – rotation/skador kan ändra caset"
-        ],
-        "changeIf": [
-          "X: oddset faller under 3.71",
-          "bekräftad elva utan nyckelspelare"
-        ]
-      }
-    },
-    {
-      "match": "Kifisia vs OFI Crete",
-      "home": "Kifisia",
-      "away": "OFI Crete",
-      "league": "GR",
-      "date": "2026-12-14",
-      "kickoffUtc": "2026-12-14T17:00Z",
-      "marketOnly": false,
-      "why": [
-        "värde EV 6 %",
-        "skarpt facit"
-      ],
-      "football": {
-        "home": {
-          "elo": 1491.8,
-          "eloSource": "internal",
-          "form": "DWWLWLWLDW",
-          "played": 13,
-          "ppg": 1.3846,
-          "venuePlayed": 6,
-          "venueWinRate": 0.1667,
-          "gfPg": 1.3333,
-          "gaPg": 1.3333,
-          "bttsRate": 0.6667,
-          "over25Rate": 0.5,
-          "xg": {
-            "source": "shots-proxy",
-            "xGpg": 1.297,
-            "xGApg": 1.201
-          },
-          "attackIndex": null
-        },
-        "away": {
-          "elo": 1509,
-          "eloSource": "internal",
-          "form": "WDLLWWDLWW",
-          "played": 13,
-          "ppg": 1.7692,
-          "venuePlayed": 6,
-          "venueWinRate": 0.3333,
-          "gfPg": 1,
-          "gaPg": 1.8333,
-          "bttsRate": 0.3333,
-          "over25Rate": 0.5,
-          "xg": {
-            "source": "shots-proxy",
-            "xGpg": 1.045,
-            "xGApg": 1.564
-          },
-          "attackIndex": null
-        },
-        "missing": [
-          "ClubElo saknas (intern Elo)"
-        ]
-      },
-      "research": {
-        "lineupStatus": "none",
-        "lineupSource": null,
-        "homeFormation": null,
-        "awayFormation": null,
-        "homeStarters": [],
-        "awayStarters": [],
-        "keyOuts": {
-          "home": 0,
-          "away": 0
-        },
-        "notes": [],
-        "assumptions": [
-          "Elvor ej bekräftade – antar ordinarie startelva"
-        ]
-      },
-      "quant": {
-        "available": true,
-        "projectedGoals": {
-          "home": 1.61,
-          "away": 1.35,
-          "total": 2.96
-        },
-        "markets": {
-          "home": {
-            "p": 0.422,
-            "fair": 2.37
-          },
-          "draw": {
-            "p": 0.312,
-            "fair": 3.21
-          },
-          "away": {
-            "p": 0.266,
-            "fair": 3.76
-          },
-          "over15": {
-            "p": 0.795,
-            "fair": 1.26
-          },
-          "over25": {
-            "p": 0.526,
-            "fair": 1.9
-          },
-          "over35": {
-            "p": 0.344,
-            "fair": 2.91
-          },
-          "btts": {
-            "p": 0.55,
-            "fair": 1.82
-          },
-          "under25": {
-            "p": 0.474,
-            "fair": 2.11
-          },
-          "bttsNo": {
-            "p": 0.45,
-            "fair": 2.22
-          }
-        },
-        "teamTotals": {
-          "homeOver05": 0.8,
-          "homeOver15": 0.478,
-          "awayOver05": 0.741,
-          "awayOver15": 0.391
-        },
-        "asianHandicap": {
-          "homeMinus15": 0.222
-        },
-        "assumptions": [
-          "Dixon-Coles (lagstyrka + hemmafördel) blandat 50/50 med Elo/form/xG-modellen",
-          "Poisson för målmarknader"
-        ],
-        "uncertainties": [
-          "ClubElo saknas (intern Elo)",
-          "elvor okända"
-        ],
-        "confidence": "HIGH"
-      },
-      "market": {
-        "available": true,
-        "fairSource": "pinnacle",
-        "booksCount": 19,
-        "rows": [
-          {
-            "market": "1X2",
-            "pick": "1",
-            "key": "home",
-            "modelP": 0.422,
-            "fairModel": 2.37,
-            "marketP": 0.422,
-            "book": 2.22,
-            "bookmaker": "Betsson",
-            "implied": 0.45,
-            "edgeModel": -0.028,
-            "ev": -0.0635,
-            "minOdds": 2.45,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "1X2",
-            "pick": "X",
-            "key": "draw",
-            "modelP": 0.312,
-            "fairModel": 3.21,
-            "marketP": 0.312,
-            "book": 3.4,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.294,
-            "edgeModel": 0.018,
-            "ev": 0.0607,
-            "minOdds": 3.31,
-            "value": true,
-            "reason": null
-          },
-          {
-            "market": "1X2",
-            "pick": "2",
-            "key": "away",
-            "modelP": 0.266,
-            "fairModel": 3.76,
-            "marketP": 0.266,
-            "book": 3.4,
-            "bookmaker": "Coolbet",
-            "implied": 0.294,
-            "edgeModel": -0.028,
-            "ev": -0.095,
-            "minOdds": 3.87,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "OU25",
-            "pick": "Över 2.5",
-            "key": "over25",
-            "modelP": 0.526,
-            "fairModel": 1.9,
-            "marketP": 0.481,
-            "book": 2.02,
-            "bookmaker": "Coolbet",
-            "implied": 0.495,
-            "edgeModel": 0.031,
-            "ev": -0.0284,
-            "minOdds": 2.19,
-            "value": false,
-            "reason": null
-          },
-          {
-            "market": "OU25",
-            "pick": "Under 2.5",
-            "key": "under25",
-            "modelP": 0.474,
-            "fairModel": 2.11,
-            "marketP": 0.519,
-            "book": 1.82,
-            "bookmaker": "Betsson",
-            "implied": 0.549,
-            "edgeModel": -0.075,
-            "ev": -0.0554,
-            "minOdds": 2.03,
-            "value": false,
-            "reason": null
-          }
-        ],
-        "candidates": [
-          {
-            "market": "1X2",
-            "pick": "X",
-            "key": "draw",
-            "modelP": 0.312,
-            "fairModel": 3.21,
-            "marketP": 0.312,
-            "book": 3.4,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.294,
-            "edgeModel": 0.018,
-            "ev": 0.0607,
-            "minOdds": 3.31,
-            "value": true,
-            "reason": null
-          }
-        ]
-      },
-      "devil": {
-        "attacks": [],
-        "fragile": [
-          "Elvor inte släppta – rotation/skador kan ändra caset"
-        ],
-        "kill": [
-          "X: oddset faller under 3.31",
-          "bekräftad elva utan nyckelspelare"
-        ],
-        "residual": "Still plausible"
-      },
-      "head": {
-        "verdict": "BET",
-        "confidence": "MEDIUM",
-        "best": {
-          "market": "1X2",
-          "pick": "X",
-          "book": 3.4,
-          "bookmaker": "Unibet (SE)",
-          "fair": 3.21,
-          "minOdds": 3.31,
-          "ev": 0.0607,
-          "modelP": 0.312
-        },
-        "why": [
-          "X @ 3.4 (Unibet (SE)) har EV 6 % mot pinnacle."
-        ],
-        "risks": [
-          "Elvor inte släppta – rotation/skador kan ändra caset"
-        ],
-        "changeIf": [
-          "X: oddset faller under 3.31",
-          "bekräftad elva utan nyckelspelare"
-        ]
-      }
-    },
-    {
-      "match": "Hoffenheim vs Bayern Munich",
-      "home": "Hoffenheim",
-      "away": "Bayern Munich",
-      "league": "BL",
-      "date": "2026-12-12",
-      "kickoffUtc": "2026-12-13T16:30:00Z",
-      "marketOnly": false,
-      "why": [
-        "värde EV 4 %",
-        "tipScore 58 %",
-        "Elo-diff -176",
-        "skarpt facit"
-      ],
-      "football": {
-        "home": {
-          "elo": 1505.1,
-          "eloSource": "internal",
-          "form": "WLLWWLWLLD",
-          "played": 12,
-          "ppg": 1.0833,
-          "venuePlayed": 6,
-          "venueWinRate": 0.5,
-          "gfPg": 1.8333,
-          "gaPg": 2,
-          "bttsRate": 0.6667,
-          "over25Rate": 1,
-          "xg": {
-            "source": "shots-proxy",
-            "xGpg": 1.372,
-            "xGApg": 1.35
-          },
-          "attackIndex": null
-        },
-        "away": {
-          "elo": 1745.9,
-          "eloSource": "internal",
-          "form": "WWDWWDWDDW",
-          "played": 12,
-          "ppg": 2.1667,
-          "venuePlayed": 6,
-          "venueWinRate": 0.5,
-          "gfPg": 1.5,
-          "gaPg": 0.8333,
-          "bttsRate": 0.6667,
-          "over25Rate": 0.6667,
-          "xg": {
-            "source": "shots-proxy",
-            "xGpg": 2.168,
-            "xGApg": 0.96
-          },
-          "attackIndex": null
-        },
-        "missing": [
-          "ClubElo saknas (intern Elo)"
-        ]
-      },
-      "research": {
-        "lineupStatus": "none",
-        "lineupSource": null,
-        "homeFormation": null,
-        "awayFormation": null,
-        "homeStarters": [],
-        "awayStarters": [],
-        "keyOuts": {
-          "home": 0,
-          "away": 0
-        },
-        "notes": [],
-        "assumptions": [
-          "Elvor ej bekräftade – antar ordinarie startelva"
-        ]
-      },
-      "quant": {
-        "available": true,
-        "projectedGoals": {
-          "home": 1.32,
-          "away": 2.6,
-          "total": 3.92
-        },
-        "markets": {
-          "home": {
-            "p": 0.243,
-            "fair": 4.12
-          },
-          "draw": {
-            "p": 0.23,
-            "fair": 4.35
-          },
-          "away": {
-            "p": 0.527,
-            "fair": 1.9
-          },
-          "over15": {
-            "p": 0.902,
-            "fair": 1.11
-          },
-          "over25": {
-            "p": 0.716,
-            "fair": 1.4
-          },
-          "over35": {
-            "p": 0.551,
-            "fair": 1.82
-          },
-          "btts": {
-            "p": 0.653,
-            "fair": 1.53
-          },
-          "under25": {
-            "p": 0.284,
-            "fair": 3.52
-          },
-          "bttsNo": {
-            "p": 0.347,
-            "fair": 2.88
-          }
-        },
-        "teamTotals": {
-          "homeOver05": 0.733,
-          "homeOver15": 0.38,
-          "awayOver05": 0.926,
-          "awayOver15": 0.733
-        },
-        "asianHandicap": {
-          "homeMinus15": 0.071
+          "homeMinus15": 0.277
         },
         "assumptions": [
           "Dixon-Coles (lagstyrka + hemmafördel) blandat 50/50 med Elo/form/xG-modellen",
@@ -1855,15 +163,15 @@
             "market": "1X2",
             "pick": "1",
             "key": "home",
-            "modelP": 0.243,
-            "fairModel": 4.12,
-            "marketP": 0.243,
-            "book": 4.1,
-            "bookmaker": "Unibet (SE)",
-            "implied": 0.244,
-            "edgeModel": -0.001,
-            "ev": -0.0051,
-            "minOdds": 4.25,
+            "modelP": 0.464,
+            "fairModel": 2.16,
+            "marketP": 0.464,
+            "book": 2.08,
+            "bookmaker": "Coolbet",
+            "implied": 0.481,
+            "edgeModel": -0.017,
+            "ev": -0.0355,
+            "minOdds": 2.23,
             "value": false,
             "reason": null
           },
@@ -1871,15 +179,15 @@
             "market": "1X2",
             "pick": "X",
             "key": "draw",
-            "modelP": 0.23,
-            "fairModel": 4.35,
-            "marketP": 0.23,
-            "book": 4.5,
+            "modelP": 0.277,
+            "fairModel": 3.61,
+            "marketP": 0.277,
+            "book": 4,
             "bookmaker": "Unibet (SE)",
-            "implied": 0.222,
-            "edgeModel": 0.008,
-            "ev": 0.0353,
-            "minOdds": 4.48,
+            "implied": 0.25,
+            "edgeModel": 0.027,
+            "ev": 0.1082,
+            "minOdds": 3.72,
             "value": true,
             "reason": null
           },
@@ -1887,15 +195,15 @@
             "market": "1X2",
             "pick": "2",
             "key": "away",
-            "modelP": 0.527,
-            "fairModel": 1.9,
-            "marketP": 0.527,
-            "book": 1.83,
-            "bookmaker": "Coolbet",
-            "implied": 0.546,
-            "edgeModel": -0.019,
-            "ev": -0.0351,
-            "minOdds": 1.96,
+            "modelP": 0.259,
+            "fairModel": 3.86,
+            "marketP": 0.259,
+            "book": 3.7,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.27,
+            "edgeModel": -0.011,
+            "ev": -0.0408,
+            "minOdds": 3.98,
             "value": false,
             "reason": null
           },
@@ -1903,15 +211,15 @@
             "market": "OU25",
             "pick": "Över 2.5",
             "key": "over25",
-            "modelP": 0.716,
-            "fairModel": 1.4,
-            "marketP": 0.716,
-            "book": 1.33,
+            "modelP": 0.601,
+            "fairModel": 1.66,
+            "marketP": 0.601,
+            "book": 1.58,
             "bookmaker": "Betsson",
-            "implied": 0.752,
-            "edgeModel": -0.036,
-            "ev": -0.0482,
-            "minOdds": 1.51,
+            "implied": 0.633,
+            "edgeModel": -0.032,
+            "ev": -0.0509,
+            "minOdds": 1.75,
             "value": false,
             "reason": null
           },
@@ -1919,15 +227,15 @@
             "market": "OU25",
             "pick": "Under 2.5",
             "key": "under25",
-            "modelP": 0.284,
-            "fairModel": 3.52,
-            "marketP": 0.284,
-            "book": 3.37,
+            "modelP": 0.399,
+            "fairModel": 2.51,
+            "marketP": 0.399,
+            "book": 2.41,
             "bookmaker": "Betsson",
-            "implied": 0.297,
-            "edgeModel": -0.013,
-            "ev": -0.0418,
-            "minOdds": 3.8,
+            "implied": 0.415,
+            "edgeModel": -0.016,
+            "ev": -0.0377,
+            "minOdds": 2.63,
             "value": false,
             "reason": null
           }
@@ -1937,15 +245,15 @@
             "market": "1X2",
             "pick": "X",
             "key": "draw",
-            "modelP": 0.23,
-            "fairModel": 4.35,
-            "marketP": 0.23,
-            "book": 4.5,
+            "modelP": 0.277,
+            "fairModel": 3.61,
+            "marketP": 0.277,
+            "book": 4,
             "bookmaker": "Unibet (SE)",
-            "implied": 0.222,
-            "edgeModel": 0.008,
-            "ev": 0.0353,
-            "minOdds": 4.48,
+            "implied": 0.25,
+            "edgeModel": 0.027,
+            "ev": 0.1082,
+            "minOdds": 3.72,
             "value": true,
             "reason": null
           }
@@ -1954,11 +262,11 @@
       "devil": {
         "attacks": [],
         "fragile": [
-          "X @ 4.5: hög varians, långt oddsintervall",
+          "X @ 4: hög varians, långt oddsintervall",
           "Elvor inte släppta – rotation/skador kan ändra caset"
         ],
         "kill": [
-          "X: oddset faller under 4.48",
+          "X: oddset faller under 3.72",
           "bekräftad elva utan nyckelspelare"
         ],
         "residual": "Still plausible"
@@ -1969,22 +277,1688 @@
         "best": {
           "market": "1X2",
           "pick": "X",
-          "book": 4.5,
+          "book": 4,
           "bookmaker": "Unibet (SE)",
-          "fair": 4.35,
-          "minOdds": 4.48,
-          "ev": 0.0353,
-          "modelP": 0.23
+          "fair": 3.61,
+          "minOdds": 3.72,
+          "ev": 0.1082,
+          "modelP": 0.277
         },
         "why": [
-          "X @ 4.5 (Unibet (SE)) har EV 4 % mot pinnacle."
+          "X @ 4 (Unibet (SE)) har EV 11 % mot pinnacle."
         ],
         "risks": [
-          "X @ 4.5: hög varians, långt oddsintervall",
+          "X @ 4: hög varians, långt oddsintervall",
           "Elvor inte släppta – rotation/skador kan ändra caset"
         ],
         "changeIf": [
-          "X: oddset faller under 4.48",
+          "X: oddset faller under 3.72",
+          "bekräftad elva utan nyckelspelare"
+        ]
+      }
+    },
+    {
+      "match": "Venezia vs Monza",
+      "home": "Venezia",
+      "away": "Monza",
+      "league": "SA",
+      "date": "2026-12-20",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "marketOnly": false,
+      "why": [
+        "värde EV 11 %",
+        "skarpt facit"
+      ],
+      "football": {
+        "home": {
+          "elo": 1401.3,
+          "eloSource": "internal",
+          "form": "LWLLLWLDWD",
+          "played": 15,
+          "ppg": 0.7333,
+          "venuePlayed": 8,
+          "venueWinRate": 0.375,
+          "gfPg": 0.875,
+          "gaPg": 1.5,
+          "bttsRate": 0.375,
+          "over25Rate": 0.375,
+          "xg": {
+            "source": "shots-proxy",
+            "xGpg": 0.917,
+            "xGApg": 1.102
+          },
+          "attackIndex": null
+        },
+        "away": {
+          "elo": 1378.6,
+          "eloSource": "internal",
+          "form": "LWLLLLWLWW",
+          "played": 15,
+          "ppg": 1.0667,
+          "venuePlayed": 8,
+          "venueWinRate": 0.125,
+          "gfPg": 1.25,
+          "gaPg": 2.625,
+          "bttsRate": 0.875,
+          "over25Rate": 0.875,
+          "xg": {
+            "source": "shots-proxy",
+            "xGpg": 1.309,
+            "xGApg": 1.459
+          },
+          "attackIndex": null
+        },
+        "missing": [
+          "ClubElo saknas (intern Elo)"
+        ]
+      },
+      "research": {
+        "lineupStatus": "none",
+        "lineupSource": null,
+        "homeFormation": null,
+        "awayFormation": null,
+        "homeStarters": [],
+        "awayStarters": [],
+        "keyOuts": {
+          "home": 0,
+          "away": 0
+        },
+        "notes": [],
+        "assumptions": [
+          "Elvor ej bekräftade – antar ordinarie startelva"
+        ]
+      },
+      "quant": {
+        "available": true,
+        "projectedGoals": {
+          "home": 1.48,
+          "away": 1.45,
+          "total": 2.93
+        },
+        "markets": {
+          "home": {
+            "p": 0.387,
+            "fair": 2.58
+          },
+          "draw": {
+            "p": 0.308,
+            "fair": 3.24
+          },
+          "away": {
+            "p": 0.305,
+            "fair": 3.28
+          },
+          "over15": {
+            "p": 0.79,
+            "fair": 1.27
+          },
+          "over25": {
+            "p": 0.5,
+            "fair": 2
+          },
+          "over35": {
+            "p": 0.337,
+            "fair": 2.97
+          },
+          "btts": {
+            "p": 0.546,
+            "fair": 1.83
+          },
+          "under25": {
+            "p": 0.5,
+            "fair": 2
+          },
+          "bttsNo": {
+            "p": 0.454,
+            "fair": 2.2
+          }
+        },
+        "teamTotals": {
+          "homeOver05": 0.772,
+          "homeOver15": 0.435,
+          "awayOver05": 0.765,
+          "awayOver15": 0.425
+        },
+        "asianHandicap": {
+          "homeMinus15": 0.183
+        },
+        "assumptions": [
+          "Dixon-Coles (lagstyrka + hemmafördel) blandat 50/50 med Elo/form/xG-modellen",
+          "Poisson för målmarknader"
+        ],
+        "uncertainties": [
+          "ClubElo saknas (intern Elo)",
+          "elvor okända"
+        ],
+        "confidence": "HIGH"
+      },
+      "market": {
+        "available": true,
+        "fairSource": "pinnacle",
+        "booksCount": 25,
+        "rows": [
+          {
+            "market": "1X2",
+            "pick": "1",
+            "key": "home",
+            "modelP": 0.387,
+            "fairModel": 2.58,
+            "marketP": 0.387,
+            "book": 2.33,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.429,
+            "edgeModel": -0.042,
+            "ev": -0.0976,
+            "minOdds": 2.66,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "1X2",
+            "pick": "X",
+            "key": "draw",
+            "modelP": 0.308,
+            "fairModel": 3.25,
+            "marketP": 0.308,
+            "book": 3.6,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.278,
+            "edgeModel": 0.03,
+            "ev": 0.1097,
+            "minOdds": 3.35,
+            "value": true,
+            "reason": null
+          },
+          {
+            "market": "1X2",
+            "pick": "2",
+            "key": "away",
+            "modelP": 0.305,
+            "fairModel": 3.28,
+            "marketP": 0.305,
+            "book": 3.2,
+            "bookmaker": "Coolbet",
+            "implied": 0.313,
+            "edgeModel": -0.008,
+            "ev": -0.0256,
+            "minOdds": 3.39,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "OU25",
+            "pick": "Över 2.5",
+            "key": "over25",
+            "modelP": 0.5,
+            "fairModel": 2,
+            "marketP": 0.5,
+            "book": 1.89,
+            "bookmaker": "Betsson",
+            "implied": 0.529,
+            "edgeModel": -0.029,
+            "ev": -0.055,
+            "minOdds": 2.06,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "OU25",
+            "pick": "Under 2.5",
+            "key": "under25",
+            "modelP": 0.5,
+            "fairModel": 2,
+            "marketP": 0.5,
+            "book": 2.04,
+            "bookmaker": "LeoVegas (SE)",
+            "implied": 0.49,
+            "edgeModel": 0.01,
+            "ev": 0.02,
+            "minOdds": 2.06,
+            "value": false,
+            "reason": null
+          }
+        ],
+        "candidates": [
+          {
+            "market": "1X2",
+            "pick": "X",
+            "key": "draw",
+            "modelP": 0.308,
+            "fairModel": 3.25,
+            "marketP": 0.308,
+            "book": 3.6,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.278,
+            "edgeModel": 0.03,
+            "ev": 0.1097,
+            "minOdds": 3.35,
+            "value": true,
+            "reason": null
+          }
+        ]
+      },
+      "devil": {
+        "attacks": [],
+        "fragile": [
+          "X @ 3.6: hög varians, långt oddsintervall",
+          "Elvor inte släppta – rotation/skador kan ändra caset"
+        ],
+        "kill": [
+          "X: oddset faller under 3.35",
+          "bekräftad elva utan nyckelspelare"
+        ],
+        "residual": "Still plausible"
+      },
+      "head": {
+        "verdict": "BET",
+        "confidence": "MEDIUM",
+        "best": {
+          "market": "1X2",
+          "pick": "X",
+          "book": 3.6,
+          "bookmaker": "Unibet (SE)",
+          "fair": 3.25,
+          "minOdds": 3.35,
+          "ev": 0.1097,
+          "modelP": 0.308
+        },
+        "why": [
+          "X @ 3.6 (Unibet (SE)) har EV 11 % mot pinnacle."
+        ],
+        "risks": [
+          "X @ 3.6: hög varians, långt oddsintervall",
+          "Elvor inte släppta – rotation/skador kan ändra caset"
+        ],
+        "changeIf": [
+          "X: oddset faller under 3.35",
+          "bekräftad elva utan nyckelspelare"
+        ]
+      }
+    },
+    {
+      "match": "Genoa vs Udinese",
+      "home": "Genoa",
+      "away": "Udinese",
+      "league": "SA",
+      "date": "2026-12-20",
+      "kickoffUtc": "2026-12-20T17:00:00Z",
+      "marketOnly": false,
+      "why": [
+        "värde EV 11 %",
+        "skarpt facit"
+      ],
+      "football": {
+        "home": {
+          "elo": 1464.2,
+          "eloSource": "internal",
+          "form": "WLWWWLWLDL",
+          "played": 15,
+          "ppg": 1.1333,
+          "venuePlayed": 8,
+          "venueWinRate": 0.375,
+          "gfPg": 1.25,
+          "gaPg": 1.5,
+          "bttsRate": 0.625,
+          "over25Rate": 0.5,
+          "xg": {
+            "source": "shots-proxy",
+            "xGpg": 0.967,
+            "xGApg": 1.395
+          },
+          "attackIndex": null
+        },
+        "away": {
+          "elo": 1425.3,
+          "eloSource": "internal",
+          "form": "LLLDLLDWLL",
+          "played": 15,
+          "ppg": 0.6,
+          "venuePlayed": 7,
+          "venueWinRate": 0.1429,
+          "gfPg": 1.2857,
+          "gaPg": 2.2857,
+          "bttsRate": 0.7143,
+          "over25Rate": 0.7143,
+          "xg": {
+            "source": "shots-proxy",
+            "xGpg": 1.088,
+            "xGApg": 1.42
+          },
+          "attackIndex": null
+        },
+        "missing": [
+          "ClubElo saknas (intern Elo)"
+        ]
+      },
+      "research": {
+        "lineupStatus": "none",
+        "lineupSource": null,
+        "homeFormation": null,
+        "awayFormation": null,
+        "homeStarters": [],
+        "awayStarters": [],
+        "keyOuts": {
+          "home": 0,
+          "away": 0
+        },
+        "notes": [],
+        "assumptions": [
+          "Elvor ej bekräftade – antar ordinarie startelva"
+        ]
+      },
+      "quant": {
+        "available": true,
+        "projectedGoals": {
+          "home": 1.39,
+          "away": 1.12,
+          "total": 2.51
+        },
+        "markets": {
+          "home": {
+            "p": 0.392,
+            "fair": 2.55
+          },
+          "draw": {
+            "p": 0.342,
+            "fair": 2.93
+          },
+          "away": {
+            "p": 0.267,
+            "fair": 3.75
+          },
+          "over15": {
+            "p": 0.715,
+            "fair": 1.4
+          },
+          "over25": {
+            "p": 0.409,
+            "fair": 2.44
+          },
+          "over35": {
+            "p": 0.245,
+            "fair": 4.09
+          },
+          "btts": {
+            "p": 0.501,
+            "fair": 2
+          },
+          "under25": {
+            "p": 0.591,
+            "fair": 1.69
+          },
+          "bttsNo": {
+            "p": 0.499,
+            "fair": 2
+          }
+        },
+        "teamTotals": {
+          "homeOver05": 0.751,
+          "homeOver15": 0.405,
+          "awayOver05": 0.674,
+          "awayOver15": 0.308
+        },
+        "asianHandicap": {
+          "homeMinus15": 0.204
+        },
+        "assumptions": [
+          "Dixon-Coles (lagstyrka + hemmafördel) blandat 50/50 med Elo/form/xG-modellen",
+          "Poisson för målmarknader"
+        ],
+        "uncertainties": [
+          "ClubElo saknas (intern Elo)",
+          "elvor okända"
+        ],
+        "confidence": "HIGH"
+      },
+      "market": {
+        "available": true,
+        "fairSource": "pinnacle",
+        "booksCount": 25,
+        "rows": [
+          {
+            "market": "1X2",
+            "pick": "1",
+            "key": "home",
+            "modelP": 0.392,
+            "fairModel": 2.55,
+            "marketP": 0.392,
+            "book": 2.35,
+            "bookmaker": "Coolbet",
+            "implied": 0.426,
+            "edgeModel": -0.034,
+            "ev": -0.0799,
+            "minOdds": 2.64,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "1X2",
+            "pick": "X",
+            "key": "draw",
+            "modelP": 0.342,
+            "fairModel": 2.92,
+            "marketP": 0.342,
+            "book": 3.25,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.308,
+            "edgeModel": 0.034,
+            "ev": 0.1098,
+            "minOdds": 3.02,
+            "value": true,
+            "reason": null
+          },
+          {
+            "market": "1X2",
+            "pick": "2",
+            "key": "away",
+            "modelP": 0.267,
+            "fairModel": 3.75,
+            "marketP": 0.267,
+            "book": 3.6,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.278,
+            "edgeModel": -0.011,
+            "ev": -0.0388,
+            "minOdds": 3.86,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "OU25",
+            "pick": "Över 2.5",
+            "key": "over25",
+            "modelP": 0.409,
+            "fairModel": 2.44,
+            "marketP": 0.409,
+            "book": 2.36,
+            "bookmaker": "Betsson",
+            "implied": 0.424,
+            "edgeModel": -0.015,
+            "ev": -0.0345,
+            "minOdds": 2.57,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "OU25",
+            "pick": "Under 2.5",
+            "key": "under25",
+            "modelP": 0.591,
+            "fairModel": 1.69,
+            "marketP": 0.591,
+            "book": 1.61,
+            "bookmaker": "LeoVegas (SE)",
+            "implied": 0.621,
+            "edgeModel": -0.03,
+            "ev": -0.0487,
+            "minOdds": 1.78,
+            "value": false,
+            "reason": null
+          }
+        ],
+        "candidates": [
+          {
+            "market": "1X2",
+            "pick": "X",
+            "key": "draw",
+            "modelP": 0.342,
+            "fairModel": 2.92,
+            "marketP": 0.342,
+            "book": 3.25,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.308,
+            "edgeModel": 0.034,
+            "ev": 0.1098,
+            "minOdds": 3.02,
+            "value": true,
+            "reason": null
+          }
+        ]
+      },
+      "devil": {
+        "attacks": [],
+        "fragile": [
+          "Elvor inte släppta – rotation/skador kan ändra caset"
+        ],
+        "kill": [
+          "X: oddset faller under 3.02",
+          "bekräftad elva utan nyckelspelare"
+        ],
+        "residual": "Still plausible"
+      },
+      "head": {
+        "verdict": "BET",
+        "confidence": "MEDIUM",
+        "best": {
+          "market": "1X2",
+          "pick": "X",
+          "book": 3.25,
+          "bookmaker": "Unibet (SE)",
+          "fair": 2.92,
+          "minOdds": 3.02,
+          "ev": 0.1098,
+          "modelP": 0.342
+        },
+        "why": [
+          "X @ 3.25 (Unibet (SE)) har EV 11 % mot pinnacle."
+        ],
+        "risks": [
+          "Elvor inte släppta – rotation/skador kan ändra caset"
+        ],
+        "changeIf": [
+          "X: oddset faller under 3.02",
+          "bekräftad elva utan nyckelspelare"
+        ]
+      }
+    },
+    {
+      "match": "Torino vs Cagliari",
+      "home": "Torino",
+      "away": "Cagliari",
+      "league": "SA",
+      "date": "2026-12-20",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "marketOnly": false,
+      "why": [
+        "värde EV 8 %",
+        "skarpt facit"
+      ],
+      "football": {
+        "home": {
+          "elo": 1466,
+          "eloSource": "internal",
+          "form": "WWWLLDLLDD",
+          "played": 15,
+          "ppg": 1.0667,
+          "venuePlayed": 7,
+          "venueWinRate": 0.2857,
+          "gfPg": 1.2857,
+          "gaPg": 1.8571,
+          "bttsRate": 0.8571,
+          "over25Rate": 0.7143,
+          "xg": {
+            "source": "shots-proxy",
+            "xGpg": 1.148,
+            "xGApg": 1.552
+          },
+          "attackIndex": null
+        },
+        "away": {
+          "elo": 1453,
+          "eloSource": "internal",
+          "form": "DLLLLWLLLD",
+          "played": 15,
+          "ppg": 1.1333,
+          "venuePlayed": 8,
+          "venueWinRate": 0.375,
+          "gfPg": 1,
+          "gaPg": 2,
+          "bttsRate": 0.5,
+          "over25Rate": 0.625,
+          "xg": {
+            "source": "shots-proxy",
+            "xGpg": 0.793,
+            "xGApg": 1.287
+          },
+          "attackIndex": null
+        },
+        "missing": [
+          "ClubElo saknas (intern Elo)"
+        ]
+      },
+      "research": {
+        "lineupStatus": "none",
+        "lineupSource": null,
+        "homeFormation": null,
+        "awayFormation": null,
+        "homeStarters": [],
+        "awayStarters": [],
+        "keyOuts": {
+          "home": 0,
+          "away": 0
+        },
+        "notes": [],
+        "assumptions": [
+          "Elvor ej bekräftade – antar ordinarie startelva"
+        ]
+      },
+      "quant": {
+        "available": true,
+        "projectedGoals": {
+          "home": 1.42,
+          "away": 1.08,
+          "total": 2.5
+        },
+        "markets": {
+          "home": {
+            "p": 0.468,
+            "fair": 2.14
+          },
+          "draw": {
+            "p": 0.318,
+            "fair": 3.15
+          },
+          "away": {
+            "p": 0.215,
+            "fair": 4.66
+          },
+          "over15": {
+            "p": 0.713,
+            "fair": 1.4
+          },
+          "over25": {
+            "p": 0.454,
+            "fair": 2.21
+          },
+          "over35": {
+            "p": 0.242,
+            "fair": 4.13
+          },
+          "btts": {
+            "p": 0.489,
+            "fair": 2.05
+          },
+          "under25": {
+            "p": 0.547,
+            "fair": 1.83
+          },
+          "bttsNo": {
+            "p": 0.511,
+            "fair": 1.96
+          }
+        },
+        "teamTotals": {
+          "homeOver05": 0.758,
+          "homeOver15": 0.415,
+          "awayOver05": 0.66,
+          "awayOver15": 0.294
+        },
+        "asianHandicap": {
+          "homeMinus15": 0.216
+        },
+        "assumptions": [
+          "Dixon-Coles (lagstyrka + hemmafördel) blandat 50/50 med Elo/form/xG-modellen",
+          "Poisson för målmarknader"
+        ],
+        "uncertainties": [
+          "ClubElo saknas (intern Elo)",
+          "elvor okända"
+        ],
+        "confidence": "HIGH"
+      },
+      "market": {
+        "available": true,
+        "fairSource": "pinnacle",
+        "booksCount": 25,
+        "rows": [
+          {
+            "market": "1X2",
+            "pick": "1",
+            "key": "home",
+            "modelP": 0.468,
+            "fairModel": 2.14,
+            "marketP": 0.468,
+            "book": 2.08,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.481,
+            "edgeModel": -0.013,
+            "ev": -0.0275,
+            "minOdds": 2.21,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "1X2",
+            "pick": "X",
+            "key": "draw",
+            "modelP": 0.318,
+            "fairModel": 3.14,
+            "marketP": 0.318,
+            "book": 3.4,
+            "bookmaker": "Coolbet",
+            "implied": 0.294,
+            "edgeModel": 0.024,
+            "ev": 0.08,
+            "minOdds": 3.25,
+            "value": true,
+            "reason": null
+          },
+          {
+            "market": "1X2",
+            "pick": "2",
+            "key": "away",
+            "modelP": 0.215,
+            "fairModel": 4.65,
+            "marketP": 0.215,
+            "book": 4,
+            "bookmaker": "Coolbet",
+            "implied": 0.25,
+            "edgeModel": -0.035,
+            "ev": -0.1409,
+            "minOdds": 4.8,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "OU25",
+            "pick": "Över 2.5",
+            "key": "over25",
+            "modelP": 0.454,
+            "fairModel": 2.2,
+            "marketP": 0.454,
+            "book": 2.13,
+            "bookmaker": "Betsson",
+            "implied": 0.469,
+            "edgeModel": -0.015,
+            "ev": -0.034,
+            "minOdds": 2.32,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "OU25",
+            "pick": "Under 2.5",
+            "key": "under25",
+            "modelP": 0.547,
+            "fairModel": 1.83,
+            "marketP": 0.547,
+            "book": 1.74,
+            "bookmaker": "Coolbet",
+            "implied": 0.575,
+            "edgeModel": -0.028,
+            "ev": -0.0491,
+            "minOdds": 1.93,
+            "value": false,
+            "reason": null
+          }
+        ],
+        "candidates": [
+          {
+            "market": "1X2",
+            "pick": "X",
+            "key": "draw",
+            "modelP": 0.318,
+            "fairModel": 3.14,
+            "marketP": 0.318,
+            "book": 3.4,
+            "bookmaker": "Coolbet",
+            "implied": 0.294,
+            "edgeModel": 0.024,
+            "ev": 0.08,
+            "minOdds": 3.25,
+            "value": true,
+            "reason": null
+          }
+        ]
+      },
+      "devil": {
+        "attacks": [],
+        "fragile": [
+          "Elvor inte släppta – rotation/skador kan ändra caset"
+        ],
+        "kill": [
+          "X: oddset faller under 3.25",
+          "bekräftad elva utan nyckelspelare"
+        ],
+        "residual": "Still plausible"
+      },
+      "head": {
+        "verdict": "BET",
+        "confidence": "MEDIUM",
+        "best": {
+          "market": "1X2",
+          "pick": "X",
+          "book": 3.4,
+          "bookmaker": "Coolbet",
+          "fair": 3.14,
+          "minOdds": 3.25,
+          "ev": 0.08,
+          "modelP": 0.318
+        },
+        "why": [
+          "X @ 3.4 (Coolbet) har EV 8 % mot pinnacle."
+        ],
+        "risks": [
+          "Elvor inte släppta – rotation/skador kan ändra caset"
+        ],
+        "changeIf": [
+          "X: oddset faller under 3.25",
+          "bekräftad elva utan nyckelspelare"
+        ]
+      }
+    },
+    {
+      "match": "Millwall vs Charlton",
+      "home": "Millwall",
+      "away": "Charlton",
+      "league": "CH",
+      "date": "2026-12-19",
+      "kickoffUtc": "2026-12-19T12:30Z",
+      "marketOnly": false,
+      "why": [
+        "värde EV 7 %",
+        "skarpt facit"
+      ],
+      "football": {
+        "home": {
+          "elo": 1616,
+          "eloSource": "clubelo",
+          "form": "LWLLLLLWDD",
+          "played": 21,
+          "ppg": 1.0952,
+          "venuePlayed": 10,
+          "venueWinRate": 0.3,
+          "gfPg": 1.7,
+          "gaPg": 1.3,
+          "bttsRate": 0.4,
+          "over25Rate": 0.7,
+          "xg": {
+            "source": "shots-proxy",
+            "xGpg": 1.207,
+            "xGApg": 1.399
+          },
+          "attackIndex": 0
+        },
+        "away": {
+          "elo": 1541,
+          "eloSource": "clubelo",
+          "form": "LLLWLWLWLD",
+          "played": 21,
+          "ppg": 1.1429,
+          "venuePlayed": 10,
+          "venueWinRate": 0.1,
+          "gfPg": 0.7,
+          "gaPg": 2.1,
+          "bttsRate": 0.5,
+          "over25Rate": 0.6,
+          "xg": {
+            "source": "shots-proxy",
+            "xGpg": 0.93,
+            "xGApg": 1.371
+          },
+          "attackIndex": null
+        },
+        "missing": []
+      },
+      "research": {
+        "lineupStatus": "pending",
+        "lineupSource": null,
+        "homeFormation": null,
+        "awayFormation": null,
+        "homeStarters": [],
+        "awayStarters": [],
+        "keyOuts": {
+          "home": 0,
+          "away": 0
+        },
+        "notes": [
+          "Elvor ej slappta an (ESPN pending)"
+        ],
+        "assumptions": [
+          "Elvor ej bekräftade – antar ordinarie startelva"
+        ]
+      },
+      "quant": {
+        "available": true,
+        "projectedGoals": {
+          "home": 1.61,
+          "away": 0.92,
+          "total": 2.53
+        },
+        "markets": {
+          "home": {
+            "p": 0.515,
+            "fair": 1.94
+          },
+          "draw": {
+            "p": 0.258,
+            "fair": 3.88
+          },
+          "away": {
+            "p": 0.227,
+            "fair": 4.4
+          },
+          "over15": {
+            "p": 0.719,
+            "fair": 1.39
+          },
+          "over25": {
+            "p": 0.533,
+            "fair": 1.88
+          },
+          "over35": {
+            "p": 0.249,
+            "fair": 4.02
+          },
+          "btts": {
+            "p": 0.466,
+            "fair": 2.15
+          },
+          "under25": {
+            "p": 0.467,
+            "fair": 2.14
+          },
+          "bttsNo": {
+            "p": 0.534,
+            "fair": 1.87
+          }
+        },
+        "teamTotals": {
+          "homeOver05": 0.8,
+          "homeOver15": 0.478,
+          "awayOver05": 0.601,
+          "awayOver15": 0.235
+        },
+        "asianHandicap": {
+          "homeMinus15": 0.286
+        },
+        "assumptions": [
+          "Dixon-Coles (lagstyrka + hemmafördel) blandat 50/50 med Elo/form/xG-modellen",
+          "Poisson för målmarknader"
+        ],
+        "uncertainties": [
+          "elvor okända"
+        ],
+        "confidence": "HIGH"
+      },
+      "market": {
+        "available": true,
+        "fairSource": "pinnacle",
+        "booksCount": 22,
+        "rows": [
+          {
+            "market": "1X2",
+            "pick": "1",
+            "key": "home",
+            "modelP": 0.515,
+            "fairModel": 1.94,
+            "marketP": 0.515,
+            "book": 1.86,
+            "bookmaker": "Nordic Bet",
+            "implied": 0.538,
+            "edgeModel": -0.023,
+            "ev": -0.0419,
+            "minOdds": 2,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "1X2",
+            "pick": "X",
+            "key": "draw",
+            "modelP": 0.258,
+            "fairModel": 3.88,
+            "marketP": 0.258,
+            "book": 3.85,
+            "bookmaker": "LeoVegas (SE)",
+            "implied": 0.26,
+            "edgeModel": -0.002,
+            "ev": -0.0084,
+            "minOdds": 4,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "1X2",
+            "pick": "2",
+            "key": "away",
+            "modelP": 0.227,
+            "fairModel": 4.41,
+            "marketP": 0.227,
+            "book": 4.7,
+            "bookmaker": "LeoVegas (SE)",
+            "implied": 0.213,
+            "edgeModel": 0.014,
+            "ev": 0.0684,
+            "minOdds": 4.54,
+            "value": true,
+            "reason": null
+          },
+          {
+            "market": "OU25",
+            "pick": "Över 2.5",
+            "key": "over25",
+            "modelP": 0.533,
+            "fairModel": 1.88,
+            "marketP": 0.533,
+            "book": 1.78,
+            "bookmaker": "Coolbet",
+            "implied": 0.562,
+            "edgeModel": -0.029,
+            "ev": -0.0511,
+            "minOdds": 1.97,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "OU25",
+            "pick": "Under 2.5",
+            "key": "under25",
+            "modelP": 0.467,
+            "fairModel": 2.14,
+            "marketP": 0.467,
+            "book": 2.04,
+            "bookmaker": "Betsson",
+            "implied": 0.49,
+            "edgeModel": -0.023,
+            "ev": -0.0475,
+            "minOdds": 2.25,
+            "value": false,
+            "reason": null
+          }
+        ],
+        "candidates": [
+          {
+            "market": "1X2",
+            "pick": "2",
+            "key": "away",
+            "modelP": 0.227,
+            "fairModel": 4.41,
+            "marketP": 0.227,
+            "book": 4.7,
+            "bookmaker": "LeoVegas (SE)",
+            "implied": 0.213,
+            "edgeModel": 0.014,
+            "ev": 0.0684,
+            "minOdds": 4.54,
+            "value": true,
+            "reason": null
+          }
+        ]
+      },
+      "devil": {
+        "attacks": [],
+        "fragile": [
+          "2 @ 4.7: hög varians, långt oddsintervall",
+          "Elvor inte släppta – rotation/skador kan ändra caset"
+        ],
+        "kill": [
+          "2: oddset faller under 4.54",
+          "bekräftad elva utan nyckelspelare"
+        ],
+        "residual": "Still plausible"
+      },
+      "head": {
+        "verdict": "BET",
+        "confidence": "MEDIUM",
+        "best": {
+          "market": "1X2",
+          "pick": "2",
+          "book": 4.7,
+          "bookmaker": "LeoVegas (SE)",
+          "fair": 4.41,
+          "minOdds": 4.54,
+          "ev": 0.0684,
+          "modelP": 0.227
+        },
+        "why": [
+          "2 @ 4.7 (LeoVegas (SE)) har EV 7 % mot pinnacle."
+        ],
+        "risks": [
+          "2 @ 4.7: hög varians, långt oddsintervall",
+          "Elvor inte släppta – rotation/skador kan ändra caset"
+        ],
+        "changeIf": [
+          "2: oddset faller under 4.54",
+          "bekräftad elva utan nyckelspelare"
+        ]
+      }
+    },
+    {
+      "match": "Roma vs Juventus",
+      "home": "Roma",
+      "away": "Juventus",
+      "league": "SA",
+      "date": "2026-12-20",
+      "kickoffUtc": "2026-12-19T19:45:00Z",
+      "marketOnly": false,
+      "why": [
+        "värde EV 7 %",
+        "skarpt facit"
+      ],
+      "football": {
+        "home": {
+          "elo": 1654.8,
+          "eloSource": "internal",
+          "form": "DWDWWWWWLL",
+          "played": 15,
+          "ppg": 2.2,
+          "venuePlayed": 7,
+          "venueWinRate": 0.8571,
+          "gfPg": 3,
+          "gaPg": 0.7143,
+          "bttsRate": 0.4286,
+          "over25Rate": 0.8571,
+          "xg": {
+            "source": "shots-proxy",
+            "xGpg": 2.14,
+            "xGApg": 1.415
+          },
+          "attackIndex": null
+        },
+        "away": {
+          "elo": 1589.2,
+          "eloSource": "internal",
+          "form": "DLWLWDWLWL",
+          "played": 15,
+          "ppg": 1.6,
+          "venuePlayed": 7,
+          "venueWinRate": 0.2857,
+          "gfPg": 1.1429,
+          "gaPg": 1.5714,
+          "bttsRate": 0.4286,
+          "over25Rate": 0.4286,
+          "xg": {
+            "source": "shots-proxy",
+            "xGpg": 1.405,
+            "xGApg": 0.864
+          },
+          "attackIndex": null
+        },
+        "missing": [
+          "ClubElo saknas (intern Elo)"
+        ]
+      },
+      "research": {
+        "lineupStatus": "none",
+        "lineupSource": null,
+        "homeFormation": null,
+        "awayFormation": null,
+        "homeStarters": [],
+        "awayStarters": [],
+        "keyOuts": {
+          "home": 0,
+          "away": 0
+        },
+        "notes": [],
+        "assumptions": [
+          "Elvor ej bekräftade – antar ordinarie startelva"
+        ]
+      },
+      "quant": {
+        "available": true,
+        "projectedGoals": {
+          "home": 1.54,
+          "away": 1.19,
+          "total": 2.73
+        },
+        "markets": {
+          "home": {
+            "p": 0.452,
+            "fair": 2.21
+          },
+          "draw": {
+            "p": 0.274,
+            "fair": 3.65
+          },
+          "away": {
+            "p": 0.274,
+            "fair": 3.65
+          },
+          "over15": {
+            "p": 0.757,
+            "fair": 1.32
+          },
+          "over25": {
+            "p": 0.562,
+            "fair": 1.78
+          },
+          "over35": {
+            "p": 0.293,
+            "fair": 3.42
+          },
+          "btts": {
+            "p": 0.553,
+            "fair": 1.81
+          },
+          "under25": {
+            "p": 0.438,
+            "fair": 2.28
+          },
+          "bttsNo": {
+            "p": 0.447,
+            "fair": 2.24
+          }
+        },
+        "teamTotals": {
+          "homeOver05": 0.786,
+          "homeOver15": 0.455,
+          "awayOver05": 0.696,
+          "awayOver15": 0.334
+        },
+        "asianHandicap": {
+          "homeMinus15": 0.229
+        },
+        "assumptions": [
+          "Dixon-Coles (lagstyrka + hemmafördel) blandat 50/50 med Elo/form/xG-modellen",
+          "Poisson för målmarknader"
+        ],
+        "uncertainties": [
+          "ClubElo saknas (intern Elo)",
+          "elvor okända"
+        ],
+        "confidence": "HIGH"
+      },
+      "market": {
+        "available": true,
+        "fairSource": "pinnacle",
+        "booksCount": 25,
+        "rows": [
+          {
+            "market": "1X2",
+            "pick": "1",
+            "key": "home",
+            "modelP": 0.452,
+            "fairModel": 2.21,
+            "marketP": 0.452,
+            "book": 2.15,
+            "bookmaker": "Coolbet",
+            "implied": 0.465,
+            "edgeModel": -0.013,
+            "ev": -0.0287,
+            "minOdds": 2.28,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "1X2",
+            "pick": "X",
+            "key": "draw",
+            "modelP": 0.274,
+            "fairModel": 3.65,
+            "marketP": 0.274,
+            "book": 3.7,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.27,
+            "edgeModel": 0.004,
+            "ev": 0.0142,
+            "minOdds": 3.76,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "1X2",
+            "pick": "2",
+            "key": "away",
+            "modelP": 0.274,
+            "fairModel": 3.65,
+            "marketP": 0.274,
+            "book": 3.9,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.256,
+            "edgeModel": 0.018,
+            "ev": 0.069,
+            "minOdds": 3.76,
+            "value": true,
+            "reason": null
+          },
+          {
+            "market": "OU25",
+            "pick": "Över 2.5",
+            "key": "over25",
+            "modelP": 0.562,
+            "fairModel": 1.78,
+            "marketP": 0.562,
+            "book": 1.7,
+            "bookmaker": "LeoVegas (SE)",
+            "implied": 0.588,
+            "edgeModel": -0.026,
+            "ev": -0.0449,
+            "minOdds": 1.87,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "OU25",
+            "pick": "Under 2.5",
+            "key": "under25",
+            "modelP": 0.438,
+            "fairModel": 2.28,
+            "marketP": 0.438,
+            "book": 2.18,
+            "bookmaker": "Betsson",
+            "implied": 0.459,
+            "edgeModel": -0.021,
+            "ev": -0.0448,
+            "minOdds": 2.4,
+            "value": false,
+            "reason": null
+          }
+        ],
+        "candidates": [
+          {
+            "market": "1X2",
+            "pick": "2",
+            "key": "away",
+            "modelP": 0.274,
+            "fairModel": 3.65,
+            "marketP": 0.274,
+            "book": 3.9,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.256,
+            "edgeModel": 0.018,
+            "ev": 0.069,
+            "minOdds": 3.76,
+            "value": true,
+            "reason": null
+          }
+        ]
+      },
+      "devil": {
+        "attacks": [],
+        "fragile": [
+          "2 @ 3.9: hög varians, långt oddsintervall",
+          "Elvor inte släppta – rotation/skador kan ändra caset"
+        ],
+        "kill": [
+          "2: oddset faller under 3.76",
+          "bekräftad elva utan nyckelspelare"
+        ],
+        "residual": "Still plausible"
+      },
+      "head": {
+        "verdict": "BET",
+        "confidence": "MEDIUM",
+        "best": {
+          "market": "1X2",
+          "pick": "2",
+          "book": 3.9,
+          "bookmaker": "Unibet (SE)",
+          "fair": 3.65,
+          "minOdds": 3.76,
+          "ev": 0.069,
+          "modelP": 0.274
+        },
+        "why": [
+          "2 @ 3.9 (Unibet (SE)) har EV 7 % mot pinnacle."
+        ],
+        "risks": [
+          "2 @ 3.9: hög varians, långt oddsintervall",
+          "Elvor inte släppta – rotation/skador kan ändra caset"
+        ],
+        "changeIf": [
+          "2: oddset faller under 3.76",
+          "bekräftad elva utan nyckelspelare"
+        ]
+      }
+    },
+    {
+      "match": "Chelsea vs Aston Villa",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "league": "PL",
+      "date": "2026-12-19",
+      "kickoffUtc": "2026-12-21T20:00Z",
+      "marketOnly": false,
+      "why": [
+        "värde EV 6 %",
+        "skarpt facit"
+      ],
+      "football": {
+        "home": {
+          "elo": 1880.1,
+          "eloSource": "clubelo",
+          "form": "WWLWLLLWWD",
+          "played": 15,
+          "ppg": 1.5333,
+          "venuePlayed": 8,
+          "venueWinRate": 0.625,
+          "gfPg": 2.375,
+          "gaPg": 1.625,
+          "bttsRate": 0.625,
+          "over25Rate": 0.75,
+          "xg": {
+            "source": "understat",
+            "xGpg": 1.685,
+            "xGApg": 1.657
+          },
+          "attackIndex": 0
+        },
+        "away": {
+          "elo": 1891.3,
+          "eloSource": "clubelo",
+          "form": "DWWDDDDWDW",
+          "played": 15,
+          "ppg": 1.4667,
+          "venuePlayed": 7,
+          "venueWinRate": 0.4286,
+          "gfPg": 2.2857,
+          "gaPg": 1.7143,
+          "bttsRate": 0.4286,
+          "over25Rate": 0.7143,
+          "xg": {
+            "source": "understat",
+            "xGpg": 1.311,
+            "xGApg": 2.012
+          },
+          "attackIndex": 0
+        },
+        "missing": []
+      },
+      "research": {
+        "lineupStatus": "pending",
+        "lineupSource": null,
+        "homeFormation": null,
+        "awayFormation": null,
+        "homeStarters": [],
+        "awayStarters": [],
+        "keyOuts": {
+          "home": 2,
+          "away": 2
+        },
+        "notes": [
+          "HOME key out: Hato, Emegha",
+          "AWAY key out: Lindelöf, Goretzka",
+          "Elvor ej slappta an (ESPN pending)"
+        ],
+        "assumptions": [
+          "Elvor ej bekräftade – antar ordinarie startelva"
+        ]
+      },
+      "quant": {
+        "available": true,
+        "projectedGoals": {
+          "home": 1.9,
+          "away": 1.51,
+          "total": 3.41
+        },
+        "markets": {
+          "home": {
+            "p": 0.458,
+            "fair": 2.18
+          },
+          "draw": {
+            "p": 0.251,
+            "fair": 3.98
+          },
+          "away": {
+            "p": 0.291,
+            "fair": 3.43
+          },
+          "over15": {
+            "p": 0.854,
+            "fair": 1.17
+          },
+          "over25": {
+            "p": 0.644,
+            "fair": 1.55
+          },
+          "over35": {
+            "p": 0.444,
+            "fair": 2.25
+          },
+          "btts": {
+            "p": 0.63,
+            "fair": 1.59
+          },
+          "under25": {
+            "p": 0.357,
+            "fair": 2.81
+          },
+          "bttsNo": {
+            "p": 0.37,
+            "fair": 2.7
+          }
+        },
+        "teamTotals": {
+          "homeOver05": 0.85,
+          "homeOver15": 0.566,
+          "awayOver05": 0.779,
+          "awayOver15": 0.446
+        },
+        "asianHandicap": {
+          "homeMinus15": 0.262
+        },
+        "assumptions": [
+          "Dixon-Coles (lagstyrka + hemmafördel) blandat 50/50 med Elo/form/xG-modellen",
+          "Poisson för målmarknader"
+        ],
+        "uncertainties": [
+          "elvor okända"
+        ],
+        "confidence": "HIGH"
+      },
+      "market": {
+        "available": true,
+        "fairSource": "pinnacle",
+        "booksCount": 25,
+        "rows": [
+          {
+            "market": "1X2",
+            "pick": "1",
+            "key": "home",
+            "modelP": 0.458,
+            "fairModel": 2.18,
+            "marketP": 0.462,
+            "book": 2.07,
+            "bookmaker": "Coolbet",
+            "implied": 0.483,
+            "edgeModel": -0.025,
+            "ev": -0.044,
+            "minOdds": 2.24,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "1X2",
+            "pick": "X",
+            "key": "draw",
+            "modelP": 0.251,
+            "fairModel": 3.98,
+            "marketP": 0.248,
+            "book": 3.95,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.253,
+            "edgeModel": -0.002,
+            "ev": -0.0216,
+            "minOdds": 4.16,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "1X2",
+            "pick": "2",
+            "key": "away",
+            "modelP": 0.291,
+            "fairModel": 3.44,
+            "marketP": 0.291,
+            "book": 3.65,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.274,
+            "edgeModel": 0.017,
+            "ev": 0.0602,
+            "minOdds": 3.55,
+            "value": true,
+            "reason": null
+          },
+          {
+            "market": "OU25",
+            "pick": "Över 2.5",
+            "key": "over25",
+            "modelP": 0.644,
+            "fairModel": 1.55,
+            "marketP": 0.633,
+            "book": 1.51,
+            "bookmaker": "Betsson",
+            "implied": 0.662,
+            "edgeModel": -0.018,
+            "ev": -0.045,
+            "minOdds": 1.71,
+            "value": false,
+            "reason": null
+          },
+          {
+            "market": "OU25",
+            "pick": "Under 2.5",
+            "key": "under25",
+            "modelP": 0.357,
+            "fairModel": 2.8,
+            "marketP": 0.368,
+            "book": 2.6,
+            "bookmaker": "Betsson",
+            "implied": 0.385,
+            "edgeModel": -0.028,
+            "ev": -0.0444,
+            "minOdds": 2.94,
+            "value": false,
+            "reason": null
+          }
+        ],
+        "candidates": [
+          {
+            "market": "1X2",
+            "pick": "2",
+            "key": "away",
+            "modelP": 0.291,
+            "fairModel": 3.44,
+            "marketP": 0.291,
+            "book": 3.65,
+            "bookmaker": "Unibet (SE)",
+            "implied": 0.274,
+            "edgeModel": 0.017,
+            "ev": 0.0602,
+            "minOdds": 3.55,
+            "value": true,
+            "reason": null
+          }
+        ]
+      },
+      "devil": {
+        "attacks": [],
+        "fragile": [
+          "2 @ 3.65: hög varians, långt oddsintervall",
+          "Elvor inte släppta – rotation/skador kan ändra caset",
+          "Nyckelfrånvaro: hemma 2, borta 2"
+        ],
+        "kill": [
+          "2: oddset faller under 3.55",
+          "bekräftad elva utan nyckelspelare"
+        ],
+        "residual": "Still plausible"
+      },
+      "head": {
+        "verdict": "BET",
+        "confidence": "MEDIUM",
+        "best": {
+          "market": "1X2",
+          "pick": "2",
+          "book": 3.65,
+          "bookmaker": "Unibet (SE)",
+          "fair": 3.44,
+          "minOdds": 3.55,
+          "ev": 0.0602,
+          "modelP": 0.291
+        },
+        "why": [
+          "2 @ 3.65 (Unibet (SE)) har EV 6 % mot pinnacle."
+        ],
+        "risks": [
+          "2 @ 3.65: hög varians, långt oddsintervall",
+          "Elvor inte släppta – rotation/skador kan ändra caset",
+          "Nyckelfrånvaro: hemma 2, borta 2"
+        ],
+        "changeIf": [
+          "2: oddset faller under 3.55",
           "bekräftad elva utan nyckelspelare"
         ]
       }

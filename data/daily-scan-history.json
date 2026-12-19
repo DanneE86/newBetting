@@ -300,7 +300,9 @@
       "pick": "X",
       "odds": 3.25,
       "ev": 0.0978,
-      "scannedAt": "2026-12-12T10:33:16.287Z"
+      "scannedAt": "2026-12-12T10:33:16.287Z",
+      "result": "won",
+      "score": "2-2"
     },
     {
       "id": "GR|2026-12-12|Kalamata|Panetolikos|draw",
@@ -312,7 +314,9 @@
       "pick": "X",
       "odds": 3.5,
       "ev": 0.0686,
-      "scannedAt": "2026-12-12T10:33:16.287Z"
+      "scannedAt": "2026-12-12T10:33:16.287Z",
+      "result": "lost",
+      "score": "2-1"
     },
     {
       "id": "SA|2026-12-13|Lazio|Roma|away",
@@ -324,7 +328,9 @@
       "pick": "2",
       "odds": 2.1,
       "ev": 0.059,
-      "scannedAt": "2026-12-12T10:33:16.287Z"
+      "scannedAt": "2026-12-12T10:33:16.287Z",
+      "result": "lost",
+      "score": "2-1"
     },
     {
       "id": "L1|2026-12-13|Lyon|Marseille|draw",
@@ -336,7 +342,9 @@
       "pick": "X",
       "odds": 3.8,
       "ev": 0.0555,
-      "scannedAt": "2026-12-12T10:33:16.287Z"
+      "scannedAt": "2026-12-12T10:33:16.287Z",
+      "result": "lost",
+      "score": "1-2"
     },
     {
       "id": "GR|2026-12-14|Kifisia|OFI Crete|draw",
@@ -348,7 +356,9 @@
       "pick": "X",
       "odds": 3.4,
       "ev": 0.0607,
-      "scannedAt": "2026-12-12T10:33:16.287Z"
+      "scannedAt": "2026-12-12T10:33:16.287Z",
+      "result": "won",
+      "score": "2-2"
     },
     {
       "id": "BL|2026-12-12|Hoffenheim|Bayern Munich|draw",
@@ -361,6 +371,90 @@
       "odds": 4.5,
       "ev": 0.0353,
       "scannedAt": "2026-12-12T10:33:16.287Z"
+    },
+    {
+      "id": "BL|2026-12-19|Freiburg|Stuttgart|draw",
+      "league": "BL",
+      "date": "2026-12-19",
+      "home": "Freiburg",
+      "away": "Stuttgart",
+      "key": "draw",
+      "pick": "X",
+      "odds": 4,
+      "ev": 0.1082,
+      "scannedAt": "2026-12-19T12:08:29.617Z"
+    },
+    {
+      "id": "SA|2026-12-20|Venezia|Monza|draw",
+      "league": "SA",
+      "date": "2026-12-20",
+      "home": "Venezia",
+      "away": "Monza",
+      "key": "draw",
+      "pick": "X",
+      "odds": 3.6,
+      "ev": 0.1097,
+      "scannedAt": "2026-12-19T12:08:29.617Z"
+    },
+    {
+      "id": "SA|2026-12-20|Genoa|Udinese|draw",
+      "league": "SA",
+      "date": "2026-12-20",
+      "home": "Genoa",
+      "away": "Udinese",
+      "key": "draw",
+      "pick": "X",
+      "odds": 3.25,
+      "ev": 0.1098,
+      "scannedAt": "2026-12-19T12:08:29.617Z"
+    },
+    {
+      "id": "SA|2026-12-20|Torino|Cagliari|draw",
+      "league": "SA",
+      "date": "2026-12-20",
+      "home": "Torino",
+      "away": "Cagliari",
+      "key": "draw",
+      "pick": "X",
+      "odds": 3.4,
+      "ev": 0.08,
+      "scannedAt": "2026-12-19T12:08:29.617Z"
+    },
+    {
+      "id": "CH|2026-12-19|Millwall|Charlton|away",
+      "league": "CH",
+      "date": "2026-12-19",
+      "home": "Millwall",
+      "away": "Charlton",
+      "key": "away",
+      "pick": "2",
+      "odds": 4.7,
+      "ev": 0.0684,
+      "scannedAt": "2026-12-19T12:08:29.617Z"
+    },
+    {
+      "id": "SA|2026-12-20|Roma|Juventus|away",
+      "league": "SA",
+      "date": "2026-12-20",
+      "home": "Roma",
+      "away": "Juventus",
+      "key": "away",
+      "pick": "2",
+      "odds": 3.9,
+      "ev": 0.069,
+      "scannedAt": "2026-12-19T12:08:29.617Z"
+    },
+    {
+      "id": "PL|2026-12-19|Chelsea|Aston Villa|away",
+      "league": "PL",
+      "date": "2026-12-19",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "key": "away",
+      "pick": "2",
+      "odds": 3.65,
+      "ev": 0.0602,
+      "scannedAt": "2026-12-19T12:08:29.617Z"
     }
   ]
 }
