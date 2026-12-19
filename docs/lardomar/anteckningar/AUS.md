@@ -11,9 +11,9 @@ Uppdaterad 2026-12-19. Källor: `data/reports/pro-evaluation.json` (tipAccuracy)
 | Säsong | Matcher | Träff | Väntat (tipsens procent) | Skillnad (z) | Alltid hemma | Missar: kryss / skräll | Styrs av |
 |---|---|---|---|---|---|---|---|
 | 2025/26 | 110 | 34,5 % | 47,1 % | −12,5 pe (−2,7) | 32,7 % | 35 / 37 | modell (inga odds) |
-| 2026/27 | 41 | 41,5 % | 47,4 % | −5,9 pe (−0,8) | 36,6 % | 14 / 10 | modell (inga odds) |
+| 2026/27 | 41 | 41,5 % | 47,0 % | −5,5 pe (−0,7) | 36,6 % | 14 / 10 | modell (inga odds) |
 
-Bedömning 2026/27: inom slumpen (z −0,8). Tipsen slår att alltid tippa hemma.
+Bedömning 2026/27: inom slumpen (z −0,7). Tipsen slår att alltid tippa hemma.
 
 ### Oddsfavoriten och kryssen per säsong
 

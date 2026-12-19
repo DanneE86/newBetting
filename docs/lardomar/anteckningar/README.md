@@ -8,7 +8,7 @@ Uppdaterad 2026-12-19 av `node scripts/tips-felanalys.mjs`. Aktuell säsong, tip
 | [ACL2](ACL2.md) | AFC Champions League Two | – | – | – | – | ingen backtest |
 | [AR](AR.md) | Liga Profesional | 509 | 45,8 % | 45,3 % | 0,2 | inom slumpen |
 | [AS](AS.md) | Allsvenskan | 240 | 48,8 % | 49,8 % | −0,3 | inom slumpen |
-| [AUS](AUS.md) | A-League | 41 | 41,5 % | 47,4 % | −0,8 | inom slumpen |
+| [AUS](AUS.md) | A-League | 41 | 41,5 % | 47,0 % | −0,7 | inom slumpen |
 | [BE](BE.md) | Pro League | 126 | 57,1 % | 50,9 % | 1,4 | inom slumpen |
 | [BL](BL.md) | Bundesliga | 117 | 53,8 % | 54,0 % | −0,0 | inom slumpen |
 | [BL2](BL2.md) | 2. Bundesliga | 135 | 51,8 % | 46,9 % | 1,2 | inom slumpen |
@@ -24,10 +24,10 @@ Uppdaterad 2026-12-19 av `node scripts/tips-felanalys.mjs`. Aktuell säsong, tip
 | [ED](ED.md) | Eredivisie | 142 | 47,2 % | 51,7 % | −1,1 | inom slumpen |
 | [EK](EK.md) | Ekstraklasa | 162 | 50,6 % | 45,5 % | 1,3 | inom slumpen |
 | [EL](EL.md) | Europa League | – | – | – | – | ingen backtest |
-| [EL1](EL1.md) | League One | 219 | 43,8 % | 46,2 % | −0,7 | inom slumpen |
+| [EL1](EL1.md) | League One | 219 | 43,8 % | 46,1 % | −0,7 | inom slumpen |
 | [EL2](EL2.md) | League Two | – | – | – | – | ingen backtest |
 | [GR](GR.md) | Super League | 97 | 62,9 % | 54,0 % | 1,8 | inom slumpen |
-| [HR](HR.md) | HNL | 86 | 51,2 % | 50,9 % | 0,0 | inom slumpen |
+| [HR](HR.md) | HNL | 87 | 50,6 % | 51,0 % | −0,1 | inom slumpen |
 | [JP1](JP1.md) | J1 League | 189 | 48,7 % | 52,5 % | −1,1 | inom slumpen |
 | [KR](KR.md) | K League 1 | 228 | 42,5 % | 42,6 % | −0,0 | inom slumpen |
 | [L1](L1.md) | Ligue 1 | 126 | 57,1 % | 49,2 % | 1,8 | inom slumpen |
