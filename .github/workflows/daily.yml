@@ -149,7 +149,7 @@ jobs:
             git push
           fi
 
-      # https://newbetting.pages.dev (lösenordsskydd: functions/_middleware.js + secret SITE_PASSWORD).
+      # https://newbetting.pages.dev (öppen, inget lösenord).
       # Hoppas över tills secret CLOUDFLARE_API_TOKEN finns (Cloudflare-token med "Cloudflare Pages: Edit").
       - name: Publicera webbversion
         if: env.CLOUDFLARE_API_TOKEN != ''

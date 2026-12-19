@@ -1,6 +1,6 @@
 // Cloudflare Pages: live-strykningar från ATG för en sparad V-omgång (/live/atg?id=V75_2026-12-05_6_5).
 // Webbversionen kan inte köra hämtningen (ingen server), så "Hämta data" på hästfliken frågar ATG här efter
-// strukna hästar och bygger om systemen utan dem (gui/static-mode.js). Kräver inloggning (_middleware.js).
+// strukna hästar och bygger om systemen utan dem (gui/static-mode.js).
 const ID = /^[A-Za-z0-9]+_\d{4}-\d{2}-\d{2}_\d+_\d+$/;
 
 export async function onRequestGet({ request }) {

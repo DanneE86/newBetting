@@ -1,7 +1,7 @@
 // Cloudflare Pages: live-streck från Svenska Spel för Stryktipset/Europatipset (/live/svs?product=europatipset).
 // Svenska Spels API tillåter inte anrop från webbläsaren (CORS), så sidan hämtar via den här funktionen.
 // Används av kupongsidan för att bygga kupongen på samma streck som Gambling Cabin räknar med just nu.
-// Ligger utanför /api/ eftersom static-mode.js styr om /api/* till förbyggda JSON-filer. Kräver inloggning (_middleware.js).
+// Ligger utanför /api/ eftersom static-mode.js styr om /api/* till förbyggda JSON-filer.
 const PRODUCTS = new Set(["stryktipset", "europatipset"]);
 const num = (s) => {
   const n = Number(String(s ?? "").replace(",", "."));

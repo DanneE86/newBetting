@@ -1,7 +1,7 @@
 {
  "product": "hastar",
  "month": "2026-12",
- "updatedAt": "2026-12-09T21:00:01.893Z",
+ "updatedAt": "2026-12-19T10:25:21.229Z",
  "items": {
   "V86_2026-12-02_40_1|6": {
    "id": "V86_2026-12-02_40_1|6",
@@ -2076,7 +2076,12 @@
     "spik": 2,
     "favorite": 7
    },
-   "result": null
+   "result": {
+    "winners": [
+     8
+    ]
+   },
+   "settledAt": "2026-12-19T10:21:53.906Z"
   },
   "V86_2026-12-09_40_1|7": {
    "id": "V86_2026-12-09_40_1|7",
@@ -2175,7 +2180,13 @@
     "spik": null,
     "favorite": 2
    },
-   "result": null
+   "result": {
+    "winners": [
+     6,
+     7
+    ]
+   },
+   "settledAt": "2026-12-19T10:21:53.906Z"
   },
   "V86_2026-12-09_40_1|8": {
    "id": "V86_2026-12-09_40_1|8",
@@ -2274,7 +2285,12 @@
     "spik": null,
     "favorite": 6
    },
-   "result": null
+   "result": {
+    "winners": [
+     6
+    ]
+   },
+   "settledAt": "2026-12-19T10:21:53.906Z"
   },
   "V86_2026-12-09_40_1|9": {
    "id": "V86_2026-12-09_40_1|9",
@@ -2373,7 +2389,12 @@
     "spik": 8,
     "favorite": 5
    },
-   "result": null
+   "result": {
+    "winners": [
+     5
+    ]
+   },
+   "settledAt": "2026-12-19T10:21:53.906Z"
   },
   "V86_2026-12-09_40_1|10": {
    "id": "V86_2026-12-09_40_1|10",
@@ -2471,6 +2492,1397 @@
     ],
     "spik": null,
     "favorite": 10
+   },
+   "result": {
+    "winners": [
+     5
+    ]
+   },
+   "settledAt": "2026-12-19T10:21:53.906Z"
+  },
+  "V75_2026-12-19_18_5|5": {
+   "id": "V75_2026-12-19_18_5|5",
+   "product": "hastar",
+   "game": "V75_2026-12-19_18_5",
+   "type": "V75",
+   "leg": 1,
+   "race": 5,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T14:00:00.000Z",
+   "league": "V75",
+   "track": "Halmstad",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:42.806Z",
+   "first": {
+    "top": [
+     {
+      "nr": 12,
+      "horse": "Wingait Stefan",
+      "p": 0.26,
+      "marketP": 0.151,
+      "rank": "A"
+     },
+     {
+      "nr": 3,
+      "horse": "Wiener Sängerknabe",
+      "p": 0.226,
+      "marketP": 0.211,
+      "rank": "A"
+     },
+     {
+      "nr": 5,
+      "horse": "Paleo Boko",
+      "p": 0.209,
+      "marketP": 0.14,
+      "rank": "A"
+     },
+     {
+      "nr": 8,
+      "horse": "DouglasdeCastella",
+      "p": 0.069,
+      "marketP": 0.089,
+      "rank": "C"
+     },
+     {
+      "nr": 6,
+      "horse": "ObiWan Keeper",
+      "p": 0.057,
+      "marketP": 0.044,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 3
+   },
+   "latestAt": "2026-12-19T10:25:21.229Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 12,
+      "horse": "Wingait Stefan",
+      "p": 0.26,
+      "marketP": 0.15,
+      "rank": "A"
+     },
+     {
+      "nr": 3,
+      "horse": "Wiener Sängerknabe",
+      "p": 0.226,
+      "marketP": 0.214,
+      "rank": "A"
+     },
+     {
+      "nr": 5,
+      "horse": "Paleo Boko",
+      "p": 0.209,
+      "marketP": 0.141,
+      "rank": "A"
+     },
+     {
+      "nr": 8,
+      "horse": "DouglasdeCastella",
+      "p": 0.069,
+      "marketP": 0.088,
+      "rank": "C"
+     },
+     {
+      "nr": 6,
+      "horse": "ObiWan Keeper",
+      "p": 0.057,
+      "marketP": 0.044,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 3
+   },
+   "result": null
+  },
+  "V75_2026-12-19_18_5|6": {
+   "id": "V75_2026-12-19_18_5|6",
+   "product": "hastar",
+   "game": "V75_2026-12-19_18_5",
+   "type": "V75",
+   "leg": 2,
+   "race": 6,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T14:22:00.000Z",
+   "league": "V75",
+   "track": "Halmstad",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:42.806Z",
+   "first": {
+    "top": [
+     {
+      "nr": 5,
+      "horse": "Mellby Nosey",
+      "p": 0.253,
+      "marketP": 0.125,
+      "rank": "A"
+     },
+     {
+      "nr": 1,
+      "horse": "Matrix",
+      "p": 0.154,
+      "marketP": 0.269,
+      "rank": "B"
+     },
+     {
+      "nr": 15,
+      "horse": "May Day",
+      "p": 0.138,
+      "marketP": 0.095,
+      "rank": "B"
+     },
+     {
+      "nr": 7,
+      "horse": "Egerie",
+      "p": 0.128,
+      "marketP": 0.079,
+      "rank": "B"
+     },
+     {
+      "nr": 9,
+      "horse": "M.B.S.Power",
+      "p": 0.095,
+      "marketP": 0.072,
+      "rank": "B"
+     }
+    ],
+    "spik": null,
+    "favorite": 5
+   },
+   "latestAt": "2026-12-19T10:25:21.229Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 5,
+      "horse": "Mellby Nosey",
+      "p": 0.252,
+      "marketP": 0.124,
+      "rank": "A"
+     },
+     {
+      "nr": 1,
+      "horse": "Matrix",
+      "p": 0.154,
+      "marketP": 0.268,
+      "rank": "B"
+     },
+     {
+      "nr": 15,
+      "horse": "May Day",
+      "p": 0.138,
+      "marketP": 0.096,
+      "rank": "B"
+     },
+     {
+      "nr": 7,
+      "horse": "Egerie",
+      "p": 0.128,
+      "marketP": 0.078,
+      "rank": "B"
+     },
+     {
+      "nr": 9,
+      "horse": "M.B.S.Power",
+      "p": 0.096,
+      "marketP": 0.071,
+      "rank": "B"
+     }
+    ],
+    "spik": null,
+    "favorite": 5
+   },
+   "result": null
+  },
+  "V75_2026-12-19_18_5|7": {
+   "id": "V75_2026-12-19_18_5|7",
+   "product": "hastar",
+   "game": "V75_2026-12-19_18_5",
+   "type": "V75",
+   "leg": 3,
+   "race": 7,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T14:44:00.000Z",
+   "league": "V75",
+   "track": "Halmstad",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:42.806Z",
+   "first": {
+    "top": [
+     {
+      "nr": 6,
+      "horse": "Million Moni",
+      "p": 0.567,
+      "marketP": 0.391,
+      "rank": "A"
+     },
+     {
+      "nr": 4,
+      "horse": "Harmonique Dream",
+      "p": 0.141,
+      "marketP": 0.123,
+      "rank": "B"
+     },
+     {
+      "nr": 1,
+      "horse": "Global Heartbreak",
+      "p": 0.077,
+      "marketP": 0.087,
+      "rank": "C"
+     },
+     {
+      "nr": 11,
+      "horse": "Irene Mum",
+      "p": 0.077,
+      "marketP": 0.081,
+      "rank": "C"
+     },
+     {
+      "nr": 9,
+      "horse": "Radja Invicta",
+      "p": 0.054,
+      "marketP": 0.07,
+      "rank": "C"
+     }
+    ],
+    "spik": 6,
+    "favorite": 6
+   },
+   "latestAt": "2026-12-19T10:25:21.229Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 6,
+      "horse": "Million Moni",
+      "p": 0.568,
+      "marketP": 0.426,
+      "rank": "A"
+     },
+     {
+      "nr": 4,
+      "horse": "Harmonique Dream",
+      "p": 0.141,
+      "marketP": 0.115,
+      "rank": "B"
+     },
+     {
+      "nr": 1,
+      "horse": "Global Heartbreak",
+      "p": 0.077,
+      "marketP": 0.081,
+      "rank": "C"
+     },
+     {
+      "nr": 11,
+      "horse": "Irene Mum",
+      "p": 0.076,
+      "marketP": 0.075,
+      "rank": "C"
+     },
+     {
+      "nr": 9,
+      "horse": "Radja Invicta",
+      "p": 0.054,
+      "marketP": 0.068,
+      "rank": "C"
+     }
+    ],
+    "spik": 6,
+    "favorite": 6
+   },
+   "result": null
+  },
+  "V75_2026-12-19_18_5|8": {
+   "id": "V75_2026-12-19_18_5|8",
+   "product": "hastar",
+   "game": "V75_2026-12-19_18_5",
+   "type": "V75",
+   "leg": 4,
+   "race": 8,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T15:06:00.000Z",
+   "league": "V75",
+   "track": "Halmstad",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:42.806Z",
+   "first": {
+    "top": [
+     {
+      "nr": 3,
+      "horse": "Notorious Jog",
+      "p": 0.366,
+      "marketP": 0.265,
+      "rank": "A"
+     },
+     {
+      "nr": 14,
+      "horse": "Henrik S.H.",
+      "p": 0.274,
+      "marketP": 0.104,
+      "rank": "A"
+     },
+     {
+      "nr": 13,
+      "horse": "Stensjös Farit",
+      "p": 0.117,
+      "marketP": 0.131,
+      "rank": "B"
+     },
+     {
+      "nr": 6,
+      "horse": "Rauie",
+      "p": 0.066,
+      "marketP": 0.097,
+      "rank": "C"
+     },
+     {
+      "nr": 2,
+      "horse": "Onyx Stardust",
+      "p": 0.049,
+      "marketP": 0.065,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 3
+   },
+   "latestAt": "2026-12-19T10:25:21.229Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 3,
+      "horse": "Notorious Jog",
+      "p": 0.367,
+      "marketP": 0.263,
+      "rank": "A"
+     },
+     {
+      "nr": 14,
+      "horse": "Henrik S.H.",
+      "p": 0.274,
+      "marketP": 0.104,
+      "rank": "A"
+     },
+     {
+      "nr": 13,
+      "horse": "Stensjös Farit",
+      "p": 0.118,
+      "marketP": 0.133,
+      "rank": "B"
+     },
+     {
+      "nr": 6,
+      "horse": "Rauie",
+      "p": 0.066,
+      "marketP": 0.099,
+      "rank": "C"
+     },
+     {
+      "nr": 2,
+      "horse": "Onyx Stardust",
+      "p": 0.049,
+      "marketP": 0.066,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 3
+   },
+   "result": null
+  },
+  "V75_2026-12-19_18_5|9": {
+   "id": "V75_2026-12-19_18_5|9",
+   "product": "hastar",
+   "game": "V75_2026-12-19_18_5",
+   "type": "V75",
+   "leg": 5,
+   "race": 9,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T15:28:00.000Z",
+   "league": "V75",
+   "track": "Halmstad",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:42.806Z",
+   "first": {
+    "top": [
+     {
+      "nr": 6,
+      "horse": "I.D.Jee Jazz",
+      "p": 0.391,
+      "marketP": 0.375,
+      "rank": "A"
+     },
+     {
+      "nr": 3,
+      "horse": "Levelup",
+      "p": 0.298,
+      "marketP": 0.213,
+      "rank": "A"
+     },
+     {
+      "nr": 5,
+      "horse": "Motson",
+      "p": 0.118,
+      "marketP": 0.073,
+      "rank": "B"
+     },
+     {
+      "nr": 7,
+      "horse": "Charly Diablo",
+      "p": 0.046,
+      "marketP": 0.041,
+      "rank": "C"
+     },
+     {
+      "nr": 10,
+      "horse": "Itwasmyfirsttime",
+      "p": 0.038,
+      "marketP": 0.061,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 6
+   },
+   "latestAt": "2026-12-19T10:25:21.229Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 6,
+      "horse": "I.D.Jee Jazz",
+      "p": 0.391,
+      "marketP": 0.369,
+      "rank": "A"
+     },
+     {
+      "nr": 3,
+      "horse": "Levelup",
+      "p": 0.298,
+      "marketP": 0.214,
+      "rank": "A"
+     },
+     {
+      "nr": 5,
+      "horse": "Motson",
+      "p": 0.118,
+      "marketP": 0.076,
+      "rank": "B"
+     },
+     {
+      "nr": 7,
+      "horse": "Charly Diablo",
+      "p": 0.046,
+      "marketP": 0.041,
+      "rank": "C"
+     },
+     {
+      "nr": 10,
+      "horse": "Itwasmyfirsttime",
+      "p": 0.038,
+      "marketP": 0.061,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 6
+   },
+   "result": null
+  },
+  "V75_2026-12-19_18_5|10": {
+   "id": "V75_2026-12-19_18_5|10",
+   "product": "hastar",
+   "game": "V75_2026-12-19_18_5",
+   "type": "V75",
+   "leg": 6,
+   "race": 10,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T15:50:00.000Z",
+   "league": "V75",
+   "track": "Halmstad",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:42.806Z",
+   "first": {
+    "top": [
+     {
+      "nr": 5,
+      "horse": "Fly Express",
+      "p": 0.308,
+      "marketP": 0.111,
+      "rank": "A"
+     },
+     {
+      "nr": 2,
+      "horse": "Bonus Credit",
+      "p": 0.206,
+      "marketP": 0.254,
+      "rank": "A"
+     },
+     {
+      "nr": 8,
+      "horse": "Kaiser Mearas",
+      "p": 0.145,
+      "marketP": 0.114,
+      "rank": "B"
+     },
+     {
+      "nr": 3,
+      "horse": "Jula Redmile Champ",
+      "p": 0.128,
+      "marketP": 0.06,
+      "rank": "B"
+     },
+     {
+      "nr": 12,
+      "horse": "King Okay",
+      "p": 0.048,
+      "marketP": 0.079,
+      "rank": "C"
+     }
+    ],
+    "spik": 5,
+    "favorite": 5
+   },
+   "latestAt": "2026-12-19T10:25:21.229Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 5,
+      "horse": "Fly Express",
+      "p": 0.307,
+      "marketP": 0.115,
+      "rank": "A"
+     },
+     {
+      "nr": 2,
+      "horse": "Bonus Credit",
+      "p": 0.207,
+      "marketP": 0.259,
+      "rank": "A"
+     },
+     {
+      "nr": 8,
+      "horse": "Kaiser Mearas",
+      "p": 0.145,
+      "marketP": 0.111,
+      "rank": "B"
+     },
+     {
+      "nr": 3,
+      "horse": "Jula Redmile Champ",
+      "p": 0.128,
+      "marketP": 0.06,
+      "rank": "B"
+     },
+     {
+      "nr": 12,
+      "horse": "King Okay",
+      "p": 0.049,
+      "marketP": 0.079,
+      "rank": "C"
+     }
+    ],
+    "spik": 5,
+    "favorite": 5
+   },
+   "result": null
+  },
+  "V75_2026-12-19_18_5|11": {
+   "id": "V75_2026-12-19_18_5|11",
+   "product": "hastar",
+   "game": "V75_2026-12-19_18_5",
+   "type": "V75",
+   "leg": 7,
+   "race": 11,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T16:13:00.000Z",
+   "league": "V75",
+   "track": "Halmstad",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:42.806Z",
+   "first": {
+    "top": [
+     {
+      "nr": 1,
+      "horse": "It's Sizzling Away",
+      "p": 0.369,
+      "marketP": 0.329,
+      "rank": "A"
+     },
+     {
+      "nr": 15,
+      "horse": "Dark Photon Face",
+      "p": 0.18,
+      "marketP": 0.093,
+      "rank": "B"
+     },
+     {
+      "nr": 13,
+      "horse": "Staro Steven",
+      "p": 0.121,
+      "marketP": 0.084,
+      "rank": "B"
+     },
+     {
+      "nr": 6,
+      "horse": "Mooseisloose C.C.",
+      "p": 0.087,
+      "marketP": 0.105,
+      "rank": "C"
+     },
+     {
+      "nr": 5,
+      "horse": "Le Peak",
+      "p": 0.082,
+      "marketP": 0.075,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 1
+   },
+   "latestAt": "2026-12-19T10:25:21.229Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 1,
+      "horse": "It's Sizzling Away",
+      "p": 0.369,
+      "marketP": 0.329,
+      "rank": "A"
+     },
+     {
+      "nr": 15,
+      "horse": "Dark Photon Face",
+      "p": 0.18,
+      "marketP": 0.092,
+      "rank": "B"
+     },
+     {
+      "nr": 13,
+      "horse": "Staro Steven",
+      "p": 0.122,
+      "marketP": 0.085,
+      "rank": "B"
+     },
+     {
+      "nr": 6,
+      "horse": "Mooseisloose C.C.",
+      "p": 0.087,
+      "marketP": 0.107,
+      "rank": "C"
+     },
+     {
+      "nr": 5,
+      "horse": "Le Peak",
+      "p": 0.082,
+      "marketP": 0.074,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 1
+   },
+   "result": null
+  },
+  "GS75_2026-12-20_16_4|4": {
+   "id": "GS75_2026-12-20_16_4|4",
+   "product": "hastar",
+   "game": "GS75_2026-12-20_16_4",
+   "type": "GS75",
+   "leg": 1,
+   "race": 4,
+   "date": "2026-12-20",
+   "kickoff": "2026-12-20T14:00:00.000Z",
+   "league": "GS75",
+   "track": "Gävle",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:53.384Z",
+   "first": {
+    "top": [
+     {
+      "nr": 1,
+      "horse": "Inga Fler",
+      "p": 0.542,
+      "marketP": 0.01,
+      "rank": "A"
+     },
+     {
+      "nr": 9,
+      "horse": "Norma H.L.",
+      "p": 0.107,
+      "marketP": 0.01,
+      "rank": "B"
+     },
+     {
+      "nr": 4,
+      "horse": "Lesja Lekker",
+      "p": 0.105,
+      "marketP": 0.008,
+      "rank": "B"
+     },
+     {
+      "nr": 5,
+      "horse": "Myllkärrs Jenny",
+      "p": 0.076,
+      "marketP": 0.417,
+      "rank": "C"
+     },
+     {
+      "nr": 10,
+      "horse": "Klack Jossa",
+      "p": 0.042,
+      "marketP": 0.064,
+      "rank": "C"
+     }
+    ],
+    "spik": 1,
+    "favorite": 1
+   },
+   "latestAt": "2026-12-19T10:21:53.384Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 1,
+      "horse": "Inga Fler",
+      "p": 0.542,
+      "marketP": 0.01,
+      "rank": "A"
+     },
+     {
+      "nr": 9,
+      "horse": "Norma H.L.",
+      "p": 0.107,
+      "marketP": 0.01,
+      "rank": "B"
+     },
+     {
+      "nr": 4,
+      "horse": "Lesja Lekker",
+      "p": 0.105,
+      "marketP": 0.008,
+      "rank": "B"
+     },
+     {
+      "nr": 5,
+      "horse": "Myllkärrs Jenny",
+      "p": 0.076,
+      "marketP": 0.417,
+      "rank": "C"
+     },
+     {
+      "nr": 10,
+      "horse": "Klack Jossa",
+      "p": 0.042,
+      "marketP": 0.064,
+      "rank": "C"
+     }
+    ],
+    "spik": 1,
+    "favorite": 1
+   },
+   "result": null
+  },
+  "GS75_2026-12-20_16_4|5": {
+   "id": "GS75_2026-12-20_16_4|5",
+   "product": "hastar",
+   "game": "GS75_2026-12-20_16_4",
+   "type": "GS75",
+   "leg": 2,
+   "race": 5,
+   "date": "2026-12-20",
+   "kickoff": "2026-12-20T14:22:00.000Z",
+   "league": "GS75",
+   "track": "Gävle",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:53.384Z",
+   "first": {
+    "top": [
+     {
+      "nr": 7,
+      "horse": "I Will Rock You",
+      "p": 0.262,
+      "marketP": 0.008,
+      "rank": "A"
+     },
+     {
+      "nr": 9,
+      "horse": "Umbesi",
+      "p": 0.178,
+      "marketP": 0.568,
+      "rank": "B"
+     },
+     {
+      "nr": 11,
+      "horse": "Golden Charly",
+      "p": 0.165,
+      "marketP": 0.008,
+      "rank": "B"
+     },
+     {
+      "nr": 2,
+      "horse": "Joners Majah",
+      "p": 0.095,
+      "marketP": 0.05,
+      "rank": "B"
+     },
+     {
+      "nr": 4,
+      "horse": "K.O.Donna",
+      "p": 0.067,
+      "marketP": 0.008,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 7
+   },
+   "latestAt": "2026-12-19T10:21:53.384Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 7,
+      "horse": "I Will Rock You",
+      "p": 0.262,
+      "marketP": 0.008,
+      "rank": "A"
+     },
+     {
+      "nr": 9,
+      "horse": "Umbesi",
+      "p": 0.178,
+      "marketP": 0.568,
+      "rank": "B"
+     },
+     {
+      "nr": 11,
+      "horse": "Golden Charly",
+      "p": 0.165,
+      "marketP": 0.008,
+      "rank": "B"
+     },
+     {
+      "nr": 2,
+      "horse": "Joners Majah",
+      "p": 0.095,
+      "marketP": 0.05,
+      "rank": "B"
+     },
+     {
+      "nr": 4,
+      "horse": "K.O.Donna",
+      "p": 0.067,
+      "marketP": 0.008,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 7
+   },
+   "result": null
+  },
+  "GS75_2026-12-20_16_4|6": {
+   "id": "GS75_2026-12-20_16_4|6",
+   "product": "hastar",
+   "game": "GS75_2026-12-20_16_4",
+   "type": "GS75",
+   "leg": 3,
+   "race": 6,
+   "date": "2026-12-20",
+   "kickoff": "2026-12-20T14:44:00.000Z",
+   "league": "GS75",
+   "track": "Gävle",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:53.384Z",
+   "first": {
+    "top": [
+     {
+      "nr": 9,
+      "horse": "Rey Padre Boko",
+      "p": 0.399,
+      "marketP": 0.008,
+      "rank": "A"
+     },
+     {
+      "nr": 5,
+      "horse": "Lucky Lasse",
+      "p": 0.111,
+      "marketP": 0.038,
+      "rank": "B"
+     },
+     {
+      "nr": 2,
+      "horse": "Credence T.P.",
+      "p": 0.105,
+      "marketP": 0.008,
+      "rank": "B"
+     },
+     {
+      "nr": 8,
+      "horse": "Sky Power",
+      "p": 0.083,
+      "marketP": 0.008,
+      "rank": "C"
+     },
+     {
+      "nr": 1,
+      "horse": "Identical Chip",
+      "p": 0.076,
+      "marketP": 0.038,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 9
+   },
+   "latestAt": "2026-12-19T10:21:53.384Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 9,
+      "horse": "Rey Padre Boko",
+      "p": 0.399,
+      "marketP": 0.008,
+      "rank": "A"
+     },
+     {
+      "nr": 5,
+      "horse": "Lucky Lasse",
+      "p": 0.111,
+      "marketP": 0.038,
+      "rank": "B"
+     },
+     {
+      "nr": 2,
+      "horse": "Credence T.P.",
+      "p": 0.105,
+      "marketP": 0.008,
+      "rank": "B"
+     },
+     {
+      "nr": 8,
+      "horse": "Sky Power",
+      "p": 0.083,
+      "marketP": 0.008,
+      "rank": "C"
+     },
+     {
+      "nr": 1,
+      "horse": "Identical Chip",
+      "p": 0.076,
+      "marketP": 0.038,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 9
+   },
+   "result": null
+  },
+  "GS75_2026-12-20_16_4|7": {
+   "id": "GS75_2026-12-20_16_4|7",
+   "product": "hastar",
+   "game": "GS75_2026-12-20_16_4",
+   "type": "GS75",
+   "leg": 4,
+   "race": 7,
+   "date": "2026-12-20",
+   "kickoff": "2026-12-20T15:06:00.000Z",
+   "league": "GS75",
+   "track": "Gävle",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:53.384Z",
+   "first": {
+    "top": [
+     {
+      "nr": 4,
+      "horse": "Wallich",
+      "p": 0.312,
+      "marketP": 0.118,
+      "rank": "A"
+     },
+     {
+      "nr": 7,
+      "horse": "Mademoiselle",
+      "p": 0.185,
+      "marketP": 0.118,
+      "rank": "B"
+     },
+     {
+      "nr": 6,
+      "horse": "Donovan T.P.",
+      "p": 0.123,
+      "marketP": 0.052,
+      "rank": "B"
+     },
+     {
+      "nr": 2,
+      "horse": "Feels Cool",
+      "p": 0.084,
+      "marketP": 0.041,
+      "rank": "C"
+     },
+     {
+      "nr": 3,
+      "horse": "Dr Nora",
+      "p": 0.061,
+      "marketP": 0.034,
+      "rank": "C"
+     }
+    ],
+    "spik": 4,
+    "favorite": 6
+   },
+   "latestAt": "2026-12-19T10:21:53.384Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 4,
+      "horse": "Wallich",
+      "p": 0.312,
+      "marketP": 0.118,
+      "rank": "A"
+     },
+     {
+      "nr": 7,
+      "horse": "Mademoiselle",
+      "p": 0.185,
+      "marketP": 0.118,
+      "rank": "B"
+     },
+     {
+      "nr": 6,
+      "horse": "Donovan T.P.",
+      "p": 0.123,
+      "marketP": 0.052,
+      "rank": "B"
+     },
+     {
+      "nr": 2,
+      "horse": "Feels Cool",
+      "p": 0.084,
+      "marketP": 0.041,
+      "rank": "C"
+     },
+     {
+      "nr": 3,
+      "horse": "Dr Nora",
+      "p": 0.061,
+      "marketP": 0.034,
+      "rank": "C"
+     }
+    ],
+    "spik": 4,
+    "favorite": 6
+   },
+   "result": null
+  },
+  "GS75_2026-12-20_16_4|8": {
+   "id": "GS75_2026-12-20_16_4|8",
+   "product": "hastar",
+   "game": "GS75_2026-12-20_16_4",
+   "type": "GS75",
+   "leg": 5,
+   "race": 8,
+   "date": "2026-12-20",
+   "kickoff": "2026-12-20T15:28:00.000Z",
+   "league": "GS75",
+   "track": "Gävle",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:53.384Z",
+   "first": {
+    "top": [
+     {
+      "nr": 3,
+      "horse": "Florenz G.",
+      "p": 0.321,
+      "marketP": 0.047,
+      "rank": "A"
+     },
+     {
+      "nr": 2,
+      "horse": "Los del Rio Sisu",
+      "p": 0.203,
+      "marketP": 0.072,
+      "rank": "A"
+     },
+     {
+      "nr": 10,
+      "horse": "Spader",
+      "p": 0.136,
+      "marketP": 0.13,
+      "rank": "B"
+     },
+     {
+      "nr": 6,
+      "horse": "Mellby Melon",
+      "p": 0.043,
+      "marketP": 0.207,
+      "rank": "C"
+     },
+     {
+      "nr": 5,
+      "horse": "Andragathos",
+      "p": 0.041,
+      "marketP": 0.024,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 3
+   },
+   "latestAt": "2026-12-19T10:21:53.384Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 3,
+      "horse": "Florenz G.",
+      "p": 0.321,
+      "marketP": 0.047,
+      "rank": "A"
+     },
+     {
+      "nr": 2,
+      "horse": "Los del Rio Sisu",
+      "p": 0.203,
+      "marketP": 0.072,
+      "rank": "A"
+     },
+     {
+      "nr": 10,
+      "horse": "Spader",
+      "p": 0.136,
+      "marketP": 0.13,
+      "rank": "B"
+     },
+     {
+      "nr": 6,
+      "horse": "Mellby Melon",
+      "p": 0.043,
+      "marketP": 0.207,
+      "rank": "C"
+     },
+     {
+      "nr": 5,
+      "horse": "Andragathos",
+      "p": 0.041,
+      "marketP": 0.024,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 3
+   },
+   "result": null
+  },
+  "GS75_2026-12-20_16_4|9": {
+   "id": "GS75_2026-12-20_16_4|9",
+   "product": "hastar",
+   "game": "GS75_2026-12-20_16_4",
+   "type": "GS75",
+   "leg": 6,
+   "race": 9,
+   "date": "2026-12-20",
+   "kickoff": "2026-12-20T15:48:00.000Z",
+   "league": "GS75",
+   "track": "Gävle",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:53.384Z",
+   "first": {
+    "top": [
+     {
+      "nr": 2,
+      "horse": "Choupette",
+      "p": 0.204,
+      "marketP": 0.071,
+      "rank": "A"
+     },
+     {
+      "nr": 1,
+      "horse": "Tomoe Gozen",
+      "p": 0.193,
+      "marketP": 0.01,
+      "rank": "B"
+     },
+     {
+      "nr": 10,
+      "horse": "Holdup",
+      "p": 0.175,
+      "marketP": 0.008,
+      "rank": "B"
+     },
+     {
+      "nr": 4,
+      "horse": "Cujo",
+      "p": 0.078,
+      "marketP": 0.167,
+      "rank": "C"
+     },
+     {
+      "nr": 7,
+      "horse": "Kipling Sautreuil",
+      "p": 0.054,
+      "marketP": 0.122,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 2
+   },
+   "latestAt": "2026-12-19T10:21:53.384Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 2,
+      "horse": "Choupette",
+      "p": 0.204,
+      "marketP": 0.071,
+      "rank": "A"
+     },
+     {
+      "nr": 1,
+      "horse": "Tomoe Gozen",
+      "p": 0.193,
+      "marketP": 0.01,
+      "rank": "B"
+     },
+     {
+      "nr": 10,
+      "horse": "Holdup",
+      "p": 0.175,
+      "marketP": 0.008,
+      "rank": "B"
+     },
+     {
+      "nr": 4,
+      "horse": "Cujo",
+      "p": 0.078,
+      "marketP": 0.167,
+      "rank": "C"
+     },
+     {
+      "nr": 7,
+      "horse": "Kipling Sautreuil",
+      "p": 0.054,
+      "marketP": 0.122,
+      "rank": "C"
+     }
+    ],
+    "spik": null,
+    "favorite": 2
+   },
+   "result": null
+  },
+  "GS75_2026-12-20_16_4|10": {
+   "id": "GS75_2026-12-20_16_4|10",
+   "product": "hastar",
+   "game": "GS75_2026-12-20_16_4",
+   "type": "GS75",
+   "leg": 7,
+   "race": 10,
+   "date": "2026-12-20",
+   "kickoff": "2026-12-20T16:08:00.000Z",
+   "league": "GS75",
+   "track": "Gävle",
+   "home": null,
+   "away": null,
+   "firstAt": "2026-12-19T10:21:53.384Z",
+   "first": {
+    "top": [
+     {
+      "nr": 10,
+      "horse": "Grisle Balder G.L.",
+      "p": 0.248,
+      "marketP": 0.008,
+      "rank": "A"
+     },
+     {
+      "nr": 9,
+      "horse": "Burman",
+      "p": 0.168,
+      "marketP": 0.313,
+      "rank": "B"
+     },
+     {
+      "nr": 12,
+      "horse": "Birger W.",
+      "p": 0.131,
+      "marketP": 0.02,
+      "rank": "B"
+     },
+     {
+      "nr": 4,
+      "horse": "Ängsson",
+      "p": 0.11,
+      "marketP": 0.008,
+      "rank": "B"
+     },
+     {
+      "nr": 8,
+      "horse": "Slotts Stark",
+      "p": 0.095,
+      "marketP": 0.008,
+      "rank": "B"
+     }
+    ],
+    "spik": null,
+    "favorite": 12
+   },
+   "latestAt": "2026-12-19T10:21:53.384Z",
+   "latest": {
+    "top": [
+     {
+      "nr": 10,
+      "horse": "Grisle Balder G.L.",
+      "p": 0.248,
+      "marketP": 0.008,
+      "rank": "A"
+     },
+     {
+      "nr": 9,
+      "horse": "Burman",
+      "p": 0.168,
+      "marketP": 0.313,
+      "rank": "B"
+     },
+     {
+      "nr": 12,
+      "horse": "Birger W.",
+      "p": 0.131,
+      "marketP": 0.02,
+      "rank": "B"
+     },
+     {
+      "nr": 4,
+      "horse": "Ängsson",
+      "p": 0.11,
+      "marketP": 0.008,
+      "rank": "B"
+     },
+     {
+      "nr": 8,
+      "horse": "Slotts Stark",
+      "p": 0.095,
+      "marketP": 0.008,
+      "rank": "B"
+     }
+    ],
+    "spik": null,
+    "favorite": 12
    },
    "result": null
   }
