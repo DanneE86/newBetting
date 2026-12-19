@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:04:26.835Z",
+ "updatedAt": "2026-12-19T17:06:23.488Z",
  "league": "SC",
  "fotmobId": 64,
  "name": "Premiership",
@@ -53,13 +53,13 @@
    "fotmobName": "Falkirk",
    "fotmobId": 8596,
    "group": null,
-   "played": 18,
+   "played": 19,
    "won": 7,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 6,
-   "goals": "24-19",
+   "goals": "26-21",
    "gd": 5,
-   "pts": 26
+   "pts": 27
   },
   {
    "rank": 5,
@@ -67,58 +67,86 @@
    "fotmobName": "Dundee United",
    "fotmobId": 9938,
    "group": null,
-   "played": 17,
-   "won": 6,
+   "played": 18,
+   "won": 7,
    "drawn": 5,
    "lost": 6,
-   "goals": "25-30",
-   "gd": -5,
-   "pts": 23
+   "goals": "26-30",
+   "gd": -4,
+   "pts": 26
   },
   {
    "rank": 6,
-   "team": "St Johnstone",
-   "fotmobName": "St. Johnstone",
-   "fotmobId": 8467,
-   "group": null,
-   "played": 17,
-   "won": 5,
-   "drawn": 5,
-   "lost": 7,
-   "goals": "27-33",
-   "gd": -6,
-   "pts": 20
-  },
-  {
-   "rank": 7,
-   "team": "Dundee",
-   "fotmobName": "Dundee FC",
-   "fotmobId": 8284,
-   "group": null,
-   "played": 18,
-   "won": 6,
-   "drawn": 2,
-   "lost": 10,
-   "goals": "22-33",
-   "gd": -11,
-   "pts": 20
-  },
-  {
-   "rank": 8,
    "team": "St Mirren",
    "fotmobName": "St. Mirren",
    "fotmobId": 9800,
    "group": null,
-   "played": 18,
+   "played": 19,
    "won": 6,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 10,
-   "goals": "20-36",
+   "goals": "22-38",
    "gd": -16,
+   "pts": 21
+  },
+  {
+   "rank": 7,
+   "team": "Motherwell",
+   "fotmobName": "Motherwell",
+   "fotmobId": 9927,
+   "group": null,
+   "played": 19,
+   "won": 5,
+   "drawn": 5,
+   "lost": 9,
+   "goals": "22-28",
+   "gd": -6,
+   "pts": 20
+  },
+  {
+   "rank": 8,
+   "team": "St Johnstone",
+   "fotmobName": "St. Johnstone",
+   "fotmobId": 8467,
+   "group": null,
+   "played": 18,
+   "won": 5,
+   "drawn": 5,
+   "lost": 8,
+   "goals": "28-35",
+   "gd": -7,
    "pts": 20
   },
   {
    "rank": 9,
+   "team": "Hibernian",
+   "fotmobName": "Hibernian",
+   "fotmobId": 10251,
+   "group": null,
+   "played": 18,
+   "won": 6,
+   "drawn": 2,
+   "lost": 10,
+   "goals": "22-29",
+   "gd": -7,
+   "pts": 20
+  },
+  {
+   "rank": 10,
+   "team": "Dundee",
+   "fotmobName": "Dundee FC",
+   "fotmobId": 8284,
+   "group": null,
+   "played": 19,
+   "won": 6,
+   "drawn": 2,
+   "lost": 11,
+   "goals": "22-35",
+   "gd": -13,
+   "pts": 20
+  },
+  {
+   "rank": 11,
    "team": "Aberdeen",
    "fotmobName": "Aberdeen",
    "fotmobId": 8485,
@@ -132,46 +160,18 @@
    "pts": 18
   },
   {
-   "rank": 10,
+   "rank": 12,
    "team": "Kilmarnock",
    "fotmobName": "Kilmarnock",
    "fotmobId": 8597,
    "group": null,
-   "played": 18,
+   "played": 19,
    "won": 5,
    "drawn": 3,
-   "lost": 10,
-   "goals": "24-37",
-   "gd": -13,
+   "lost": 11,
+   "goals": "24-38",
+   "gd": -14,
    "pts": 18
-  },
-  {
-   "rank": 11,
-   "team": "Motherwell",
-   "fotmobName": "Motherwell",
-   "fotmobId": 9927,
-   "group": null,
-   "played": 18,
-   "won": 4,
-   "drawn": 5,
-   "lost": 9,
-   "goals": "20-28",
-   "gd": -8,
-   "pts": 17
-  },
-  {
-   "rank": 12,
-   "team": "Hibernian",
-   "fotmobName": "Hibernian",
-   "fotmobId": 10251,
-   "group": null,
-   "played": 17,
-   "won": 5,
-   "drawn": 2,
-   "lost": 10,
-   "goals": "20-28",
-   "gd": -8,
-   "pts": 17
   }
  ],
  "tableHistory": {
@@ -1490,65 +1490,65 @@
    [
     "Falkirk",
     4,
-    18,
-    26,
+    19,
+    27,
     5
    ],
    [
     "Dundee United",
     5,
-    17,
-    23,
-    -5
+    18,
+    26,
+    -4
    ],
    [
-    "St Johnstone",
+    "St Mirren",
     6,
-    17,
+    19,
+    21,
+    -16
+   ],
+   [
+    "Motherwell",
+    7,
+    19,
     20,
     -6
    ],
    [
-    "Dundee",
-    7,
-    18,
-    20,
-    -11
-   ],
-   [
-    "St Mirren",
+    "St Johnstone",
     8,
     18,
     20,
-    -16
+    -7
+   ],
+   [
+    "Hibernian",
+    9,
+    18,
+    20,
+    -7
+   ],
+   [
+    "Dundee",
+    10,
+    19,
+    20,
+    -13
    ],
    [
     "Aberdeen",
-    9,
+    11,
     18,
     18,
     -7
    ],
    [
     "Kilmarnock",
-    10,
-    18,
-    18,
-    -13
-   ],
-   [
-    "Motherwell",
-    11,
-    18,
-    17,
-    -8
-   ],
-   [
-    "Hibernian",
     12,
-    17,
-    17,
-    -8
+    19,
+    18,
+    -14
    ]
   ]
  }

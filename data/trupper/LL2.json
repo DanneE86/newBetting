@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:04:26.835Z",
+ "updatedAt": "2026-12-19T17:06:23.488Z",
  "league": "LL2",
  "fotmobId": 140,
  "source": "FotMob",
@@ -1396,6 +1396,685 @@
     {
      "id": "2304948",
      "name": "Kassoum Koné",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    }
+   ]
+  },
+  "Eibar": {
+   "fotmobName": "Eibar",
+   "fotmobId": 8372,
+   "coach": "Jokin Aranbarri",
+   "players": [
+    {
+     "id": 1169373,
+     "name": "Luis López",
+     "role": "keepers",
+     "position": "GK",
+     "number": 1,
+     "age": 25,
+     "born": "2001-05-08",
+     "country": "Spain",
+     "height": 190,
+     "value": 365908,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1233601,
+     "name": "Jonmi Magunagoitia",
+     "role": "keepers",
+     "position": "GK",
+     "number": 13,
+     "age": 26,
+     "born": "2000-08-06",
+     "country": "Spain",
+     "height": 183,
+     "value": 964815,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1119684,
+     "name": "Sergio Cubero",
+     "role": "defenders",
+     "position": "RB,RWB",
+     "number": 2,
+     "age": 27,
+     "born": "1999-09-05",
+     "country": "Spain",
+     "height": 186,
+     "value": 382986,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1111061,
+     "name": "Imanol García de Albéniz",
+     "role": "defenders",
+     "position": "LB",
+     "number": 3,
+     "age": 26,
+     "born": "2000-06-08",
+     "country": "Spain",
+     "height": 177,
+     "value": 528314,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 693736,
+     "name": "Unai Elgezabal",
+     "role": "defenders",
+     "position": "CB",
+     "number": 4,
+     "age": 33,
+     "born": "1993-04-25",
+     "country": "Spain",
+     "height": 184,
+     "value": 248687,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 792071,
+     "name": "Peru Nolaskoain",
+     "role": "defenders",
+     "position": "CB",
+     "number": 5,
+     "age": 28,
+     "born": "1998-10-25",
+     "country": "Spain",
+     "height": 186,
+     "value": 461817,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 640217,
+     "name": "Jair Amador",
+     "role": "defenders",
+     "position": "CB",
+     "number": 15,
+     "age": 37,
+     "born": "1989-08-21",
+     "country": "Portugal",
+     "height": 190,
+     "value": 183869,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1432713,
+     "name": "Markel Arana",
+     "role": "defenders",
+     "position": "CB,LB",
+     "number": 18,
+     "age": 25,
+     "born": "2001-11-29",
+     "country": "Spain",
+     "height": 186,
+     "value": 295301,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 820259,
+     "name": "Álvaro Rodríguez",
+     "role": "defenders",
+     "position": "RB",
+     "number": 22,
+     "age": 32,
+     "born": "1994-07-22",
+     "country": "Spain",
+     "height": 181,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 213814,
+     "name": "Anaitz Arbilla",
+     "role": "defenders",
+     "position": "LB,CB",
+     "number": 23,
+     "age": 39,
+     "born": "1987-05-15",
+     "country": "Spain",
+     "height": 178,
+     "value": 183668,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 282691,
+     "name": "Juan Bernat",
+     "role": "defenders",
+     "position": "LB",
+     "number": 24,
+     "age": 33,
+     "born": "1993-03-01",
+     "country": "Spain",
+     "height": 177,
+     "value": 194076,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "Doubtful"
+     }
+    },
+    {
+     "id": 202639,
+     "name": "Sergio Álvarez",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 6,
+     "age": 34,
+     "born": "1992-01-23",
+     "country": "Spain",
+     "height": 183,
+     "value": 258803,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1526604,
+     "name": "Mada",
+     "role": "midfielders",
+     "position": "CDM,CAM,RW",
+     "number": 8,
+     "age": 24,
+     "born": "2002-03-11",
+     "country": "Spain",
+     "height": 173,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1287788,
+     "name": "Jon Magunazelaia",
+     "role": "midfielders",
+     "position": "CAM,RW",
+     "number": 11,
+     "age": 25,
+     "born": "2001-07-13",
+     "country": "Spain",
+     "height": 178,
+     "value": 926020,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 670029,
+     "name": "Lander Olaetxea",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 14,
+     "age": 33,
+     "born": "1993-04-12",
+     "country": "Spain",
+     "height": 177,
+     "value": 216201,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1110836,
+     "name": "Iván Gil",
+     "role": "midfielders",
+     "position": "CAM",
+     "number": 21,
+     "age": 26,
+     "born": "2000-01-18",
+     "country": "Spain",
+     "height": 167,
+     "value": 718746,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1757894,
+     "name": "Lucas Núñez",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 28,
+     "age": 20,
+     "born": "2006-03-18",
+     "country": "Spain",
+     "height": 182,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1327733,
+     "name": "Aleix Garrido",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 30,
+     "age": 22,
+     "born": "2004-02-22",
+     "country": "Spain",
+     "height": 170,
+     "value": 1317260,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1331037,
+     "name": "Adu Ares",
+     "role": "attackers",
+     "position": "RW,LW,ST,CAM",
+     "number": 7,
+     "age": 25,
+     "born": "2001-10-12",
+     "country": "Spain",
+     "height": 183,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 636565,
+     "name": "Jon Bautista",
+     "role": "attackers",
+     "position": "ST",
+     "number": 9,
+     "age": 31,
+     "born": "1995-07-03",
+     "country": "Spain",
+     "height": 182,
+     "value": 1013966,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1198494,
+     "name": "Jon Guruzeta",
+     "role": "attackers",
+     "position": "LW,CAM",
+     "number": 10,
+     "age": 26,
+     "born": "2000-04-03",
+     "country": "Spain",
+     "height": 185,
+     "value": 475477,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 920095,
+     "name": "Pejiño",
+     "role": "attackers",
+     "position": "RW,RM,LW",
+     "number": 17,
+     "age": 30,
+     "born": "1996-07-29",
+     "country": "Spain",
+     "height": 177,
+     "value": 456566,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1649311,
+     "name": "Eric Pérez",
+     "role": "attackers",
+     "position": "LW",
+     "number": 19,
+     "age": 25,
+     "born": "2001-05-18",
+     "country": "Spain",
+     "height": 181,
+     "value": 285675,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1205433,
+     "name": "Javi Martón",
+     "role": "attackers",
+     "position": "ST,CAM",
+     "number": 20,
+     "age": 27,
+     "born": "1999-05-06",
+     "country": "Spain",
+     "height": 180,
+     "value": 1215468,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1432929,
+     "name": "Elijah Gift",
+     "role": "attackers",
+     "position": "RW",
+     "number": 27,
+     "age": 20,
+     "born": "2006-06-11",
+     "country": "Spain",
+     "height": 183,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "Doubtful"
+     }
+    }
+   ],
+   "fetchedAt": "2026-12-19T12:15:50.875Z",
+   "coachHistory": [
+    {
+     "name": "Jokin Aranbarri",
+     "firstSeen": "2026-09-28"
+    }
+   ],
+   "history": {
+    "202639": {
+     "name": "Sergio Álvarez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "213814": {
+     "name": "Anaitz Arbilla",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "282691": {
+     "name": "Juan Bernat",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "636565": {
+     "name": "Jon Bautista",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "640217": {
+     "name": "Jair Amador",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "670029": {
+     "name": "Lander Olaetxea",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "693736": {
+     "name": "Unai Elgezabal",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "792071": {
+     "name": "Peru Nolaskoain",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "820259": {
+     "name": "Álvaro Rodríguez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "920095": {
+     "name": "Pejiño",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1110836": {
+     "name": "Iván Gil",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1111061": {
+     "name": "Imanol García de Albéniz",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1119684": {
+     "name": "Sergio Cubero",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1169373": {
+     "name": "Luis López",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1198494": {
+     "name": "Jon Guruzeta",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1205433": {
+     "name": "Javi Martón",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1233601": {
+     "name": "Jonmi Magunagoitia",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1287788": {
+     "name": "Jon Magunazelaia",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1327733": {
+     "name": "Aleix Garrido",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1331037": {
+     "name": "Adu Ares",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1432713": {
+     "name": "Markel Arana",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1432929": {
+     "name": "Elijah Gift",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1526604": {
+     "name": "Mada",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1649311": {
+     "name": "Eric Pérez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1683703": {
+     "name": "Iker Zubiria",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1694588": {
+     "name": "Carlos Lumbreras",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1756463": {
+     "name": "Lucas Sarasketa",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-09-29"
+    },
+    "1757894": {
+     "name": "Lucas Núñez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1800533": {
+     "name": "Oier Llorente",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "2232992": {
+     "name": "Haritz Ortuzar",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    }
+   },
+   "left": [
+    {
+     "id": "1683703",
+     "name": "Iker Zubiria",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1694588",
+     "name": "Carlos Lumbreras",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1756463",
+     "name": "Lucas Sarasketa",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "1800533",
+     "name": "Oier Llorente",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "2232992",
+     "name": "Haritz Ortuzar",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-11-04"
     }
@@ -4105,685 +4784,6 @@
     }
    ]
   },
-  "Eibar": {
-   "fotmobName": "Eibar",
-   "fotmobId": 8372,
-   "coach": "Jokin Aranbarri",
-   "players": [
-    {
-     "id": 1169373,
-     "name": "Luis López",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 25,
-     "born": "2001-05-08",
-     "country": "Spain",
-     "height": 190,
-     "value": 365908,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1233601,
-     "name": "Jonmi Magunagoitia",
-     "role": "keepers",
-     "position": "GK",
-     "number": 13,
-     "age": 26,
-     "born": "2000-08-06",
-     "country": "Spain",
-     "height": 183,
-     "value": 964815,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1119684,
-     "name": "Sergio Cubero",
-     "role": "defenders",
-     "position": "RB,RWB",
-     "number": 2,
-     "age": 27,
-     "born": "1999-09-05",
-     "country": "Spain",
-     "height": 186,
-     "value": 382986,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1111061,
-     "name": "Imanol García de Albéniz",
-     "role": "defenders",
-     "position": "LB",
-     "number": 3,
-     "age": 26,
-     "born": "2000-06-08",
-     "country": "Spain",
-     "height": 177,
-     "value": 528314,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 693736,
-     "name": "Unai Elgezabal",
-     "role": "defenders",
-     "position": "CB",
-     "number": 4,
-     "age": 33,
-     "born": "1993-04-25",
-     "country": "Spain",
-     "height": 184,
-     "value": 248687,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 792071,
-     "name": "Peru Nolaskoain",
-     "role": "defenders",
-     "position": "CB",
-     "number": 5,
-     "age": 28,
-     "born": "1998-10-25",
-     "country": "Spain",
-     "height": 186,
-     "value": 461817,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 640217,
-     "name": "Jair Amador",
-     "role": "defenders",
-     "position": "CB",
-     "number": 15,
-     "age": 37,
-     "born": "1989-08-21",
-     "country": "Portugal",
-     "height": 190,
-     "value": 183869,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1432713,
-     "name": "Markel Arana",
-     "role": "defenders",
-     "position": "CB,LB",
-     "number": 18,
-     "age": 25,
-     "born": "2001-11-29",
-     "country": "Spain",
-     "height": 186,
-     "value": 295301,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 820259,
-     "name": "Álvaro Rodríguez",
-     "role": "defenders",
-     "position": "RB",
-     "number": 22,
-     "age": 32,
-     "born": "1994-07-22",
-     "country": "Spain",
-     "height": 181,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 213814,
-     "name": "Anaitz Arbilla",
-     "role": "defenders",
-     "position": "LB,CB",
-     "number": 23,
-     "age": 39,
-     "born": "1987-05-15",
-     "country": "Spain",
-     "height": 178,
-     "value": 183668,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 282691,
-     "name": "Juan Bernat",
-     "role": "defenders",
-     "position": "LB",
-     "number": 24,
-     "age": 33,
-     "born": "1993-03-01",
-     "country": "Spain",
-     "height": 177,
-     "value": 194076,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "Doubtful"
-     }
-    },
-    {
-     "id": 202639,
-     "name": "Sergio Álvarez",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 6,
-     "age": 34,
-     "born": "1992-01-23",
-     "country": "Spain",
-     "height": 183,
-     "value": 258803,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1526604,
-     "name": "Mada",
-     "role": "midfielders",
-     "position": "CDM,CAM,RW",
-     "number": 8,
-     "age": 24,
-     "born": "2002-03-11",
-     "country": "Spain",
-     "height": 173,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1287788,
-     "name": "Jon Magunazelaia",
-     "role": "midfielders",
-     "position": "CAM,RW",
-     "number": 11,
-     "age": 25,
-     "born": "2001-07-13",
-     "country": "Spain",
-     "height": 178,
-     "value": 926020,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 670029,
-     "name": "Lander Olaetxea",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 14,
-     "age": 33,
-     "born": "1993-04-12",
-     "country": "Spain",
-     "height": 177,
-     "value": 216201,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1110836,
-     "name": "Iván Gil",
-     "role": "midfielders",
-     "position": "CAM",
-     "number": 21,
-     "age": 26,
-     "born": "2000-01-18",
-     "country": "Spain",
-     "height": 167,
-     "value": 718746,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1757894,
-     "name": "Lucas Núñez",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": 28,
-     "age": 20,
-     "born": "2006-03-18",
-     "country": "Spain",
-     "height": 182,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1327733,
-     "name": "Aleix Garrido",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 30,
-     "age": 22,
-     "born": "2004-02-22",
-     "country": "Spain",
-     "height": 170,
-     "value": 1317260,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1331037,
-     "name": "Adu Ares",
-     "role": "attackers",
-     "position": "RW,LW,ST,CAM",
-     "number": 7,
-     "age": 25,
-     "born": "2001-10-12",
-     "country": "Spain",
-     "height": 183,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 636565,
-     "name": "Jon Bautista",
-     "role": "attackers",
-     "position": "ST",
-     "number": 9,
-     "age": 31,
-     "born": "1995-07-03",
-     "country": "Spain",
-     "height": 182,
-     "value": 1013966,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1198494,
-     "name": "Jon Guruzeta",
-     "role": "attackers",
-     "position": "LW,CAM",
-     "number": 10,
-     "age": 26,
-     "born": "2000-04-03",
-     "country": "Spain",
-     "height": 185,
-     "value": 475477,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 920095,
-     "name": "Pejiño",
-     "role": "attackers",
-     "position": "RW,RM,LW",
-     "number": 17,
-     "age": 30,
-     "born": "1996-07-29",
-     "country": "Spain",
-     "height": 177,
-     "value": 456566,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1649311,
-     "name": "Eric Pérez",
-     "role": "attackers",
-     "position": "LW",
-     "number": 19,
-     "age": 25,
-     "born": "2001-05-18",
-     "country": "Spain",
-     "height": 181,
-     "value": 285675,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1205433,
-     "name": "Javi Martón",
-     "role": "attackers",
-     "position": "ST,CAM",
-     "number": 20,
-     "age": 27,
-     "born": "1999-05-06",
-     "country": "Spain",
-     "height": 180,
-     "value": 1215468,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1432929,
-     "name": "Elijah Gift",
-     "role": "attackers",
-     "position": "RW",
-     "number": 27,
-     "age": 20,
-     "born": "2006-06-11",
-     "country": "Spain",
-     "height": 183,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "Doubtful"
-     }
-    }
-   ],
-   "fetchedAt": "2026-12-19T12:15:50.875Z",
-   "coachHistory": [
-    {
-     "name": "Jokin Aranbarri",
-     "firstSeen": "2026-09-28"
-    }
-   ],
-   "history": {
-    "202639": {
-     "name": "Sergio Álvarez",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "213814": {
-     "name": "Anaitz Arbilla",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "282691": {
-     "name": "Juan Bernat",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "636565": {
-     "name": "Jon Bautista",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "640217": {
-     "name": "Jair Amador",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "670029": {
-     "name": "Lander Olaetxea",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "693736": {
-     "name": "Unai Elgezabal",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "792071": {
-     "name": "Peru Nolaskoain",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "820259": {
-     "name": "Álvaro Rodríguez",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "920095": {
-     "name": "Pejiño",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1110836": {
-     "name": "Iván Gil",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1111061": {
-     "name": "Imanol García de Albéniz",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1119684": {
-     "name": "Sergio Cubero",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1169373": {
-     "name": "Luis López",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1198494": {
-     "name": "Jon Guruzeta",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1205433": {
-     "name": "Javi Martón",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1233601": {
-     "name": "Jonmi Magunagoitia",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1287788": {
-     "name": "Jon Magunazelaia",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1327733": {
-     "name": "Aleix Garrido",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1331037": {
-     "name": "Adu Ares",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1432713": {
-     "name": "Markel Arana",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1432929": {
-     "name": "Elijah Gift",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1526604": {
-     "name": "Mada",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1649311": {
-     "name": "Eric Pérez",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1683703": {
-     "name": "Iker Zubiria",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1694588": {
-     "name": "Carlos Lumbreras",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1756463": {
-     "name": "Lucas Sarasketa",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-09-29"
-    },
-    "1757894": {
-     "name": "Lucas Núñez",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1800533": {
-     "name": "Oier Llorente",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "2232992": {
-     "name": "Haritz Ortuzar",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    }
-   },
-   "left": [
-    {
-     "id": "1683703",
-     "name": "Iker Zubiria",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1694588",
-     "name": "Carlos Lumbreras",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1756463",
-     "name": "Lucas Sarasketa",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-09-29"
-    },
-    {
-     "id": "1800533",
-     "name": "Oier Llorente",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "2232992",
-     "name": "Haritz Ortuzar",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    }
-   ]
-  },
   "Cordoba": {
    "fotmobName": "Córdoba",
    "fotmobId": 7869,
@@ -7113,6 +7113,794 @@
     }
    ]
   },
+  "Sabadell": {
+   "fotmobName": "Sabadell",
+   "fotmobId": 4033,
+   "coach": "Ferran Costa",
+   "players": [
+    {
+     "id": 1106952,
+     "name": "Diego Fuoli",
+     "role": "keepers",
+     "position": "GK",
+     "number": 1,
+     "age": 29,
+     "born": "1997-10-20",
+     "country": "Spain",
+     "height": 188,
+     "value": 261225,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2137087,
+     "name": "Jose Ortega",
+     "role": "keepers",
+     "position": "GK",
+     "number": 13,
+     "age": 35,
+     "born": "1991-11-25",
+     "country": "Spain",
+     "height": 185,
+     "value": 164079,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1383526,
+     "name": "Marc Vidal",
+     "role": "keepers",
+     "position": "GK",
+     "number": 25,
+     "age": 26,
+     "born": "2000-02-14",
+     "country": "Spain",
+     "height": 185,
+     "value": 261097,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2144595,
+     "name": "Manel Estevez",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": 31,
+     "age": 19,
+     "born": "2007-07-13",
+     "country": "Spain",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1333891,
+     "name": "Genar Fornés",
+     "role": "defenders",
+     "position": "CB,LB",
+     "number": 3,
+     "age": 26,
+     "born": "2000-01-17",
+     "country": "Spain",
+     "height": 180,
+     "value": 276197,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1197497,
+     "name": "Arthur",
+     "role": "defenders",
+     "position": "CB",
+     "number": 5,
+     "age": 30,
+     "born": "1996-02-18",
+     "country": "Brazil",
+     "height": 181,
+     "value": 211466,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "Doubtful"
+     }
+    },
+    {
+     "id": 915987,
+     "name": "Edgar González",
+     "role": "defenders",
+     "position": "CB",
+     "number": 6,
+     "age": 29,
+     "born": "1997-04-01",
+     "country": "Spain",
+     "height": 193,
+     "value": 643271,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1279041,
+     "name": "Óscar Sanz",
+     "role": "defenders",
+     "position": "CB,CM",
+     "number": 14,
+     "age": 26,
+     "born": "2000-03-08",
+     "country": "Spain",
+     "height": 183,
+     "value": 496277,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 785825,
+     "name": "Kaiser",
+     "role": "defenders",
+     "position": "CB",
+     "number": 15,
+     "age": 30,
+     "born": "1996-04-04",
+     "country": "Spain",
+     "height": 187,
+     "value": 137967,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1348131,
+     "name": "Eneko Aguilar",
+     "role": "defenders",
+     "position": "LB",
+     "number": 24,
+     "age": 26,
+     "born": "2000-04-21",
+     "country": "Spain",
+     "height": 178,
+     "value": 278684,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1578120,
+     "name": "José Luis Català",
+     "role": "defenders",
+     "position": "CB",
+     "number": 27,
+     "age": 22,
+     "born": "2004-08-16",
+     "country": "Spain",
+     "height": 188,
+     "value": 503415,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2488316,
+     "name": "Roger Farrerons",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 32,
+     "age": 21,
+     "born": "2005-06-07",
+     "country": "Spain",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 791624,
+     "name": "Pipa",
+     "role": "midfielders",
+     "position": "LM",
+     "number": 2,
+     "age": 28,
+     "born": "1998-01-26",
+     "country": "Spain",
+     "height": 176,
+     "value": 279958,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1339434,
+     "name": "Miquel Codina",
+     "role": "midfielders",
+     "position": "LM,LWB,LB",
+     "number": 4,
+     "age": 24,
+     "born": "2002-03-16",
+     "country": "Spain",
+     "height": 185,
+     "value": 328230,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1127218,
+     "name": "Ton Ripoll",
+     "role": "midfielders",
+     "position": "RM,RB,RWB,RW",
+     "number": 7,
+     "age": 28,
+     "born": "1998-05-27",
+     "country": "Spain",
+     "height": null,
+     "value": 162378,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 391408,
+     "name": "Pere Pons",
+     "role": "midfielders",
+     "position": "CM,CDM,CAM",
+     "number": 8,
+     "age": 33,
+     "born": "1993-02-20",
+     "country": "Spain",
+     "height": 177,
+     "value": 252431,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1323220,
+     "name": "Javi López-Pinto",
+     "role": "midfielders",
+     "position": "LM",
+     "number": 11,
+     "age": 25,
+     "born": "2001-05-05",
+     "country": "Spain",
+     "height": 183,
+     "value": 309535,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1439549,
+     "name": "Yussif Owusu",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 18,
+     "age": 20,
+     "born": "2006-02-14",
+     "country": "England",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1384888,
+     "name": "Urri",
+     "role": "midfielders",
+     "position": "CM,CDM",
+     "number": 20,
+     "age": 29,
+     "born": "1997-12-02",
+     "country": "Spain",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1889248,
+     "name": "Quadri Liameed",
+     "role": "midfielders",
+     "position": "CM,LM,CAM,RM",
+     "number": 22,
+     "age": 24,
+     "born": "2002-04-08",
+     "country": "Nigeria",
+     "height": 174,
+     "value": 466732,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1398350,
+     "name": "Patrick Nuamah",
+     "role": "midfielders",
+     "position": "CAM",
+     "number": 29,
+     "age": 20,
+     "born": "2005-12-31",
+     "country": "Italy",
+     "height": 179,
+     "value": 1869671,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 629921,
+     "name": "Nikolay Obolskiy",
+     "role": "attackers",
+     "position": "ST",
+     "number": 9,
+     "age": 29,
+     "born": "1997-01-14",
+     "country": "Russia",
+     "height": 186,
+     "value": 351446,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 936551,
+     "name": "Ángel Baena",
+     "role": "attackers",
+     "position": "ST,RW,RM,LM,LW",
+     "number": 10,
+     "age": 26,
+     "born": "2000-10-13",
+     "country": "Spain",
+     "height": 175,
+     "value": 363786,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1464100,
+     "name": "Gastón Vallés",
+     "role": "attackers",
+     "position": "ST",
+     "number": 12,
+     "age": 25,
+     "born": "2001-05-10",
+     "country": "Uruguay",
+     "height": 192,
+     "value": 404031,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1099663,
+     "name": "Nicholas Gioacchini",
+     "role": "attackers",
+     "position": "ST",
+     "number": 16,
+     "age": 26,
+     "born": "2000-07-25",
+     "country": "USA",
+     "height": 183,
+     "value": 1020193,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "76",
+      "expectedReturn": "Out for season"
+     }
+    },
+    {
+     "id": 670034,
+     "name": "Yanis Rahmani",
+     "role": "attackers",
+     "position": "ST,CAM",
+     "number": 19,
+     "age": 31,
+     "born": "1995-05-13",
+     "country": "France",
+     "height": 179,
+     "value": 221892,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 892375,
+     "name": "Alain Ribeiro",
+     "role": "attackers",
+     "position": "ST",
+     "number": 21,
+     "age": 29,
+     "born": "1997-07-08",
+     "country": "Spain",
+     "height": 189,
+     "value": 314964,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1186262,
+     "name": "Joel Priego",
+     "role": "attackers",
+     "position": "ST,CM",
+     "number": 23,
+     "age": 27,
+     "born": "1999-04-01",
+     "country": "Spain",
+     "height": null,
+     "value": 270736,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1585850,
+     "name": "Xavi Moreno",
+     "role": "attackers",
+     "position": "LM",
+     "number": 30,
+     "age": 22,
+     "born": "2004-11-05",
+     "country": "Spain",
+     "height": 175,
+     "value": 509945,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1882267,
+     "name": "Quim Utges",
+     "role": "attackers",
+     "position": "RWB",
+     "number": 33,
+     "age": 21,
+     "born": "2005-05-27",
+     "country": "Spain",
+     "height": null,
+     "value": 269160,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    }
+   ],
+   "fetchedAt": "2026-12-19T12:15:50.875Z",
+   "coachHistory": [
+    {
+     "name": "Ferran Costa",
+     "firstSeen": "2026-09-28"
+    }
+   ],
+   "history": {
+    "391408": {
+     "name": "Pere Pons",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "629921": {
+     "name": "Nikolay Obolskiy",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "670034": {
+     "name": "Yanis Rahmani",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "785825": {
+     "name": "Kaiser",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "791624": {
+     "name": "Pipa",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "892375": {
+     "name": "Alain Ribeiro",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "915987": {
+     "name": "Edgar González",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "936551": {
+     "name": "Ángel Baena",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1099663": {
+     "name": "Nicholas Gioacchini",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1106952": {
+     "name": "Diego Fuoli",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1127218": {
+     "name": "Ton Ripoll",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1136413": {
+     "name": "Peque",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1186262": {
+     "name": "Joel Priego",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1197497": {
+     "name": "Arthur",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1279041": {
+     "name": "Óscar Sanz",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1323220": {
+     "name": "Javi López-Pinto",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1333891": {
+     "name": "Genar Fornés",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1339434": {
+     "name": "Miquel Codina",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1348131": {
+     "name": "Eneko Aguilar",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1383526": {
+     "name": "Marc Vidal",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1384888": {
+     "name": "Urri",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1398350": {
+     "name": "Patrick Nuamah",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1439549": {
+     "name": "Yussif Owusu",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1464100": {
+     "name": "Gastón Vallés",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1553657": {
+     "name": "Carlos Aleman",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-09-29"
+    },
+    "1578120": {
+     "name": "José Luis Català",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1585850": {
+     "name": "Xavi Moreno",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1882267": {
+     "name": "Quim Utges",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1889248": {
+     "name": "Quadri Liameed",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "2137077": {
+     "name": "Lluis Estebe",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-09-29"
+    },
+    "2137082": {
+     "name": "Hudson Davis",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "2137087": {
+     "name": "Jose Ortega",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "2144595": {
+     "name": "Manel Estevez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "2488316": {
+     "name": "Roger Farrerons",
+     "firstSeen": "2026-12-12",
+     "lastSeen": "2026-12-19"
+    }
+   },
+   "left": [
+    {
+     "id": "1136413",
+     "name": "Peque",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1553657",
+     "name": "Carlos Aleman",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "2137077",
+     "name": "Lluis Estebe",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "2137082",
+     "name": "Hudson Davis",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    }
+   ]
+  },
   "Oviedo": {
    "fotmobName": "Real Oviedo",
    "fotmobId": 8670,
@@ -8397,794 +9185,6 @@
     {
      "id": "2144594",
      "name": "Bruno Rubio",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    }
-   ]
-  },
-  "Sabadell": {
-   "fotmobName": "Sabadell",
-   "fotmobId": 4033,
-   "coach": "Ferran Costa",
-   "players": [
-    {
-     "id": 1106952,
-     "name": "Diego Fuoli",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 29,
-     "born": "1997-10-20",
-     "country": "Spain",
-     "height": 188,
-     "value": 261225,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2137087,
-     "name": "Jose Ortega",
-     "role": "keepers",
-     "position": "GK",
-     "number": 13,
-     "age": 35,
-     "born": "1991-11-25",
-     "country": "Spain",
-     "height": 185,
-     "value": 164079,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1383526,
-     "name": "Marc Vidal",
-     "role": "keepers",
-     "position": "GK",
-     "number": 25,
-     "age": 26,
-     "born": "2000-02-14",
-     "country": "Spain",
-     "height": 185,
-     "value": 261097,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2144595,
-     "name": "Manel Estevez",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 31,
-     "age": 19,
-     "born": "2007-07-13",
-     "country": "Spain",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1333891,
-     "name": "Genar Fornés",
-     "role": "defenders",
-     "position": "CB,LB",
-     "number": 3,
-     "age": 26,
-     "born": "2000-01-17",
-     "country": "Spain",
-     "height": 180,
-     "value": 276197,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1197497,
-     "name": "Arthur",
-     "role": "defenders",
-     "position": "CB",
-     "number": 5,
-     "age": 30,
-     "born": "1996-02-18",
-     "country": "Brazil",
-     "height": 181,
-     "value": 211466,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "Doubtful"
-     }
-    },
-    {
-     "id": 915987,
-     "name": "Edgar González",
-     "role": "defenders",
-     "position": "CB",
-     "number": 6,
-     "age": 29,
-     "born": "1997-04-01",
-     "country": "Spain",
-     "height": 193,
-     "value": 643271,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1279041,
-     "name": "Óscar Sanz",
-     "role": "defenders",
-     "position": "CB,CM",
-     "number": 14,
-     "age": 26,
-     "born": "2000-03-08",
-     "country": "Spain",
-     "height": 183,
-     "value": 496277,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 785825,
-     "name": "Kaiser",
-     "role": "defenders",
-     "position": "CB",
-     "number": 15,
-     "age": 30,
-     "born": "1996-04-04",
-     "country": "Spain",
-     "height": 187,
-     "value": 137967,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1348131,
-     "name": "Eneko Aguilar",
-     "role": "defenders",
-     "position": "LB",
-     "number": 24,
-     "age": 26,
-     "born": "2000-04-21",
-     "country": "Spain",
-     "height": 178,
-     "value": 278684,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1578120,
-     "name": "José Luis Català",
-     "role": "defenders",
-     "position": "CB",
-     "number": 27,
-     "age": 22,
-     "born": "2004-08-16",
-     "country": "Spain",
-     "height": 188,
-     "value": 503415,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 2488316,
-     "name": "Roger Farrerons",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 32,
-     "age": 21,
-     "born": "2005-06-07",
-     "country": "Spain",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 791624,
-     "name": "Pipa",
-     "role": "midfielders",
-     "position": "LM",
-     "number": 2,
-     "age": 28,
-     "born": "1998-01-26",
-     "country": "Spain",
-     "height": 176,
-     "value": 279958,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1339434,
-     "name": "Miquel Codina",
-     "role": "midfielders",
-     "position": "LM,LWB,LB",
-     "number": 4,
-     "age": 24,
-     "born": "2002-03-16",
-     "country": "Spain",
-     "height": 185,
-     "value": 328230,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1127218,
-     "name": "Ton Ripoll",
-     "role": "midfielders",
-     "position": "RM,RB,RWB,RW",
-     "number": 7,
-     "age": 28,
-     "born": "1998-05-27",
-     "country": "Spain",
-     "height": null,
-     "value": 162378,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 391408,
-     "name": "Pere Pons",
-     "role": "midfielders",
-     "position": "CM,CDM,CAM",
-     "number": 8,
-     "age": 33,
-     "born": "1993-02-20",
-     "country": "Spain",
-     "height": 177,
-     "value": 252431,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1323220,
-     "name": "Javi López-Pinto",
-     "role": "midfielders",
-     "position": "LM",
-     "number": 11,
-     "age": 25,
-     "born": "2001-05-05",
-     "country": "Spain",
-     "height": 183,
-     "value": 309535,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1439549,
-     "name": "Yussif Owusu",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 18,
-     "age": 20,
-     "born": "2006-02-14",
-     "country": "England",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1384888,
-     "name": "Urri",
-     "role": "midfielders",
-     "position": "CM,CDM",
-     "number": 20,
-     "age": 29,
-     "born": "1997-12-02",
-     "country": "Spain",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1889248,
-     "name": "Quadri Liameed",
-     "role": "midfielders",
-     "position": "CM,LM,CAM,RM",
-     "number": 22,
-     "age": 24,
-     "born": "2002-04-08",
-     "country": "Nigeria",
-     "height": 174,
-     "value": 466732,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1398350,
-     "name": "Patrick Nuamah",
-     "role": "midfielders",
-     "position": "CAM",
-     "number": 29,
-     "age": 20,
-     "born": "2005-12-31",
-     "country": "Italy",
-     "height": 179,
-     "value": 1869671,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 629921,
-     "name": "Nikolay Obolskiy",
-     "role": "attackers",
-     "position": "ST",
-     "number": 9,
-     "age": 29,
-     "born": "1997-01-14",
-     "country": "Russia",
-     "height": 186,
-     "value": 351446,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 936551,
-     "name": "Ángel Baena",
-     "role": "attackers",
-     "position": "ST,RW,RM,LM,LW",
-     "number": 10,
-     "age": 26,
-     "born": "2000-10-13",
-     "country": "Spain",
-     "height": 175,
-     "value": 363786,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1464100,
-     "name": "Gastón Vallés",
-     "role": "attackers",
-     "position": "ST",
-     "number": 12,
-     "age": 25,
-     "born": "2001-05-10",
-     "country": "Uruguay",
-     "height": 192,
-     "value": 404031,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1099663,
-     "name": "Nicholas Gioacchini",
-     "role": "attackers",
-     "position": "ST",
-     "number": 16,
-     "age": 26,
-     "born": "2000-07-25",
-     "country": "USA",
-     "height": 183,
-     "value": 1020193,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "76",
-      "expectedReturn": "Out for season"
-     }
-    },
-    {
-     "id": 670034,
-     "name": "Yanis Rahmani",
-     "role": "attackers",
-     "position": "ST,CAM",
-     "number": 19,
-     "age": 31,
-     "born": "1995-05-13",
-     "country": "France",
-     "height": 179,
-     "value": 221892,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 892375,
-     "name": "Alain Ribeiro",
-     "role": "attackers",
-     "position": "ST",
-     "number": 21,
-     "age": 29,
-     "born": "1997-07-08",
-     "country": "Spain",
-     "height": 189,
-     "value": 314964,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1186262,
-     "name": "Joel Priego",
-     "role": "attackers",
-     "position": "ST,CM",
-     "number": 23,
-     "age": 27,
-     "born": "1999-04-01",
-     "country": "Spain",
-     "height": null,
-     "value": 270736,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1585850,
-     "name": "Xavi Moreno",
-     "role": "attackers",
-     "position": "LM",
-     "number": 30,
-     "age": 22,
-     "born": "2004-11-05",
-     "country": "Spain",
-     "height": 175,
-     "value": 509945,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1882267,
-     "name": "Quim Utges",
-     "role": "attackers",
-     "position": "RWB",
-     "number": 33,
-     "age": 21,
-     "born": "2005-05-27",
-     "country": "Spain",
-     "height": null,
-     "value": 269160,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    }
-   ],
-   "fetchedAt": "2026-12-19T12:15:50.875Z",
-   "coachHistory": [
-    {
-     "name": "Ferran Costa",
-     "firstSeen": "2026-09-28"
-    }
-   ],
-   "history": {
-    "391408": {
-     "name": "Pere Pons",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "629921": {
-     "name": "Nikolay Obolskiy",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "670034": {
-     "name": "Yanis Rahmani",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "785825": {
-     "name": "Kaiser",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "791624": {
-     "name": "Pipa",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "892375": {
-     "name": "Alain Ribeiro",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "915987": {
-     "name": "Edgar González",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "936551": {
-     "name": "Ángel Baena",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1099663": {
-     "name": "Nicholas Gioacchini",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1106952": {
-     "name": "Diego Fuoli",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1127218": {
-     "name": "Ton Ripoll",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1136413": {
-     "name": "Peque",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1186262": {
-     "name": "Joel Priego",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1197497": {
-     "name": "Arthur",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1279041": {
-     "name": "Óscar Sanz",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1323220": {
-     "name": "Javi López-Pinto",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1333891": {
-     "name": "Genar Fornés",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1339434": {
-     "name": "Miquel Codina",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1348131": {
-     "name": "Eneko Aguilar",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1383526": {
-     "name": "Marc Vidal",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1384888": {
-     "name": "Urri",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1398350": {
-     "name": "Patrick Nuamah",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1439549": {
-     "name": "Yussif Owusu",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1464100": {
-     "name": "Gastón Vallés",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1553657": {
-     "name": "Carlos Aleman",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-09-29"
-    },
-    "1578120": {
-     "name": "José Luis Català",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1585850": {
-     "name": "Xavi Moreno",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1882267": {
-     "name": "Quim Utges",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1889248": {
-     "name": "Quadri Liameed",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "2137077": {
-     "name": "Lluis Estebe",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-09-29"
-    },
-    "2137082": {
-     "name": "Hudson Davis",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "2137087": {
-     "name": "Jose Ortega",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "2144595": {
-     "name": "Manel Estevez",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "2488316": {
-     "name": "Roger Farrerons",
-     "firstSeen": "2026-12-12",
-     "lastSeen": "2026-12-19"
-    }
-   },
-   "left": [
-    {
-     "id": "1136413",
-     "name": "Peque",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1553657",
-     "name": "Carlos Aleman",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-09-29"
-    },
-    {
-     "id": "2137077",
-     "name": "Lluis Estebe",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-09-29"
-    },
-    {
-     "id": "2137082",
-     "name": "Hudson Davis",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-11-04"
     }

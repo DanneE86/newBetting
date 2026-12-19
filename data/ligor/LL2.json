@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:04:26.835Z",
+ "updatedAt": "2026-12-19T17:06:23.488Z",
  "league": "LL2",
  "fotmobId": 140,
  "name": "LaLiga2",
@@ -35,6 +35,20 @@
   },
   {
    "rank": 3,
+   "team": "Eibar",
+   "fotmobName": "Eibar",
+   "fotmobId": 8372,
+   "group": null,
+   "played": 19,
+   "won": 9,
+   "drawn": 5,
+   "lost": 5,
+   "goals": "27-19",
+   "gd": 8,
+   "pts": 32
+  },
+  {
+   "rank": 4,
    "team": "Granada",
    "fotmobName": "Granada",
    "fotmobId": 7878,
@@ -48,7 +62,7 @@
    "pts": 32
   },
   {
-   "rank": 4,
+   "rank": 5,
    "team": "Girona",
    "fotmobName": "Girona",
    "fotmobId": 7732,
@@ -62,7 +76,7 @@
    "pts": 31
   },
   {
-   "rank": 5,
+   "rank": 6,
    "team": "Mallorca",
    "fotmobName": "Mallorca",
    "fotmobId": 8661,
@@ -76,7 +90,7 @@
    "pts": 31
   },
   {
-   "rank": 6,
+   "rank": 7,
    "team": "Burgos",
    "fotmobName": "Burgos CF",
    "fotmobId": 7876,
@@ -88,20 +102,6 @@
    "goals": "25-24",
    "gd": 1,
    "pts": 30
-  },
-  {
-   "rank": 7,
-   "team": "Eibar",
-   "fotmobName": "Eibar",
-   "fotmobId": 8372,
-   "group": null,
-   "played": 18,
-   "won": 8,
-   "drawn": 5,
-   "lost": 5,
-   "goals": "26-19",
-   "gd": 7,
-   "pts": 29
   },
   {
    "rank": 8,
@@ -125,11 +125,11 @@
    "group": null,
    "played": 19,
    "won": 8,
-   "drawn": 4,
-   "lost": 7,
-   "goals": "27-28",
-   "gd": -1,
-   "pts": 28
+   "drawn": 3,
+   "lost": 8,
+   "goals": "28-30",
+   "gd": -2,
+   "pts": 27
   },
   {
    "rank": 10,
@@ -147,6 +147,20 @@
   },
   {
    "rank": 11,
+   "team": "Sabadell",
+   "fotmobName": "Sabadell",
+   "fotmobId": 4033,
+   "group": null,
+   "played": 19,
+   "won": 5,
+   "drawn": 10,
+   "lost": 4,
+   "goals": "17-17",
+   "gd": 0,
+   "pts": 25
+  },
+  {
+   "rank": 12,
    "team": "Oviedo",
    "fotmobName": "Real Oviedo",
    "fotmobId": 8670,
@@ -160,7 +174,7 @@
    "pts": 25
   },
   {
-   "rank": 12,
+   "rank": 13,
    "team": "Sp Gijon",
    "fotmobName": "Sporting Gijón",
    "fotmobId": 9869,
@@ -172,20 +186,6 @@
    "goals": "16-20",
    "gd": -4,
    "pts": 25
-  },
-  {
-   "rank": 13,
-   "team": "Sabadell",
-   "fotmobName": "Sabadell",
-   "fotmobId": 4033,
-   "group": null,
-   "played": 19,
-   "won": 4,
-   "drawn": 11,
-   "lost": 4,
-   "goals": "15-16",
-   "gd": -1,
-   "pts": 23
   },
   {
    "rank": 14,
@@ -305,12 +305,12 @@
    "fotmobName": "AD Ceuta FC",
    "fotmobId": 357259,
    "group": null,
-   "played": 18,
+   "played": 19,
    "won": 1,
    "drawn": 4,
-   "lost": 13,
-   "goals": "16-41",
-   "gd": -25,
+   "lost": 14,
+   "goals": "16-42",
+   "gd": -26,
    "pts": 7
   }
  ],
@@ -2827,39 +2827,39 @@
     15
    ],
    [
-    "Granada",
+    "Eibar",
     3,
+    19,
+    32,
+    8
+   ],
+   [
+    "Granada",
+    4,
     18,
     32,
     7
    ],
    [
     "Girona",
-    4,
+    5,
     18,
     31,
     13
    ],
    [
     "Mallorca",
-    5,
+    6,
     18,
     31,
     9
    ],
    [
     "Burgos",
-    6,
+    7,
     18,
     30,
     1
-   ],
-   [
-    "Eibar",
-    7,
-    18,
-    29,
-    7
    ],
    [
     "Cordoba",
@@ -2872,8 +2872,8 @@
     "Las Palmas",
     9,
     19,
-    28,
-    -1
+    27,
+    -2
    ],
    [
     "Valladolid",
@@ -2883,25 +2883,25 @@
     2
    ],
    [
-    "Oviedo",
+    "Sabadell",
     11,
+    19,
+    25,
+    0
+   ],
+   [
+    "Oviedo",
+    12,
     18,
     25,
     -1
    ],
    [
     "Sp Gijon",
-    12,
+    13,
     18,
     25,
     -4
-   ],
-   [
-    "Sabadell",
-    13,
-    19,
-    23,
-    -1
    ],
    [
     "Tenerife",
@@ -2962,9 +2962,9 @@
    [
     "Ceuta",
     22,
-    18,
+    19,
     7,
-    -25
+    -26
    ]
   ]
  }

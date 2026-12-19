@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:04:26.835Z",
+ "updatedAt": "2026-12-19T17:06:23.488Z",
  "league": "LL",
  "fotmobId": 87,
  "name": "LaLiga",
@@ -71,8 +71,8 @@
    "won": 8,
    "drawn": 5,
    "lost": 4,
-   "goals": "30-23",
-   "gd": 7,
+   "goals": "32-23",
+   "gd": 9,
    "pts": 29
   },
   {
@@ -119,6 +119,20 @@
   },
   {
    "rank": 9,
+   "team": "Espanol",
+   "fotmobName": "Espanyol",
+   "fotmobId": 8558,
+   "group": null,
+   "played": 17,
+   "won": 5,
+   "drawn": 6,
+   "lost": 6,
+   "goals": "19-17",
+   "gd": 2,
+   "pts": 21
+  },
+  {
+   "rank": 10,
    "team": "Alaves",
    "fotmobName": "Deportivo Alavés",
    "fotmobId": 9866,
@@ -132,7 +146,7 @@
    "pts": 21
   },
   {
-   "rank": 10,
+   "rank": 11,
    "team": "Santander",
    "fotmobName": "Racing Santander",
    "fotmobId": 8696,
@@ -141,12 +155,12 @@
    "won": 6,
    "drawn": 3,
    "lost": 8,
-   "goals": "25-38",
-   "gd": -13,
+   "goals": "25-40",
+   "gd": -15,
    "pts": 21
   },
   {
-   "rank": 11,
+   "rank": 12,
    "team": "La Coruna",
    "fotmobName": "Deportivo A Coruña",
    "fotmobId": 9783,
@@ -160,7 +174,7 @@
    "pts": 19
   },
   {
-   "rank": 12,
+   "rank": 13,
    "team": "Osasuna",
    "fotmobName": "Osasuna",
    "fotmobId": 8371,
@@ -172,20 +186,6 @@
    "goals": "16-29",
    "gd": -13,
    "pts": 19
-  },
-  {
-   "rank": 13,
-   "team": "Espanol",
-   "fotmobName": "Espanyol",
-   "fotmobId": 8558,
-   "group": null,
-   "played": 16,
-   "won": 4,
-   "drawn": 6,
-   "lost": 6,
-   "goals": "17-17",
-   "gd": 0,
-   "pts": 18
   },
   {
    "rank": 14,
@@ -207,12 +207,12 @@
    "fotmobName": "Valencia",
    "fotmobId": 10267,
    "group": null,
-   "played": 16,
+   "played": 17,
    "won": 4,
    "drawn": 5,
-   "lost": 7,
-   "goals": "15-23",
-   "gd": -8,
+   "lost": 8,
+   "goals": "15-25",
+   "gd": -10,
    "pts": 17
   },
   {
@@ -2877,7 +2877,7 @@
     5,
     17,
     29,
-    7
+    9
    ],
    [
     "Sociedad",
@@ -2901,39 +2901,39 @@
     6
    ],
    [
-    "Alaves",
+    "Espanol",
     9,
+    17,
+    21,
+    2
+   ],
+   [
+    "Alaves",
+    10,
     16,
     21,
     1
    ],
    [
     "Santander",
-    10,
+    11,
     17,
     21,
-    -13
+    -15
    ],
    [
     "La Coruna",
-    11,
+    12,
     16,
     19,
     -4
    ],
    [
     "Osasuna",
-    12,
+    13,
     16,
     19,
     -13
-   ],
-   [
-    "Espanol",
-    13,
-    16,
-    18,
-    0
    ],
    [
     "Vallecano",
@@ -2945,9 +2945,9 @@
    [
     "Valencia",
     15,
-    16,
     17,
-    -8
+    17,
+    -10
    ],
    [
     "Celta",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:04:26.835Z",
+ "updatedAt": "2026-12-19T17:06:23.488Z",
  "league": "PL",
  "fotmobId": 47,
  "name": "Premier League",
@@ -25,13 +25,13 @@
    "fotmobName": "Manchester City",
    "fotmobId": 8456,
    "group": null,
-   "played": 15,
-   "won": 8,
+   "played": 16,
+   "won": 9,
    "drawn": 4,
    "lost": 3,
-   "goals": "30-20",
-   "gd": 10,
-   "pts": 28
+   "goals": "32-21",
+   "gd": 11,
+   "pts": 31
   },
   {
    "rank": 3,
@@ -49,6 +49,20 @@
   },
   {
    "rank": 4,
+   "team": "Leeds",
+   "fotmobName": "Leeds United",
+   "fotmobId": 8463,
+   "group": null,
+   "played": 16,
+   "won": 7,
+   "drawn": 6,
+   "lost": 3,
+   "goals": "22-12",
+   "gd": 10,
+   "pts": 27
+  },
+  {
+   "rank": 5,
    "team": "Liverpool",
    "fotmobName": "Liverpool",
    "fotmobId": 8650,
@@ -62,7 +76,7 @@
    "pts": 26
   },
   {
-   "rank": 5,
+   "rank": 6,
    "team": "Brentford",
    "fotmobName": "Brentford",
    "fotmobId": 9937,
@@ -76,7 +90,7 @@
    "pts": 25
   },
   {
-   "rank": 6,
+   "rank": 7,
    "team": "Newcastle",
    "fotmobName": "Newcastle United",
    "fotmobId": 10261,
@@ -90,31 +104,17 @@
    "pts": 25
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "Hull",
    "fotmobName": "Hull City",
    "fotmobId": 8667,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 6,
    "drawn": 6,
-   "lost": 3,
-   "goals": "21-14",
-   "gd": 7,
-   "pts": 24
-  },
-  {
-   "rank": 8,
-   "team": "Leeds",
-   "fotmobName": "Leeds United",
-   "fotmobId": 8463,
-   "group": null,
-   "played": 15,
-   "won": 6,
-   "drawn": 6,
-   "lost": 3,
-   "goals": "19-12",
-   "gd": 7,
+   "lost": 4,
+   "goals": "22-16",
+   "gd": 6,
    "pts": 24
   },
   {
@@ -133,6 +133,20 @@
   },
   {
    "rank": 10,
+   "team": "Bournemouth",
+   "fotmobName": "AFC Bournemouth",
+   "fotmobId": 8678,
+   "group": null,
+   "played": 16,
+   "won": 6,
+   "drawn": 5,
+   "lost": 5,
+   "goals": "22-22",
+   "gd": 0,
+   "pts": 23
+  },
+  {
+   "rank": 11,
    "team": "Aston Villa",
    "fotmobName": "Aston Villa",
    "fotmobId": 10252,
@@ -143,20 +157,6 @@
    "lost": 3,
    "goals": "27-23",
    "gd": 4,
-   "pts": 22
-  },
-  {
-   "rank": 11,
-   "team": "Bournemouth",
-   "fotmobName": "AFC Bournemouth",
-   "fotmobId": 8678,
-   "group": null,
-   "played": 15,
-   "won": 6,
-   "drawn": 4,
-   "lost": 5,
-   "goals": "21-21",
-   "gd": 0,
    "pts": 22
   },
   {
@@ -189,6 +189,20 @@
   },
   {
    "rank": 14,
+   "team": "Coventry",
+   "fotmobName": "Coventry City",
+   "fotmobId": 8669,
+   "group": null,
+   "played": 16,
+   "won": 5,
+   "drawn": 1,
+   "lost": 10,
+   "goals": "17-34",
+   "gd": -17,
+   "pts": 16
+  },
+  {
+   "rank": 15,
    "team": "Nott'm Forest",
    "fotmobName": "Nottingham Forest",
    "fotmobId": 10203,
@@ -202,31 +216,17 @@
    "pts": 15
   },
   {
-   "rank": 15,
-   "team": "Coventry",
-   "fotmobName": "Coventry City",
-   "fotmobId": 8669,
-   "group": null,
-   "played": 15,
-   "won": 5,
-   "drawn": 0,
-   "lost": 10,
-   "goals": "16-33",
-   "gd": -17,
-   "pts": 15
-  },
-  {
    "rank": 16,
    "team": "Fulham",
    "fotmobName": "Fulham",
    "fotmobId": 9879,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 2,
    "drawn": 7,
-   "lost": 6,
-   "goals": "15-20",
-   "gd": -5,
+   "lost": 7,
+   "goals": "15-23",
+   "gd": -8,
    "pts": 13
   },
   {
@@ -2712,9 +2712,9 @@
    [
     "Man City",
     2,
-    15,
-    28,
-    10
+    16,
+    31,
+    11
    ],
    [
     "Brighton",
@@ -2724,39 +2724,39 @@
     17
    ],
    [
-    "Liverpool",
+    "Leeds",
     4,
+    16,
+    27,
+    10
+   ],
+   [
+    "Liverpool",
+    5,
     15,
     26,
     6
    ],
    [
     "Brentford",
-    5,
+    6,
     16,
     25,
     12
    ],
    [
     "Newcastle",
-    6,
+    7,
     16,
     25,
     4
    ],
    [
     "Hull",
-    7,
-    15,
-    24,
-    7
-   ],
-   [
-    "Leeds",
     8,
-    15,
+    16,
     24,
-    7
+    6
    ],
    [
     "Chelsea",
@@ -2766,18 +2766,18 @@
     3
    ],
    [
-    "Aston Villa",
+    "Bournemouth",
     10,
-    15,
-    22,
-    4
+    16,
+    23,
+    0
    ],
    [
-    "Bournemouth",
+    "Aston Villa",
     11,
     15,
     22,
-    0
+    4
    ],
    [
     "Tottenham",
@@ -2794,25 +2794,25 @@
     -4
    ],
    [
-    "Nott'm Forest",
+    "Coventry",
     14,
+    16,
+    16,
+    -17
+   ],
+   [
+    "Nott'm Forest",
+    15,
     15,
     15,
     -5
-   ],
-   [
-    "Coventry",
-    15,
-    15,
-    15,
-    -17
    ],
    [
     "Fulham",
     16,
-    15,
+    16,
     13,
-    -5
+    -8
    ],
    [
     "Sunderland",

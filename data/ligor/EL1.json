@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:04:26.835Z",
+ "updatedAt": "2026-12-19T17:06:23.488Z",
  "league": "EL1",
  "fotmobId": 108,
  "name": "League One",
@@ -15,7 +15,7 @@
    "won": 12,
    "drawn": 5,
    "lost": 2,
-   "goals": "36-17",
+   "goals": "37-18",
    "gd": 19,
    "pts": 41
   },
@@ -25,13 +25,13 @@
    "fotmobName": "Oxford United",
    "fotmobId": 8653,
    "group": null,
-   "played": 19,
-   "won": 10,
+   "played": 20,
+   "won": 11,
    "drawn": 7,
    "lost": 2,
-   "goals": "34-20",
-   "gd": 14,
-   "pts": 37
+   "goals": "35-20",
+   "gd": 15,
+   "pts": 40
   },
   {
    "rank": 3,
@@ -39,16 +39,30 @@
    "fotmobName": "Stockport County",
    "fotmobId": 10007,
    "group": null,
-   "played": 19,
+   "played": 20,
    "won": 11,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 5,
    "goals": "36-18",
    "gd": 18,
-   "pts": 36
+   "pts": 37
   },
   {
    "rank": 4,
+   "team": "Bradford",
+   "fotmobName": "Bradford City",
+   "fotmobId": 8484,
+   "group": null,
+   "played": 19,
+   "won": 9,
+   "drawn": 7,
+   "lost": 3,
+   "goals": "21-14",
+   "gd": 7,
+   "pts": 34
+  },
+  {
+   "rank": 5,
    "team": "Luton",
    "fotmobName": "Luton Town",
    "fotmobId": 8346,
@@ -62,21 +76,21 @@
    "pts": 32
   },
   {
-   "rank": 5,
-   "team": "Bradford",
-   "fotmobName": "Bradford City",
-   "fotmobId": 8484,
+   "rank": 6,
+   "team": "Reading",
+   "fotmobName": "Reading",
+   "fotmobId": 9798,
    "group": null,
-   "played": 18,
-   "won": 8,
-   "drawn": 7,
-   "lost": 3,
-   "goals": "20-14",
-   "gd": 6,
+   "played": 20,
+   "won": 9,
+   "drawn": 4,
+   "lost": 7,
+   "goals": "38-25",
+   "gd": 13,
    "pts": 31
   },
   {
-   "rank": 6,
+   "rank": 7,
    "team": "Cambridge",
    "fotmobName": "Cambridge United",
    "fotmobId": 9834,
@@ -90,46 +104,32 @@
    "pts": 30
   },
   {
-   "rank": 7,
-   "team": "Leicester",
-   "fotmobName": "Leicester City",
-   "fotmobId": 8197,
-   "group": null,
-   "played": 18,
-   "won": 8,
-   "drawn": 5,
-   "lost": 5,
-   "goals": "27-23",
-   "gd": 4,
-   "pts": 29
-  },
-  {
    "rank": 8,
-   "team": "Reading",
-   "fotmobName": "Reading",
-   "fotmobId": 9798,
-   "group": null,
-   "played": 19,
-   "won": 8,
-   "drawn": 4,
-   "lost": 7,
-   "goals": "36-24",
-   "gd": 12,
-   "pts": 28
-  },
-  {
-   "rank": 9,
    "team": "Milton Keynes Dons",
    "fotmobName": "Milton Keynes Dons",
    "fotmobId": 8645,
    "group": null,
-   "played": 19,
+   "played": 20,
    "won": 6,
-   "drawn": 10,
+   "drawn": 11,
    "lost": 3,
    "goals": "35-26",
    "gd": 9,
-   "pts": 28
+   "pts": 29
+  },
+  {
+   "rank": 9,
+   "team": "Leicester",
+   "fotmobName": "Leicester City",
+   "fotmobId": 8197,
+   "group": null,
+   "played": 19,
+   "won": 8,
+   "drawn": 5,
+   "lost": 6,
+   "goals": "28-25",
+   "gd": 3,
+   "pts": 29
   },
   {
    "rank": 10,
@@ -151,44 +151,114 @@
    "fotmobName": "Leyton Orient",
    "fotmobId": 8351,
    "group": null,
-   "played": 17,
+   "played": 18,
    "won": 8,
    "drawn": 2,
-   "lost": 7,
-   "goals": "27-18",
-   "gd": 9,
+   "lost": 8,
+   "goals": "27-19",
+   "gd": 8,
    "pts": 26
   },
   {
    "rank": 12,
-   "team": "Plymouth",
-   "fotmobName": "Plymouth Argyle",
-   "fotmobId": 8401,
+   "team": "Notts County",
+   "fotmobName": "Notts County",
+   "fotmobId": 9819,
    "group": null,
-   "played": 19,
-   "won": 7,
-   "drawn": 4,
-   "lost": 8,
-   "goals": "24-28",
-   "gd": -4,
+   "played": 18,
+   "won": 6,
+   "drawn": 7,
+   "lost": 5,
+   "goals": "20-17",
+   "gd": 3,
    "pts": 25
   },
   {
    "rank": 13,
+   "team": "Plymouth",
+   "fotmobName": "Plymouth Argyle",
+   "fotmobId": 8401,
+   "group": null,
+   "played": 20,
+   "won": 7,
+   "drawn": 4,
+   "lost": 9,
+   "goals": "25-30",
+   "gd": -5,
+   "pts": 25
+  },
+  {
+   "rank": 14,
    "team": "Wycombe",
    "fotmobName": "Wycombe Wanderers",
    "fotmobId": 8676,
    "group": null,
-   "played": 18,
+   "played": 19,
    "won": 5,
    "drawn": 9,
-   "lost": 4,
-   "goals": "30-32",
-   "gd": -2,
+   "lost": 5,
+   "goals": "30-33",
+   "gd": -3,
    "pts": 24
   },
   {
-   "rank": 14,
+   "rank": 15,
+   "team": "Burton",
+   "fotmobName": "Burton Albion",
+   "fotmobId": 9792,
+   "group": null,
+   "played": 20,
+   "won": 6,
+   "drawn": 6,
+   "lost": 8,
+   "goals": "28-35",
+   "gd": -7,
+   "pts": 24
+  },
+  {
+   "rank": 16,
+   "team": "Mansfield",
+   "fotmobName": "Mansfield Town",
+   "fotmobId": 9818,
+   "group": null,
+   "played": 18,
+   "won": 6,
+   "drawn": 5,
+   "lost": 7,
+   "goals": "23-24",
+   "gd": -1,
+   "pts": 23
+  },
+  {
+   "rank": 17,
+   "team": "Doncaster",
+   "fotmobName": "Doncaster Rovers",
+   "fotmobId": 9903,
+   "group": null,
+   "played": 19,
+   "won": 6,
+   "drawn": 5,
+   "lost": 8,
+   "goals": "23-29",
+   "gd": -6,
+   "pts": 23
+  },
+  {
+   "rank": 18,
+   "team": "Wigan",
+   "fotmobName": "Wigan Athletic",
+   "fotmobId": 8528,
+   "group": null,
+   "played": 20,
+   "won": 6,
+   "drawn": 5,
+   "lost": 9,
+   "goals": "21-28",
+   "gd": -7,
+   "pts": 23
+  },
+  {
+   "rank": 19,
    "team": "Stevenage",
    "fotmobName": "Stevenage",
    "fotmobId": 10253,
@@ -202,87 +272,17 @@
    "pts": 22
   },
   {
-   "rank": 15,
-   "team": "Notts County",
-   "fotmobName": "Notts County",
-   "fotmobId": 9819,
-   "group": null,
-   "played": 17,
-   "won": 5,
-   "drawn": 7,
-   "lost": 5,
-   "goals": "19-17",
-   "gd": 2,
-   "pts": 22
-  },
-  {
-   "rank": 16,
-   "team": "Wigan",
-   "fotmobName": "Wigan Athletic",
-   "fotmobId": 8528,
-   "group": null,
-   "played": 19,
-   "won": 6,
-   "drawn": 4,
-   "lost": 9,
-   "goals": "20-27",
-   "gd": -7,
-   "pts": 22
-  },
-  {
-   "rank": 17,
-   "team": "Burton",
-   "fotmobName": "Burton Albion",
-   "fotmobId": 9792,
-   "group": null,
-   "played": 19,
-   "won": 5,
-   "drawn": 6,
-   "lost": 8,
-   "goals": "27-35",
-   "gd": -8,
-   "pts": 21
-  },
-  {
-   "rank": 18,
-   "team": "Mansfield",
-   "fotmobName": "Mansfield Town",
-   "fotmobId": 9818,
-   "group": null,
-   "played": 17,
-   "won": 5,
-   "drawn": 5,
-   "lost": 7,
-   "goals": "21-23",
-   "gd": -2,
-   "pts": 20
-  },
-  {
-   "rank": 19,
-   "team": "Doncaster",
-   "fotmobName": "Doncaster Rovers",
-   "fotmobId": 9903,
-   "group": null,
-   "played": 18,
-   "won": 5,
-   "drawn": 5,
-   "lost": 8,
-   "goals": "22-29",
-   "gd": -7,
-   "pts": 20
-  },
-  {
    "rank": 20,
    "team": "AFC Wimbledon",
    "fotmobName": "AFC Wimbledon",
    "fotmobId": 158319,
    "group": null,
-   "played": 18,
+   "played": 19,
    "won": 5,
    "drawn": 5,
-   "lost": 8,
-   "goals": "15-28",
-   "gd": -13,
+   "lost": 9,
+   "goals": "15-29",
+   "gd": -14,
    "pts": 20
   },
   {
@@ -291,13 +291,13 @@
    "fotmobName": "Peterborough United",
    "fotmobId": 8677,
    "group": null,
-   "played": 19,
+   "played": 20,
    "won": 3,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 10,
-   "goals": "17-32",
+   "goals": "18-33",
    "gd": -15,
-   "pts": 15
+   "pts": 16
   },
   {
    "rank": 22,
@@ -305,12 +305,12 @@
    "fotmobName": "Bromley",
    "fotmobId": 45729,
    "group": null,
-   "played": 18,
+   "played": 19,
    "won": 3,
    "drawn": 6,
-   "lost": 9,
-   "goals": "18-40",
-   "gd": -22,
+   "lost": 10,
+   "goals": "18-41",
+   "gd": -23,
    "pts": 15
   },
   {
@@ -319,12 +319,12 @@
    "fotmobName": "Blackpool",
    "fotmobId": 8483,
    "group": null,
-   "played": 18,
+   "played": 19,
    "won": 3,
    "drawn": 5,
-   "lost": 10,
-   "goals": "20-30",
-   "gd": -10,
+   "lost": 11,
+   "goals": "20-31",
+   "gd": -11,
    "pts": 14
   },
   {
@@ -337,7 +337,7 @@
    "won": 2,
    "drawn": 6,
    "lost": 12,
-   "goals": "19-37",
+   "goals": "20-38",
    "gd": -18,
    "pts": 12
   }
@@ -3584,58 +3584,58 @@
    [
     "Oxford",
     2,
-    19,
-    37,
-    14
+    20,
+    40,
+    15
    ],
    [
     "Stockport",
     3,
-    19,
-    36,
+    20,
+    37,
     18
    ],
    [
-    "Luton",
+    "Bradford",
     4,
+    19,
+    34,
+    7
+   ],
+   [
+    "Luton",
+    5,
     19,
     32,
     7
    ],
    [
-    "Bradford",
-    5,
-    18,
+    "Reading",
+    6,
+    20,
     31,
-    6
+    13
    ],
    [
     "Cambridge",
-    6,
+    7,
     19,
     30,
     -1
    ],
    [
-    "Leicester",
-    7,
-    18,
-    29,
-    4
-   ],
-   [
-    "Reading",
-    8,
-    19,
-    28,
-    12
-   ],
-   [
     "Milton Keynes Dons",
+    8,
+    20,
+    29,
+    9
+   ],
+   [
+    "Leicester",
     9,
     19,
-    28,
-    9
+    29,
+    3
    ],
    [
     "Sheffield Weds",
@@ -3647,93 +3647,93 @@
    [
     "Leyton Orient",
     11,
-    17,
+    18,
     26,
-    9
+    8
+   ],
+   [
+    "Notts County",
+    12,
+    18,
+    25,
+    3
    ],
    [
     "Plymouth",
-    12,
-    19,
+    13,
+    20,
     25,
-    -4
+    -5
    ],
    [
     "Wycombe",
-    13,
-    18,
+    14,
+    19,
     24,
-    -2
+    -3
+   ],
+   [
+    "Burton",
+    15,
+    20,
+    24,
+    -7
+   ],
+   [
+    "Mansfield",
+    16,
+    18,
+    23,
+    -1
+   ],
+   [
+    "Doncaster",
+    17,
+    19,
+    23,
+    -6
+   ],
+   [
+    "Wigan",
+    18,
+    20,
+    23,
+    -7
    ],
    [
     "Stevenage",
-    14,
+    19,
     18,
     22,
     3
    ],
    [
-    "Notts County",
-    15,
-    17,
-    22,
-    2
-   ],
-   [
-    "Wigan",
-    16,
-    19,
-    22,
-    -7
-   ],
-   [
-    "Burton",
-    17,
-    19,
-    21,
-    -8
-   ],
-   [
-    "Mansfield",
-    18,
-    17,
-    20,
-    -2
-   ],
-   [
-    "Doncaster",
-    19,
-    18,
-    20,
-    -7
-   ],
-   [
     "AFC Wimbledon",
     20,
-    18,
+    19,
     20,
-    -13
+    -14
    ],
    [
     "Peterboro",
     21,
-    19,
-    15,
+    20,
+    16,
     -15
    ],
    [
     "Bromley",
     22,
-    18,
+    19,
     15,
-    -22
+    -23
    ],
    [
     "Blackpool",
     23,
-    18,
+    19,
     14,
-    -10
+    -11
    ],
    [
     "Barnsley",

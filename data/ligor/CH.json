@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:04:26.835Z",
+ "updatedAt": "2026-12-19T17:06:23.488Z",
  "league": "CH",
  "fotmobId": 48,
  "name": "Championship",
@@ -11,13 +11,13 @@
    "fotmobName": "Middlesbrough",
    "fotmobId": 8549,
    "group": null,
-   "played": 21,
-   "won": 12,
+   "played": 22,
+   "won": 13,
    "drawn": 6,
    "lost": 3,
-   "goals": "40-24",
-   "gd": 16,
-   "pts": 42
+   "goals": "41-24",
+   "gd": 17,
+   "pts": 45
   },
   {
    "rank": 2,
@@ -25,12 +25,12 @@
    "fotmobName": "Wolverhampton Wanderers",
    "fotmobId": 8602,
    "group": null,
-   "played": 21,
+   "played": 22,
    "won": 12,
    "drawn": 6,
-   "lost": 3,
-   "goals": "37-21",
-   "gd": 16,
+   "lost": 4,
+   "goals": "38-24",
+   "gd": 14,
    "pts": 42
   },
   {
@@ -53,13 +53,13 @@
    "fotmobName": "Stoke City",
    "fotmobId": 10194,
    "group": null,
-   "played": 21,
+   "played": 22,
    "won": 13,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 6,
-   "goals": "29-22",
+   "goals": "32-25",
    "gd": 7,
-   "pts": 41
+   "pts": 42
   },
   {
    "rank": 5,
@@ -77,6 +77,20 @@
   },
   {
    "rank": 6,
+   "team": "Southampton",
+   "fotmobName": "Southampton",
+   "fotmobId": 8466,
+   "group": null,
+   "played": 22,
+   "won": 11,
+   "drawn": 6,
+   "lost": 5,
+   "goals": "40-27",
+   "gd": 13,
+   "pts": 35
+  },
+  {
+   "rank": 7,
    "team": "Swansea",
    "fotmobName": "Swansea City",
    "fotmobId": 10003,
@@ -90,7 +104,7 @@
    "pts": 35
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "West Ham",
    "fotmobName": "West Ham United",
    "fotmobId": 8654,
@@ -104,21 +118,21 @@
    "pts": 34
   },
   {
-   "rank": 8,
-   "team": "Southampton",
-   "fotmobName": "Southampton",
-   "fotmobId": 8466,
+   "rank": 9,
+   "team": "Norwich",
+   "fotmobName": "Norwich City",
+   "fotmobId": 9850,
    "group": null,
-   "played": 21,
-   "won": 10,
-   "drawn": 6,
-   "lost": 5,
-   "goals": "37-25",
-   "gd": 12,
+   "played": 22,
+   "won": 9,
+   "drawn": 5,
+   "lost": 8,
+   "goals": "44-33",
+   "gd": 11,
    "pts": 32
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "Sheffield United",
    "fotmobName": "Sheffield United",
    "fotmobId": 8657,
@@ -132,21 +146,35 @@
    "pts": 32
   },
   {
-   "rank": 10,
+   "rank": 11,
    "team": "QPR",
    "fotmobName": "Queens Park Rangers",
    "fotmobId": 10172,
    "group": null,
-   "played": 21,
+   "played": 22,
    "won": 8,
    "drawn": 8,
-   "lost": 5,
-   "goals": "30-24",
-   "gd": 6,
+   "lost": 6,
+   "goals": "31-26",
+   "gd": 5,
    "pts": 32
   },
   {
-   "rank": 11,
+   "rank": 12,
+   "team": "Wrexham",
+   "fotmobName": "Wrexham",
+   "fotmobId": 9841,
+   "group": null,
+   "played": 22,
+   "won": 8,
+   "drawn": 8,
+   "lost": 6,
+   "goals": "26-24",
+   "gd": 2,
+   "pts": 32
+  },
+  {
+   "rank": 13,
    "team": "Bolton",
    "fotmobName": "Bolton Wanderers",
    "fotmobId": 8559,
@@ -160,45 +188,17 @@
    "pts": 30
   },
   {
-   "rank": 12,
-   "team": "Norwich",
-   "fotmobName": "Norwich City",
-   "fotmobId": 9850,
-   "group": null,
-   "played": 21,
-   "won": 8,
-   "drawn": 5,
-   "lost": 8,
-   "goals": "41-32",
-   "gd": 9,
-   "pts": 29
-  },
-  {
-   "rank": 13,
-   "team": "Wrexham",
-   "fotmobName": "Wrexham",
-   "fotmobId": 9841,
-   "group": null,
-   "played": 21,
-   "won": 7,
-   "drawn": 8,
-   "lost": 6,
-   "goals": "24-23",
-   "gd": 1,
-   "pts": 29
-  },
-  {
    "rank": 14,
    "team": "Portsmouth",
    "fotmobName": "Portsmouth",
    "fotmobId": 8462,
    "group": null,
-   "played": 21,
+   "played": 22,
    "won": 8,
    "drawn": 5,
-   "lost": 8,
-   "goals": "23-23",
-   "gd": 0,
+   "lost": 9,
+   "goals": "23-24",
+   "gd": -1,
    "pts": 29
   },
   {
@@ -207,12 +207,12 @@
    "fotmobName": "Blackburn Rovers",
    "fotmobId": 8655,
    "group": null,
-   "played": 21,
+   "played": 22,
    "won": 8,
    "drawn": 5,
-   "lost": 8,
-   "goals": "29-31",
-   "gd": -2,
+   "lost": 9,
+   "goals": "31-34",
+   "gd": -3,
    "pts": 29
   },
   {
@@ -263,13 +263,13 @@
    "fotmobName": "Lincoln City",
    "fotmobId": 8430,
    "group": null,
-   "played": 21,
+   "played": 22,
    "won": 5,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 11,
-   "goals": "21-36",
+   "goals": "22-37",
    "gd": -15,
-   "pts": 20
+   "pts": 21
   },
   {
    "rank": 20,
@@ -287,6 +287,20 @@
   },
   {
    "rank": 21,
+   "team": "Derby",
+   "fotmobName": "Derby County",
+   "fotmobId": 10170,
+   "group": null,
+   "played": 22,
+   "won": 4,
+   "drawn": 7,
+   "lost": 11,
+   "goals": "20-37",
+   "gd": -17,
+   "pts": 19
+  },
+  {
+   "rank": 22,
    "team": "Bristol City",
    "fotmobName": "Bristol City",
    "fotmobId": 8427,
@@ -300,32 +314,18 @@
    "pts": 19
   },
   {
-   "rank": 22,
-   "team": "Derby",
-   "fotmobName": "Derby County",
-   "fotmobId": 10170,
-   "group": null,
-   "played": 21,
-   "won": 4,
-   "drawn": 6,
-   "lost": 11,
-   "goals": "19-36",
-   "gd": -17,
-   "pts": 18
-  },
-  {
    "rank": 23,
    "team": "Burnley",
    "fotmobName": "Burnley",
    "fotmobId": 8191,
    "group": null,
-   "played": 21,
+   "played": 22,
    "won": 2,
-   "drawn": 10,
+   "drawn": 11,
    "lost": 9,
-   "goals": "27-40",
+   "goals": "30-43",
    "gd": -13,
-   "pts": 16
+   "pts": 17
   },
   {
    "rank": 24,
@@ -2897,16 +2897,16 @@
    [
     "Middlesbrough",
     1,
-    21,
-    42,
-    16
+    22,
+    45,
+    17
    ],
    [
     "Wolves",
     2,
-    21,
+    22,
     42,
-    16
+    14
    ],
    [
     "West Brom",
@@ -2918,8 +2918,8 @@
    [
     "Stoke",
     4,
-    21,
-    41,
+    22,
+    42,
     7
    ],
    [
@@ -2930,74 +2930,74 @@
     11
    ],
    [
-    "Swansea",
+    "Southampton",
     6,
+    22,
+    35,
+    13
+   ],
+   [
+    "Swansea",
+    7,
     22,
     35,
     7
    ],
    [
     "West Ham",
-    7,
+    8,
     22,
     34,
     16
    ],
    [
-    "Southampton",
-    8,
-    21,
+    "Norwich",
+    9,
+    22,
     32,
-    12
+    11
    ],
    [
     "Sheffield United",
-    9,
+    10,
     22,
     32,
     7
    ],
    [
     "QPR",
-    10,
-    21,
+    11,
+    22,
     32,
-    6
+    5
+   ],
+   [
+    "Wrexham",
+    12,
+    22,
+    32,
+    2
    ],
    [
     "Bolton",
-    11,
+    13,
     22,
     30,
     -6
    ],
    [
-    "Norwich",
-    12,
-    21,
-    29,
-    9
-   ],
-   [
-    "Wrexham",
-    13,
-    21,
-    29,
-    1
-   ],
-   [
     "Portsmouth",
     14,
-    21,
+    22,
     29,
-    0
+    -1
    ],
    [
     "Blackburn",
     15,
-    21,
+    22,
     29,
-    -2
+    -3
    ],
    [
     "Cardiff",
@@ -3023,8 +3023,8 @@
    [
     "Lincoln",
     19,
+    22,
     21,
-    20,
     -15
    ],
    [
@@ -3035,24 +3035,24 @@
     -16
    ],
    [
-    "Bristol City",
+    "Derby",
     21,
+    22,
+    19,
+    -17
+   ],
+   [
+    "Bristol City",
+    22,
     22,
     19,
     -21
    ],
    [
-    "Derby",
-    22,
-    21,
-    18,
-    -17
-   ],
-   [
     "Burnley",
     23,
-    21,
-    16,
+    22,
+    17,
     -13
    ],
    [

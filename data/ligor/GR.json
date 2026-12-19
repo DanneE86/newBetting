@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:04:26.835Z",
+ "updatedAt": "2026-12-19T17:06:23.488Z",
  "league": "GR",
  "fotmobId": 135,
  "name": "Super League 1",
@@ -147,6 +147,20 @@
   },
   {
    "rank": 11,
+   "team": "Levadeiakos",
+   "fotmobName": "Levadiakos",
+   "fotmobId": 4493,
+   "group": null,
+   "played": 15,
+   "won": 1,
+   "drawn": 6,
+   "lost": 8,
+   "goals": "9-21",
+   "gd": -12,
+   "pts": 9
+  },
+  {
+   "rank": 12,
    "team": "Asteras Tripolis",
    "fotmobName": "Asteras Tripolis",
    "fotmobId": 80654,
@@ -158,20 +172,6 @@
    "goals": "11-24",
    "gd": -13,
    "pts": 9
-  },
-  {
-   "rank": 12,
-   "team": "Levadeiakos",
-   "fotmobName": "Levadiakos",
-   "fotmobId": 4493,
-   "group": null,
-   "played": 14,
-   "won": 1,
-   "drawn": 5,
-   "lost": 8,
-   "goals": "7-19",
-   "gd": -12,
-   "pts": 8
   },
   {
    "rank": 13,
@@ -193,13 +193,13 @@
    "fotmobName": "NFC Volos",
    "fotmobId": 885256,
    "group": null,
-   "played": 14,
+   "played": 15,
    "won": 0,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 10,
-   "goals": "7-26",
+   "goals": "9-28",
    "gd": -19,
-   "pts": 1
+   "pts": 2
   }
  ],
  "tableHistory": {
@@ -1775,18 +1775,18 @@
     -7
    ],
    [
-    "Asteras Tripolis",
+    "Levadeiakos",
     11,
+    15,
+    9,
+    -12
+   ],
+   [
+    "Asteras Tripolis",
+    12,
     14,
     9,
     -13
-   ],
-   [
-    "Levadeiakos",
-    12,
-    14,
-    8,
-    -12
    ],
    [
     "Atromitos",
@@ -1798,8 +1798,8 @@
    [
     "Volos NFC",
     14,
-    14,
-    1,
+    15,
+    2,
     -19
    ]
   ]
