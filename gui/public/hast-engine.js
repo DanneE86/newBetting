@@ -293,20 +293,39 @@ function bigScore(sel, logT) {
   return f;
 }
 
+// Rakt skrällsystem: rader med färre skrällar än kravet räknas med en bråkdel (annars har utbyggnaden inget att gå på i början).
+const SKRALL_STEP = 0.1;
+
+/** Chansen till alla rätt på en rad med minst minSkrall skrällar; varje skräll som saknas ger SKRALL_STEP av värdet. */
+function skrallScore(sel, minSkrall) {
+  let d = new Array(minSkrall + 1).fill(0);
+  d[0] = 1;
+  for (const hs of sel) {
+    const nd = new Array(minSkrall + 1).fill(0);
+    d.forEach((x, c) => {
+      if (x) for (const h of hs) nd[Math.min(minSkrall, c + ((h.marketPct || 0) < SKRALL_MAX ? 1 : 0))] += x * h.p;
+    });
+    d = nd;
+  }
+  return d.reduce((a, x, c) => a + x * SKRALL_STEP ** (minSkrall - c), 0);
+}
+
 /**
  * Rakt storvinstsystem inom budget. Girig utbyggnad: varje avdelning startar med högst chans, sedan läggs den häst
  * till (bland avdelningens BIG_CANDS mest troliga) som höjer bigScore mest per ökad kostnad (Δlog f / Δlog rader).
  * target: målet i kr vid alla rätt (minst minTop). Klarar systemet inte högsta rad-spärren byggs träffsystemet
  * (buildSystem, alpha 1) i stället. bigShare = väntad andel av målet. spikes: som i buildSystem.
+ * minSkrall: bygg i stället för rader med minst så många skrällar (rakt skrällsystem, skrallScore).
  */
 export function buildBigSystem(legs, opts = {}) {
   const { budget, price = 0.5, locked = {}, spikes = SPIKES } = opts;
   return withSpikes(legs, { locked, spikes, budget, price }, (lk, wide) => buildBigCore(legs, { ...opts, locked: lk, wide }), (s) => (s.big ? s.bigShare : -1) + s.hit * 1e-9);
 }
 
-function buildBigCore(legs, { budget, price = 0.5, locked = {}, minTop = MIN_TOP, topShare = 0.25, target = BIG_TARGET, wide = null } = {}) {
+function buildBigCore(legs, { budget, price = 0.5, locked = {}, minTop = MIN_TOP, topShare = 0.25, target = BIG_TARGET, wide = null, minSkrall = 0 } = {}) {
   const goal = Math.max(target, minTop);
   const logT = Math.log((topShare * price) / goal);
+  const score = (s) => (minSkrall ? skrallScore(s, minSkrall) : bigScore(s, logT));
   const maxRows = Math.floor(budget / price + 1e-9);
   const pools = legs.map((l) => {
     const pl = playable(l)
@@ -318,7 +337,7 @@ function buildBigCore(legs, { budget, price = 0.5, locked = {}, minTop = MIN_TOP
   });
   const sel = pools.map((pl, i) => (locked[legs[i].leg]?.length ? [...pl] : pl.slice(0, wide?.has(legs[i].leg) ? 2 : 1)));
   let rows = sel.reduce((a, s) => a * s.length, 1);
-  let cur = bigScore(sel, logT);
+  let cur = score(sel);
   for (;;) {
     let best = null;
     pools.forEach((pl, i) => {
@@ -328,7 +347,7 @@ function buildBigCore(legs, { budget, price = 0.5, locked = {}, minTop = MIN_TOP
       for (const h of pl) {
         if (sel[i].includes(h)) continue;
         sel[i].push(h);
-        const f = bigScore(sel, logT);
+        const f = score(sel);
         sel[i].pop();
         const gain = cur > 0 ? Math.log(f / cur) / Math.log((n + 1) / n) : f;
         if (!best || gain > best.gain) best = { i, h, f, gain };
@@ -350,13 +369,18 @@ export const rowCount = (sys) => sys.legs.reduce((a, l) => a * l.horses.length, 
 /**
  * Reducerat system. conds: { minA, maxA, minSkrall, maxSkrall, minStreck, maxStreck, minRowTop } (streck i procent, summa över raden;
  * minRowTop = varje rad ska kunna ge minst så många kr vid alla rätt).
+ * big: utgångssystemet är storvinstsystemet, och raderna väljs efter chans × andel av målet (target) i stället för värdeviktad chans.
  * expand: utgångssystemet får kosta budget × expand. Returnerar raderna (startnummer per avdelning).
  */
-export function reduceSystem(legs, conds = {}, { budget, price = 0.5, alpha = 0.5, expand = 4, maxEnum = 300000, locked = {}, minTop = 0, topShare = 0.25, sortBy = "w", spikes = SPIKES } = {}) {
-  let base = buildSystem(legs, { budget: budget * expand, price, alpha, locked, minTop, topShare, spikes });
+export function reduceSystem(legs, conds = {}, { budget, price = 0.5, alpha = 0.5, expand = 4, maxEnum = 300000, locked = {}, minTop = 0, topShare = 0.25, sortBy = "w", spikes = SPIKES, big = false, target = BIG_TARGET } = {}) {
+  const build = () => {
+    const o = { budget: budget * expand, price, alpha, locked, minTop, topShare, spikes };
+    return big ? buildBigSystem(legs, { ...o, target }) : buildSystem(legs, o);
+  };
+  let base = build();
   while (base.rows > maxEnum && expand > 1) {
     expand /= 2;
-    base = buildSystem(legs, { budget: budget * expand, price, alpha, locked, minTop, topShare, spikes });
+    base = build();
   }
   const byNr = legs.map((l) => Object.fromEntries(playable(l).map((h) => [h.nr, h])));
   const choice = base.legs.map((l, i) => l.horses.map((nr) => byNr[i][nr]));
@@ -398,7 +422,9 @@ export function reduceSystem(legs, conds = {}, { budget, price = 0.5, alpha = 0.
   const maxRows = Math.floor(budget / price + 1e-9);
   const passed = kept.length;
   // sortBy "p": raderna med högst chans behålls (50 000-systemet, RAD_TOP_SORT), annars högst värdeviktad chans
-  kept.sort(sortBy === "p" ? (x, y) => y.p - x.p : (x, y) => y.w - x.w);
+  const goal = Math.max(target, minTop);
+  const bigW = (r) => r.p * Math.min(1, (r.top || 0) / goal);
+  kept.sort(big ? (x, y) => bigW(y) - bigW(x) : sortBy === "p" ? (x, y) => y.p - x.p : (x, y) => y.w - x.w);
   const rows = kept.slice(0, maxRows);
   // Spärren: minst en spelad rad ska kunna ge minTop kr – annars byts den sämsta raden mot bästa raden som klarar det
   if (minTop > 0 && rows.length && !rows.some((r) => r.top >= minTop)) {

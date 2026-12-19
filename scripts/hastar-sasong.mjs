@@ -174,6 +174,16 @@ export function runBacktest(games, { budgets = BUDGETS, alpha = 0.5, minTop = MI
         const sysLegs = s.legs.map((l) => l.horses);
         by.storvinst = { ...settle(rowsByCorrect(sysLegs, winners), game.payouts, price), system: sysLegs };
       }
+      // Storvinstsystemet reducerat (storred4 = utgång 4 ×) och skrällsystemet rakt, som "Spela som" i webben
+      for (const v of variants.filter((x) => /^storred\d+$/.test(x))) {
+        const r = reduceSystem(legs, {}, { budget, price, expand: Number(v.slice(7)), minTop, topShare, spikes, big: true });
+        by[v] = settle(rowsByCorrectList(r.rows, winners), game.payouts, price);
+      }
+      if (has("skrallrakt")) {
+        const s = buildBigSystem(legs, { budget, price, minTop, topShare, spikes, minSkrall: 3 });
+        const sysLegs = s.legs.map((l) => l.horses);
+        by.skrallrakt = { ...settle(rowsByCorrect(sysLegs, winners), game.payouts, price), system: sysLegs };
+      }
       if (has("reducerat")) {
         const r = reduceSystem(legs, {}, { budget, price, alpha: al, expand: 4, minTop, topShare, spikes });
         by.reducerat = settle(rowsByCorrectList(r.rows, winners), game.payouts, price);

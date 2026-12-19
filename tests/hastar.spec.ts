@@ -552,6 +552,24 @@ test.describe('hast-engine: systembyggaren', () => {
     expect(rowsToText([[1, 2], [3, 4]])).toBe('1,2\n3,4');
   });
 
+  test('Spela som: skrällsystemet rakt och storvinstsystemet reducerat håller budget och rätt rader', async () => {
+    const { buildBigSystem, reduceSystem, SKRALL_MAX, SPIKES, rowCount } = await engine();
+    const legs = legsFixture();
+    const o = { budget: 100, price: 0.5, topShare: 0.2, minTop: 0 };
+    const s = buildBigSystem(legs, { ...o, minSkrall: 3 });
+    expect(s.cost).toBeLessThanOrEqual(100);
+    expect(rowCount(s) * 0.5).toBeCloseTo(s.cost, 5);
+    expect(s.legs.filter((l: any) => l.horses.length === 1).length).toBe(SPIKES);
+    // skrällar i minst tre avdelningar, annars kan ingen rad ha tre
+    const isSkrall = (i: number, nr: number) => legs[i].horses.find((h) => h.nr === nr)!.marketPct < SKRALL_MAX;
+    expect(s.legs.filter((l: any, i: number) => l.horses.some((nr: number) => isSkrall(i, nr))).length).toBeGreaterThanOrEqual(3);
+    // reducerat storvinstsystem: raderna ur storvinstsystemet på 4 × budget, inom budget
+    const r = reduceSystem(legs, {}, { ...o, expand: 4, big: true });
+    expect(r.cost).toBeLessThanOrEqual(100);
+    expect(r.base.legs).toEqual(buildBigSystem(legs, { ...o, budget: 400 }).legs);
+    for (const row of r.rows) row.forEach((nr: number, i: number) => expect(r.base.legs[i].horses).toContain(nr));
+  });
+
   test('ATG-länk till omgången och kupongmall per avdelning', async () => {
     const { atgGameUrl, atgReducedUrl, couponText } = await engine();
     expect(atgGameUrl('V85_2026-10-03_11_5')).toBe('https://www.atg.se/spel/V85_2026-10-03_11_5');
@@ -971,6 +989,42 @@ test.describe('GUI: fliken Hästar', () => {
     await page.click('[data-mode="rad50k"]');
     await page.click('[data-mode="reducerat"]');
     await expect(page.locator('[data-cond="minRowTop"]')).toHaveValue('');
+  });
+
+  test('Spela som: rakt eller reducerat för varje system, priset står ovanför hästarna och stämmer med ATG-filen', async ({ page }) => {
+    const state = await shownState(page);
+    test.skip(!state.analysis || state.analysis.type === 'dd', 'Ingen sparad V-spelsanalys i data/hastar');
+    await page.goto(base + '/hastar');
+    const line = page.locator('.hs-play-line');
+    await expect(line).toBeVisible({ timeout: 20_000 });
+    const num = (t: string, re: RegExp) => Number(t.match(re)![1].replace(/\s/g, ''));
+    for (const mode of ['stor', 'rakt', 'skrall3', 'rad50k'])
+      for (const form of ['rakt', 'reducerat']) {
+        await page.click(`[data-mode="${mode}"]`);
+        await setBudget(page, 500);
+        await page.click(`[data-form="${form}"]`);
+        await expect(page.locator(`[data-form="${form}"]`)).toHaveAttribute('aria-pressed', 'true');
+        await expect(page.locator('[data-form][aria-pressed="true"]')).toHaveCount(1);
+        if (form === 'reducerat' && mode !== 'stor' && !(await line.count())) continue; // inga rader klarar villkoren
+        const txt = await line.innerText();
+        const rows = num(txt, /spelar ([\d\s]+) rader/);
+        expect(num(txt, /rader för ([\d\s]+)\s*kr/)).toBeLessThanOrEqual(500);
+        const shown = (await Promise.all((await page.locator('.hs-sys-leg').all()).map((l) => l.locator('.hs-pick').count()))).reduce((x, n) => x * n, 1);
+        if (form === 'rakt') {
+          expect(rows).toBe(shown);
+          await expect(line).toContainText('för hand');
+          await expect(page.locator('.hs-conds')).toHaveCount(0);
+        } else {
+          expect(rows).toBeLessThanOrEqual(shown);
+          await expect(line).toContainText('ATG-fil');
+          // hela utgångssystemet ska inte gå att kopiera som om det vore kupongen
+          await expect(page.locator('[data-act="copy-coupon"]')).toHaveCount(0);
+        }
+        if (await page.locator('[data-act="atg-file"]').count()) {
+          const [dl] = await Promise.all([page.waitForEvent('download'), page.click('[data-act="atg-file"]')]);
+          expect(dl.suggestedFilename()).toContain(`-${rows}-rader-`);
+        }
+      }
   });
 
   test('bygg eget system: klickad häst blir din spik, flera hästar spelas exakt, Rensa tar bort', async ({ page }) => {

@@ -31,7 +31,8 @@ let date = today();
 const ALPHA = { traff: 0, lag: 0.25, normal: 0.5, hog: 1 };
 // "standard" = spelformens bakkörda standard (defaultAlpha i hast-engine.js): V85 Normal, övriga Träff
 const alphaFor = (type) => (sys.focus === "standard" ? defaultAlpha(type) : ALPHA[sys.focus]);
-const sys = { budget: 500, mode: "stor", expand: 4, focus: "standard", minTop: MIN_TOP, ibWeight: 0, conds: { minA: "", maxA: "", minSkrall: "", maxSkrall: "", minStreck: "", maxStreck: "", minRowTop: "" } };
+// form: "" = systemtypens eget sätt (Storvinst/Träff rakt, övriga reducerat), annars valet under "Spela som"
+const sys = { budget: 500, mode: "stor", form: "", expand: 4, focus: "standard", minTop: MIN_TOP, ibWeight: 0, conds: { minA: "", maxA: "", minSkrall: "", maxSkrall: "", minStreck: "", maxStreck: "", minRowTop: "" } };
 let lastRows = null;
 let lastLegs = null; // utgångs-/raka systemets hästar per avdelning, för kupongmallen
 // Egna val per omgång (id): { [avd]: [nr, ...] }. En häst = egen spik, flera = exakt de hästarna, inget = systemet väljer.
@@ -628,8 +629,15 @@ function systemBuilder(a) {
   }
   lastRows = null;
   lastLegs = null;
+  const bigOpts = { budget: sys.budget, price, minTop: sys.minTop, topShare, target: Math.max(BIG_TARGET, sys.minTop), locked };
   try {
-    if (sys.mode === "stor") {
+    if (!isReduced() && (isSkrall3() || isRadTop())) {
+      const s = buildBigSystem(legs, isSkrall3() ? { ...bigOpts, minSkrall: 3 } : { ...bigOpts, target: Math.max(RAD_TOP, sys.minTop) });
+      lastLegs = s.legs;
+      cost = { rows: s.rows, kr: s.cost };
+      body = systemTable(s.legs, byLeg, locked) + `<p class="hs-sys-sum"><b>${s.rows.toLocaleString("sv-SE")} rader · ${kr(s.cost)}</b> ·
+        alla rätt: ${pct(s.hit, 2)} enligt modellen, ${pct(s.marketHit, 2)} enligt strecket</p>` + topLine(s, a) + skrallLine(s, legs.length);
+    } else if (sys.mode === "stor" && !isReduced()) {
       const s = buildBigSystem(legs, { budget: sys.budget, price, minTop: sys.minTop, topShare, target: Math.max(BIG_TARGET, sys.minTop), locked });
       lastLegs = s.legs;
       cost = { rows: s.rows, kr: s.cost };
@@ -645,7 +653,9 @@ function systemBuilder(a) {
         alla rätt: ${pct(s.hit, 2)} enligt modellen, ${pct(s.marketHit, 2)} enligt strecket ·
         <span title="Modellens träffchans delat med folkets. Över 1 = systemet träffar oftare än folket tror, alltså högre utdelning när det sitter.">värdeindex <b>${dec(s.valueIndex)}</b></span></p>` + topLine(s, a) + skrallLine(s, legs.length);
     } else {
-      const r = reduceSystem(legs, sys.conds, { budget: sys.budget, price, expand: sys.expand, alpha: alphaFor(a.type), minTop: sys.minTop, topShare, sortBy: isRadTop() ? RAD_TOP_SORT : "w", locked });
+      const r = sys.mode === "stor"
+        ? reduceSystem(legs, {}, { ...bigOpts, expand: STOR_EXPAND, big: true })
+        : reduceSystem(legs, sys.conds, { budget: sys.budget, price, expand: sys.expand, alpha: alphaFor(a.type), minTop: sys.minTop, topShare, sortBy: isRadTop() ? RAD_TOP_SORT : "w", locked });
       lastRows = r.rows;
       lastLegs = r.base.legs;
       cost = { rows: r.count, kr: r.cost };
@@ -656,7 +666,7 @@ function systemBuilder(a) {
     }
     const lockedRows = Object.values(locked).reduce((x, l) => x * l.length, 1);
     if (lockedRows * price > sys.budget) body = `<p class="hs-msg is-error hs-egna-over" role="status">Dina egna val ger ${lockedRows.toLocaleString("sv-SE")} rader (${kr(lockedRows * price)}) redan innan systemet fyller i resten – mer än budgeten. Ta bort hästar eller höj budgeten.</p>` + body;
-    body += atgBlock(a);
+    body = playLine(a, cost, price) + body + atgBlock(a);
   } catch (e) {
     body = `<p class="hs-msg is-error">${esc(e.message)}</p>`;
   }
@@ -680,20 +690,26 @@ function systemBuilder(a) {
       <button type="button" class="ds-toggle" data-mode="reducerat" aria-pressed="${sys.mode === "reducerat" && !isSkrall3() && !isRadTop()}">Reducerat system</button>
       <button type="button" class="ds-toggle" data-mode="skrall3" aria-pressed="${isSkrall3()}" title="Reducerat system, utgång 16 × budget, minst 3 hästar under 10 % streck på varje rad. Bakkört 2023–2026: +56 % på 1 000 kr men det bygger på ett fåtal storvinster – spela 1 000 kr eller mer, under 500 kr blir det för få rader">Skrällsystem</button>
       <button type="button" class="ds-toggle" data-mode="rad50k" aria-pressed="${isRadTop()}" title="Reducerat system, utgång 16 × budget, varje rad ska kunna ge minst ${kr(RAD_TOP)} vid alla rätt. Bakkört 365 omgångar V85/V75 2022–2026: 2 000 kr +129 %, 8 vinster över 50 000 kr, plus även utan de 3 största (+39 %), men 2024 −81 %. Spela ${kr(RAD_TOP_MIN_BUDGET)} eller mer">50 000-system</button>
-      ${sys.mode === "stor" ? "" : `<label title="Hur mycket spelvärdet väger mot ren vinstchans när hästar väljs">Värdefokus <select class="ds-select" id="hs-focus">${[["standard", "Standard"], ["traff", "Träff"], ["lag", "Låg"], ["normal", "Normal"], ["hog", "Hög"]].map(([k, t]) => `<option value="${k}" ${sys.focus === k ? "selected" : ""}>${t}</option>`).join("")}</select></label>`}
+      ${!usesFocus() ? "" : `<label title="Hur mycket spelvärdet väger mot ren vinstchans när hästar väljs">Värdefokus <select class="ds-select" id="hs-focus">${[["standard", "Standard"], ["traff", "Träff"], ["lag", "Låg"], ["normal", "Normal"], ["hog", "Hög"]].map(([k, t]) => `<option value="${k}" ${sys.focus === k ? "selected" : ""}>${t}</option>`).join("")}</select></label>`}
       ${hasIb ? `<label title="Blanda in Interbet-modellens 9-faktorsanalys i sannolikheterna. 0 % = bara din modell, 100 % = bara Interbet.">Interbet-vikt <select class="ds-select" id="hs-ibweight">${[0,25,50,75,100].map((v) => `<option value="${v}" ${sys.ibWeight === v ? "selected" : ""}>${v} %${v === 0 ? " (din modell)" : v === 100 ? " (Interbet)" : ""}</option>`).join("")}</select></label>` : ""}
+    </div>
+    <div class="hs-mode" role="group" aria-label="Spela som">
+      <span>Spela som</span>
+      <button type="button" class="ds-toggle" data-form="rakt" aria-pressed="${!isReduced()}" title="Alla hästar i systemet spelas mot varandra. Går att fylla i för hand.">Rakt</button>
+      <button type="button" class="ds-toggle" data-form="reducerat" aria-pressed="${isReduced()}" title="Fler hästar, men bara de bästa raderna spelas. Lämnas in med ATG-filen.">Reducerat</button>
     </div>
     <div class="hs-mode" role="group" aria-label="Högsta rad">
       <label title="Systemets mest ospelade rad ska kunna ge minst så här mycket vid alla rätt. 50 000 kr gäller alltid.">Högsta rad minst <select class="ds-select" id="hs-top">${TOP_LEVELS.map((x) => `<option value="${x}" ${sys.minTop === x ? "selected" : ""}>${x.toLocaleString("sv-SE")} kr${x === MIN_TOP ? " (alltid)" : ""}</option>`).join("")}</select></label>
     </div>
-    ${isSkrall3() && sys.budget < SKRALL_MIN_BUDGET ? `<p class="hs-msg is-error hs-skrall-budget" role="status">Skrällsystemet under ${kr(SKRALL_MIN_BUDGET)} har gått minus alla bakkörda år (200 kr: −28 %, −50 %, −81 % 2024–2026). Spela ${kr(SKRALL_MIN_BUDGET)} eller mer.</p>` : ""}
-    ${isRadTop() && sys.budget < RAD_TOP_MIN_BUDGET ? `<p class="hs-msg is-error hs-radtop-budget" role="status">50 000-systemet under ${kr(RAD_TOP_MIN_BUDGET)} gick minus i bakkörningen utan de 3 största vinsterna (500 kr −54 %, 1 000 kr −44 %). Spela ${kr(RAD_TOP_MIN_BUDGET)} eller mer.</p>` : ""}
-    ${isRadTop() ? `<p class="hs-kort-inline hs-radtop-text"><b>Kort sagt:</b> varje rad betalar minst ${kr(RAD_TOP)} om den sitter, men systemet träffar sällan – på 2 000 kr 8 gånger på 365 omgångar (ungefär var 45:e omgång). Räkna med många omgångar med små eller inga vinster.</p>` : ""}
-    ${sys.mode === "stor" ? `<p class="hs-kort-inline hs-stor-text"><b>Kort sagt:</b> systemet väljer hästar så att raderna kan ge stora vinster (mål ${kr(BIG_TARGET)} vid alla rätt), inte så att det träffar ofta.
+    ${isReduced() && isSkrall3() && sys.budget < SKRALL_MIN_BUDGET ? `<p class="hs-msg is-error hs-skrall-budget" role="status">Skrällsystemet under ${kr(SKRALL_MIN_BUDGET)} har gått minus alla bakkörda år (200 kr: −28 %, −50 %, −81 % 2024–2026). Spela ${kr(SKRALL_MIN_BUDGET)} eller mer.</p>` : ""}
+    ${isReduced() && isRadTop() && sys.budget < RAD_TOP_MIN_BUDGET ? `<p class="hs-msg is-error hs-radtop-budget" role="status">50 000-systemet under ${kr(RAD_TOP_MIN_BUDGET)} gick minus i bakkörningen utan de 3 största vinsterna (500 kr −54 %, 1 000 kr −44 %). Spela ${kr(RAD_TOP_MIN_BUDGET)} eller mer.</p>` : ""}
+    ${isReduced() && isRadTop() ? `<p class="hs-kort-inline hs-radtop-text"><b>Kort sagt:</b> varje rad betalar minst ${kr(RAD_TOP)} om den sitter, men systemet träffar sällan – på 2 000 kr 8 gånger på 365 omgångar (ungefär var 45:e omgång). Räkna med många omgångar med små eller inga vinster.</p>` : ""}
+    ${formNote()}
+    ${sys.mode === "stor" && !isReduced() ? `<p class="hs-kort-inline hs-stor-text"><b>Kort sagt:</b> systemet väljer hästar så att raderna kan ge stora vinster (mål ${kr(BIG_TARGET)} vid alla rätt), inte så att det träffar ofta.
       Bakkört 488 omgångar 2024–2026 på 1 000 kr: +27 % mot träffsystemets −3 % och dubbelt så många vinster över 50 000 kr (2 mot 1),
-      men vinst i bara ungefär varannan omgång och −47 % om de tre största vinsterna räknas bort. Räkna med många omgångar utan vinst.</p>` : `<p class="hs-lead hs-focus-text">${FOCUS_TEXT[sys.focus]}</p>`}
+      men vinst i bara ungefär varannan omgång och −47 % om de tre största vinsterna räknas bort. Räkna med många omgångar utan vinst.</p>` : usesFocus() ? `<p class="hs-lead hs-focus-text">${FOCUS_TEXT[sys.focus]}</p>` : ""}
     ${
-      sys.mode === "reducerat"
+      sys.mode === "reducerat" && isReduced()
         ? `<div class="hs-conds">
         <label title="Utgångssystemet får kosta så här många gånger budgeten innan villkoren skär ned det">Utgång <select class="ds-select" id="hs-expand">${[2, 4, 8, 16].map((x) => `<option value="${x}" ${sys.expand === x ? "selected" : ""}>${x} × budget</option>`).join("")}</select></label>
         ${num("minA", "Min A", "Minst så många A-hästar per rad")}${num("maxA", "Max A", "Högst så många A-hästar per rad")}
@@ -713,7 +729,7 @@ function systemBuilder(a) {
 // Filen laddas upp på atg.se/spel/reducerat → "Välj fil"; ATG visar belopp och antal kuponger innan man spelar.
 const FILE_PAGE = "https://www.atg.se/spel/reducerat";
 function atgCoupons() {
-  if (sys.mode === "reducerat") return lastRows?.length ? compressRows(lastRows) : null;
+  if (lastRows) return lastRows?.length ? compressRows(lastRows) : null;
   return lastLegs ? [lastLegs.map((l) => [...l.horses].sort((x, y) => x - y))] : null;
 }
 function atgBlock(a) {
@@ -739,12 +755,12 @@ function atgBlock(a) {
     <div class="hs-atg-actions">
       ${file}
       <a class="ds-btn ds-btn--secondary ds-btn--sm" href="${esc(atgGameUrl(a.id))}" target="_blank" rel="noopener">Öppna omgången på ATG</a>
-      <button type="button" class="ds-btn ds-btn--secondary ds-btn--sm" data-act="copy-coupon">Kopiera kupongen</button>
+      ${lastRows ? "" : `<button type="button" class="ds-btn ds-btn--secondary ds-btn--sm" data-act="copy-coupon">Kopiera kupongen</button>`}
     </div>
     <details class="hs-atg-manual"><summary>Fylla i för hand i stället</summary>
       <pre class="hs-coupon">${esc(couponText(lastLegs))}</pre>
-      <p class="hs-lead">${sys.mode === "reducerat"
-        ? "Det här är utgångssystemet – för hand blir det ett rakt system och dyrare. Det reducerade systemet går bara att lämna in med filen."
+      <p class="hs-lead">${lastRows
+        ? `Det här är alla hästar i utgångssystemet. Fyller du i dem för hand kostar det ${kr(handCost(price))}. Det reducerade systemet går bara att lämna in med filen.`
         : "Öppna omgången och klicka i numren avdelning för avdelning. Radantal och pris hos ATG ska stämma med systemet här."}</p>
     </details>
   </div>`;
@@ -754,6 +770,30 @@ function atgBlock(a) {
 const isSkrall3 = () => sys.mode === "reducerat" && sys.expand === 16 && String(sys.conds.minSkrall) === "3" && !sys.conds.minRowTop;
 /** Är 50 000-systemets förval inställt (reducerat, utgång 16 ×, varje rad minst RAD_TOP kr)? */
 const isRadTop = () => sys.mode === "reducerat" && sys.expand === 16 && String(sys.conds.minRowTop) === String(RAD_TOP) && !sys.conds.minSkrall;
+
+/** Spelas systemet reducerat? Storvinst/Träff är raka och övriga reducerade tills man väljer annat under "Spela som". */
+const isReduced = () => (sys.mode === "stor" ? sys.form === "reducerat" : sys.mode === "reducerat" && !(sys.form === "rakt" && (isSkrall3() || isRadTop())));
+/** Värdefokus styr bara träffsystemet och de reducerade system som bygger på det. */
+const usesFocus = () => sys.mode === "rakt" || (sys.mode === "reducerat" && isReduced());
+const STOR_EXPAND = 4; // storvinstsystemet reducerat: utgångssystemet får kosta 4 × budget
+/** Förklaring när man valt ett annat sätt att spela än systemtypens eget (de varianterna är inte bakkörda). */
+function formNote() {
+  if (sys.form === "reducerat" && sys.mode === "stor") return `<p class="hs-lead hs-form-note">Storvinstsystemet med fler hästar (utgång ${STOR_EXPAND} × budget). Raderna med bäst chans på en stor vinst spelas. Varianten är inte bakkörd.</p>`;
+  if (isReduced() || sys.mode !== "reducerat") return "";
+  return `<p class="hs-lead hs-form-note">${isSkrall3() ? "Rakt skrällsystem: hästarna väljs för rader med minst 3 skrällar, men alla rader har inte det" : `Rakt system med mål ${kr(RAD_TOP)} vid alla rätt, men alla rader når inte dit`}. Varianten är inte bakkörd.</p>`;
+}
+/** Priset om alla hästar i tabellen fylls i för hand som ett rakt system. */
+const handCost = (price) => lastLegs.reduce((x, l) => x * l.horses.length, 1) * price;
+
+/** Raden ovanför hästarna: vad systemet kostar och hur det lämnas in. */
+function playLine(a, cost, price) {
+  if (!cost?.rows) return "";
+  const head = `<b>Du spelar ${cost.rows.toLocaleString("sv-SE")} rader för ${kr(cost.kr)}.</b>`;
+  if (!lastRows) return `<p class="hs-kort-inline hs-play-line">${head} Alla hästar nedan spelas mot varandra. Du kan fylla i dem för hand.</p>`;
+  return `<p class="hs-kort-inline hs-play-line">${head} Bara de bästa raderna av hästarna nedan spelas. ${ATG_FILE_TYPES[a.type]
+    ? "Lämna in med <b>ATG-filen</b>"
+    : "ATG-fil finns inte för den här spelformen, välj Rakt"} – fyller du i hästarna för hand kostar det ${kr(handCost(price))}.</p>`;
+}
 
 function systemTable(legs, byLeg, locked = {}) {
   return `<div class="hs-sys-legs">${legs
@@ -1203,7 +1243,20 @@ view.addEventListener("click", (ev) => {
     sys.budget = Number(t.dataset.budget);
     return render();
   }
+  if (t.dataset.form) {
+    const preset = isSkrall3() || isRadTop();
+    if (sys.mode === "stor") sys.form = t.dataset.form === "reducerat" ? "reducerat" : "";
+    else if (preset) sys.form = t.dataset.form === "rakt" ? "rakt" : "";
+    else {
+      // Träffsystemet: rakt och reducerat är två lägen. Villkor från Skräll-/50 000-systemet följer inte med.
+      if (sys.mode === "rakt" && t.dataset.form === "reducerat") sys.conds = { ...sys.conds, minSkrall: "", minRowTop: "" };
+      sys.mode = t.dataset.form;
+      sys.form = "";
+    }
+    return render();
+  }
   if (t.dataset.mode) {
+    sys.form = "";
     if (t.dataset.mode === "skrall3") {
       // Förval: reducerat, utgång 16 ×, minst 3 skrällar per rad (se docs/lardomar/anteckningar/V85.md 2026-10-04)
       sys.mode = "reducerat";
