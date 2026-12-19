@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T12:48:55.195Z",
+ "updatedAt": "2026-12-19T15:04:26.835Z",
  "league": "CH",
  "fotmobId": 48,
  "source": "FotMob",
@@ -3971,6 +3971,716 @@
     }
    ]
   },
+  "West Ham": {
+   "fotmobName": "West Ham United",
+   "fotmobId": 8654,
+   "coach": "Scott Parker",
+   "players": [
+    {
+     "id": 1588011,
+     "name": "Mason Terry",
+     "role": "keepers",
+     "position": "GK",
+     "number": null,
+     "age": 22,
+     "born": "2004-09-20",
+     "country": "England",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 967941,
+     "name": "Mads Hermansen",
+     "role": "keepers",
+     "position": "GK",
+     "number": 1,
+     "age": 26,
+     "born": "2000-07-11",
+     "country": "Denmark",
+     "height": 187,
+     "value": 16775464,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 210164,
+     "name": "Alphonse Areola",
+     "role": "keepers",
+     "position": "GK",
+     "number": 23,
+     "age": 33,
+     "born": "1993-02-27",
+     "country": "France",
+     "height": 195,
+     "value": 1812744,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "Doubtful"
+     }
+    },
+    {
+     "id": 1683802,
+     "name": "Finlay Herrick",
+     "role": "keepers",
+     "position": "GK",
+     "number": 49,
+     "age": 20,
+     "born": "2006-01-18",
+     "country": "England",
+     "height": 184,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 734042,
+     "name": "Kyle Walker-Peters",
+     "role": "defenders",
+     "position": "RB",
+     "number": 2,
+     "age": 29,
+     "born": "1997-04-13",
+     "country": "England",
+     "height": 173,
+     "value": 8370734,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "Late December 2026"
+     }
+    },
+    {
+     "id": 865931,
+     "name": "Max Kilman",
+     "role": "defenders",
+     "position": "CB",
+     "number": 3,
+     "age": 29,
+     "born": "1997-05-23",
+     "country": "England",
+     "height": 194,
+     "value": 14734799,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1053838,
+     "name": "Morato",
+     "role": "defenders",
+     "position": "CB,LB",
+     "number": 5,
+     "age": 25,
+     "born": "2001-06-30",
+     "country": "Brazil",
+     "height": 192,
+     "value": 15788940,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 719219,
+     "name": "Konstantinos Mavropanos",
+     "role": "defenders",
+     "position": "CB",
+     "number": 15,
+     "age": 29,
+     "born": "1997-12-11",
+     "country": "Greece",
+     "height": 194,
+     "value": 15456293,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1331249,
+     "name": "Adama Boiro",
+     "role": "defenders",
+     "position": "LB",
+     "number": 18,
+     "age": 24,
+     "born": "2002-06-22",
+     "country": "Spain",
+     "height": 183,
+     "value": 2047952,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1315319,
+     "name": "Oliver Scarles",
+     "role": "defenders",
+     "position": "LB",
+     "number": 30,
+     "age": 21,
+     "born": "2005-12-12",
+     "country": "England",
+     "height": 182,
+     "value": 14680345,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 304455,
+     "name": "Joël Veltman",
+     "role": "defenders",
+     "position": "RB",
+     "number": 34,
+     "age": 34,
+     "born": "1992-01-15",
+     "country": "Netherlands",
+     "height": 184,
+     "value": 787117,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 783505,
+     "name": "Edson Álvarez",
+     "role": "midfielders",
+     "position": "CDM,CM,CB",
+     "number": 4,
+     "age": 29,
+     "born": "1997-10-24",
+     "country": "Mexico",
+     "height": 190,
+     "value": 11330589,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "About 1-2 weeks"
+     }
+    },
+    {
+     "id": 1178443,
+     "name": "Arne Engels",
+     "role": "midfielders",
+     "position": "CM,CDM,CAM,RB",
+     "number": 7,
+     "age": 23,
+     "born": "2003-09-08",
+     "country": "Belgium",
+     "height": 185,
+     "value": 25781102,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1463282,
+     "name": "Divine Mukasa",
+     "role": "midfielders",
+     "position": "CAM,CM",
+     "number": 14,
+     "age": 19,
+     "born": "2007-08-22",
+     "country": "England",
+     "height": 180,
+     "value": 13882055,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1529203,
+     "name": "Mohamadou Kanté",
+     "role": "midfielders",
+     "position": "CM,CAM,CDM,ST,LM",
+     "number": 17,
+     "age": 21,
+     "born": "2005-09-20",
+     "country": "Mali",
+     "height": 178,
+     "value": 9727176,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 523825,
+     "name": "Jarrod Bowen",
+     "role": "midfielders",
+     "position": "RM,RW,ST,CAM",
+     "number": 20,
+     "age": 29,
+     "born": "1996-12-20",
+     "country": "England",
+     "height": 176,
+     "value": 31591443,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "Late December 2026"
+     }
+    },
+    {
+     "id": 1385894,
+     "name": "Soungoutou Magassa",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 27,
+     "age": 23,
+     "born": "2003-10-08",
+     "country": "France",
+     "height": 188,
+     "value": 18108401,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 524437,
+     "name": "Tomás Souček",
+     "role": "midfielders",
+     "position": "CM,CDM,CAM",
+     "number": 28,
+     "age": 31,
+     "born": "1995-02-27",
+     "country": "Czechia",
+     "height": 192,
+     "value": 3929674,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1331666,
+     "name": "Lewis Orford",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 61,
+     "age": 20,
+     "born": "2006-02-18",
+     "country": "England",
+     "height": 189,
+     "value": 2064310,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1529880,
+     "name": "Joshua Ajala",
+     "role": "midfielders",
+     "position": "CAM,ST,LW,LM",
+     "number": 66,
+     "age": 20,
+     "born": "2006-11-13",
+     "country": "England",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 792540,
+     "name": "Joël Piroe",
+     "role": "attackers",
+     "position": "ST,CAM",
+     "number": 9,
+     "age": 27,
+     "born": "1999-08-02",
+     "country": "Suriname",
+     "height": 181,
+     "value": 7527153,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 822237,
+     "name": "Manor Solomon",
+     "role": "attackers",
+     "position": "LW,LM,RW,CAM",
+     "number": 10,
+     "age": 27,
+     "born": "1999-07-24",
+     "country": "Israel",
+     "height": 170,
+     "value": 11315026,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 823658,
+     "name": "Valentín Castellanos",
+     "role": "attackers",
+     "position": "ST",
+     "number": 11,
+     "age": 28,
+     "born": "1998-10-03",
+     "country": "Argentina",
+     "height": 178,
+     "value": 30255258,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1227326,
+     "name": "Pablo",
+     "role": "attackers",
+     "position": "ST,CAM,LW",
+     "number": 19,
+     "age": 22,
+     "born": "2004-01-02",
+     "country": "Brazil",
+     "height": 184,
+     "value": 21366996,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1354086,
+     "name": "Keiber Lamadrid",
+     "role": "attackers",
+     "position": "LW,RM",
+     "number": 21,
+     "age": 23,
+     "born": "2003-11-18",
+     "country": "Venezuela",
+     "height": null,
+     "value": 837848,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "14",
+      "expectedReturn": "Doubtful"
+     }
+    },
+    {
+     "id": 426880,
+     "name": "Maxwel Cornet",
+     "role": "attackers",
+     "position": "RW",
+     "number": 22,
+     "age": 30,
+     "born": "1996-09-27",
+     "country": "Côte d'Ivoire",
+     "height": 179,
+     "value": 655574,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1367620,
+     "name": "Edvin Austbø",
+     "role": "attackers",
+     "position": "LW,LM",
+     "number": 35,
+     "age": 21,
+     "born": "2005-05-01",
+     "country": "Norway",
+     "height": null,
+     "value": 15127799,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "42",
+      "expectedReturn": "Early January 2027"
+     }
+    }
+   ],
+   "fetchedAt": "2026-12-19T12:15:50.875Z",
+   "coachHistory": [
+    {
+     "name": "Nuno Espírito Santo",
+     "firstSeen": "2026-09-28"
+    },
+    {
+     "name": "Scott Parker",
+     "firstSeen": "2026-11-27"
+    }
+   ],
+   "history": {
+    "210164": {
+     "name": "Alphonse Areola",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "304455": {
+     "name": "Joël Veltman",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "426880": {
+     "name": "Maxwel Cornet",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "523825": {
+     "name": "Jarrod Bowen",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "524437": {
+     "name": "Tomás Souček",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "719219": {
+     "name": "Konstantinos Mavropanos",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "734042": {
+     "name": "Kyle Walker-Peters",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "783505": {
+     "name": "Edson Álvarez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "792540": {
+     "name": "Joël Piroe",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "822237": {
+     "name": "Manor Solomon",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "823658": {
+     "name": "Valentín Castellanos",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "865931": {
+     "name": "Max Kilman",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "967941": {
+     "name": "Mads Hermansen",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1053838": {
+     "name": "Morato",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1178443": {
+     "name": "Arne Engels",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1227326": {
+     "name": "Pablo",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1315319": {
+     "name": "Oliver Scarles",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1331249": {
+     "name": "Adama Boiro",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1331666": {
+     "name": "Lewis Orford",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1354086": {
+     "name": "Keiber Lamadrid",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1367620": {
+     "name": "Edvin Austbø",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1385894": {
+     "name": "Soungoutou Magassa",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1463282": {
+     "name": "Divine Mukasa",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1529203": {
+     "name": "Mohamadou Kanté",
+     "firstSeen": "2026-10-20",
+     "lastSeen": "2026-12-19"
+    },
+    "1529880": {
+     "name": "Joshua Ajala",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1588011": {
+     "name": "Mason Terry",
+     "firstSeen": "2026-12-19",
+     "lastSeen": "2026-12-19"
+    },
+    "1624950": {
+     "name": "Ezra Mayers",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-10-05"
+    },
+    "1675640": {
+     "name": "Airidas Golambeckis",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-10-05"
+    },
+    "1683802": {
+     "name": "Finlay Herrick",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    }
+   },
+   "left": [
+    {
+     "id": "1624950",
+     "name": "Ezra Mayers",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-10-05"
+    },
+    {
+     "id": "1675640",
+     "name": "Airidas Golambeckis",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-10-05"
+    }
+   ]
+  },
   "Southampton": {
    "fotmobName": "Southampton",
    "fotmobId": 8466,
@@ -5963,716 +6673,6 @@
     {
      "id": "1480132",
      "name": "Esquerdinha",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-10-05"
-    }
-   ]
-  },
-  "West Ham": {
-   "fotmobName": "West Ham United",
-   "fotmobId": 8654,
-   "coach": "Scott Parker",
-   "players": [
-    {
-     "id": 1588011,
-     "name": "Mason Terry",
-     "role": "keepers",
-     "position": "GK",
-     "number": null,
-     "age": 22,
-     "born": "2004-09-20",
-     "country": "England",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 967941,
-     "name": "Mads Hermansen",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 26,
-     "born": "2000-07-11",
-     "country": "Denmark",
-     "height": 187,
-     "value": 16775464,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 210164,
-     "name": "Alphonse Areola",
-     "role": "keepers",
-     "position": "GK",
-     "number": 23,
-     "age": 33,
-     "born": "1993-02-27",
-     "country": "France",
-     "height": 195,
-     "value": 1812744,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "Doubtful"
-     }
-    },
-    {
-     "id": 1683802,
-     "name": "Finlay Herrick",
-     "role": "keepers",
-     "position": "GK",
-     "number": 49,
-     "age": 20,
-     "born": "2006-01-18",
-     "country": "England",
-     "height": 184,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 734042,
-     "name": "Kyle Walker-Peters",
-     "role": "defenders",
-     "position": "RB",
-     "number": 2,
-     "age": 29,
-     "born": "1997-04-13",
-     "country": "England",
-     "height": 173,
-     "value": 8370734,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "Late December 2026"
-     }
-    },
-    {
-     "id": 865931,
-     "name": "Max Kilman",
-     "role": "defenders",
-     "position": "CB",
-     "number": 3,
-     "age": 29,
-     "born": "1997-05-23",
-     "country": "England",
-     "height": 194,
-     "value": 14734799,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1053838,
-     "name": "Morato",
-     "role": "defenders",
-     "position": "CB,LB",
-     "number": 5,
-     "age": 25,
-     "born": "2001-06-30",
-     "country": "Brazil",
-     "height": 192,
-     "value": 15788940,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 719219,
-     "name": "Konstantinos Mavropanos",
-     "role": "defenders",
-     "position": "CB",
-     "number": 15,
-     "age": 29,
-     "born": "1997-12-11",
-     "country": "Greece",
-     "height": 194,
-     "value": 15456293,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1331249,
-     "name": "Adama Boiro",
-     "role": "defenders",
-     "position": "LB",
-     "number": 18,
-     "age": 24,
-     "born": "2002-06-22",
-     "country": "Spain",
-     "height": 183,
-     "value": 2047952,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1315319,
-     "name": "Oliver Scarles",
-     "role": "defenders",
-     "position": "LB",
-     "number": 30,
-     "age": 21,
-     "born": "2005-12-12",
-     "country": "England",
-     "height": 182,
-     "value": 14680345,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 304455,
-     "name": "Joël Veltman",
-     "role": "defenders",
-     "position": "RB",
-     "number": 34,
-     "age": 34,
-     "born": "1992-01-15",
-     "country": "Netherlands",
-     "height": 184,
-     "value": 787117,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 783505,
-     "name": "Edson Álvarez",
-     "role": "midfielders",
-     "position": "CDM,CM,CB",
-     "number": 4,
-     "age": 29,
-     "born": "1997-10-24",
-     "country": "Mexico",
-     "height": 190,
-     "value": 11330589,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "About 1-2 weeks"
-     }
-    },
-    {
-     "id": 1178443,
-     "name": "Arne Engels",
-     "role": "midfielders",
-     "position": "CM,CDM,CAM,RB",
-     "number": 7,
-     "age": 23,
-     "born": "2003-09-08",
-     "country": "Belgium",
-     "height": 185,
-     "value": 25781102,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1463282,
-     "name": "Divine Mukasa",
-     "role": "midfielders",
-     "position": "CAM,CM",
-     "number": 14,
-     "age": 19,
-     "born": "2007-08-22",
-     "country": "England",
-     "height": 180,
-     "value": 13882055,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1529203,
-     "name": "Mohamadou Kanté",
-     "role": "midfielders",
-     "position": "CM,CAM,CDM,ST,LM",
-     "number": 17,
-     "age": 21,
-     "born": "2005-09-20",
-     "country": "Mali",
-     "height": 178,
-     "value": 9727176,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 523825,
-     "name": "Jarrod Bowen",
-     "role": "midfielders",
-     "position": "RM,RW,ST,CAM",
-     "number": 20,
-     "age": 29,
-     "born": "1996-12-20",
-     "country": "England",
-     "height": 176,
-     "value": 31591443,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "Late December 2026"
-     }
-    },
-    {
-     "id": 1385894,
-     "name": "Soungoutou Magassa",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 27,
-     "age": 23,
-     "born": "2003-10-08",
-     "country": "France",
-     "height": 188,
-     "value": 18108401,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 524437,
-     "name": "Tomás Souček",
-     "role": "midfielders",
-     "position": "CM,CDM,CAM",
-     "number": 28,
-     "age": 31,
-     "born": "1995-02-27",
-     "country": "Czechia",
-     "height": 192,
-     "value": 3929674,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1331666,
-     "name": "Lewis Orford",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 61,
-     "age": 20,
-     "born": "2006-02-18",
-     "country": "England",
-     "height": 189,
-     "value": 2064310,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1529880,
-     "name": "Joshua Ajala",
-     "role": "midfielders",
-     "position": "CAM,ST,LW,LM",
-     "number": 66,
-     "age": 20,
-     "born": "2006-11-13",
-     "country": "England",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 792540,
-     "name": "Joël Piroe",
-     "role": "attackers",
-     "position": "ST,CAM",
-     "number": 9,
-     "age": 27,
-     "born": "1999-08-02",
-     "country": "Suriname",
-     "height": 181,
-     "value": 7527153,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 822237,
-     "name": "Manor Solomon",
-     "role": "attackers",
-     "position": "LW,LM,RW,CAM",
-     "number": 10,
-     "age": 27,
-     "born": "1999-07-24",
-     "country": "Israel",
-     "height": 170,
-     "value": 11315026,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 823658,
-     "name": "Valentín Castellanos",
-     "role": "attackers",
-     "position": "ST",
-     "number": 11,
-     "age": 28,
-     "born": "1998-10-03",
-     "country": "Argentina",
-     "height": 178,
-     "value": 30255258,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1227326,
-     "name": "Pablo",
-     "role": "attackers",
-     "position": "ST,CAM,LW",
-     "number": 19,
-     "age": 22,
-     "born": "2004-01-02",
-     "country": "Brazil",
-     "height": 184,
-     "value": 21366996,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1354086,
-     "name": "Keiber Lamadrid",
-     "role": "attackers",
-     "position": "LW,RM",
-     "number": 21,
-     "age": 23,
-     "born": "2003-11-18",
-     "country": "Venezuela",
-     "height": null,
-     "value": 837848,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "14",
-      "expectedReturn": "Doubtful"
-     }
-    },
-    {
-     "id": 426880,
-     "name": "Maxwel Cornet",
-     "role": "attackers",
-     "position": "RW",
-     "number": 22,
-     "age": 30,
-     "born": "1996-09-27",
-     "country": "Côte d'Ivoire",
-     "height": 179,
-     "value": 655574,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1367620,
-     "name": "Edvin Austbø",
-     "role": "attackers",
-     "position": "LW,LM",
-     "number": 35,
-     "age": 21,
-     "born": "2005-05-01",
-     "country": "Norway",
-     "height": null,
-     "value": 15127799,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "42",
-      "expectedReturn": "Early January 2027"
-     }
-    }
-   ],
-   "fetchedAt": "2026-12-19T12:15:50.875Z",
-   "coachHistory": [
-    {
-     "name": "Nuno Espírito Santo",
-     "firstSeen": "2026-09-28"
-    },
-    {
-     "name": "Scott Parker",
-     "firstSeen": "2026-11-27"
-    }
-   ],
-   "history": {
-    "210164": {
-     "name": "Alphonse Areola",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "304455": {
-     "name": "Joël Veltman",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "426880": {
-     "name": "Maxwel Cornet",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "523825": {
-     "name": "Jarrod Bowen",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "524437": {
-     "name": "Tomás Souček",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "719219": {
-     "name": "Konstantinos Mavropanos",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "734042": {
-     "name": "Kyle Walker-Peters",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "783505": {
-     "name": "Edson Álvarez",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "792540": {
-     "name": "Joël Piroe",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "822237": {
-     "name": "Manor Solomon",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "823658": {
-     "name": "Valentín Castellanos",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "865931": {
-     "name": "Max Kilman",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "967941": {
-     "name": "Mads Hermansen",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1053838": {
-     "name": "Morato",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1178443": {
-     "name": "Arne Engels",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1227326": {
-     "name": "Pablo",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1315319": {
-     "name": "Oliver Scarles",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1331249": {
-     "name": "Adama Boiro",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1331666": {
-     "name": "Lewis Orford",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1354086": {
-     "name": "Keiber Lamadrid",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1367620": {
-     "name": "Edvin Austbø",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1385894": {
-     "name": "Soungoutou Magassa",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1463282": {
-     "name": "Divine Mukasa",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1529203": {
-     "name": "Mohamadou Kanté",
-     "firstSeen": "2026-10-20",
-     "lastSeen": "2026-12-19"
-    },
-    "1529880": {
-     "name": "Joshua Ajala",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1588011": {
-     "name": "Mason Terry",
-     "firstSeen": "2026-12-19",
-     "lastSeen": "2026-12-19"
-    },
-    "1624950": {
-     "name": "Ezra Mayers",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-10-05"
-    },
-    "1675640": {
-     "name": "Airidas Golambeckis",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-10-05"
-    },
-    "1683802": {
-     "name": "Finlay Herrick",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    }
-   },
-   "left": [
-    {
-     "id": "1624950",
-     "name": "Ezra Mayers",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-10-05"
-    },
-    {
-     "id": "1675640",
-     "name": "Airidas Golambeckis",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-10-05"
     }
@@ -13355,6 +13355,804 @@
     }
    ]
   },
+  "Watford": {
+   "fotmobName": "Watford",
+   "fotmobId": 9817,
+   "coach": "Edward Iordănescu",
+   "players": [
+    {
+     "id": 793041,
+     "name": "Federico Ravaglia",
+     "role": "keepers",
+     "position": "GK",
+     "number": 1,
+     "age": 27,
+     "born": "1999-11-11",
+     "country": "Italy",
+     "height": 196,
+     "value": 4487625,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 256599,
+     "name": "Sam Walker",
+     "role": "keepers",
+     "position": "GK",
+     "number": 24,
+     "age": 35,
+     "born": "1991-10-02",
+     "country": "England",
+     "height": 196,
+     "value": 325417,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 203964,
+     "name": "Daniel Bachmann",
+     "role": "keepers",
+     "position": "GK",
+     "number": 26,
+     "age": 32,
+     "born": "1994-07-09",
+     "country": "Austria",
+     "height": 191,
+     "value": 587880,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "unknown injury",
+      "source": "Transfermarkt"
+     }
+    },
+    {
+     "id": 982624,
+     "name": "Jeremy Ngakia",
+     "role": "defenders",
+     "position": "RB",
+     "number": 2,
+     "age": 26,
+     "born": "2000-09-07",
+     "country": "Congo DR",
+     "height": 183,
+     "value": 1991345,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1282000,
+     "name": "Soumaïla Coulibaly",
+     "role": "defenders",
+     "position": "CB",
+     "number": 3,
+     "age": 23,
+     "born": "2003-10-14",
+     "country": "France",
+     "height": 191,
+     "value": 7184572,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "Early January 2027"
+     }
+    },
+    {
+     "id": 1235431,
+     "name": "Kévin Keben",
+     "role": "defenders",
+     "position": "CB,RB,LB",
+     "number": 4,
+     "age": 22,
+     "born": "2004-01-26",
+     "country": "Cameroon",
+     "height": 187,
+     "value": 3935348,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 968936,
+     "name": "Matthew Pollock",
+     "role": "defenders",
+     "position": "CB",
+     "number": 6,
+     "age": 25,
+     "born": "2001-09-28",
+     "country": "England",
+     "height": 190,
+     "value": 1765349,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 837061,
+     "name": "Krépin Diatta",
+     "role": "defenders",
+     "position": "RB,RWB,RM",
+     "number": 15,
+     "age": 27,
+     "born": "1999-02-25",
+     "country": "Senegal",
+     "height": 175,
+     "value": 2370537,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "About 1-2 weeks"
+     }
+    },
+    {
+     "id": 759563,
+     "name": "Marc Bola",
+     "role": "defenders",
+     "position": "LB,LWB",
+     "number": 16,
+     "age": 29,
+     "born": "1997-12-09",
+     "country": "England",
+     "height": 185,
+     "value": 1146042,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "30",
+      "expectedReturn": "Early February 2027"
+     }
+    },
+    {
+     "id": 1080917,
+     "name": "Omar Traoré",
+     "role": "defenders",
+     "position": "RB,RWB",
+     "number": 23,
+     "age": 28,
+     "born": "1998-02-04",
+     "country": "Germany",
+     "height": 187,
+     "value": 1449562,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1712223,
+     "name": "Branimir Mlačić",
+     "role": "defenders",
+     "position": "CB",
+     "number": 29,
+     "age": 19,
+     "born": "2007-03-12",
+     "country": "Croatia",
+     "height": 192,
+     "value": 8089068,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 982633,
+     "name": "Jordan Zemura",
+     "role": "defenders",
+     "position": "LB,LWB,LM",
+     "number": 33,
+     "age": 27,
+     "born": "1999-11-14",
+     "country": "Zimbabwe",
+     "height": 173,
+     "value": 2200673,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "42",
+      "expectedReturn": "Early January 2027"
+     }
+    },
+    {
+     "id": 1426418,
+     "name": "Travis Akomeah",
+     "role": "defenders",
+     "position": "CB",
+     "number": 51,
+     "age": 20,
+     "born": "2006-01-06",
+     "country": "England",
+     "height": null,
+     "value": 304760,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1473639,
+     "name": "James Andrew Clarridge",
+     "role": "defenders",
+     "position": "CB",
+     "number": 53,
+     "age": 22,
+     "born": "2004-05-08",
+     "country": "England",
+     "height": null,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1076138,
+     "name": "Hector Kyprianou",
+     "role": "midfielders",
+     "position": "CDM,CM,CB",
+     "number": 5,
+     "age": 25,
+     "born": "2001-05-27",
+     "country": "Cyprus",
+     "height": 189,
+     "value": 1342969,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1212866,
+     "name": "Edoardo Bove",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 8,
+     "age": 24,
+     "born": "2002-05-16",
+     "country": "Italy",
+     "height": 179,
+     "value": 4227320,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1308892,
+     "name": "Iker Bravo",
+     "role": "midfielders",
+     "position": "CAM,CM,ST,LW",
+     "number": 17,
+     "age": 21,
+     "born": "2005-01-13",
+     "country": "Spain",
+     "height": 182,
+     "value": 5807598,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 874621,
+     "name": "Martín Payero",
+     "role": "midfielders",
+     "position": "CM,CAM",
+     "number": 22,
+     "age": 28,
+     "born": "1998-09-11",
+     "country": "Argentina",
+     "height": 183,
+     "value": 3732028,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 909803,
+     "name": "Edo Kayembe",
+     "role": "midfielders",
+     "position": "CM,CDM,ST,CAM,LB",
+     "number": 39,
+     "age": 28,
+     "born": "1998-06-03",
+     "country": "Congo DR",
+     "height": 183,
+     "value": 1853579,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1579894,
+     "name": "Othmane Maamma",
+     "role": "attackers",
+     "position": "LW,RW,LM,RM",
+     "number": 7,
+     "age": 21,
+     "born": "2005-10-06",
+     "country": "Morocco",
+     "height": 182,
+     "value": 13269748,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "45",
+      "expectedReturn": "About 1-2 weeks"
+     }
+    },
+    {
+     "id": 1381571,
+     "name": "Luca Kjerrumgaard",
+     "role": "attackers",
+     "position": "ST",
+     "number": 9,
+     "age": 23,
+     "born": "2003-02-09",
+     "country": "Denmark",
+     "height": 190,
+     "value": 10147812,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 866517,
+     "name": "Myron Boadu",
+     "role": "attackers",
+     "position": "ST",
+     "number": 10,
+     "age": 25,
+     "born": "2001-01-14",
+     "country": "Netherlands",
+     "height": 183,
+     "value": 2405780,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1394402,
+     "name": "Rocco Vata",
+     "role": "attackers",
+     "position": "LW",
+     "number": 11,
+     "age": 21,
+     "born": "2005-04-18",
+     "country": "Republic of Ireland",
+     "height": 178,
+     "value": 2282880,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1097753,
+     "name": "Kwadwo Baah",
+     "role": "attackers",
+     "position": "RW",
+     "number": 14,
+     "age": 23,
+     "born": "2003-01-27",
+     "country": "Germany",
+     "height": 183,
+     "value": 2287279,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Hamstring injury",
+      "source": "Transfermarkt"
+     }
+    },
+    {
+     "id": 158545,
+     "name": "Michail Antonio",
+     "role": "attackers",
+     "position": "ST",
+     "number": 18,
+     "age": 36,
+     "born": "1990-03-28",
+     "country": "Jamaica",
+     "height": 180,
+     "value": 340472,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1579845,
+     "name": "Mamadou Doumbia",
+     "role": "attackers",
+     "position": "ST,CAM",
+     "number": 20,
+     "age": 20,
+     "born": "2006-02-18",
+     "country": "Mali",
+     "height": 192,
+     "value": 6545495,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1609716,
+     "name": "Amin Nabizada",
+     "role": "attackers",
+     "position": "RW,LW",
+     "number": 21,
+     "age": 19,
+     "born": "2007-06-21",
+     "country": "Afghanistan",
+     "height": 173,
+     "value": 1012320,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1365254,
+     "name": "Jack Grieves",
+     "role": "attackers",
+     "position": "CM",
+     "number": 43,
+     "age": 22,
+     "born": "2004-12-05",
+     "country": "England",
+     "height": 176,
+     "value": 393039,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 759580,
+     "name": "Stephy Mavididi",
+     "role": "attackers",
+     "position": "LW",
+     "number": 45,
+     "age": 28,
+     "born": "1998-05-31",
+     "country": "England",
+     "height": 182,
+     "value": 3620284,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    }
+   ],
+   "fetchedAt": "2026-12-19T12:15:50.875Z",
+   "coachHistory": [
+    {
+     "name": "Alessio Dionisi",
+     "firstSeen": "2026-09-28"
+    },
+    {
+     "name": "Edward Iordănescu",
+     "firstSeen": "2026-12-04"
+    }
+   ],
+   "history": {
+    "158545": {
+     "name": "Michail Antonio",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "203964": {
+     "name": "Daniel Bachmann",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "256599": {
+     "name": "Sam Walker",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "759563": {
+     "name": "Marc Bola",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "759580": {
+     "name": "Stephy Mavididi",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "793041": {
+     "name": "Federico Ravaglia",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "837061": {
+     "name": "Krépin Diatta",
+     "firstSeen": "2026-10-20",
+     "lastSeen": "2026-12-19"
+    },
+    "866517": {
+     "name": "Myron Boadu",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "874621": {
+     "name": "Martín Payero",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "909803": {
+     "name": "Edo Kayembe",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "968936": {
+     "name": "Matthew Pollock",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "982624": {
+     "name": "Jeremy Ngakia",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "982633": {
+     "name": "Jordan Zemura",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1076138": {
+     "name": "Hector Kyprianou",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1080917": {
+     "name": "Omar Traoré",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1097753": {
+     "name": "Kwadwo Baah",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1212866": {
+     "name": "Edoardo Bove",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1235431": {
+     "name": "Kévin Keben",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1282000": {
+     "name": "Soumaïla Coulibaly",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1308892": {
+     "name": "Iker Bravo",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1365254": {
+     "name": "Jack Grieves",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1381571": {
+     "name": "Luca Kjerrumgaard",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1394402": {
+     "name": "Rocco Vata",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1426418": {
+     "name": "Travis Akomeah",
+     "firstSeen": "2026-11-01",
+     "lastSeen": "2026-12-19"
+    },
+    "1473639": {
+     "name": "James Andrew Clarridge",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1579845": {
+     "name": "Mamadou Doumbia",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1579894": {
+     "name": "Othmane Maamma",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1609716": {
+     "name": "Amin Nabizada",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1623790": {
+     "name": "Albert Eames",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-10-05"
+    },
+    "1642044": {
+     "name": "Leo Ramirez-Espain",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-09-29"
+    },
+    "1678726": {
+     "name": "Joshua Mullins",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1682322": {
+     "name": "Nikoloz Chikovani",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-10-05"
+    },
+    "1712223": {
+     "name": "Branimir Mlačić",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "2130967": {
+     "name": "Gabriel Ortelli",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-10-05"
+    }
+   },
+   "left": [
+    {
+     "id": "1623790",
+     "name": "Albert Eames",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-10-05"
+    },
+    {
+     "id": "1642044",
+     "name": "Leo Ramirez-Espain",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "1678726",
+     "name": "Joshua Mullins",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1682322",
+     "name": "Nikoloz Chikovani",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-10-05"
+    },
+    {
+     "id": "2130967",
+     "name": "Gabriel Ortelli",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-10-05"
+    }
+   ]
+  },
   "Bristol City": {
    "fotmobName": "Bristol City",
    "fotmobId": 8427,
@@ -14823,804 +15621,6 @@
      "name": "Sam Kane",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-09-29"
-    }
-   ]
-  },
-  "Watford": {
-   "fotmobName": "Watford",
-   "fotmobId": 9817,
-   "coach": "Edward Iordănescu",
-   "players": [
-    {
-     "id": 793041,
-     "name": "Federico Ravaglia",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 27,
-     "born": "1999-11-11",
-     "country": "Italy",
-     "height": 196,
-     "value": 4487625,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 256599,
-     "name": "Sam Walker",
-     "role": "keepers",
-     "position": "GK",
-     "number": 24,
-     "age": 35,
-     "born": "1991-10-02",
-     "country": "England",
-     "height": 196,
-     "value": 325417,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 203964,
-     "name": "Daniel Bachmann",
-     "role": "keepers",
-     "position": "GK",
-     "number": 26,
-     "age": 32,
-     "born": "1994-07-09",
-     "country": "Austria",
-     "height": 191,
-     "value": 587880,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
-    },
-    {
-     "id": 982624,
-     "name": "Jeremy Ngakia",
-     "role": "defenders",
-     "position": "RB",
-     "number": 2,
-     "age": 26,
-     "born": "2000-09-07",
-     "country": "Congo DR",
-     "height": 183,
-     "value": 1991345,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1282000,
-     "name": "Soumaïla Coulibaly",
-     "role": "defenders",
-     "position": "CB",
-     "number": 3,
-     "age": 23,
-     "born": "2003-10-14",
-     "country": "France",
-     "height": 191,
-     "value": 7184572,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "Early January 2027"
-     }
-    },
-    {
-     "id": 1235431,
-     "name": "Kévin Keben",
-     "role": "defenders",
-     "position": "CB,RB,LB",
-     "number": 4,
-     "age": 22,
-     "born": "2004-01-26",
-     "country": "Cameroon",
-     "height": 187,
-     "value": 3935348,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 968936,
-     "name": "Matthew Pollock",
-     "role": "defenders",
-     "position": "CB",
-     "number": 6,
-     "age": 25,
-     "born": "2001-09-28",
-     "country": "England",
-     "height": 190,
-     "value": 1765349,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 837061,
-     "name": "Krépin Diatta",
-     "role": "defenders",
-     "position": "RB,RWB,RM",
-     "number": 15,
-     "age": 27,
-     "born": "1999-02-25",
-     "country": "Senegal",
-     "height": 175,
-     "value": 2370537,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "87",
-      "expectedReturn": "About 1-2 weeks"
-     }
-    },
-    {
-     "id": 759563,
-     "name": "Marc Bola",
-     "role": "defenders",
-     "position": "LB,LWB",
-     "number": 16,
-     "age": 29,
-     "born": "1997-12-09",
-     "country": "England",
-     "height": 185,
-     "value": 1146042,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "30",
-      "expectedReturn": "Early February 2027"
-     }
-    },
-    {
-     "id": 1080917,
-     "name": "Omar Traoré",
-     "role": "defenders",
-     "position": "RB,RWB",
-     "number": 23,
-     "age": 28,
-     "born": "1998-02-04",
-     "country": "Germany",
-     "height": 187,
-     "value": 1449562,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1712223,
-     "name": "Branimir Mlačić",
-     "role": "defenders",
-     "position": "CB",
-     "number": 29,
-     "age": 19,
-     "born": "2007-03-12",
-     "country": "Croatia",
-     "height": 192,
-     "value": 8089068,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 982633,
-     "name": "Jordan Zemura",
-     "role": "defenders",
-     "position": "LB,LWB,LM",
-     "number": 33,
-     "age": 27,
-     "born": "1999-11-14",
-     "country": "Zimbabwe",
-     "height": 173,
-     "value": 2200673,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "42",
-      "expectedReturn": "Early January 2027"
-     }
-    },
-    {
-     "id": 1426418,
-     "name": "Travis Akomeah",
-     "role": "defenders",
-     "position": "CB",
-     "number": 51,
-     "age": 20,
-     "born": "2006-01-06",
-     "country": "England",
-     "height": null,
-     "value": 304760,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1473639,
-     "name": "James Andrew Clarridge",
-     "role": "defenders",
-     "position": "CB",
-     "number": 53,
-     "age": 22,
-     "born": "2004-05-08",
-     "country": "England",
-     "height": null,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1076138,
-     "name": "Hector Kyprianou",
-     "role": "midfielders",
-     "position": "CDM,CM,CB",
-     "number": 5,
-     "age": 25,
-     "born": "2001-05-27",
-     "country": "Cyprus",
-     "height": 189,
-     "value": 1342969,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1212866,
-     "name": "Edoardo Bove",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 8,
-     "age": 24,
-     "born": "2002-05-16",
-     "country": "Italy",
-     "height": 179,
-     "value": 4227320,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1308892,
-     "name": "Iker Bravo",
-     "role": "midfielders",
-     "position": "CAM,CM,ST,LW",
-     "number": 17,
-     "age": 21,
-     "born": "2005-01-13",
-     "country": "Spain",
-     "height": 182,
-     "value": 5807598,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 874621,
-     "name": "Martín Payero",
-     "role": "midfielders",
-     "position": "CM,CAM",
-     "number": 22,
-     "age": 28,
-     "born": "1998-09-11",
-     "country": "Argentina",
-     "height": 183,
-     "value": 3732028,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 909803,
-     "name": "Edo Kayembe",
-     "role": "midfielders",
-     "position": "CM,CDM,ST,CAM,LB",
-     "number": 39,
-     "age": 28,
-     "born": "1998-06-03",
-     "country": "Congo DR",
-     "height": 183,
-     "value": 1853579,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1579894,
-     "name": "Othmane Maamma",
-     "role": "attackers",
-     "position": "LW,RW,LM,RM",
-     "number": 7,
-     "age": 21,
-     "born": "2005-10-06",
-     "country": "Morocco",
-     "height": 182,
-     "value": 13269748,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "45",
-      "expectedReturn": "About 1-2 weeks"
-     }
-    },
-    {
-     "id": 1381571,
-     "name": "Luca Kjerrumgaard",
-     "role": "attackers",
-     "position": "ST",
-     "number": 9,
-     "age": 23,
-     "born": "2003-02-09",
-     "country": "Denmark",
-     "height": 190,
-     "value": 10147812,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 866517,
-     "name": "Myron Boadu",
-     "role": "attackers",
-     "position": "ST",
-     "number": 10,
-     "age": 25,
-     "born": "2001-01-14",
-     "country": "Netherlands",
-     "height": 183,
-     "value": 2405780,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1394402,
-     "name": "Rocco Vata",
-     "role": "attackers",
-     "position": "LW",
-     "number": 11,
-     "age": 21,
-     "born": "2005-04-18",
-     "country": "Republic of Ireland",
-     "height": 178,
-     "value": 2282880,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1097753,
-     "name": "Kwadwo Baah",
-     "role": "attackers",
-     "position": "RW",
-     "number": 14,
-     "age": 23,
-     "born": "2003-01-27",
-     "country": "Germany",
-     "height": 183,
-     "value": 2287279,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Hamstring injury",
-      "source": "Transfermarkt"
-     }
-    },
-    {
-     "id": 158545,
-     "name": "Michail Antonio",
-     "role": "attackers",
-     "position": "ST",
-     "number": 18,
-     "age": 36,
-     "born": "1990-03-28",
-     "country": "Jamaica",
-     "height": 180,
-     "value": 340472,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1579845,
-     "name": "Mamadou Doumbia",
-     "role": "attackers",
-     "position": "ST,CAM",
-     "number": 20,
-     "age": 20,
-     "born": "2006-02-18",
-     "country": "Mali",
-     "height": 192,
-     "value": 6545495,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1609716,
-     "name": "Amin Nabizada",
-     "role": "attackers",
-     "position": "RW,LW",
-     "number": 21,
-     "age": 19,
-     "born": "2007-06-21",
-     "country": "Afghanistan",
-     "height": 173,
-     "value": 1012320,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1365254,
-     "name": "Jack Grieves",
-     "role": "attackers",
-     "position": "CM",
-     "number": 43,
-     "age": 22,
-     "born": "2004-12-05",
-     "country": "England",
-     "height": 176,
-     "value": 393039,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 759580,
-     "name": "Stephy Mavididi",
-     "role": "attackers",
-     "position": "LW",
-     "number": 45,
-     "age": 28,
-     "born": "1998-05-31",
-     "country": "England",
-     "height": 182,
-     "value": 3620284,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    }
-   ],
-   "fetchedAt": "2026-12-19T12:15:50.875Z",
-   "coachHistory": [
-    {
-     "name": "Alessio Dionisi",
-     "firstSeen": "2026-09-28"
-    },
-    {
-     "name": "Edward Iordănescu",
-     "firstSeen": "2026-12-04"
-    }
-   ],
-   "history": {
-    "158545": {
-     "name": "Michail Antonio",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "203964": {
-     "name": "Daniel Bachmann",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "256599": {
-     "name": "Sam Walker",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "759563": {
-     "name": "Marc Bola",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "759580": {
-     "name": "Stephy Mavididi",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "793041": {
-     "name": "Federico Ravaglia",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "837061": {
-     "name": "Krépin Diatta",
-     "firstSeen": "2026-10-20",
-     "lastSeen": "2026-12-19"
-    },
-    "866517": {
-     "name": "Myron Boadu",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "874621": {
-     "name": "Martín Payero",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "909803": {
-     "name": "Edo Kayembe",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "968936": {
-     "name": "Matthew Pollock",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "982624": {
-     "name": "Jeremy Ngakia",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "982633": {
-     "name": "Jordan Zemura",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1076138": {
-     "name": "Hector Kyprianou",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1080917": {
-     "name": "Omar Traoré",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1097753": {
-     "name": "Kwadwo Baah",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1212866": {
-     "name": "Edoardo Bove",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1235431": {
-     "name": "Kévin Keben",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1282000": {
-     "name": "Soumaïla Coulibaly",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1308892": {
-     "name": "Iker Bravo",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1365254": {
-     "name": "Jack Grieves",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1381571": {
-     "name": "Luca Kjerrumgaard",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1394402": {
-     "name": "Rocco Vata",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1426418": {
-     "name": "Travis Akomeah",
-     "firstSeen": "2026-11-01",
-     "lastSeen": "2026-12-19"
-    },
-    "1473639": {
-     "name": "James Andrew Clarridge",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1579845": {
-     "name": "Mamadou Doumbia",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1579894": {
-     "name": "Othmane Maamma",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1609716": {
-     "name": "Amin Nabizada",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1623790": {
-     "name": "Albert Eames",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-10-05"
-    },
-    "1642044": {
-     "name": "Leo Ramirez-Espain",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-09-29"
-    },
-    "1678726": {
-     "name": "Joshua Mullins",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1682322": {
-     "name": "Nikoloz Chikovani",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-10-05"
-    },
-    "1712223": {
-     "name": "Branimir Mlačić",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "2130967": {
-     "name": "Gabriel Ortelli",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-10-05"
-    }
-   },
-   "left": [
-    {
-     "id": "1623790",
-     "name": "Albert Eames",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-10-05"
-    },
-    {
-     "id": "1642044",
-     "name": "Leo Ramirez-Espain",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-09-29"
-    },
-    {
-     "id": "1678726",
-     "name": "Joshua Mullins",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1682322",
-     "name": "Nikoloz Chikovani",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-10-05"
-    },
-    {
-     "id": "2130967",
-     "name": "Gabriel Ortelli",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-10-05"
     }
    ]
   },

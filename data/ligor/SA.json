@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T12:57:20.248Z",
+ "updatedAt": "2026-12-19T15:04:26.835Z",
  "league": "SA",
  "fotmobId": 55,
  "name": "Serie A",
@@ -203,6 +203,20 @@
   },
   {
    "rank": 15,
+   "team": "Sassuolo",
+   "fotmobName": "Sassuolo",
+   "fotmobId": 7943,
+   "group": null,
+   "played": 16,
+   "won": 3,
+   "drawn": 4,
+   "lost": 9,
+   "goals": "18-33",
+   "gd": -15,
+   "pts": 13
+  },
+  {
+   "rank": 16,
    "team": "Lecce",
    "fotmobName": "Lecce",
    "fotmobId": 9888,
@@ -216,7 +230,7 @@
    "pts": 13
   },
   {
-   "rank": 16,
+   "rank": 17,
    "team": "Fiorentina",
    "fotmobName": "Fiorentina",
    "fotmobId": 8535,
@@ -230,32 +244,18 @@
    "pts": 12
   },
   {
-   "rank": 17,
-   "team": "Sassuolo",
-   "fotmobName": "Sassuolo",
-   "fotmobId": 7943,
-   "group": null,
-   "played": 15,
-   "won": 3,
-   "drawn": 3,
-   "lost": 9,
-   "goals": "18-33",
-   "gd": -15,
-   "pts": 12
-  },
-  {
    "rank": 18,
    "team": "Parma",
    "fotmobName": "Parma",
    "fotmobId": 10167,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 3,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 10,
    "goals": "11-26",
    "gd": -15,
-   "pts": 11
+   "pts": 12
   },
   {
    "rank": 19,
@@ -2943,31 +2943,31 @@
     -6
    ],
    [
-    "Lecce",
+    "Sassuolo",
     15,
+    16,
+    13,
+    -15
+   ],
+   [
+    "Lecce",
+    16,
     16,
     13,
     -18
    ],
    [
     "Fiorentina",
-    16,
+    17,
     15,
     12,
     -11
    ],
    [
-    "Sassuolo",
-    17,
-    15,
-    12,
-    -15
-   ],
-   [
     "Parma",
     18,
-    15,
-    11,
+    16,
+    12,
     -15
    ],
    [

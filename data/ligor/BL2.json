@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T12:48:24.604Z",
+ "updatedAt": "2026-12-19T15:04:26.835Z",
  "league": "BL2",
  "fotmobId": 146,
  "name": "2. Bundesliga",
@@ -11,13 +11,13 @@
    "fotmobName": "Hertha BSC",
    "fotmobId": 8177,
    "group": null,
-   "played": 15,
-   "won": 12,
+   "played": 16,
+   "won": 13,
    "drawn": 3,
    "lost": 0,
-   "goals": "37-13",
-   "gd": 24,
-   "pts": 39
+   "goals": "41-14",
+   "gd": 27,
+   "pts": 42
   },
   {
    "rank": 2,
@@ -39,13 +39,13 @@
    "fotmobName": "Wolfsburg",
    "fotmobId": 8721,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 7,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 3,
-   "goals": "32-20",
+   "goals": "33-21",
    "gd": 12,
-   "pts": 26
+   "pts": 27
   },
   {
    "rank": 4,
@@ -91,48 +91,34 @@
   },
   {
    "rank": 7,
-   "team": "Bielefeld",
-   "fotmobName": "Arminia Bielefeld",
-   "fotmobId": 9912,
-   "group": null,
-   "played": 15,
-   "won": 5,
-   "drawn": 5,
-   "lost": 5,
-   "goals": "21-20",
-   "gd": 1,
-   "pts": 20
-  },
-  {
-   "rank": 8,
    "team": "Dresden",
    "fotmobName": "Dynamo Dresden",
    "fotmobId": 8480,
    "group": null,
-   "played": 15,
-   "won": 5,
+   "played": 16,
+   "won": 6,
    "drawn": 4,
    "lost": 6,
-   "goals": "22-23",
-   "gd": -1,
-   "pts": 19
+   "goals": "26-26",
+   "gd": 0,
+   "pts": 22
+  },
+  {
+   "rank": 8,
+   "team": "Bielefeld",
+   "fotmobName": "Arminia Bielefeld",
+   "fotmobId": 9912,
+   "group": null,
+   "played": 16,
+   "won": 5,
+   "drawn": 6,
+   "lost": 5,
+   "goals": "22-21",
+   "gd": 1,
+   "pts": 21
   },
   {
    "rank": 9,
-   "team": "St Pauli",
-   "fotmobName": "St. Pauli",
-   "fotmobId": 8152,
-   "group": null,
-   "played": 15,
-   "won": 4,
-   "drawn": 7,
-   "lost": 4,
-   "goals": "18-19",
-   "gd": -1,
-   "pts": 19
-  },
-  {
-   "rank": 10,
    "team": "Heidenheim",
    "fotmobName": "FC Heidenheim",
    "fotmobId": 94937,
@@ -142,6 +128,20 @@
    "drawn": 4,
    "lost": 6,
    "goals": "26-30",
+   "gd": -4,
+   "pts": 19
+  },
+  {
+   "rank": 10,
+   "team": "St Pauli",
+   "fotmobName": "St. Pauli",
+   "fotmobId": 8152,
+   "group": null,
+   "played": 16,
+   "won": 4,
+   "drawn": 7,
+   "lost": 5,
+   "goals": "19-23",
    "gd": -4,
    "pts": 19
   },
@@ -249,12 +249,12 @@
    "fotmobName": "Karlsruher SC",
    "fotmobId": 8295,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 3,
    "drawn": 3,
-   "lost": 9,
-   "goals": "17-33",
-   "gd": -16,
+   "lost": 10,
+   "goals": "20-37",
+   "gd": -17,
    "pts": 12
   }
  ],
@@ -2311,9 +2311,9 @@
    [
     "Hertha",
     1,
-    15,
-    39,
-    24
+    16,
+    42,
+    27
    ],
    [
     "Magdeburg",
@@ -2325,8 +2325,8 @@
    [
     "Wolfsburg",
     3,
-    15,
-    26,
+    16,
+    27,
     12
    ],
    [
@@ -2351,30 +2351,30 @@
     2
    ],
    [
-    "Bielefeld",
+    "Dresden",
     7,
-    15,
-    20,
+    16,
+    22,
+    0
+   ],
+   [
+    "Bielefeld",
+    8,
+    16,
+    21,
     1
    ],
    [
-    "Dresden",
-    8,
-    15,
-    19,
-    -1
-   ],
-   [
-    "St Pauli",
+    "Heidenheim",
     9,
     15,
     19,
-    -1
+    -4
    ],
    [
-    "Heidenheim",
+    "St Pauli",
     10,
-    15,
+    16,
     19,
     -4
    ],
@@ -2430,9 +2430,9 @@
    [
     "Karlsruhe",
     18,
-    15,
+    16,
     12,
-    -16
+    -17
    ]
   ]
  }

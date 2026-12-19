@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T12:55:10.940Z",
+ "updatedAt": "2026-12-19T15:04:26.835Z",
  "league": "PL",
  "fotmobId": 47,
  "name": "Premier League",
@@ -67,16 +67,30 @@
    "fotmobName": "Brentford",
    "fotmobId": 9937,
    "group": null,
-   "played": 15,
+   "played": 16,
    "won": 6,
    "drawn": 7,
-   "lost": 2,
-   "goals": "28-13",
-   "gd": 15,
+   "lost": 3,
+   "goals": "29-17",
+   "gd": 12,
    "pts": 25
   },
   {
    "rank": 6,
+   "team": "Newcastle",
+   "fotmobName": "Newcastle United",
+   "fotmobId": 10261,
+   "group": null,
+   "played": 16,
+   "won": 7,
+   "drawn": 4,
+   "lost": 5,
+   "goals": "25-21",
+   "gd": 4,
+   "pts": 25
+  },
+  {
+   "rank": 7,
    "team": "Hull",
    "fotmobName": "Hull City",
    "fotmobId": 8667,
@@ -90,7 +104,7 @@
    "pts": 24
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "Leeds",
    "fotmobName": "Leeds United",
    "fotmobId": 8463,
@@ -104,7 +118,7 @@
    "pts": 24
   },
   {
-   "rank": 8,
+   "rank": 9,
    "team": "Chelsea",
    "fotmobName": "Chelsea",
    "fotmobId": 8455,
@@ -118,7 +132,7 @@
    "pts": 23
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "Aston Villa",
    "fotmobName": "Aston Villa",
    "fotmobId": 10252,
@@ -129,20 +143,6 @@
    "lost": 3,
    "goals": "27-23",
    "gd": 4,
-   "pts": 22
-  },
-  {
-   "rank": 10,
-   "team": "Newcastle",
-   "fotmobName": "Newcastle United",
-   "fotmobId": 10261,
-   "group": null,
-   "played": 15,
-   "won": 6,
-   "drawn": 4,
-   "lost": 5,
-   "goals": "21-20",
-   "gd": 1,
    "pts": 22
   },
   {
@@ -2733,44 +2733,44 @@
    [
     "Brentford",
     5,
-    15,
+    16,
     25,
-    15
+    12
+   ],
+   [
+    "Newcastle",
+    6,
+    16,
+    25,
+    4
    ],
    [
     "Hull",
-    6,
-    15,
-    24,
-    7
-   ],
-   [
-    "Leeds",
     7,
     15,
     24,
     7
    ],
    [
-    "Chelsea",
+    "Leeds",
     8,
+    15,
+    24,
+    7
+   ],
+   [
+    "Chelsea",
+    9,
     15,
     23,
     3
    ],
    [
     "Aston Villa",
-    9,
-    15,
-    22,
-    4
-   ],
-   [
-    "Newcastle",
     10,
     15,
     22,
-    1
+    4
    ],
    [
     "Bournemouth",

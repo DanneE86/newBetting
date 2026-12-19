@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T12:51:07.023Z",
+ "updatedAt": "2026-12-19T15:04:26.835Z",
  "league": "EL1",
  "fotmobId": 108,
  "name": "League One",
@@ -11,13 +11,13 @@
    "fotmobName": "Huddersfield Town",
    "fotmobId": 9796,
    "group": null,
-   "played": 18,
-   "won": 11,
+   "played": 19,
+   "won": 12,
    "drawn": 5,
    "lost": 2,
-   "goals": "33-15",
-   "gd": 18,
-   "pts": 38
+   "goals": "36-17",
+   "gd": 19,
+   "pts": 41
   },
   {
    "rank": 2,
@@ -53,13 +53,13 @@
    "fotmobName": "Luton Town",
    "fotmobId": 8346,
    "group": null,
-   "played": 18,
+   "played": 19,
    "won": 9,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 5,
-   "goals": "34-27",
+   "goals": "35-28",
    "gd": 7,
-   "pts": 31
+   "pts": 32
   },
   {
    "rank": 5,
@@ -137,13 +137,13 @@
    "fotmobName": "Sheffield Wednesday",
    "fotmobId": 10163,
    "group": null,
-   "played": 19,
+   "played": 20,
    "won": 7,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 6,
-   "goals": "29-23",
+   "goals": "30-24",
    "gd": 6,
-   "pts": 27
+   "pts": 28
   },
   {
    "rank": 11,
@@ -333,12 +333,12 @@
    "fotmobName": "Barnsley",
    "fotmobId": 8283,
    "group": null,
-   "played": 19,
+   "played": 20,
    "won": 2,
    "drawn": 6,
-   "lost": 11,
-   "goals": "17-34",
-   "gd": -17,
+   "lost": 12,
+   "goals": "19-37",
+   "gd": -18,
    "pts": 12
   }
  ],
@@ -3577,9 +3577,9 @@
    [
     "Huddersfield",
     1,
-    18,
-    38,
-    18
+    19,
+    41,
+    19
    ],
    [
     "Oxford",
@@ -3598,8 +3598,8 @@
    [
     "Luton",
     4,
-    18,
-    31,
+    19,
+    32,
     7
    ],
    [
@@ -3640,8 +3640,8 @@
    [
     "Sheffield Weds",
     10,
-    19,
-    27,
+    20,
+    28,
     6
    ],
    [
@@ -3738,9 +3738,9 @@
    [
     "Barnsley",
     24,
-    19,
+    20,
     12,
-    -17
+    -18
    ]
   ]
  }

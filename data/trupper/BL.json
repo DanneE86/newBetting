@@ -1,9 +1,737 @@
 {
- "updatedAt": "2026-12-19T12:47:50.381Z",
+ "updatedAt": "2026-12-19T15:04:26.835Z",
  "league": "BL",
  "fotmobId": 54,
  "source": "FotMob",
  "teams": {
+  "Leverkusen": {
+   "fotmobName": "Bayer Leverkusen",
+   "fotmobId": 8178,
+   "coach": "Carles Martínez",
+   "players": [
+    {
+     "id": 330643,
+     "name": "Mark Flekken",
+     "role": "keepers",
+     "position": "GK",
+     "number": 1,
+     "age": 33,
+     "born": "1993-06-13",
+     "country": "Netherlands",
+     "height": 195,
+     "value": 3869227,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 278814,
+     "name": "Janis Blaswich",
+     "role": "keepers",
+     "position": "GK",
+     "number": 28,
+     "age": 35,
+     "born": "1991-05-02",
+     "country": "Germany",
+     "height": 193,
+     "value": 298808,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 358675,
+     "name": "Niklas Lomb",
+     "role": "keepers",
+     "position": "GK",
+     "number": 36,
+     "age": 33,
+     "born": "1993-07-28",
+     "country": "Germany",
+     "height": 186,
+     "value": 329647,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 812652,
+     "name": "Facundo Medina",
+     "role": "defenders",
+     "position": "CB,LB",
+     "number": 2,
+     "age": 27,
+     "born": "1999-05-28",
+     "country": "Argentina",
+     "height": 184,
+     "value": 22388708,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 942379,
+     "name": "Miguel Gutiérrez",
+     "role": "defenders",
+     "position": "LB,LWB,RWB",
+     "number": 3,
+     "age": 25,
+     "born": "2001-07-27",
+     "country": "Spain",
+     "height": 180,
+     "value": 25220893,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1107620,
+     "name": "Jarell Quansah",
+     "role": "defenders",
+     "position": "CB,RB",
+     "number": 4,
+     "age": 23,
+     "born": "2003-01-29",
+     "country": "England",
+     "height": 190,
+     "value": 58807197,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1119461,
+     "name": "Loïc Badé",
+     "role": "defenders",
+     "position": "CB",
+     "number": 5,
+     "age": 26,
+     "born": "2000-04-11",
+     "country": "France",
+     "height": 191,
+     "value": 22600487,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 411851,
+     "name": "Robert Andrich",
+     "role": "defenders",
+     "position": "CB,CDM",
+     "number": 8,
+     "age": 32,
+     "born": "1994-09-22",
+     "country": "Germany",
+     "height": 186,
+     "value": 3590156,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "101",
+      "expectedReturn": "Early January 2027"
+     }
+    },
+    {
+     "id": 789914,
+     "name": "Edmond Tapsoba",
+     "role": "defenders",
+     "position": "CB",
+     "number": 12,
+     "age": 27,
+     "born": "1999-02-02",
+     "country": "Burkina Faso",
+     "height": 192,
+     "value": 38494657,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1381853,
+     "name": "Tim Oermann",
+     "role": "defenders",
+     "position": "CB",
+     "number": 15,
+     "age": 23,
+     "born": "2003-10-06",
+     "country": "Germany",
+     "height": 187,
+     "value": 4644272,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1395704,
+     "name": "Guéla Doué",
+     "role": "defenders",
+     "position": "RB,CB",
+     "number": 20,
+     "age": 24,
+     "born": "2002-10-17",
+     "country": "Côte d'Ivoire",
+     "height": 187,
+     "value": 34197303,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1199959,
+     "name": "Equi Fernández",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 6,
+     "age": 24,
+     "born": "2002-07-25",
+     "country": "Argentina",
+     "height": 178,
+     "value": 23347283,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 331542,
+     "name": "Jonas Hofmann",
+     "role": "midfielders",
+     "position": "CAM,RW",
+     "number": 7,
+     "age": 34,
+     "born": "1992-07-14",
+     "country": "Germany",
+     "height": 176,
+     "value": 917677,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1126058,
+     "name": "Malik Tillman",
+     "role": "midfielders",
+     "position": "CAM,CDM,LW",
+     "number": 10,
+     "age": 24,
+     "born": "2002-05-28",
+     "country": "USA",
+     "height": 187,
+     "value": 33514547,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 770136,
+     "name": "Martin Terrier",
+     "role": "midfielders",
+     "position": "CAM,ST",
+     "number": 11,
+     "age": 29,
+     "born": "1997-03-04",
+     "country": "France",
+     "height": 184,
+     "value": 7002863,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Fitness",
+      "source": "Transfermarkt"
+     }
+    },
+    {
+     "id": 359193,
+     "name": "Lucas Vázquez",
+     "role": "midfielders",
+     "position": "RWB,RB,RW",
+     "number": 17,
+     "age": 35,
+     "born": "1991-07-01",
+     "country": "Spain",
+     "height": 173,
+     "value": 920902,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1793217,
+     "name": "Kennet Eichhorn",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 18,
+     "age": 17,
+     "born": "2009-07-27",
+     "country": "Germany",
+     "height": 186,
+     "value": 27993120,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Fitness",
+      "source": "Transfermarkt"
+     }
+    },
+    {
+     "id": 877700,
+     "name": "Nathan Tella",
+     "role": "midfielders",
+     "position": "CAM,RW",
+     "number": 23,
+     "age": 27,
+     "born": "1999-07-05",
+     "country": "Nigeria",
+     "height": 173,
+     "value": 16475574,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 642551,
+     "name": "Aleix García",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 24,
+     "age": 29,
+     "born": "1997-06-28",
+     "country": "Spain",
+     "height": 173,
+     "value": 23977217,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1457626,
+     "name": "Ibrahim Maza",
+     "role": "midfielders",
+     "position": "CAM,LW,CM,RW,ST",
+     "number": 30,
+     "age": 21,
+     "born": "2005-11-24",
+     "country": "Algeria",
+     "height": 180,
+     "value": 60812233,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1793199,
+     "name": "Montrell Culbreath",
+     "role": "midfielders",
+     "position": "RWB,RW",
+     "number": 42,
+     "age": 19,
+     "born": "2007-08-29",
+     "country": "Germany",
+     "height": 172,
+     "value": 20266068,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1367047,
+     "name": "Afonso Moreira",
+     "role": "attackers",
+     "position": "LW,ST,RW",
+     "number": 9,
+     "age": 21,
+     "born": "2005-03-19",
+     "country": "Portugal",
+     "height": 176,
+     "value": 34842254,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 540097,
+     "name": "Patrik Schick",
+     "role": "attackers",
+     "position": "ST",
+     "number": 14,
+     "age": 30,
+     "born": "1996-01-24",
+     "country": "Czechia",
+     "height": 191,
+     "value": 16760365,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 923498,
+     "name": "Moussa Diaby",
+     "role": "attackers",
+     "position": "RW,LW,ST",
+     "number": 19,
+     "age": 27,
+     "born": "1999-07-07",
+     "country": "France",
+     "height": 170,
+     "value": 24928378,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1035208,
+     "name": "Victor Okoh Boniface",
+     "role": "attackers",
+     "position": "ST",
+     "number": 22,
+     "age": 25,
+     "born": "2000-12-23",
+     "country": "Nigeria",
+     "height": 190,
+     "value": 5762312,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Ill",
+      "source": "Transfermarkt"
+     }
+    },
+    {
+     "id": 1393439,
+     "name": "Eliesse Ben Seghir",
+     "role": "attackers",
+     "position": "LW",
+     "number": 29,
+     "age": 21,
+     "born": "2005-02-16",
+     "country": "Morocco",
+     "height": 178,
+     "value": 27327130,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1705081,
+     "name": "Christian Kofane",
+     "role": "attackers",
+     "position": "ST",
+     "number": 35,
+     "age": 20,
+     "born": "2006-07-26",
+     "country": "Cameroon",
+     "height": 189,
+     "value": 47067768,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    }
+   ],
+   "fetchedAt": "2026-12-19T12:15:50.875Z",
+   "coachHistory": [
+    {
+     "name": "Carles Martínez",
+     "firstSeen": "2026-09-28"
+    }
+   ],
+   "history": {
+    "278814": {
+     "name": "Janis Blaswich",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "330643": {
+     "name": "Mark Flekken",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "331542": {
+     "name": "Jonas Hofmann",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "358675": {
+     "name": "Niklas Lomb",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "359193": {
+     "name": "Lucas Vázquez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "411851": {
+     "name": "Robert Andrich",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "540097": {
+     "name": "Patrik Schick",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "642551": {
+     "name": "Aleix García",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "770136": {
+     "name": "Martin Terrier",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "789914": {
+     "name": "Edmond Tapsoba",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "812652": {
+     "name": "Facundo Medina",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "877700": {
+     "name": "Nathan Tella",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "923498": {
+     "name": "Moussa Diaby",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "942379": {
+     "name": "Miguel Gutiérrez",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1035208": {
+     "name": "Victor Okoh Boniface",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1107620": {
+     "name": "Jarell Quansah",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1119461": {
+     "name": "Loïc Badé",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1126058": {
+     "name": "Malik Tillman",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1199959": {
+     "name": "Equi Fernández",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1367047": {
+     "name": "Afonso Moreira",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1381853": {
+     "name": "Tim Oermann",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1393439": {
+     "name": "Eliesse Ben Seghir",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1395704": {
+     "name": "Guéla Doué",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1457626": {
+     "name": "Ibrahim Maza",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1571197": {
+     "name": "Naba Mensah",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-09-29"
+    },
+    "1649343": {
+     "name": "Aleksa Damjanović",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1705081": {
+     "name": "Christian Kofane",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1793199": {
+     "name": "Montrell Culbreath",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1793217": {
+     "name": "Kennet Eichhorn",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1843414": {
+     "name": "Ndjicoura Bomba",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1844660": {
+     "name": "Gabriel Minutillo",
+     "firstSeen": "2026-10-24",
+     "lastSeen": "2026-11-04"
+    }
+   },
+   "left": [
+    {
+     "id": "1571197",
+     "name": "Naba Mensah",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-09-29"
+    },
+    {
+     "id": "1649343",
+     "name": "Aleksa Damjanović",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1843414",
+     "name": "Ndjicoura Bomba",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1844660",
+     "name": "Gabriel Minutillo",
+     "firstSeen": "2026-10-24",
+     "lastSeen": "2026-11-04"
+    }
+   ]
+  },
   "Dortmund": {
    "fotmobName": "Borussia Dortmund",
    "fotmobId": 9789,
@@ -1364,734 +2092,6 @@
     }
    ]
   },
-  "Leverkusen": {
-   "fotmobName": "Bayer Leverkusen",
-   "fotmobId": 8178,
-   "coach": "Carles Martínez",
-   "players": [
-    {
-     "id": 330643,
-     "name": "Mark Flekken",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 33,
-     "born": "1993-06-13",
-     "country": "Netherlands",
-     "height": 195,
-     "value": 3869227,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 278814,
-     "name": "Janis Blaswich",
-     "role": "keepers",
-     "position": "GK",
-     "number": 28,
-     "age": 35,
-     "born": "1991-05-02",
-     "country": "Germany",
-     "height": 193,
-     "value": 298808,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 358675,
-     "name": "Niklas Lomb",
-     "role": "keepers",
-     "position": "GK",
-     "number": 36,
-     "age": 33,
-     "born": "1993-07-28",
-     "country": "Germany",
-     "height": 186,
-     "value": 329647,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 812652,
-     "name": "Facundo Medina",
-     "role": "defenders",
-     "position": "CB,LB",
-     "number": 2,
-     "age": 27,
-     "born": "1999-05-28",
-     "country": "Argentina",
-     "height": 184,
-     "value": 22388708,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 942379,
-     "name": "Miguel Gutiérrez",
-     "role": "defenders",
-     "position": "LB,LWB,RWB",
-     "number": 3,
-     "age": 25,
-     "born": "2001-07-27",
-     "country": "Spain",
-     "height": 180,
-     "value": 25220893,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1107620,
-     "name": "Jarell Quansah",
-     "role": "defenders",
-     "position": "CB,RB",
-     "number": 4,
-     "age": 23,
-     "born": "2003-01-29",
-     "country": "England",
-     "height": 190,
-     "value": 58807197,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1119461,
-     "name": "Loïc Badé",
-     "role": "defenders",
-     "position": "CB",
-     "number": 5,
-     "age": 26,
-     "born": "2000-04-11",
-     "country": "France",
-     "height": 191,
-     "value": 22600487,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 411851,
-     "name": "Robert Andrich",
-     "role": "defenders",
-     "position": "CB,CDM",
-     "number": 8,
-     "age": 32,
-     "born": "1994-09-22",
-     "country": "Germany",
-     "height": 186,
-     "value": 3590156,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "101",
-      "expectedReturn": "Early January 2027"
-     }
-    },
-    {
-     "id": 789914,
-     "name": "Edmond Tapsoba",
-     "role": "defenders",
-     "position": "CB",
-     "number": 12,
-     "age": 27,
-     "born": "1999-02-02",
-     "country": "Burkina Faso",
-     "height": 192,
-     "value": 38494657,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1381853,
-     "name": "Tim Oermann",
-     "role": "defenders",
-     "position": "CB",
-     "number": 15,
-     "age": 23,
-     "born": "2003-10-06",
-     "country": "Germany",
-     "height": 187,
-     "value": 4644272,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1395704,
-     "name": "Guéla Doué",
-     "role": "defenders",
-     "position": "RB,CB",
-     "number": 20,
-     "age": 24,
-     "born": "2002-10-17",
-     "country": "Côte d'Ivoire",
-     "height": 187,
-     "value": 34197303,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1199959,
-     "name": "Equi Fernández",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": 6,
-     "age": 24,
-     "born": "2002-07-25",
-     "country": "Argentina",
-     "height": 178,
-     "value": 23347283,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 331542,
-     "name": "Jonas Hofmann",
-     "role": "midfielders",
-     "position": "CAM,RW",
-     "number": 7,
-     "age": 34,
-     "born": "1992-07-14",
-     "country": "Germany",
-     "height": 176,
-     "value": 917677,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1126058,
-     "name": "Malik Tillman",
-     "role": "midfielders",
-     "position": "CAM,CDM,LW",
-     "number": 10,
-     "age": 24,
-     "born": "2002-05-28",
-     "country": "USA",
-     "height": 187,
-     "value": 33514547,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 770136,
-     "name": "Martin Terrier",
-     "role": "midfielders",
-     "position": "CAM,ST",
-     "number": 11,
-     "age": 29,
-     "born": "1997-03-04",
-     "country": "France",
-     "height": 184,
-     "value": 7002863,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Fitness",
-      "source": "Transfermarkt"
-     }
-    },
-    {
-     "id": 359193,
-     "name": "Lucas Vázquez",
-     "role": "midfielders",
-     "position": "RWB,RB,RW",
-     "number": 17,
-     "age": 35,
-     "born": "1991-07-01",
-     "country": "Spain",
-     "height": 173,
-     "value": 920902,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1793217,
-     "name": "Kennet Eichhorn",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": 18,
-     "age": 17,
-     "born": "2009-07-27",
-     "country": "Germany",
-     "height": 186,
-     "value": 27993120,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Fitness",
-      "source": "Transfermarkt"
-     }
-    },
-    {
-     "id": 877700,
-     "name": "Nathan Tella",
-     "role": "midfielders",
-     "position": "CAM,RW",
-     "number": 23,
-     "age": 27,
-     "born": "1999-07-05",
-     "country": "Nigeria",
-     "height": 173,
-     "value": 16475574,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 642551,
-     "name": "Aleix García",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": 24,
-     "age": 29,
-     "born": "1997-06-28",
-     "country": "Spain",
-     "height": 173,
-     "value": 23977217,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1457626,
-     "name": "Ibrahim Maza",
-     "role": "midfielders",
-     "position": "CAM,LW,CM,RW,ST",
-     "number": 30,
-     "age": 21,
-     "born": "2005-11-24",
-     "country": "Algeria",
-     "height": 180,
-     "value": 60812233,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1793199,
-     "name": "Montrell Culbreath",
-     "role": "midfielders",
-     "position": "RWB,RW",
-     "number": 42,
-     "age": 19,
-     "born": "2007-08-29",
-     "country": "Germany",
-     "height": 172,
-     "value": 20266068,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1367047,
-     "name": "Afonso Moreira",
-     "role": "attackers",
-     "position": "LW,ST,RW",
-     "number": 9,
-     "age": 21,
-     "born": "2005-03-19",
-     "country": "Portugal",
-     "height": 176,
-     "value": 34842254,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 540097,
-     "name": "Patrik Schick",
-     "role": "attackers",
-     "position": "ST",
-     "number": 14,
-     "age": 30,
-     "born": "1996-01-24",
-     "country": "Czechia",
-     "height": 191,
-     "value": 16760365,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 923498,
-     "name": "Moussa Diaby",
-     "role": "attackers",
-     "position": "RW,LW,ST",
-     "number": 19,
-     "age": 27,
-     "born": "1999-07-07",
-     "country": "France",
-     "height": 170,
-     "value": 24928378,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1035208,
-     "name": "Victor Okoh Boniface",
-     "role": "attackers",
-     "position": "ST",
-     "number": 22,
-     "age": 25,
-     "born": "2000-12-23",
-     "country": "Nigeria",
-     "height": 190,
-     "value": 5762312,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Ill",
-      "source": "Transfermarkt"
-     }
-    },
-    {
-     "id": 1393439,
-     "name": "Eliesse Ben Seghir",
-     "role": "attackers",
-     "position": "LW",
-     "number": 29,
-     "age": 21,
-     "born": "2005-02-16",
-     "country": "Morocco",
-     "height": 178,
-     "value": 27327130,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1705081,
-     "name": "Christian Kofane",
-     "role": "attackers",
-     "position": "ST",
-     "number": 35,
-     "age": 20,
-     "born": "2006-07-26",
-     "country": "Cameroon",
-     "height": 189,
-     "value": 47067768,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    }
-   ],
-   "fetchedAt": "2026-12-19T12:15:50.875Z",
-   "coachHistory": [
-    {
-     "name": "Carles Martínez",
-     "firstSeen": "2026-09-28"
-    }
-   ],
-   "history": {
-    "278814": {
-     "name": "Janis Blaswich",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "330643": {
-     "name": "Mark Flekken",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "331542": {
-     "name": "Jonas Hofmann",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "358675": {
-     "name": "Niklas Lomb",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "359193": {
-     "name": "Lucas Vázquez",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "411851": {
-     "name": "Robert Andrich",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "540097": {
-     "name": "Patrik Schick",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "642551": {
-     "name": "Aleix García",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "770136": {
-     "name": "Martin Terrier",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "789914": {
-     "name": "Edmond Tapsoba",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "812652": {
-     "name": "Facundo Medina",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "877700": {
-     "name": "Nathan Tella",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "923498": {
-     "name": "Moussa Diaby",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "942379": {
-     "name": "Miguel Gutiérrez",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1035208": {
-     "name": "Victor Okoh Boniface",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1107620": {
-     "name": "Jarell Quansah",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1119461": {
-     "name": "Loïc Badé",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1126058": {
-     "name": "Malik Tillman",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1199959": {
-     "name": "Equi Fernández",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1367047": {
-     "name": "Afonso Moreira",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1381853": {
-     "name": "Tim Oermann",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1393439": {
-     "name": "Eliesse Ben Seghir",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1395704": {
-     "name": "Guéla Doué",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1457626": {
-     "name": "Ibrahim Maza",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1571197": {
-     "name": "Naba Mensah",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-09-29"
-    },
-    "1649343": {
-     "name": "Aleksa Damjanović",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1705081": {
-     "name": "Christian Kofane",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1793199": {
-     "name": "Montrell Culbreath",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1793217": {
-     "name": "Kennet Eichhorn",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1843414": {
-     "name": "Ndjicoura Bomba",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1844660": {
-     "name": "Gabriel Minutillo",
-     "firstSeen": "2026-10-24",
-     "lastSeen": "2026-11-04"
-    }
-   },
-   "left": [
-    {
-     "id": "1571197",
-     "name": "Naba Mensah",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-09-29"
-    },
-    {
-     "id": "1649343",
-     "name": "Aleksa Damjanović",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1843414",
-     "name": "Ndjicoura Bomba",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1844660",
-     "name": "Gabriel Minutillo",
-     "firstSeen": "2026-10-24",
-     "lastSeen": "2026-11-04"
-    }
-   ]
-  },
   "Freiburg": {
    "fotmobName": "Freiburg",
    "fotmobId": 8358,
@@ -3425,6 +3425,674 @@
     }
    ]
   },
+  "Elversberg": {
+   "fotmobName": "Elversberg",
+   "fotmobId": 8232,
+   "coach": "Vincent Wagner",
+   "players": [
+    {
+     "id": 94840,
+     "name": "Frank Lehmann",
+     "role": "keepers",
+     "position": "GK",
+     "number": 1,
+     "age": 37,
+     "born": "1989-04-29",
+     "country": "Germany",
+     "height": 193,
+     "value": 284125,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 2155059,
+     "name": "Elias Etringer",
+     "role": "keepers",
+     "position": "Keeper",
+     "number": 12,
+     "age": 19,
+     "born": "2007-11-24",
+     "country": "Germany",
+     "height": 191,
+     "value": null,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1285926,
+     "name": "Nicolas Kristof",
+     "role": "keepers",
+     "position": "GK",
+     "number": 20,
+     "age": 26,
+     "born": "1999-12-20",
+     "country": "Austria",
+     "height": 185,
+     "value": 2023071,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 659051,
+     "name": "Tim Boss",
+     "role": "keepers",
+     "position": "GK",
+     "number": 28,
+     "age": 33,
+     "born": "1993-06-28",
+     "country": "Germany",
+     "height": 186,
+     "value": 244472,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 633721,
+     "name": "Nicholas Mickelson",
+     "role": "defenders",
+     "position": "LB",
+     "number": 2,
+     "age": 27,
+     "born": "1999-07-24",
+     "country": "Thailand",
+     "height": 179,
+     "value": 624929,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 594886,
+     "name": "Florian Le Joncour",
+     "role": "defenders",
+     "position": "CB",
+     "number": 3,
+     "age": 31,
+     "born": "1995-02-03",
+     "country": "France",
+     "height": 192,
+     "value": 304467,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1400774,
+     "name": "Luis Seifert",
+     "role": "defenders",
+     "position": "Defender",
+     "number": 4,
+     "age": 22,
+     "born": "2004-01-26",
+     "country": "Germany",
+     "height": 187,
+     "value": 905201,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1280560,
+     "name": "Lukas Pinckert",
+     "role": "defenders",
+     "position": "CB",
+     "number": 19,
+     "age": 26,
+     "born": "2000-01-22",
+     "country": "Germany",
+     "height": 185,
+     "value": 1867734,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1245692,
+     "name": "Lasse Günther",
+     "role": "defenders",
+     "position": "LB",
+     "number": 21,
+     "age": 23,
+     "born": "2003-03-21",
+     "country": "Germany",
+     "height": 181,
+     "value": 5007607,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1097361,
+     "name": "Luca Sirch",
+     "role": "defenders",
+     "position": "CB,RB",
+     "number": 26,
+     "age": 27,
+     "born": "1999-06-14",
+     "country": "Germany",
+     "height": 186,
+     "value": 1553000,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 458602,
+     "name": "Jan Gyamerah",
+     "role": "defenders",
+     "position": "RB",
+     "number": 30,
+     "age": 31,
+     "born": "1995-06-18",
+     "country": "Ghana",
+     "height": 184,
+     "value": 498026,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1077911,
+     "name": "Maximilian Rohr",
+     "role": "defenders",
+     "position": "CB",
+     "number": 31,
+     "age": 31,
+     "born": "1995-06-27",
+     "country": "Germany",
+     "height": 193,
+     "value": 934402,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 763990,
+     "name": "Amara Condé",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 6,
+     "age": 29,
+     "born": "1997-01-06",
+     "country": "Germany",
+     "height": 173,
+     "value": 828798,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 962113,
+     "name": "Łukasz Poręba",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 8,
+     "age": 26,
+     "born": "2000-03-13",
+     "country": "Poland",
+     "height": 179,
+     "value": 3540496,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1281256,
+     "name": "Frederik Schmahl",
+     "role": "midfielders",
+     "position": "CDM,CAM",
+     "number": 17,
+     "age": 23,
+     "born": "2002-12-21",
+     "country": "Germany",
+     "height": 183,
+     "value": 661100,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1603681,
+     "name": "Francis Onyeka",
+     "role": "midfielders",
+     "position": "CAM,CDM,CM",
+     "number": 40,
+     "age": 19,
+     "born": "2007-04-29",
+     "country": "Germany",
+     "height": 187,
+     "value": 17359299,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1366338,
+     "name": "Felix Keidel",
+     "role": "midfielders",
+     "position": "CDM,RB",
+     "number": 43,
+     "age": 23,
+     "born": "2003-06-14",
+     "country": "Germany",
+     "height": 178,
+     "value": 5719955,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1412933,
+     "name": "Maurice Krattenmacher",
+     "role": "attackers",
+     "position": "LW",
+     "number": 7,
+     "age": 21,
+     "born": "2005-08-11",
+     "country": "Germany",
+     "height": 180,
+     "value": 7274763,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1138725,
+     "name": "Noel Futkeu",
+     "role": "attackers",
+     "position": "ST",
+     "number": 9,
+     "age": 24,
+     "born": "2002-12-06",
+     "country": "Germany",
+     "height": 183,
+     "value": 4814153,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1479921,
+     "name": "Noah Darvich",
+     "role": "attackers",
+     "position": "RW,RM,CAM,LW,RWB",
+     "number": 10,
+     "age": 20,
+     "born": "2006-09-25",
+     "country": "Germany",
+     "height": 184,
+     "value": 8170564,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1730149,
+     "name": "Raif Adam",
+     "role": "attackers",
+     "position": "Attacker",
+     "number": 15,
+     "age": 21,
+     "born": "2005-09-07",
+     "country": "Germany",
+     "height": 188,
+     "value": 851907,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 784735,
+     "name": "Luca Pfeiffer",
+     "role": "attackers",
+     "position": "ST",
+     "number": 16,
+     "age": 30,
+     "born": "1996-08-20",
+     "country": "Germany",
+     "height": 196,
+     "value": 565895,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 459010,
+     "name": "Luca Schnellbacher",
+     "role": "attackers",
+     "position": "ST",
+     "number": 24,
+     "age": 32,
+     "born": "1994-05-06",
+     "country": "Germany",
+     "height": 180,
+     "value": 607118,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1093782,
+     "name": "Lukas Petkov",
+     "role": "attackers",
+     "position": "RW,ST",
+     "number": 25,
+     "age": 26,
+     "born": "2000-11-01",
+     "country": "Bulgaria",
+     "height": 183,
+     "value": 2567879,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 940015,
+     "name": "Tom Zimmerschied",
+     "role": "attackers",
+     "position": "LW",
+     "number": 29,
+     "age": 28,
+     "born": "1998-09-22",
+     "country": "Germany",
+     "height": 180,
+     "value": 1250082,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1288195,
+     "name": "Cole Campbell",
+     "role": "attackers",
+     "position": "LW,RW",
+     "number": 39,
+     "age": 20,
+     "born": "2006-02-20",
+     "country": "USA",
+     "height": 170,
+     "value": 9555398,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "30",
+      "expectedReturn": "Late December 2026"
+     }
+    },
+    {
+     "id": 1459758,
+     "name": "David Mokwa",
+     "role": "attackers",
+     "position": "ST",
+     "number": 42,
+     "age": 22,
+     "born": "2004-05-03",
+     "country": "France",
+     "height": 181,
+     "value": 9447973,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    }
+   ],
+   "fetchedAt": "2026-12-19T12:15:50.875Z",
+   "coachHistory": [
+    {
+     "name": "Vincent Wagner",
+     "firstSeen": "2026-09-28"
+    }
+   ],
+   "history": {
+    "94840": {
+     "name": "Frank Lehmann",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "458602": {
+     "name": "Jan Gyamerah",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "459010": {
+     "name": "Luca Schnellbacher",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "594886": {
+     "name": "Florian Le Joncour",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "633721": {
+     "name": "Nicholas Mickelson",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "659051": {
+     "name": "Tim Boss",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "763990": {
+     "name": "Amara Condé",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "784735": {
+     "name": "Luca Pfeiffer",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "940015": {
+     "name": "Tom Zimmerschied",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "962113": {
+     "name": "Łukasz Poręba",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1077911": {
+     "name": "Maximilian Rohr",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1093782": {
+     "name": "Lukas Petkov",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1097361": {
+     "name": "Luca Sirch",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1138725": {
+     "name": "Noel Futkeu",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1245692": {
+     "name": "Lasse Günther",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1280560": {
+     "name": "Lukas Pinckert",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1281256": {
+     "name": "Frederik Schmahl",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1285926": {
+     "name": "Nicolas Kristof",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1288195": {
+     "name": "Cole Campbell",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1366338": {
+     "name": "Felix Keidel",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1400774": {
+     "name": "Luis Seifert",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1412933": {
+     "name": "Maurice Krattenmacher",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1459758": {
+     "name": "David Mokwa",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1479921": {
+     "name": "Noah Darvich",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1603681": {
+     "name": "Francis Onyeka",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1730149": {
+     "name": "Raif Adam",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "2155059": {
+     "name": "Elias Etringer",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    }
+   },
+   "left": []
+  },
   "Ein Frankfurt": {
    "fotmobName": "Eintracht Frankfurt",
    "fotmobId": 9810,
@@ -4064,6 +4732,663 @@
     {
      "id": "2130230",
      "name": "Collin Etse",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    }
+   ]
+  },
+  "Augsburg": {
+   "fotmobName": "Augsburg",
+   "fotmobId": 8406,
+   "coach": "Manuel Baum",
+   "players": [
+    {
+     "id": 926445,
+     "name": "Finn Dahmen",
+     "role": "keepers",
+     "position": "GK",
+     "number": 1,
+     "age": 28,
+     "born": "1998-03-27",
+     "country": "Germany",
+     "height": 186,
+     "value": 7051760,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1284464,
+     "name": "Nediljko Labrović",
+     "role": "keepers",
+     "position": "GK",
+     "number": 22,
+     "age": 27,
+     "born": "1999-10-10",
+     "country": "Croatia",
+     "height": 196,
+     "value": 1506904,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1300329,
+     "name": "Calvin Brackelmann",
+     "role": "defenders",
+     "position": "CB",
+     "number": 2,
+     "age": 27,
+     "born": "1999-08-22",
+     "country": "Germany",
+     "height": 196,
+     "value": 2336546,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1178512,
+     "name": "Chrislain Matsima",
+     "role": "defenders",
+     "position": "CB",
+     "number": 5,
+     "age": 24,
+     "born": "2002-05-15",
+     "country": "France",
+     "height": 193,
+     "value": 25565122,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "93",
+      "expectedReturn": "A few weeks"
+     }
+    },
+    {
+     "id": 245315,
+     "name": "Jeffrey Gouweleeuw",
+     "role": "defenders",
+     "position": "CB",
+     "number": 6,
+     "age": 35,
+     "born": "1991-07-10",
+     "country": "Netherlands",
+     "height": 188,
+     "value": 527576,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "87",
+      "expectedReturn": "Doubtful"
+     }
+    },
+    {
+     "id": 1132818,
+     "name": "Seol Young-Woo",
+     "role": "defenders",
+     "position": "RB,RWB,LB,RM,LWB",
+     "number": 7,
+     "age": 28,
+     "born": "1998-12-05",
+     "country": "Korea Republic",
+     "height": 183,
+     "value": 6374767,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 844431,
+     "name": "Yannik Keitel",
+     "role": "defenders",
+     "position": "CB,CDM",
+     "number": 14,
+     "age": 26,
+     "born": "2000-02-15",
+     "country": "Germany",
+     "height": 186,
+     "value": 1535588,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1539619,
+     "name": "Juma Bah",
+     "role": "defenders",
+     "position": "CB",
+     "number": 35,
+     "age": 20,
+     "born": "2006-04-11",
+     "country": "Sierra Leone",
+     "height": 195,
+     "value": 11069957,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1641063,
+     "name": "Noahkai Banks",
+     "role": "defenders",
+     "position": "CB",
+     "number": 40,
+     "age": 20,
+     "born": "2006-12-01",
+     "country": "Germany",
+     "height": 193,
+     "value": 27738188,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "14",
+      "expectedReturn": "Doubtful"
+     }
+    },
+    {
+     "id": 978680,
+     "name": "Han-Noah Massengo",
+     "role": "midfielders",
+     "position": "CDM",
+     "number": 4,
+     "age": 25,
+     "born": "2001-07-07",
+     "country": "France",
+     "height": 178,
+     "value": 11337052,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1453218,
+     "name": "Mert Kömür",
+     "role": "midfielders",
+     "position": "CAM",
+     "number": 10,
+     "age": 21,
+     "born": "2005-07-17",
+     "country": "Germany",
+     "height": 183,
+     "value": 15796917,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1678681,
+     "name": "Hennes Behrens",
+     "role": "midfielders",
+     "position": "LWB,LB",
+     "number": 16,
+     "age": 21,
+     "born": "2005-01-19",
+     "country": "Germany",
+     "height": 175,
+     "value": 11721350,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1185609,
+     "name": "Robin Fellhauer",
+     "role": "midfielders",
+     "position": "RWB,CDM,CAM,LWB",
+     "number": 19,
+     "age": 28,
+     "born": "1998-01-21",
+     "country": "Germany",
+     "height": 182,
+     "value": 2601640,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 689065,
+     "name": "Alexis Claude-Maurice",
+     "role": "midfielders",
+     "position": "CAM",
+     "number": 20,
+     "age": 28,
+     "born": "1998-06-06",
+     "country": "France",
+     "height": 174,
+     "value": 6724653,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1327150,
+     "name": "Arijon Ibrahimović",
+     "role": "midfielders",
+     "position": "CAM,ST,RW,RWB,LW,LM",
+     "number": 21,
+     "age": 21,
+     "born": "2005-12-11",
+     "country": "Germany",
+     "height": 176,
+     "value": 13929015,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 556029,
+     "name": "Marius Wolf",
+     "role": "midfielders",
+     "position": "RWB",
+     "number": 27,
+     "age": 31,
+     "born": "1995-05-27",
+     "country": "Germany",
+     "height": 188,
+     "value": 1396698,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1310103,
+     "name": "Anton Kade",
+     "role": "midfielders",
+     "position": "CAM,RW,ST",
+     "number": 30,
+     "age": 22,
+     "born": "2004-01-17",
+     "country": "Germany",
+     "height": 185,
+     "value": 18857910,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1161211,
+     "name": "Fabian Rieder",
+     "role": "midfielders",
+     "position": "CDM,CAM,LWB,RW",
+     "number": 32,
+     "age": 24,
+     "born": "2002-02-16",
+     "country": "Switzerland",
+     "height": 179,
+     "value": 17426130,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1343749,
+     "name": "Rodrigo Ribeiro",
+     "role": "attackers",
+     "position": "ST",
+     "number": 9,
+     "age": 21,
+     "born": "2005-04-28",
+     "country": "Portugal",
+     "height": 185,
+     "value": 7580705,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 198316,
+     "name": "Michael Gregoritsch",
+     "role": "attackers",
+     "position": "ST",
+     "number": 11,
+     "age": 32,
+     "born": "1994-04-18",
+     "country": "Austria",
+     "height": 193,
+     "value": 1168618,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 478527,
+     "name": "Steve Mounié",
+     "role": "attackers",
+     "position": "ST",
+     "number": 15,
+     "age": 32,
+     "born": "1994-09-29",
+     "country": "Benin",
+     "height": 190,
+     "value": 810229,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "6",
+      "expectedReturn": "Mid December 2026"
+     }
+    },
+    {
+     "id": 1718174,
+     "name": "Uchenna Ogundu",
+     "role": "attackers",
+     "position": "ST",
+     "number": 39,
+     "age": 20,
+     "born": "2006-05-12",
+     "country": "Nigeria",
+     "height": 188,
+     "value": 6260571,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    }
+   ],
+   "fetchedAt": "2026-12-19T12:15:50.875Z",
+   "coachHistory": [
+    {
+     "name": "Manuel Baum",
+     "firstSeen": "2026-09-28"
+    }
+   ],
+   "history": {
+    "198316": {
+     "name": "Michael Gregoritsch",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "245315": {
+     "name": "Jeffrey Gouweleeuw",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "478527": {
+     "name": "Steve Mounié",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "556029": {
+     "name": "Marius Wolf",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "689065": {
+     "name": "Alexis Claude-Maurice",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "844431": {
+     "name": "Yannik Keitel",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "926445": {
+     "name": "Finn Dahmen",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "978680": {
+     "name": "Han-Noah Massengo",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1132818": {
+     "name": "Seol Young-Woo",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1161211": {
+     "name": "Fabian Rieder",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1178512": {
+     "name": "Chrislain Matsima",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1185609": {
+     "name": "Robin Fellhauer",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1201713": {
+     "name": "Tim Breithaupt",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1284464": {
+     "name": "Nediljko Labrović",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1300329": {
+     "name": "Calvin Brackelmann",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1310103": {
+     "name": "Anton Kade",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1327150": {
+     "name": "Arijon Ibrahimović",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1343749": {
+     "name": "Rodrigo Ribeiro",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1453218": {
+     "name": "Mert Kömür",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1539619": {
+     "name": "Juma Bah",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1561984": {
+     "name": "Sima Suso",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1641063": {
+     "name": "Noahkai Banks",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1645635": {
+     "name": "Mahmut Kücüksahin",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1678681": {
+     "name": "Hennes Behrens",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1679517": {
+     "name": "Faik Sakar",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1718174": {
+     "name": "Uchenna Ogundu",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1875448": {
+     "name": "Tim Schnitzer",
+     "firstSeen": "2026-10-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1894328": {
+     "name": "Loris Husic",
+     "firstSeen": "2026-10-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1975573": {
+     "name": "Tom Wisbereit",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "2113980": {
+     "name": "Robert Draghici",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "2113985": {
+     "name": "Milo Adleff",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    }
+   },
+   "left": [
+    {
+     "id": "1201713",
+     "name": "Tim Breithaupt",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1561984",
+     "name": "Sima Suso",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1645635",
+     "name": "Mahmut Kücüksahin",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1679517",
+     "name": "Faik Sakar",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1875448",
+     "name": "Tim Schnitzer",
+     "firstSeen": "2026-10-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1894328",
+     "name": "Loris Husic",
+     "firstSeen": "2026-10-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1975573",
+     "name": "Tom Wisbereit",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "2113980",
+     "name": "Robert Draghici",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "2113985",
+     "name": "Milo Adleff",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-11-04"
     }
@@ -4809,22 +6134,22 @@
     }
    ]
   },
-  "Elversberg": {
-   "fotmobName": "Elversberg",
-   "fotmobId": 8232,
-   "coach": "Vincent Wagner",
+  "Mainz": {
+   "fotmobName": "Mainz 05",
+   "fotmobId": 9905,
+   "coach": "Urs Fischer",
    "players": [
     {
-     "id": 94840,
-     "name": "Frank Lehmann",
+     "id": 248437,
+     "name": "Alexander Schwolow",
      "role": "keepers",
      "position": "GK",
      "number": 1,
-     "age": 37,
-     "born": "1989-04-29",
+     "age": 34,
+     "born": "1992-06-02",
      "country": "Germany",
-     "height": 193,
-     "value": 284125,
+     "height": 190,
+     "value": 288118,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4834,54 +6159,16 @@
      "injury": null
     },
     {
-     "id": 2155059,
-     "name": "Elias Etringer",
-     "role": "keepers",
-     "position": "Keeper",
-     "number": 12,
-     "age": 19,
-     "born": "2007-11-24",
-     "country": "Germany",
-     "height": 191,
-     "value": null,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1285926,
-     "name": "Nicolas Kristof",
+     "id": 556505,
+     "name": "Robin Zentner",
      "role": "keepers",
      "position": "GK",
-     "number": 20,
-     "age": 26,
-     "born": "1999-12-20",
-     "country": "Austria",
-     "height": 185,
-     "value": 2023071,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 659051,
-     "name": "Tim Boss",
-     "role": "keepers",
-     "position": "GK",
-     "number": 28,
-     "age": 33,
-     "born": "1993-06-28",
+     "number": 27,
+     "age": 32,
+     "born": "1994-10-28",
      "country": "Germany",
-     "height": 186,
-     "value": 244472,
+     "height": 194,
+     "value": 1681326,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4891,35 +6178,16 @@
      "injury": null
     },
     {
-     "id": 633721,
-     "name": "Nicholas Mickelson",
-     "role": "defenders",
-     "position": "LB",
-     "number": 2,
-     "age": 27,
-     "born": "1999-07-24",
-     "country": "Thailand",
-     "height": 179,
-     "value": 624929,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 594886,
-     "name": "Florian Le Joncour",
+     "id": 1362417,
+     "name": "Fabio Gruber",
      "role": "defenders",
      "position": "CB",
      "number": 3,
-     "age": 31,
-     "born": "1995-02-03",
-     "country": "France",
-     "height": 192,
-     "value": 304467,
+     "age": 24,
+     "born": "2002-09-03",
+     "country": "Peru",
+     "height": 188,
+     "value": 6578625,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -4929,73 +6197,16 @@
      "injury": null
     },
     {
-     "id": 1400774,
-     "name": "Luis Seifert",
-     "role": "defenders",
-     "position": "Defender",
-     "number": 4,
-     "age": 22,
-     "born": "2004-01-26",
-     "country": "Germany",
-     "height": 187,
-     "value": 905201,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1280560,
-     "name": "Lukas Pinckert",
-     "role": "defenders",
-     "position": "CB",
-     "number": 19,
-     "age": 26,
-     "born": "2000-01-22",
-     "country": "Germany",
-     "height": 185,
-     "value": 1867734,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1245692,
-     "name": "Lasse Günther",
-     "role": "defenders",
-     "position": "LB",
-     "number": 21,
-     "age": 23,
-     "born": "2003-03-21",
-     "country": "Germany",
-     "height": 181,
-     "value": 5007607,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1097361,
-     "name": "Luca Sirch",
+     "id": 557325,
+     "name": "Stefan Posch",
      "role": "defenders",
      "position": "CB,RB",
-     "number": 26,
-     "age": 27,
-     "born": "1999-06-14",
-     "country": "Germany",
-     "height": 186,
-     "value": 1553000,
+     "number": 4,
+     "age": 29,
+     "born": "1997-05-14",
+     "country": "Austria",
+     "height": 190,
+     "value": 3266623,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5005,16 +6216,16 @@
      "injury": null
     },
     {
-     "id": 458602,
-     "name": "Jan Gyamerah",
+     "id": 193901,
+     "name": "Stefan Bell",
      "role": "defenders",
-     "position": "RB",
-     "number": 30,
-     "age": 31,
-     "born": "1995-06-18",
-     "country": "Ghana",
-     "height": 184,
-     "value": 498026,
+     "position": "CB",
+     "number": 16,
+     "age": 35,
+     "born": "1991-08-24",
+     "country": "Germany",
+     "height": 192,
+     "value": 365859,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5024,282 +6235,35 @@
      "injury": null
     },
     {
-     "id": 1077911,
-     "name": "Maximilian Rohr",
+     "id": 240537,
+     "name": "Danny da Costa",
+     "role": "defenders",
+     "position": "CB,RM",
+     "number": 21,
+     "age": 33,
+     "born": "1993-07-13",
+     "country": "Germany",
+     "height": 187,
+     "value": 782795,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 303905,
+     "name": "Dominik Kohr",
      "role": "defenders",
      "position": "CB",
      "number": 31,
-     "age": 31,
-     "born": "1995-06-27",
-     "country": "Germany",
-     "height": 193,
-     "value": 934402,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 763990,
-     "name": "Amara Condé",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": 6,
-     "age": 29,
-     "born": "1997-01-06",
-     "country": "Germany",
-     "height": 173,
-     "value": 828798,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 962113,
-     "name": "Łukasz Poręba",
-     "role": "midfielders",
-     "position": "CDM",
-     "number": 8,
-     "age": 26,
-     "born": "2000-03-13",
-     "country": "Poland",
-     "height": 179,
-     "value": 3540496,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1281256,
-     "name": "Frederik Schmahl",
-     "role": "midfielders",
-     "position": "CDM,CAM",
-     "number": 17,
-     "age": 23,
-     "born": "2002-12-21",
-     "country": "Germany",
-     "height": 183,
-     "value": 661100,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1603681,
-     "name": "Francis Onyeka",
-     "role": "midfielders",
-     "position": "CAM,CDM,CM",
-     "number": 40,
-     "age": 19,
-     "born": "2007-04-29",
-     "country": "Germany",
-     "height": 187,
-     "value": 17359299,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1366338,
-     "name": "Felix Keidel",
-     "role": "midfielders",
-     "position": "CDM,RB",
-     "number": 43,
-     "age": 23,
-     "born": "2003-06-14",
-     "country": "Germany",
-     "height": 178,
-     "value": 5719955,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1412933,
-     "name": "Maurice Krattenmacher",
-     "role": "attackers",
-     "position": "LW",
-     "number": 7,
-     "age": 21,
-     "born": "2005-08-11",
-     "country": "Germany",
-     "height": 180,
-     "value": 7274763,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1138725,
-     "name": "Noel Futkeu",
-     "role": "attackers",
-     "position": "ST",
-     "number": 9,
-     "age": 24,
-     "born": "2002-12-06",
-     "country": "Germany",
-     "height": 183,
-     "value": 4814153,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1479921,
-     "name": "Noah Darvich",
-     "role": "attackers",
-     "position": "RW,RM,CAM,LW,RWB",
-     "number": 10,
-     "age": 20,
-     "born": "2006-09-25",
-     "country": "Germany",
-     "height": 184,
-     "value": 8170564,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1730149,
-     "name": "Raif Adam",
-     "role": "attackers",
-     "position": "Attacker",
-     "number": 15,
-     "age": 21,
-     "born": "2005-09-07",
-     "country": "Germany",
-     "height": 188,
-     "value": 851907,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 784735,
-     "name": "Luca Pfeiffer",
-     "role": "attackers",
-     "position": "ST",
-     "number": 16,
-     "age": 30,
-     "born": "1996-08-20",
-     "country": "Germany",
-     "height": 196,
-     "value": 565895,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 459010,
-     "name": "Luca Schnellbacher",
-     "role": "attackers",
-     "position": "ST",
-     "number": 24,
      "age": 32,
-     "born": "1994-05-06",
+     "born": "1994-01-31",
      "country": "Germany",
-     "height": 180,
-     "value": 607118,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1093782,
-     "name": "Lukas Petkov",
-     "role": "attackers",
-     "position": "RW,ST",
-     "number": 25,
-     "age": 26,
-     "born": "2000-11-01",
-     "country": "Bulgaria",
      "height": 183,
-     "value": 2567879,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 940015,
-     "name": "Tom Zimmerschied",
-     "role": "attackers",
-     "position": "LW",
-     "number": 29,
-     "age": 28,
-     "born": "1998-09-22",
-     "country": "Germany",
-     "height": 180,
-     "value": 1250082,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1288195,
-     "name": "Cole Campbell",
-     "role": "attackers",
-     "position": "LW,RW",
-     "number": 39,
-     "age": 20,
-     "born": "2006-02-20",
-     "country": "USA",
-     "height": 170,
-     "value": 9555398,
+     "value": 1657704,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5307,230 +6271,43 @@
      "yellow": 0,
      "red": 0,
      "injury": {
-      "typeId": "30",
+      "typeId": "92",
+      "expectedReturn": "About 1-2 weeks"
+     }
+    },
+    {
+     "id": 1800401,
+     "name": "Kacper Potulski",
+     "role": "defenders",
+     "position": "CB",
+     "number": 48,
+     "age": 19,
+     "born": "2007-10-19",
+     "country": "Poland",
+     "height": 195,
+     "value": 17977233,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "69",
       "expectedReturn": "Late December 2026"
      }
     },
     {
-     "id": 1459758,
-     "name": "David Mokwa",
-     "role": "attackers",
-     "position": "ST",
-     "number": 42,
-     "age": 22,
-     "born": "2004-05-03",
-     "country": "France",
-     "height": 181,
-     "value": 9447973,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    }
-   ],
-   "fetchedAt": "2026-12-19T12:15:50.875Z",
-   "coachHistory": [
-    {
-     "name": "Vincent Wagner",
-     "firstSeen": "2026-09-28"
-    }
-   ],
-   "history": {
-    "94840": {
-     "name": "Frank Lehmann",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "458602": {
-     "name": "Jan Gyamerah",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "459010": {
-     "name": "Luca Schnellbacher",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "594886": {
-     "name": "Florian Le Joncour",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "633721": {
-     "name": "Nicholas Mickelson",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "659051": {
-     "name": "Tim Boss",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "763990": {
-     "name": "Amara Condé",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "784735": {
-     "name": "Luca Pfeiffer",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "940015": {
-     "name": "Tom Zimmerschied",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "962113": {
-     "name": "Łukasz Poręba",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1077911": {
-     "name": "Maximilian Rohr",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1093782": {
-     "name": "Lukas Petkov",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1097361": {
-     "name": "Luca Sirch",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1138725": {
-     "name": "Noel Futkeu",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1245692": {
-     "name": "Lasse Günther",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1280560": {
-     "name": "Lukas Pinckert",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1281256": {
-     "name": "Frederik Schmahl",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1285926": {
-     "name": "Nicolas Kristof",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1288195": {
-     "name": "Cole Campbell",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1366338": {
-     "name": "Felix Keidel",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1400774": {
-     "name": "Luis Seifert",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1412933": {
-     "name": "Maurice Krattenmacher",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1459758": {
-     "name": "David Mokwa",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1479921": {
-     "name": "Noah Darvich",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1603681": {
-     "name": "Francis Onyeka",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1730149": {
-     "name": "Raif Adam",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "2155059": {
-     "name": "Elias Etringer",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    }
-   },
-   "left": []
-  },
-  "Augsburg": {
-   "fotmobName": "Augsburg",
-   "fotmobId": 8406,
-   "coach": "Manuel Baum",
-   "players": [
-    {
-     "id": 926445,
-     "name": "Finn Dahmen",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 28,
-     "born": "1998-03-27",
-     "country": "Germany",
-     "height": 186,
-     "value": 7051760,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1284464,
-     "name": "Nediljko Labrović",
-     "role": "keepers",
-     "position": "GK",
-     "number": 22,
-     "age": 27,
-     "born": "1999-10-10",
-     "country": "Croatia",
-     "height": 196,
-     "value": 1506904,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1300329,
-     "name": "Calvin Brackelmann",
-     "role": "defenders",
-     "position": "CB",
+     "id": 423812,
+     "name": "Phillipp Mwene",
+     "role": "midfielders",
+     "position": "LM,LB,LW,LWB",
      "number": 2,
-     "age": 27,
-     "born": "1999-08-22",
-     "country": "Germany",
-     "height": 196,
-     "value": 2336546,
+     "age": 32,
+     "born": "1994-01-29",
+     "country": "Austria",
+     "height": 170,
+     "value": 968535,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5540,38 +6317,35 @@
      "injury": null
     },
     {
-     "id": 1178512,
-     "name": "Chrislain Matsima",
-     "role": "defenders",
-     "position": "CB",
+     "id": 1199283,
+     "name": "Eric Martel",
+     "role": "midfielders",
+     "position": "CDM,CM,CB",
      "number": 5,
      "age": 24,
-     "born": "2002-05-15",
-     "country": "France",
-     "height": 193,
-     "value": 25565122,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "93",
-      "expectedReturn": "A few weeks"
-     }
-    },
-    {
-     "id": 245315,
-     "name": "Jeffrey Gouweleeuw",
-     "role": "defenders",
-     "position": "CB",
-     "number": 6,
-     "age": 35,
-     "born": "1991-07-10",
-     "country": "Netherlands",
+     "born": "2002-04-29",
+     "country": "Germany",
      "height": 188,
-     "value": 527576,
+     "value": 6240975,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1033111,
+     "name": "Kaishu Sano",
+     "role": "midfielders",
+     "position": "CM,CDM",
+     "number": 6,
+     "age": 25,
+     "born": "2000-12-30",
+     "country": "Japan",
+     "height": 176,
+     "value": 36600483,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5579,21 +6353,21 @@
      "yellow": 0,
      "red": 0,
      "injury": {
-      "typeId": "87",
-      "expectedReturn": "Doubtful"
+      "typeId": "61",
+      "expectedReturn": "Early January 2027"
      }
     },
     {
-     "id": 1132818,
-     "name": "Seol Young-Woo",
-     "role": "defenders",
-     "position": "RB,RWB,LB,RM,LWB",
+     "id": 523749,
+     "name": "Lee Jae-Sung",
+     "role": "midfielders",
+     "position": "CM,CAM",
      "number": 7,
-     "age": 28,
-     "born": "1998-12-05",
+     "age": 34,
+     "born": "1992-08-10",
      "country": "Korea Republic",
-     "height": 183,
-     "value": 6374767,
+     "height": 180,
+     "value": 1364741,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5603,16 +6377,16 @@
      "injury": null
     },
     {
-     "id": 844431,
-     "name": "Yannik Keitel",
-     "role": "defenders",
-     "position": "CB,CDM",
-     "number": 14,
-     "age": 26,
-     "born": "2000-02-15",
+     "id": 1175939,
+     "name": "Paul Nebel",
+     "role": "midfielders",
+     "position": "CM,CAM",
+     "number": 8,
+     "age": 24,
+     "born": "2002-10-10",
      "country": "Germany",
-     "height": 186,
-     "value": 1535588,
+     "height": 169,
+     "value": 16433958,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5622,35 +6396,73 @@
      "injury": null
     },
     {
-     "id": 1539619,
-     "name": "Juma Bah",
-     "role": "defenders",
-     "position": "CB",
-     "number": 35,
-     "age": 20,
-     "born": "2006-04-11",
-     "country": "Sierra Leone",
-     "height": 195,
-     "value": 11069957,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1641063,
-     "name": "Noahkai Banks",
-     "role": "defenders",
-     "position": "CB",
-     "number": 40,
-     "age": 20,
-     "born": "2006-12-01",
+     "id": 614449,
+     "name": "Nadiem Amiri",
+     "role": "midfielders",
+     "position": "CM,CAM",
+     "number": 10,
+     "age": 30,
+     "born": "1996-10-27",
      "country": "Germany",
-     "height": 193,
-     "value": 27738188,
+     "height": 180,
+     "value": 12363873,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 921197,
+     "name": "Lennard Maloney",
+     "role": "midfielders",
+     "position": "CM",
+     "number": 15,
+     "age": 27,
+     "born": "1999-10-08",
+     "country": "USA",
+     "height": 188,
+     "value": 1674602,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 771401,
+     "name": "Anthony Caci",
+     "role": "midfielders",
+     "position": "RM,RW,RWB,LM",
+     "number": 19,
+     "age": 29,
+     "born": "1997-07-01",
+     "country": "France",
+     "height": 184,
+     "value": 5457431,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1347994,
+     "name": "Otto Ruoppi",
+     "role": "midfielders",
+     "position": "CAM,ST,RM",
+     "number": 20,
+     "age": 20,
+     "born": "2006-01-31",
+     "country": "Finland",
+     "height": 180,
+     "value": 2260379,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5659,20 +6471,20 @@
      "red": 0,
      "injury": {
       "typeId": "14",
-      "expectedReturn": "Doubtful"
+      "expectedReturn": "Mid December 2026"
      }
     },
     {
-     "id": 978680,
-     "name": "Han-Noah Massengo",
+     "id": 1134759,
+     "name": "Sota Kawasaki",
      "role": "midfielders",
-     "position": "CDM",
-     "number": 4,
+     "position": "CM",
+     "number": 24,
      "age": 25,
-     "born": "2001-07-07",
-     "country": "France",
-     "height": 178,
-     "value": 11337052,
+     "born": "2001-07-30",
+     "country": "Japan",
+     "height": 172,
+     "value": 1291163,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5682,149 +6494,16 @@
      "injury": null
     },
     {
-     "id": 1453218,
-     "name": "Mert Kömür",
+     "id": 275034,
+     "name": "Silvan Widmer",
      "role": "midfielders",
-     "position": "CAM",
-     "number": 10,
-     "age": 21,
-     "born": "2005-07-17",
-     "country": "Germany",
-     "height": 183,
-     "value": 15796917,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1678681,
-     "name": "Hennes Behrens",
-     "role": "midfielders",
-     "position": "LWB,LB",
-     "number": 16,
-     "age": 21,
-     "born": "2005-01-19",
-     "country": "Germany",
-     "height": 175,
-     "value": 11721350,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1185609,
-     "name": "Robin Fellhauer",
-     "role": "midfielders",
-     "position": "RWB,CDM,CAM,LWB",
-     "number": 19,
-     "age": 28,
-     "born": "1998-01-21",
-     "country": "Germany",
-     "height": 182,
-     "value": 2601640,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 689065,
-     "name": "Alexis Claude-Maurice",
-     "role": "midfielders",
-     "position": "CAM",
-     "number": 20,
-     "age": 28,
-     "born": "1998-06-06",
-     "country": "France",
-     "height": 174,
-     "value": 6724653,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1327150,
-     "name": "Arijon Ibrahimović",
-     "role": "midfielders",
-     "position": "CAM,ST,RW,RWB,LW,LM",
-     "number": 21,
-     "age": 21,
-     "born": "2005-12-11",
-     "country": "Germany",
-     "height": 176,
-     "value": 13929015,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 556029,
-     "name": "Marius Wolf",
-     "role": "midfielders",
-     "position": "RWB",
-     "number": 27,
-     "age": 31,
-     "born": "1995-05-27",
-     "country": "Germany",
-     "height": 188,
-     "value": 1396698,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1310103,
-     "name": "Anton Kade",
-     "role": "midfielders",
-     "position": "CAM,RW,ST",
+     "position": "RM,LM,RB",
      "number": 30,
-     "age": 22,
-     "born": "2004-01-17",
-     "country": "Germany",
-     "height": 185,
-     "value": 18857910,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1161211,
-     "name": "Fabian Rieder",
-     "role": "midfielders",
-     "position": "CDM,CAM,LWB,RW",
-     "number": 32,
-     "age": 24,
-     "born": "2002-02-16",
+     "age": 33,
+     "born": "1993-03-05",
      "country": "Switzerland",
-     "height": 179,
-     "value": 17426130,
+     "height": 183,
+     "value": 527026,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5834,54 +6513,92 @@
      "injury": null
     },
     {
-     "id": 1343749,
-     "name": "Rodrigo Ribeiro",
+     "id": 686315,
+     "name": "Phillip Tietz",
      "role": "attackers",
      "position": "ST",
      "number": 9,
-     "age": 21,
-     "born": "2005-04-28",
-     "country": "Portugal",
-     "height": 185,
-     "value": 7580705,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 198316,
-     "name": "Michael Gregoritsch",
-     "role": "attackers",
-     "position": "ST",
-     "number": 11,
-     "age": 32,
-     "born": "1994-04-18",
-     "country": "Austria",
-     "height": 193,
-     "value": 1168618,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 478527,
-     "name": "Steve Mounié",
-     "role": "attackers",
-     "position": "ST",
-     "number": 15,
-     "age": 32,
-     "born": "1994-09-29",
-     "country": "Benin",
+     "age": 29,
+     "born": "1997-07-09",
+     "country": "Germany",
      "height": 190,
-     "value": 810229,
+     "value": 4349566,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1121170,
+     "name": "Ransford Königsdörffer",
+     "role": "attackers",
+     "position": "ST,CAM,LW,RW",
+     "number": 11,
+     "age": 25,
+     "born": "2001-09-13",
+     "country": "Ghana",
+     "height": 182,
+     "value": 3939872,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1185568,
+     "name": "Benedict Hollerbach",
+     "role": "attackers",
+     "position": "ST",
+     "number": 17,
+     "age": 25,
+     "born": "2001-05-17",
+     "country": "Germany",
+     "height": 181,
+     "value": 9120285,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 495222,
+     "name": "Sheraldo Becker",
+     "role": "attackers",
+     "position": "ST",
+     "number": 23,
+     "age": 31,
+     "born": "1995-02-09",
+     "country": "Suriname",
+     "height": 180,
+     "value": 1413727,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 959404,
+     "name": "Silas Katompa Mvumpa",
+     "role": "attackers",
+     "position": "ST",
+     "number": 26,
+     "age": 28,
+     "born": "1998-10-06",
+     "country": "Congo DR",
+     "height": 189,
+     "value": 1600367,
      "rating": null,
      "goals": 0,
      "assists": 0,
@@ -5889,248 +6606,206 @@
      "yellow": 0,
      "red": 0,
      "injury": {
-      "typeId": "6",
-      "expectedReturn": "Mid December 2026"
+      "typeId": "23",
+      "expectedReturn": "Early January 2027"
      }
-    },
-    {
-     "id": 1718174,
-     "name": "Uchenna Ogundu",
-     "role": "attackers",
-     "position": "ST",
-     "number": 39,
-     "age": 20,
-     "born": "2006-05-12",
-     "country": "Nigeria",
-     "height": 188,
-     "value": 6260571,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
     }
    ],
    "fetchedAt": "2026-12-19T12:15:50.875Z",
    "coachHistory": [
     {
-     "name": "Manuel Baum",
+     "name": "Urs Fischer",
      "firstSeen": "2026-09-28"
     }
    ],
    "history": {
-    "198316": {
-     "name": "Michael Gregoritsch",
+    "193901": {
+     "name": "Stefan Bell",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "245315": {
-     "name": "Jeffrey Gouweleeuw",
+    "240537": {
+     "name": "Danny da Costa",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "478527": {
-     "name": "Steve Mounié",
+    "248437": {
+     "name": "Alexander Schwolow",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "556029": {
-     "name": "Marius Wolf",
+    "275034": {
+     "name": "Silvan Widmer",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "689065": {
-     "name": "Alexis Claude-Maurice",
+    "303905": {
+     "name": "Dominik Kohr",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "844431": {
-     "name": "Yannik Keitel",
+    "423812": {
+     "name": "Phillipp Mwene",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "926445": {
-     "name": "Finn Dahmen",
+    "495222": {
+     "name": "Sheraldo Becker",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "978680": {
-     "name": "Han-Noah Massengo",
+    "523749": {
+     "name": "Lee Jae-Sung",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "1132818": {
-     "name": "Seol Young-Woo",
+    "556505": {
+     "name": "Robin Zentner",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "1161211": {
-     "name": "Fabian Rieder",
+    "557325": {
+     "name": "Stefan Posch",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "1178512": {
-     "name": "Chrislain Matsima",
+    "614449": {
+     "name": "Nadiem Amiri",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "1185609": {
-     "name": "Robin Fellhauer",
+    "686315": {
+     "name": "Phillip Tietz",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "1201713": {
-     "name": "Tim Breithaupt",
+    "771401": {
+     "name": "Anthony Caci",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "921197": {
+     "name": "Lennard Maloney",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "959404": {
+     "name": "Silas Katompa Mvumpa",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1033111": {
+     "name": "Kaishu Sano",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1121170": {
+     "name": "Ransford Königsdörffer",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1134759": {
+     "name": "Sota Kawasaki",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1175939": {
+     "name": "Paul Nebel",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1185568": {
+     "name": "Benedict Hollerbach",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1185629": {
+     "name": "Fabio Moreno Fell",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-11-04"
     },
-    "1284464": {
-     "name": "Nediljko Labrović",
+    "1199283": {
+     "name": "Eric Martel",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "1300329": {
-     "name": "Calvin Brackelmann",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1310103": {
-     "name": "Anton Kade",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1327150": {
-     "name": "Arijon Ibrahimović",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1343749": {
-     "name": "Rodrigo Ribeiro",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1453218": {
-     "name": "Mert Kömür",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1539619": {
-     "name": "Juma Bah",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1561984": {
-     "name": "Sima Suso",
+    "1283288": {
+     "name": "Maximilian Kinzig",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-11-04"
     },
-    "1641063": {
-     "name": "Noahkai Banks",
+    "1347994": {
+     "name": "Otto Ruoppi",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "1645635": {
-     "name": "Mahmut Kücüksahin",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1678681": {
-     "name": "Hennes Behrens",
+    "1362417": {
+     "name": "Fabio Gruber",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "1679517": {
-     "name": "Faik Sakar",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1718174": {
-     "name": "Uchenna Ogundu",
+    "1800401": {
+     "name": "Kacper Potulski",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-12-19"
     },
-    "1875448": {
-     "name": "Tim Schnitzer",
-     "firstSeen": "2026-10-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1894328": {
-     "name": "Loris Husic",
-     "firstSeen": "2026-10-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1975573": {
-     "name": "Tom Wisbereit",
+    "1820817": {
+     "name": "Jeremiah Debrah",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-11-04"
     },
-    "2113980": {
-     "name": "Robert Draghici",
+    "1958091": {
+     "name": "Daniel Imafidon",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-11-04"
     },
-    "2113985": {
-     "name": "Milo Adleff",
+    "2101304": {
+     "name": "Alynho Haidara",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-11-04"
+    },
+    "2140397": {
+     "name": "Rael Nakuzola",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-27"
     }
    },
    "left": [
     {
-     "id": "1201713",
-     "name": "Tim Breithaupt",
+     "id": "1185629",
+     "name": "Fabio Moreno Fell",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-11-04"
     },
     {
-     "id": "1561984",
-     "name": "Sima Suso",
+     "id": "1283288",
+     "name": "Maximilian Kinzig",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-11-04"
     },
     {
-     "id": "1645635",
-     "name": "Mahmut Kücüksahin",
+     "id": "1820817",
+     "name": "Jeremiah Debrah",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-11-04"
     },
     {
-     "id": "1679517",
-     "name": "Faik Sakar",
+     "id": "1958091",
+     "name": "Daniel Imafidon",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-11-04"
     },
     {
-     "id": "1875448",
-     "name": "Tim Schnitzer",
-     "firstSeen": "2026-10-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1894328",
-     "name": "Loris Husic",
-     "firstSeen": "2026-10-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1975573",
-     "name": "Tom Wisbereit",
+     "id": "2101304",
+     "name": "Alynho Haidara",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-11-04"
     },
     {
-     "id": "2113980",
-     "name": "Robert Draghici",
+     "id": "2140397",
+     "name": "Rael Nakuzola",
      "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "2113985",
-     "name": "Milo Adleff",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
+     "lastSeen": "2026-11-27"
     }
    ]
   },
@@ -6753,6 +7428,679 @@
      "name": "Leonidas Stergiou",
      "firstSeen": "2026-09-28",
      "lastSeen": "2026-10-04"
+    }
+   ]
+  },
+  "Hamburg": {
+   "fotmobName": "Hamburger SV",
+   "fotmobId": 9790,
+   "coach": "Merlin Polzin",
+   "players": [
+    {
+     "id": 406501,
+     "name": "Daniel Heuer Fernandes",
+     "role": "keepers",
+     "position": "GK",
+     "number": 1,
+     "age": 34,
+     "born": "1992-11-13",
+     "country": "Portugal",
+     "height": 188,
+     "value": 1009530,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1145714,
+     "name": "Sander Tangvik",
+     "role": "keepers",
+     "position": "GK",
+     "number": 12,
+     "age": 24,
+     "born": "2002-11-29",
+     "country": "Norway",
+     "height": 193,
+     "value": 1946414,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1049679,
+     "name": "David Møller Wolfe",
+     "role": "defenders",
+     "position": "LB,LM,LWB,LW,RM",
+     "number": 3,
+     "age": 24,
+     "born": "2002-04-23",
+     "country": "Norway",
+     "height": 185,
+     "value": 14630186,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1287871,
+     "name": "Zakaria El Ouahdi",
+     "role": "defenders",
+     "position": "RB,RM,RWB,RW,CDM",
+     "number": 7,
+     "age": 24,
+     "born": "2001-12-31",
+     "country": "Morocco",
+     "height": 171,
+     "value": 13907663,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1202595,
+     "name": "Warmed Omari",
+     "role": "defenders",
+     "position": "CB",
+     "number": 17,
+     "age": 26,
+     "born": "2000-04-23",
+     "country": "Comoros",
+     "height": 188,
+     "value": 3226786,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "30",
+      "expectedReturn": "Early February 2027"
+     }
+    },
+    {
+     "id": 700074,
+     "name": "Jordan Torunarigha",
+     "role": "defenders",
+     "position": "CB",
+     "number": 23,
+     "age": 29,
+     "born": "1997-08-07",
+     "country": "Nigeria",
+     "height": 191,
+     "value": 2363563,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1018564,
+     "name": "Nicolás Capaldo",
+     "role": "defenders",
+     "position": "CB,RW",
+     "number": 24,
+     "age": 28,
+     "born": "1998-09-14",
+     "country": "Argentina",
+     "height": 177,
+     "value": 6876593,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 922892,
+     "name": "Sebastiaan Bornauw",
+     "role": "defenders",
+     "position": "CB",
+     "number": 33,
+     "age": 27,
+     "born": "1999-03-22",
+     "country": "Belgium",
+     "height": 191,
+     "value": 5567732,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1066260,
+     "name": "Mario Vušković",
+     "role": "defenders",
+     "position": "CB",
+     "number": 44,
+     "age": 25,
+     "born": "2001-11-16",
+     "country": "Croatia",
+     "height": 189,
+     "value": 614650,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1283407,
+     "name": "Bilal Nadir",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 4,
+     "age": 23,
+     "born": "2003-11-28",
+     "country": "Morocco",
+     "height": 172,
+     "value": 9934339,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "69",
+      "expectedReturn": "Late December 2026"
+     }
+    },
+    {
+     "id": 1324082,
+     "name": "Martin Adeline",
+     "role": "midfielders",
+     "position": "CAM,CM,CDM,CB",
+     "number": 5,
+     "age": 23,
+     "born": "2003-12-02",
+     "country": "France",
+     "height": 180,
+     "value": 10236149,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 901495,
+     "name": "Albert Sambi Lokonga",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 6,
+     "age": 27,
+     "born": "1999-10-22",
+     "country": "Belgium",
+     "height": 183,
+     "value": 12163517,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1133381,
+     "name": "Albert Grønbæk",
+     "role": "midfielders",
+     "position": "CAM,CDM,LM,LWB,ST",
+     "number": 11,
+     "age": 25,
+     "born": "2001-05-23",
+     "country": "Denmark",
+     "height": 176,
+     "value": 7138375,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 763998,
+     "name": "Bakery Jatta",
+     "role": "midfielders",
+     "position": "RM,RWB",
+     "number": 18,
+     "age": 28,
+     "born": "1998-06-06",
+     "country": "Gambia",
+     "height": 184,
+     "value": 1004515,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1025462,
+     "name": "Fábio Vieira",
+     "role": "midfielders",
+     "position": "CAM,RW,CDM,ST,CM",
+     "number": 20,
+     "age": 26,
+     "born": "2000-05-30",
+     "country": "Portugal",
+     "height": 170,
+     "value": 16525420,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1188890,
+     "name": "Nicolai Remberg",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 21,
+     "age": 26,
+     "born": "2000-06-19",
+     "country": "Germany",
+     "height": 187,
+     "value": 9805726,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "76",
+      "expectedReturn": "Late June 2027"
+     }
+    },
+    {
+     "id": 1587901,
+     "name": "Kofi Amoako",
+     "role": "midfielders",
+     "position": "CDM,CM",
+     "number": 22,
+     "age": 21,
+     "born": "2005-05-06",
+     "country": "Germany",
+     "height": 186,
+     "value": 5854810,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 759817,
+     "name": "Miro Muheim",
+     "role": "midfielders",
+     "position": "LM,CM,LWB,LB",
+     "number": 28,
+     "age": 28,
+     "born": "1998-03-24",
+     "country": "Switzerland",
+     "height": 182,
+     "value": 2097366,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "101",
+      "expectedReturn": "Late December 2026"
+     }
+    },
+    {
+     "id": 885005,
+     "name": "Terem Moffi",
+     "role": "attackers",
+     "position": "ST",
+     "number": 9,
+     "age": 27,
+     "born": "1999-05-25",
+     "country": "Nigeria",
+     "height": 188,
+     "value": 5240459,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 266527,
+     "name": "Yussuf Poulsen",
+     "role": "attackers",
+     "position": "ST",
+     "number": 15,
+     "age": 32,
+     "born": "1994-06-15",
+     "country": "Denmark",
+     "height": 192,
+     "value": 835866,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": {
+      "typeId": "101",
+      "expectedReturn": "Doubtful"
+     }
+    },
+    {
+     "id": 1576487,
+     "name": "Otto Stange",
+     "role": "attackers",
+     "position": "ST",
+     "number": 19,
+     "age": 19,
+     "born": "2007-02-09",
+     "country": "Germany",
+     "height": 185,
+     "value": 7883456,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 644459,
+     "name": "Patson Daka",
+     "role": "attackers",
+     "position": "ST,CAM",
+     "number": 27,
+     "age": 28,
+     "born": "1998-10-09",
+     "country": "Zambia",
+     "height": 183,
+     "value": 1899051,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    },
+    {
+     "id": 1644278,
+     "name": "Alexander Røssing",
+     "role": "attackers",
+     "position": "ST",
+     "number": 38,
+     "age": 19,
+     "born": "2007-01-20",
+     "country": "Norway",
+     "height": 173,
+     "value": 7254950,
+     "rating": null,
+     "goals": 0,
+     "assists": 0,
+     "penalties": 0,
+     "yellow": 0,
+     "red": 0,
+     "injury": null
+    }
+   ],
+   "fetchedAt": "2026-12-19T12:15:50.875Z",
+   "coachHistory": [
+    {
+     "name": "Merlin Polzin",
+     "firstSeen": "2026-09-28"
+    }
+   ],
+   "history": {
+    "266527": {
+     "name": "Yussuf Poulsen",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "406501": {
+     "name": "Daniel Heuer Fernandes",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "644459": {
+     "name": "Patson Daka",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "700074": {
+     "name": "Jordan Torunarigha",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "759817": {
+     "name": "Miro Muheim",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "763998": {
+     "name": "Bakery Jatta",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "885005": {
+     "name": "Terem Moffi",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "901495": {
+     "name": "Albert Sambi Lokonga",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "922892": {
+     "name": "Sebastiaan Bornauw",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1018564": {
+     "name": "Nicolás Capaldo",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1025462": {
+     "name": "Fábio Vieira",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1049679": {
+     "name": "David Møller Wolfe",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1066260": {
+     "name": "Mario Vušković",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1071178": {
+     "name": "Immanuël Pherai",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1133381": {
+     "name": "Albert Grønbæk",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1145714": {
+     "name": "Sander Tangvik",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1188890": {
+     "name": "Nicolai Remberg",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1202595": {
+     "name": "Warmed Omari",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1283407": {
+     "name": "Bilal Nadir",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1287871": {
+     "name": "Zakaria El Ouahdi",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1324082": {
+     "name": "Martin Adeline",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1576487": {
+     "name": "Otto Stange",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1587901": {
+     "name": "Kofi Amoako",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1644278": {
+     "name": "Alexander Røssing",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-12-19"
+    },
+    "1667992": {
+     "name": "Fernando Dickes",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1685570": {
+     "name": "Joel Agyekum",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1804634": {
+     "name": "Shafiq Nandja",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "1899791": {
+     "name": "Louis Lemke",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "2062053": {
+     "name": "Finn Barkowsky",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "2073721": {
+     "name": "Mads Broecker",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    "2264137": {
+     "name": "Jason Dean Bissi Mouelle",
+     "firstSeen": "2026-10-28",
+     "lastSeen": "2026-11-04"
+    }
+   },
+   "left": [
+    {
+     "id": "1071178",
+     "name": "Immanuël Pherai",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1667992",
+     "name": "Fernando Dickes",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1685570",
+     "name": "Joel Agyekum",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1804634",
+     "name": "Shafiq Nandja",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "1899791",
+     "name": "Louis Lemke",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "2062053",
+     "name": "Finn Barkowsky",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "2073721",
+     "name": "Mads Broecker",
+     "firstSeen": "2026-09-28",
+     "lastSeen": "2026-11-04"
+    },
+    {
+     "id": "2264137",
+     "name": "Jason Dean Bissi Mouelle",
+     "firstSeen": "2026-10-28",
+     "lastSeen": "2026-11-04"
     }
    ]
   },
@@ -7492,681 +8840,6 @@
     }
    ]
   },
-  "Mainz": {
-   "fotmobName": "Mainz 05",
-   "fotmobId": 9905,
-   "coach": "Urs Fischer",
-   "players": [
-    {
-     "id": 248437,
-     "name": "Alexander Schwolow",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 34,
-     "born": "1992-06-02",
-     "country": "Germany",
-     "height": 190,
-     "value": 288118,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 556505,
-     "name": "Robin Zentner",
-     "role": "keepers",
-     "position": "GK",
-     "number": 27,
-     "age": 32,
-     "born": "1994-10-28",
-     "country": "Germany",
-     "height": 194,
-     "value": 1681326,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1362417,
-     "name": "Fabio Gruber",
-     "role": "defenders",
-     "position": "CB",
-     "number": 3,
-     "age": 24,
-     "born": "2002-09-03",
-     "country": "Peru",
-     "height": 188,
-     "value": 6578625,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 557325,
-     "name": "Stefan Posch",
-     "role": "defenders",
-     "position": "CB,RB",
-     "number": 4,
-     "age": 29,
-     "born": "1997-05-14",
-     "country": "Austria",
-     "height": 190,
-     "value": 3266623,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 193901,
-     "name": "Stefan Bell",
-     "role": "defenders",
-     "position": "CB",
-     "number": 16,
-     "age": 35,
-     "born": "1991-08-24",
-     "country": "Germany",
-     "height": 192,
-     "value": 365859,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 240537,
-     "name": "Danny da Costa",
-     "role": "defenders",
-     "position": "CB,RM",
-     "number": 21,
-     "age": 33,
-     "born": "1993-07-13",
-     "country": "Germany",
-     "height": 187,
-     "value": 782795,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 303905,
-     "name": "Dominik Kohr",
-     "role": "defenders",
-     "position": "CB",
-     "number": 31,
-     "age": 32,
-     "born": "1994-01-31",
-     "country": "Germany",
-     "height": 183,
-     "value": 1657704,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "92",
-      "expectedReturn": "About 1-2 weeks"
-     }
-    },
-    {
-     "id": 1800401,
-     "name": "Kacper Potulski",
-     "role": "defenders",
-     "position": "CB",
-     "number": 48,
-     "age": 19,
-     "born": "2007-10-19",
-     "country": "Poland",
-     "height": 195,
-     "value": 17977233,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "69",
-      "expectedReturn": "Late December 2026"
-     }
-    },
-    {
-     "id": 423812,
-     "name": "Phillipp Mwene",
-     "role": "midfielders",
-     "position": "LM,LB,LW,LWB",
-     "number": 2,
-     "age": 32,
-     "born": "1994-01-29",
-     "country": "Austria",
-     "height": 170,
-     "value": 968535,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1199283,
-     "name": "Eric Martel",
-     "role": "midfielders",
-     "position": "CDM,CM,CB",
-     "number": 5,
-     "age": 24,
-     "born": "2002-04-29",
-     "country": "Germany",
-     "height": 188,
-     "value": 6240975,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1033111,
-     "name": "Kaishu Sano",
-     "role": "midfielders",
-     "position": "CM,CDM",
-     "number": 6,
-     "age": 25,
-     "born": "2000-12-30",
-     "country": "Japan",
-     "height": 176,
-     "value": 36600483,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "61",
-      "expectedReturn": "Early January 2027"
-     }
-    },
-    {
-     "id": 523749,
-     "name": "Lee Jae-Sung",
-     "role": "midfielders",
-     "position": "CM,CAM",
-     "number": 7,
-     "age": 34,
-     "born": "1992-08-10",
-     "country": "Korea Republic",
-     "height": 180,
-     "value": 1364741,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1175939,
-     "name": "Paul Nebel",
-     "role": "midfielders",
-     "position": "CM,CAM",
-     "number": 8,
-     "age": 24,
-     "born": "2002-10-10",
-     "country": "Germany",
-     "height": 169,
-     "value": 16433958,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 614449,
-     "name": "Nadiem Amiri",
-     "role": "midfielders",
-     "position": "CM,CAM",
-     "number": 10,
-     "age": 30,
-     "born": "1996-10-27",
-     "country": "Germany",
-     "height": 180,
-     "value": 12363873,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 921197,
-     "name": "Lennard Maloney",
-     "role": "midfielders",
-     "position": "CM",
-     "number": 15,
-     "age": 27,
-     "born": "1999-10-08",
-     "country": "USA",
-     "height": 188,
-     "value": 1674602,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 771401,
-     "name": "Anthony Caci",
-     "role": "midfielders",
-     "position": "RM,RW,RWB,LM",
-     "number": 19,
-     "age": 29,
-     "born": "1997-07-01",
-     "country": "France",
-     "height": 184,
-     "value": 5457431,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1347994,
-     "name": "Otto Ruoppi",
-     "role": "midfielders",
-     "position": "CAM,ST,RM",
-     "number": 20,
-     "age": 20,
-     "born": "2006-01-31",
-     "country": "Finland",
-     "height": 180,
-     "value": 2260379,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "14",
-      "expectedReturn": "Mid December 2026"
-     }
-    },
-    {
-     "id": 1134759,
-     "name": "Sota Kawasaki",
-     "role": "midfielders",
-     "position": "CM",
-     "number": 24,
-     "age": 25,
-     "born": "2001-07-30",
-     "country": "Japan",
-     "height": 172,
-     "value": 1291163,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 275034,
-     "name": "Silvan Widmer",
-     "role": "midfielders",
-     "position": "RM,LM,RB",
-     "number": 30,
-     "age": 33,
-     "born": "1993-03-05",
-     "country": "Switzerland",
-     "height": 183,
-     "value": 527026,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 686315,
-     "name": "Phillip Tietz",
-     "role": "attackers",
-     "position": "ST",
-     "number": 9,
-     "age": 29,
-     "born": "1997-07-09",
-     "country": "Germany",
-     "height": 190,
-     "value": 4349566,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1121170,
-     "name": "Ransford Königsdörffer",
-     "role": "attackers",
-     "position": "ST,CAM,LW,RW",
-     "number": 11,
-     "age": 25,
-     "born": "2001-09-13",
-     "country": "Ghana",
-     "height": 182,
-     "value": 3939872,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1185568,
-     "name": "Benedict Hollerbach",
-     "role": "attackers",
-     "position": "ST",
-     "number": 17,
-     "age": 25,
-     "born": "2001-05-17",
-     "country": "Germany",
-     "height": 181,
-     "value": 9120285,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 495222,
-     "name": "Sheraldo Becker",
-     "role": "attackers",
-     "position": "ST",
-     "number": 23,
-     "age": 31,
-     "born": "1995-02-09",
-     "country": "Suriname",
-     "height": 180,
-     "value": 1413727,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 959404,
-     "name": "Silas Katompa Mvumpa",
-     "role": "attackers",
-     "position": "ST",
-     "number": 26,
-     "age": 28,
-     "born": "1998-10-06",
-     "country": "Congo DR",
-     "height": 189,
-     "value": 1600367,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "23",
-      "expectedReturn": "Early January 2027"
-     }
-    }
-   ],
-   "fetchedAt": "2026-12-19T12:15:50.875Z",
-   "coachHistory": [
-    {
-     "name": "Urs Fischer",
-     "firstSeen": "2026-09-28"
-    }
-   ],
-   "history": {
-    "193901": {
-     "name": "Stefan Bell",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "240537": {
-     "name": "Danny da Costa",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "248437": {
-     "name": "Alexander Schwolow",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "275034": {
-     "name": "Silvan Widmer",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "303905": {
-     "name": "Dominik Kohr",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "423812": {
-     "name": "Phillipp Mwene",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "495222": {
-     "name": "Sheraldo Becker",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "523749": {
-     "name": "Lee Jae-Sung",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "556505": {
-     "name": "Robin Zentner",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "557325": {
-     "name": "Stefan Posch",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "614449": {
-     "name": "Nadiem Amiri",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "686315": {
-     "name": "Phillip Tietz",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "771401": {
-     "name": "Anthony Caci",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "921197": {
-     "name": "Lennard Maloney",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "959404": {
-     "name": "Silas Katompa Mvumpa",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1033111": {
-     "name": "Kaishu Sano",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1121170": {
-     "name": "Ransford Königsdörffer",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1134759": {
-     "name": "Sota Kawasaki",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1175939": {
-     "name": "Paul Nebel",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1185568": {
-     "name": "Benedict Hollerbach",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1185629": {
-     "name": "Fabio Moreno Fell",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1199283": {
-     "name": "Eric Martel",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1283288": {
-     "name": "Maximilian Kinzig",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1347994": {
-     "name": "Otto Ruoppi",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1362417": {
-     "name": "Fabio Gruber",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1800401": {
-     "name": "Kacper Potulski",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1820817": {
-     "name": "Jeremiah Debrah",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1958091": {
-     "name": "Daniel Imafidon",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "2101304": {
-     "name": "Alynho Haidara",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "2140397": {
-     "name": "Rael Nakuzola",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-27"
-    }
-   },
-   "left": [
-    {
-     "id": "1185629",
-     "name": "Fabio Moreno Fell",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1283288",
-     "name": "Maximilian Kinzig",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1820817",
-     "name": "Jeremiah Debrah",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1958091",
-     "name": "Daniel Imafidon",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "2101304",
-     "name": "Alynho Haidara",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "2140397",
-     "name": "Rael Nakuzola",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-27"
-    }
-   ]
-  },
   "Hoffenheim": {
    "fotmobName": "Hoffenheim",
    "fotmobId": 8226,
@@ -8747,679 +9420,6 @@
     }
    },
    "left": []
-  },
-  "Hamburg": {
-   "fotmobName": "Hamburger SV",
-   "fotmobId": 9790,
-   "coach": "Merlin Polzin",
-   "players": [
-    {
-     "id": 406501,
-     "name": "Daniel Heuer Fernandes",
-     "role": "keepers",
-     "position": "GK",
-     "number": 1,
-     "age": 34,
-     "born": "1992-11-13",
-     "country": "Portugal",
-     "height": 188,
-     "value": 1009530,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1145714,
-     "name": "Sander Tangvik",
-     "role": "keepers",
-     "position": "GK",
-     "number": 12,
-     "age": 24,
-     "born": "2002-11-29",
-     "country": "Norway",
-     "height": 193,
-     "value": 1946414,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1049679,
-     "name": "David Møller Wolfe",
-     "role": "defenders",
-     "position": "LB,LM,LWB,LW,RM",
-     "number": 3,
-     "age": 24,
-     "born": "2002-04-23",
-     "country": "Norway",
-     "height": 185,
-     "value": 14630186,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1287871,
-     "name": "Zakaria El Ouahdi",
-     "role": "defenders",
-     "position": "RB,RM,RWB,RW,CDM",
-     "number": 7,
-     "age": 24,
-     "born": "2001-12-31",
-     "country": "Morocco",
-     "height": 171,
-     "value": 13907663,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1202595,
-     "name": "Warmed Omari",
-     "role": "defenders",
-     "position": "CB",
-     "number": 17,
-     "age": 26,
-     "born": "2000-04-23",
-     "country": "Comoros",
-     "height": 188,
-     "value": 3226786,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "30",
-      "expectedReturn": "Early February 2027"
-     }
-    },
-    {
-     "id": 700074,
-     "name": "Jordan Torunarigha",
-     "role": "defenders",
-     "position": "CB",
-     "number": 23,
-     "age": 29,
-     "born": "1997-08-07",
-     "country": "Nigeria",
-     "height": 191,
-     "value": 2363563,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1018564,
-     "name": "Nicolás Capaldo",
-     "role": "defenders",
-     "position": "CB,RW",
-     "number": 24,
-     "age": 28,
-     "born": "1998-09-14",
-     "country": "Argentina",
-     "height": 177,
-     "value": 6876593,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 922892,
-     "name": "Sebastiaan Bornauw",
-     "role": "defenders",
-     "position": "CB",
-     "number": 33,
-     "age": 27,
-     "born": "1999-03-22",
-     "country": "Belgium",
-     "height": 191,
-     "value": 5567732,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1066260,
-     "name": "Mario Vušković",
-     "role": "defenders",
-     "position": "CB",
-     "number": 44,
-     "age": 25,
-     "born": "2001-11-16",
-     "country": "Croatia",
-     "height": 189,
-     "value": 614650,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1283407,
-     "name": "Bilal Nadir",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 4,
-     "age": 23,
-     "born": "2003-11-28",
-     "country": "Morocco",
-     "height": 172,
-     "value": 9934339,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "69",
-      "expectedReturn": "Late December 2026"
-     }
-    },
-    {
-     "id": 1324082,
-     "name": "Martin Adeline",
-     "role": "midfielders",
-     "position": "CAM,CM,CDM,CB",
-     "number": 5,
-     "age": 23,
-     "born": "2003-12-02",
-     "country": "France",
-     "height": 180,
-     "value": 10236149,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 901495,
-     "name": "Albert Sambi Lokonga",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 6,
-     "age": 27,
-     "born": "1999-10-22",
-     "country": "Belgium",
-     "height": 183,
-     "value": 12163517,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1133381,
-     "name": "Albert Grønbæk",
-     "role": "midfielders",
-     "position": "CAM,CDM,LM,LWB,ST",
-     "number": 11,
-     "age": 25,
-     "born": "2001-05-23",
-     "country": "Denmark",
-     "height": 176,
-     "value": 7138375,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 763998,
-     "name": "Bakery Jatta",
-     "role": "midfielders",
-     "position": "RM,RWB",
-     "number": 18,
-     "age": 28,
-     "born": "1998-06-06",
-     "country": "Gambia",
-     "height": 184,
-     "value": 1004515,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1025462,
-     "name": "Fábio Vieira",
-     "role": "midfielders",
-     "position": "CAM,RW,CDM,ST,CM",
-     "number": 20,
-     "age": 26,
-     "born": "2000-05-30",
-     "country": "Portugal",
-     "height": 170,
-     "value": 16525420,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1188890,
-     "name": "Nicolai Remberg",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 21,
-     "age": 26,
-     "born": "2000-06-19",
-     "country": "Germany",
-     "height": 187,
-     "value": 9805726,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "76",
-      "expectedReturn": "Late June 2027"
-     }
-    },
-    {
-     "id": 1587901,
-     "name": "Kofi Amoako",
-     "role": "midfielders",
-     "position": "CDM,CM",
-     "number": 22,
-     "age": 21,
-     "born": "2005-05-06",
-     "country": "Germany",
-     "height": 186,
-     "value": 5854810,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 759817,
-     "name": "Miro Muheim",
-     "role": "midfielders",
-     "position": "LM,CM,LWB,LB",
-     "number": 28,
-     "age": 28,
-     "born": "1998-03-24",
-     "country": "Switzerland",
-     "height": 182,
-     "value": 2097366,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "101",
-      "expectedReturn": "Late December 2026"
-     }
-    },
-    {
-     "id": 885005,
-     "name": "Terem Moffi",
-     "role": "attackers",
-     "position": "ST",
-     "number": 9,
-     "age": 27,
-     "born": "1999-05-25",
-     "country": "Nigeria",
-     "height": 188,
-     "value": 5240459,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 266527,
-     "name": "Yussuf Poulsen",
-     "role": "attackers",
-     "position": "ST",
-     "number": 15,
-     "age": 32,
-     "born": "1994-06-15",
-     "country": "Denmark",
-     "height": 192,
-     "value": 835866,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": {
-      "typeId": "101",
-      "expectedReturn": "Doubtful"
-     }
-    },
-    {
-     "id": 1576487,
-     "name": "Otto Stange",
-     "role": "attackers",
-     "position": "ST",
-     "number": 19,
-     "age": 19,
-     "born": "2007-02-09",
-     "country": "Germany",
-     "height": 185,
-     "value": 7883456,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 644459,
-     "name": "Patson Daka",
-     "role": "attackers",
-     "position": "ST,CAM",
-     "number": 27,
-     "age": 28,
-     "born": "1998-10-09",
-     "country": "Zambia",
-     "height": 183,
-     "value": 1899051,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    },
-    {
-     "id": 1644278,
-     "name": "Alexander Røssing",
-     "role": "attackers",
-     "position": "ST",
-     "number": 38,
-     "age": 19,
-     "born": "2007-01-20",
-     "country": "Norway",
-     "height": 173,
-     "value": 7254950,
-     "rating": null,
-     "goals": 0,
-     "assists": 0,
-     "penalties": 0,
-     "yellow": 0,
-     "red": 0,
-     "injury": null
-    }
-   ],
-   "fetchedAt": "2026-12-19T12:15:50.875Z",
-   "coachHistory": [
-    {
-     "name": "Merlin Polzin",
-     "firstSeen": "2026-09-28"
-    }
-   ],
-   "history": {
-    "266527": {
-     "name": "Yussuf Poulsen",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "406501": {
-     "name": "Daniel Heuer Fernandes",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "644459": {
-     "name": "Patson Daka",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "700074": {
-     "name": "Jordan Torunarigha",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "759817": {
-     "name": "Miro Muheim",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "763998": {
-     "name": "Bakery Jatta",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "885005": {
-     "name": "Terem Moffi",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "901495": {
-     "name": "Albert Sambi Lokonga",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "922892": {
-     "name": "Sebastiaan Bornauw",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1018564": {
-     "name": "Nicolás Capaldo",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1025462": {
-     "name": "Fábio Vieira",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1049679": {
-     "name": "David Møller Wolfe",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1066260": {
-     "name": "Mario Vušković",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1071178": {
-     "name": "Immanuël Pherai",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1133381": {
-     "name": "Albert Grønbæk",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1145714": {
-     "name": "Sander Tangvik",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1188890": {
-     "name": "Nicolai Remberg",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1202595": {
-     "name": "Warmed Omari",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1283407": {
-     "name": "Bilal Nadir",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1287871": {
-     "name": "Zakaria El Ouahdi",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1324082": {
-     "name": "Martin Adeline",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1576487": {
-     "name": "Otto Stange",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1587901": {
-     "name": "Kofi Amoako",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1644278": {
-     "name": "Alexander Røssing",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-12-19"
-    },
-    "1667992": {
-     "name": "Fernando Dickes",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1685570": {
-     "name": "Joel Agyekum",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1804634": {
-     "name": "Shafiq Nandja",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "1899791": {
-     "name": "Louis Lemke",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "2062053": {
-     "name": "Finn Barkowsky",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "2073721": {
-     "name": "Mads Broecker",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    "2264137": {
-     "name": "Jason Dean Bissi Mouelle",
-     "firstSeen": "2026-10-28",
-     "lastSeen": "2026-11-04"
-    }
-   },
-   "left": [
-    {
-     "id": "1071178",
-     "name": "Immanuël Pherai",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1667992",
-     "name": "Fernando Dickes",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1685570",
-     "name": "Joel Agyekum",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1804634",
-     "name": "Shafiq Nandja",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "1899791",
-     "name": "Louis Lemke",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "2062053",
-     "name": "Finn Barkowsky",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "2073721",
-     "name": "Mads Broecker",
-     "firstSeen": "2026-09-28",
-     "lastSeen": "2026-11-04"
-    },
-    {
-     "id": "2264137",
-     "name": "Jason Dean Bissi Mouelle",
-     "firstSeen": "2026-10-28",
-     "lastSeen": "2026-11-04"
-    }
-   ]
   },
   "Paderborn": {
    "fotmobName": "Paderborn",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T12:47:50.381Z",
+ "updatedAt": "2026-12-19T15:04:26.835Z",
  "league": "BL",
  "fotmobId": 54,
  "name": "Bundesliga",
@@ -7,6 +7,20 @@
  "table": [
   {
    "rank": 1,
+   "team": "Leverkusen",
+   "fotmobName": "Bayer Leverkusen",
+   "fotmobId": 8178,
+   "group": null,
+   "played": 14,
+   "won": 10,
+   "drawn": 1,
+   "lost": 3,
+   "goals": "33-19",
+   "gd": 14,
+   "pts": 31
+  },
+  {
+   "rank": 2,
    "team": "Dortmund",
    "fotmobName": "Borussia Dortmund",
    "fotmobId": 9789,
@@ -20,7 +34,7 @@
    "pts": 30
   },
   {
-   "rank": 2,
+   "rank": 3,
    "team": "Bayern Munich",
    "fotmobName": "Bayern München",
    "fotmobId": 9823,
@@ -32,20 +46,6 @@
    "goals": "34-13",
    "gd": 21,
    "pts": 29
-  },
-  {
-   "rank": 3,
-   "team": "Leverkusen",
-   "fotmobName": "Bayer Leverkusen",
-   "fotmobId": 8178,
-   "group": null,
-   "played": 13,
-   "won": 9,
-   "drawn": 1,
-   "lost": 3,
-   "goals": "32-19",
-   "gd": 13,
-   "pts": 28
   },
   {
    "rank": 4,
@@ -77,20 +77,48 @@
   },
   {
    "rank": 6,
-   "team": "Ein Frankfurt",
-   "fotmobName": "Eintracht Frankfurt",
-   "fotmobId": 9810,
+   "team": "Elversberg",
+   "fotmobName": "Elversberg",
+   "fotmobId": 8232,
    "group": null,
-   "played": 13,
-   "won": 5,
-   "drawn": 5,
-   "lost": 3,
-   "goals": "22-25",
-   "gd": -3,
+   "played": 14,
+   "won": 6,
+   "drawn": 2,
+   "lost": 6,
+   "goals": "26-27",
+   "gd": -1,
    "pts": 20
   },
   {
    "rank": 7,
+   "team": "Ein Frankfurt",
+   "fotmobName": "Eintracht Frankfurt",
+   "fotmobId": 9810,
+   "group": null,
+   "played": 14,
+   "won": 5,
+   "drawn": 5,
+   "lost": 4,
+   "goals": "22-26",
+   "gd": -4,
+   "pts": 20
+  },
+  {
+   "rank": 8,
+   "team": "Augsburg",
+   "fotmobName": "Augsburg",
+   "fotmobId": 8406,
+   "group": null,
+   "played": 14,
+   "won": 5,
+   "drawn": 4,
+   "lost": 5,
+   "goals": "31-25",
+   "gd": 6,
+   "pts": 19
+  },
+  {
+   "rank": 9,
    "team": "Werder Bremen",
    "fotmobName": "Werder Bremen",
    "fotmobId": 8697,
@@ -104,35 +132,21 @@
    "pts": 19
   },
   {
-   "rank": 8,
-   "team": "Elversberg",
-   "fotmobName": "Elversberg",
-   "fotmobId": 8232,
+   "rank": 10,
+   "team": "Mainz",
+   "fotmobName": "Mainz 05",
+   "fotmobId": 9905,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 6,
    "drawn": 1,
-   "lost": 6,
-   "goals": "26-27",
-   "gd": -1,
+   "lost": 7,
+   "goals": "26-28",
+   "gd": -2,
    "pts": 19
   },
   {
-   "rank": 9,
-   "team": "Augsburg",
-   "fotmobName": "Augsburg",
-   "fotmobId": 8406,
-   "group": null,
-   "played": 13,
-   "won": 5,
-   "drawn": 3,
-   "lost": 5,
-   "goals": "31-25",
-   "gd": 6,
-   "pts": 18
-  },
-  {
-   "rank": 10,
+   "rank": 11,
    "team": "Stuttgart",
    "fotmobName": "VfB Stuttgart",
    "fotmobId": 10269,
@@ -146,35 +160,35 @@
    "pts": 17
   },
   {
-   "rank": 11,
+   "rank": 12,
+   "team": "Hamburg",
+   "fotmobName": "Hamburger SV",
+   "fotmobId": 9790,
+   "group": null,
+   "played": 14,
+   "won": 5,
+   "drawn": 2,
+   "lost": 7,
+   "goals": "13-28",
+   "gd": -15,
+   "pts": 17
+  },
+  {
+   "rank": 13,
    "team": "FC Koln",
    "fotmobName": "1. FC Köln",
    "fotmobId": 8722,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 4,
    "drawn": 4,
-   "lost": 5,
-   "goals": "20-18",
-   "gd": 2,
+   "lost": 6,
+   "goals": "20-19",
+   "gd": 1,
    "pts": 16
   },
   {
-   "rank": 12,
-   "team": "Mainz",
-   "fotmobName": "Mainz 05",
-   "fotmobId": 9905,
-   "group": null,
-   "played": 13,
-   "won": 5,
-   "drawn": 1,
-   "lost": 7,
-   "goals": "25-28",
-   "gd": -3,
-   "pts": 16
-  },
-  {
-   "rank": 13,
+   "rank": 14,
    "team": "Hoffenheim",
    "fotmobName": "Hoffenheim",
    "fotmobId": 8226,
@@ -188,32 +202,18 @@
    "pts": 16
   },
   {
-   "rank": 14,
-   "team": "Hamburg",
-   "fotmobName": "Hamburger SV",
-   "fotmobId": 9790,
-   "group": null,
-   "played": 13,
-   "won": 5,
-   "drawn": 1,
-   "lost": 7,
-   "goals": "13-28",
-   "gd": -15,
-   "pts": 16
-  },
-  {
    "rank": 15,
    "team": "Paderborn",
    "fotmobName": "Paderborn",
    "fotmobId": 8460,
    "group": null,
-   "played": 13,
+   "played": 14,
    "won": 3,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 6,
    "goals": "17-21",
    "gd": -4,
-   "pts": 13
+   "pts": 14
   },
   {
    "rank": 16,
@@ -2181,25 +2181,25 @@
   ],
   "2026-12-19": [
    [
-    "Dortmund",
+    "Leverkusen",
     1,
+    14,
+    31,
+    14
+   ],
+   [
+    "Dortmund",
+    2,
     13,
     30,
     12
    ],
    [
     "Bayern Munich",
-    2,
+    3,
     14,
     29,
     21
-   ],
-   [
-    "Leverkusen",
-    3,
-    13,
-    28,
-    13
    ],
    [
     "Freiburg",
@@ -2216,73 +2216,73 @@
     13
    ],
    [
-    "Ein Frankfurt",
+    "Elversberg",
     6,
-    13,
+    14,
     20,
-    -3
+    -1
+   ],
+   [
+    "Ein Frankfurt",
+    7,
+    14,
+    20,
+    -4
+   ],
+   [
+    "Augsburg",
+    8,
+    14,
+    19,
+    6
    ],
    [
     "Werder Bremen",
-    7,
+    9,
     14,
     19,
     0
    ],
    [
-    "Elversberg",
-    8,
-    13,
+    "Mainz",
+    10,
+    14,
     19,
-    -1
-   ],
-   [
-    "Augsburg",
-    9,
-    13,
-    18,
-    6
+    -2
    ],
    [
     "Stuttgart",
-    10,
+    11,
     13,
     17,
     -2
    ],
    [
-    "FC Koln",
-    11,
-    13,
-    16,
-    2
+    "Hamburg",
+    12,
+    14,
+    17,
+    -15
    ],
    [
-    "Mainz",
-    12,
+    "FC Koln",
     13,
+    14,
     16,
-    -3
+    1
    ],
    [
     "Hoffenheim",
-    13,
+    14,
     13,
     16,
     -4
    ],
    [
-    "Hamburg",
-    14,
-    13,
-    16,
-    -15
-   ],
-   [
     "Paderborn",
     15,
-    13,
-    13,
+    14,
+    14,
     -4
    ],
    [

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T12:15:50.875Z",
+ "updatedAt": "2026-12-19T15:04:26.835Z",
  "league": "EL2",
  "fotmobId": 109,
  "name": "League Two",
@@ -7,6 +7,20 @@
  "table": [
   {
    "rank": 1,
+   "team": "Barnet",
+   "fotmobName": "Barnet",
+   "fotmobId": 8175,
+   "group": null,
+   "played": 19,
+   "won": 10,
+   "drawn": 7,
+   "lost": 2,
+   "goals": "35-21",
+   "gd": 14,
+   "pts": 37
+  },
+  {
+   "rank": 2,
    "team": "Salford",
    "fotmobName": "Salford City",
    "fotmobId": 282326,
@@ -20,35 +34,49 @@
    "pts": 37
   },
   {
-   "rank": 2,
-   "team": "Barnet",
-   "fotmobName": "Barnet",
-   "fotmobId": 8175,
-   "group": null,
-   "played": 18,
-   "won": 10,
-   "drawn": 6,
-   "lost": 2,
-   "goals": "35-21",
-   "gd": 14,
-   "pts": 36
-  },
-  {
    "rank": 3,
    "team": "Chesterfield",
    "fotmobName": "Chesterfield",
    "fotmobId": 9786,
    "group": null,
-   "played": 19,
+   "played": 20,
    "won": 10,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 5,
    "goals": "34-22",
    "gd": 12,
-   "pts": 34
+   "pts": 35
   },
   {
    "rank": 4,
+   "team": "Walsall",
+   "fotmobName": "Walsall",
+   "fotmobId": 10006,
+   "group": null,
+   "played": 19,
+   "won": 7,
+   "drawn": 10,
+   "lost": 2,
+   "goals": "28-16",
+   "gd": 12,
+   "pts": 31
+  },
+  {
+   "rank": 5,
+   "team": "Grimsby",
+   "fotmobName": "Grimsby Town",
+   "fotmobId": 10005,
+   "group": null,
+   "played": 20,
+   "won": 8,
+   "drawn": 7,
+   "lost": 5,
+   "goals": "33-23",
+   "gd": 10,
+   "pts": 31
+  },
+  {
+   "rank": 6,
    "team": "Tranmere",
    "fotmobName": "Tranmere Rovers",
    "fotmobId": 8313,
@@ -62,49 +90,49 @@
    "pts": 31
   },
   {
-   "rank": 5,
-   "team": "Walsall",
-   "fotmobName": "Walsall",
-   "fotmobId": 10006,
-   "group": null,
-   "played": 18,
-   "won": 7,
-   "drawn": 9,
-   "lost": 2,
-   "goals": "28-16",
-   "gd": 12,
-   "pts": 30
-  },
-  {
-   "rank": 6,
-   "team": "Grimsby",
-   "fotmobName": "Grimsby Town",
-   "fotmobId": 10005,
-   "group": null,
-   "played": 19,
-   "won": 8,
-   "drawn": 6,
-   "lost": 5,
-   "goals": "33-23",
-   "gd": 10,
-   "pts": 30
-  },
-  {
    "rank": 7,
    "team": "Port Vale",
    "fotmobName": "Port Vale",
    "fotmobId": 9799,
    "group": null,
-   "played": 19,
+   "played": 20,
    "won": 8,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 7,
    "goals": "26-25",
    "gd": 1,
-   "pts": 28
+   "pts": 29
   },
   {
    "rank": 8,
+   "team": "York",
+   "fotmobName": "York City",
+   "fotmobId": 9916,
+   "group": null,
+   "played": 20,
+   "won": 7,
+   "drawn": 7,
+   "lost": 6,
+   "goals": "31-27",
+   "gd": 4,
+   "pts": 28
+  },
+  {
+   "rank": 9,
+   "team": "Exeter",
+   "fotmobName": "Exeter City",
+   "fotmobId": 9833,
+   "group": null,
+   "played": 20,
+   "won": 7,
+   "drawn": 7,
+   "lost": 6,
+   "goals": "18-15",
+   "gd": 3,
+   "pts": 28
+  },
+  {
+   "rank": 10,
    "team": "Crewe",
    "fotmobName": "Crewe Alexandra",
    "fotmobId": 9784,
@@ -118,21 +146,35 @@
    "pts": 28
   },
   {
-   "rank": 9,
-   "team": "York",
-   "fotmobName": "York City",
-   "fotmobId": 9916,
+   "rank": 11,
+   "team": "Gillingham",
+   "fotmobName": "Gillingham",
+   "fotmobId": 10173,
    "group": null,
-   "played": 19,
+   "played": 20,
    "won": 7,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 6,
-   "goals": "31-27",
-   "gd": 4,
-   "pts": 27
+   "goals": "27-28",
+   "gd": -1,
+   "pts": 28
   },
   {
-   "rank": 10,
+   "rank": 12,
+   "team": "Cheltenham",
+   "fotmobName": "Cheltenham Town",
+   "fotmobId": 8680,
+   "group": null,
+   "played": 20,
+   "won": 8,
+   "drawn": 4,
+   "lost": 8,
+   "goals": "31-34",
+   "gd": -3,
+   "pts": 28
+  },
+  {
+   "rank": 13,
    "team": "Fleetwood Town",
    "fotmobName": "Fleetwood Town",
    "fotmobId": 45723,
@@ -146,49 +188,21 @@
    "pts": 27
   },
   {
-   "rank": 11,
-   "team": "Exeter",
-   "fotmobName": "Exeter City",
-   "fotmobId": 9833,
-   "group": null,
-   "played": 19,
-   "won": 7,
-   "drawn": 6,
-   "lost": 6,
-   "goals": "16-13",
-   "gd": 3,
-   "pts": 27
-  },
-  {
-   "rank": 12,
-   "team": "Gillingham",
-   "fotmobName": "Gillingham",
-   "fotmobId": 10173,
-   "group": null,
-   "played": 19,
-   "won": 7,
-   "drawn": 6,
-   "lost": 6,
-   "goals": "27-28",
-   "gd": -1,
-   "pts": 27
-  },
-  {
-   "rank": 13,
-   "team": "Cheltenham",
-   "fotmobName": "Cheltenham Town",
-   "fotmobId": 8680,
-   "group": null,
-   "played": 19,
-   "won": 8,
-   "drawn": 3,
-   "lost": 8,
-   "goals": "31-34",
-   "gd": -3,
-   "pts": 27
-  },
-  {
    "rank": 14,
+   "team": "Accrington",
+   "fotmobName": "Accrington Stanley",
+   "fotmobId": 8671,
+   "group": null,
+   "played": 20,
+   "won": 5,
+   "drawn": 10,
+   "lost": 5,
+   "goals": "29-25",
+   "gd": 4,
+   "pts": 25
+  },
+  {
+   "rank": 15,
    "team": "Newport County",
    "fotmobName": "Newport County",
    "fotmobId": 10262,
@@ -202,21 +216,35 @@
    "pts": 24
   },
   {
-   "rank": 15,
-   "team": "Accrington",
-   "fotmobName": "Accrington Stanley",
-   "fotmobId": 8671,
+   "rank": 16,
+   "team": "Rochdale",
+   "fotmobName": "Rochdale",
+   "fotmobId": 8493,
    "group": null,
-   "played": 19,
-   "won": 5,
-   "drawn": 9,
-   "lost": 5,
-   "goals": "29-25",
-   "gd": 4,
-   "pts": 24
+   "played": 20,
+   "won": 6,
+   "drawn": 4,
+   "lost": 10,
+   "goals": "25-35",
+   "gd": -10,
+   "pts": 22
   },
   {
-   "rank": 16,
+   "rank": 17,
+   "team": "Shrewsbury",
+   "fotmobName": "Shrewsbury Town",
+   "fotmobId": 9896,
+   "group": null,
+   "played": 20,
+   "won": 6,
+   "drawn": 4,
+   "lost": 10,
+   "goals": "24-37",
+   "gd": -13,
+   "pts": 22
+  },
+  {
+   "rank": 18,
    "team": "Colchester",
    "fotmobName": "Colchester United",
    "fotmobId": 8416,
@@ -230,35 +258,35 @@
    "pts": 21
   },
   {
-   "rank": 17,
-   "team": "Rochdale",
-   "fotmobName": "Rochdale",
-   "fotmobId": 8493,
-   "group": null,
-   "played": 19,
-   "won": 6,
-   "drawn": 3,
-   "lost": 10,
-   "goals": "25-35",
-   "gd": -10,
-   "pts": 21
-  },
-  {
-   "rank": 18,
-   "team": "Shrewsbury",
-   "fotmobName": "Shrewsbury Town",
-   "fotmobId": 9896,
-   "group": null,
-   "played": 19,
-   "won": 6,
-   "drawn": 3,
-   "lost": 10,
-   "goals": "24-37",
-   "gd": -13,
-   "pts": 21
-  },
-  {
    "rank": 19,
+   "team": "Bristol Rvs",
+   "fotmobName": "Bristol Rovers",
+   "fotmobId": 10104,
+   "group": null,
+   "played": 20,
+   "won": 6,
+   "drawn": 3,
+   "lost": 11,
+   "goals": "21-30",
+   "gd": -9,
+   "pts": 21
+  },
+  {
+   "rank": 20,
+   "team": "Northampton",
+   "fotmobName": "Northampton Town",
+   "fotmobId": 8651,
+   "group": null,
+   "played": 20,
+   "won": 4,
+   "drawn": 8,
+   "lost": 8,
+   "goals": "16-21",
+   "gd": -5,
+   "pts": 20
+  },
+  {
+   "rank": 21,
    "team": "Oldham",
    "fotmobName": "Oldham Athletic",
    "fotmobId": 9785,
@@ -272,35 +300,21 @@
    "pts": 20
   },
   {
-   "rank": 20,
-   "team": "Bristol Rvs",
-   "fotmobName": "Bristol Rovers",
-   "fotmobId": 10104,
-   "group": null,
-   "played": 19,
-   "won": 6,
-   "drawn": 2,
-   "lost": 11,
-   "goals": "21-30",
-   "gd": -9,
-   "pts": 20
-  },
-  {
-   "rank": 21,
-   "team": "Northampton",
-   "fotmobName": "Northampton Town",
-   "fotmobId": 8651,
+   "rank": 22,
+   "team": "Crawley Town",
+   "fotmobName": "Crawley Town",
+   "fotmobId": 8647,
    "group": null,
    "played": 19,
    "won": 4,
    "drawn": 7,
    "lost": 8,
-   "goals": "14-19",
-   "gd": -5,
+   "goals": "19-27",
+   "gd": -8,
    "pts": 19
   },
   {
-   "rank": 22,
+   "rank": 23,
    "team": "Swindon",
    "fotmobName": "Swindon Town",
    "fotmobId": 9795,
@@ -314,32 +328,18 @@
    "pts": 19
   },
   {
-   "rank": 23,
-   "team": "Crawley Town",
-   "fotmobName": "Crawley Town",
-   "fotmobId": 8647,
-   "group": null,
-   "played": 18,
-   "won": 4,
-   "drawn": 6,
-   "lost": 8,
-   "goals": "19-27",
-   "gd": -8,
-   "pts": 18
-  },
-  {
    "rank": 24,
    "team": "Rotherham",
    "fotmobName": "Rotherham United",
    "fotmobId": 8119,
    "group": null,
-   "played": 18,
+   "played": 19,
    "won": 3,
-   "drawn": 7,
+   "drawn": 8,
    "lost": 8,
    "goals": "23-30",
    "gd": -7,
-   "pts": 16
+   "pts": 17
   }
  ],
  "tableHistory": {
@@ -2045,171 +2045,171 @@
   ],
   "2026-12-19": [
    [
-    "Salford",
+    "Barnet",
     1,
+    19,
+    37,
+    14
+   ],
+   [
+    "Salford",
+    2,
     20,
     37,
     9
    ],
    [
-    "Barnet",
-    2,
-    18,
-    36,
-    14
-   ],
-   [
     "Chesterfield",
     3,
-    19,
-    34,
+    20,
+    35,
     12
    ],
    [
-    "Tranmere",
+    "Walsall",
     4,
+    19,
+    31,
+    12
+   ],
+   [
+    "Grimsby",
+    5,
+    20,
+    31,
+    10
+   ],
+   [
+    "Tranmere",
+    6,
     19,
     31,
     7
    ],
    [
-    "Walsall",
-    5,
-    18,
-    30,
-    12
-   ],
-   [
-    "Grimsby",
-    6,
-    19,
-    30,
-    10
-   ],
-   [
     "Port Vale",
     7,
-    19,
-    28,
+    20,
+    29,
     1
    ],
    [
-    "Crewe",
+    "York",
     8,
+    20,
+    28,
+    4
+   ],
+   [
+    "Exeter",
+    9,
+    20,
+    28,
+    3
+   ],
+   [
+    "Crewe",
+    10,
     20,
     28,
     -1
    ],
    [
-    "York",
-    9,
-    19,
-    27,
-    4
-   ],
-   [
-    "Fleetwood Town",
-    10,
-    19,
-    27,
-    3
-   ],
-   [
-    "Exeter",
-    11,
-    19,
-    27,
-    3
-   ],
-   [
     "Gillingham",
-    12,
-    19,
-    27,
+    11,
+    20,
+    28,
     -1
    ],
    [
     "Cheltenham",
-    13,
-    19,
-    27,
+    12,
+    20,
+    28,
     -3
    ],
    [
-    "Newport County",
-    14,
+    "Fleetwood Town",
+    13,
     19,
-    24,
-    4
+    27,
+    3
    ],
    [
     "Accrington",
+    14,
+    20,
+    25,
+    4
+   ],
+   [
+    "Newport County",
     15,
     19,
     24,
     4
    ],
    [
-    "Colchester",
+    "Rochdale",
     16,
+    20,
+    22,
+    -10
+   ],
+   [
+    "Shrewsbury",
+    17,
+    20,
+    22,
+    -13
+   ],
+   [
+    "Colchester",
+    18,
     19,
     21,
     -6
    ],
    [
-    "Rochdale",
-    17,
+    "Bristol Rvs",
     19,
+    20,
     21,
-    -10
+    -9
    ],
    [
-    "Shrewsbury",
-    18,
-    19,
-    21,
-    -13
+    "Northampton",
+    20,
+    20,
+    20,
+    -5
    ],
    [
     "Oldham",
-    19,
+    21,
     19,
     20,
     -8
    ],
    [
-    "Bristol Rvs",
-    20,
-    19,
-    20,
-    -9
-   ],
-   [
-    "Northampton",
-    21,
+    "Crawley Town",
+    22,
     19,
     19,
-    -5
+    -8
    ],
    [
     "Swindon",
-    22,
+    23,
     19,
     19,
     -12
    ],
    [
-    "Crawley Town",
-    23,
-    18,
-    18,
-    -8
-   ],
-   [
     "Rotherham",
     24,
-    18,
-    16,
+    19,
+    17,
     -7
    ]
   ]
