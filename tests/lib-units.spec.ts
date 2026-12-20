@@ -5479,3 +5479,56 @@ test.describe('fotmob-sida: reserv när FotMob-API:et är spärrat', () => {
     expect(src).toMatch(/schema\.safeParse\(data\)/);
   });
 });
+
+test.describe('spelare-reserv: spelardata ur ESPN/365scores när FotMob nekar', () => {
+  // [id, name, side, pos, start, in, out, min, g, a, og, sh, sot, sav, shf, gc, fc, fs, yc, rc, off]
+  const row = (id: string, name: string, side: string, min = 90, g = 0, start = 1) => [id, name, side, null, start, 0, 0, min, g, 0, 0, 2, 1, null, 0, 0, 1, 1, 0, 0, 0];
+  const abc = 'ABCDEFGHIJK'.split('');
+  const squadOf = (club: string, base: number) => ({ fotmobId: base, players: abc.map((c, i) => ({ id: base + i + 1, name: `${c}nders ${club}${c.toLowerCase()}sson` })) });
+  const squads: any = { Hemma: squadOf('Hem', 100), Borta: squadOf('Bor', 200) };
+  const side = (team: string, s: string, g = 0) => squads[team].players.map((p: any, i: number) => row(`${s}${i}`, p.name, s, 90, i === 0 ? g : 0));
+  const match = (d: string, over: any = {}) => ({ src: 'espn', id: d, d, h: 'X', a: 'Y', hid: 'h1', aid: 'a1', hg: 1, ag: 0, p: [...side('Hemma', 'h', 1), ...side('Borta', 'a')], ...over });
+
+  test('matchPlayer: exakt namn, initial + efternamn, tvetydigt ger null', async () => {
+    const { matchPlayer } = await lib('spelare-reserv.mjs');
+    const sq = [{ id: 1, name: 'Martin Ødegaard' }, { id: 2, name: 'João Silva' }, { id: 3, name: 'Jonas Silva' }];
+    expect(matchPlayer('Martin Odegaard', sq)?.id).toBe(1);
+    expect(matchPlayer('M. Ødegaard', sq)?.id).toBe(1);
+    expect(matchPlayer('J. Silva', sq)).toBeNull();
+  });
+
+  test('linkTeams kopplar efter spelare, inte lagnamn; för få kända spelare ger ingen koppling', async () => {
+    const { linkTeams } = await lib('spelare-reserv.mjs');
+    const l = linkTeams([match('2026-12-01')], squads);
+    expect([l.get('h1').team, l.get('a1').team, l.get('h1').players.size]).toEqual(['Hemma', 'Borta', 11]);
+    expect(linkTeams([match('2026-12-01', { p: side('Hemma', 'h').slice(0, 5) })], squads).size).toBe(0);
+  });
+
+  test('seasonSums + refreshRecord: räknar från säsongsstarten, behåller xG, går aldrig bakåt', async () => {
+    const { linkTeams, seasonSums, seasonStart, refreshRecord } = await lib('spelare-reserv.mjs');
+    expect([seasonStart('2026/2027'), seasonStart('2026'), seasonStart(null)]).toEqual(['2026-07-01', '2026-01-01', null]);
+    const ms = [match('2026-05-01'), match('2026-11-01'), match('2026-12-01')];
+    const sums = seasonSums(ms, linkTeams(ms, squads), '2026-07-01', 'Liga').get(101);
+    expect([sums.stats.matches_uppercase, sums.stats.minutes_played, sums.stats.goals, sums.rows[0][0]]).toEqual([2, 180, 2, '2026-12-01']);
+    const meta = { tournamentId: 5, tournament: 'Liga', season: '2026/2027', at: 'nu', src: 'ESPN' };
+    const rec = (min: number) => ({ id: 101, league: {}, matches: [], season: { season: '2026/2027', tournamentId: 5, stats: { minutes_played: [min, 90, 50], goals: [1, 1, 60], expected_goals: [0.4, 0.4, 70] } } });
+    const r = refreshRecord(rec(90), sums, meta);
+    expect([r.season.stats.goals.slice(0, 2), r.season.stats.expected_goals, r.season.reserv.src, r.league.minutes_played, r.matches.length]).toEqual([[2, 1], [0.4, 0.4, 70], 'ESPN', 180, 2]);
+    const full = rec(500);
+    expect(refreshRecord(full, sums, meta)).toBe(full);
+  });
+
+  test('keyMatches: FotMob-id:n, bara nyare matcher, osäker startspelare stoppar matchen', async () => {
+    const { linkTeams, keyMatches } = await lib('spelare-reserv.mjs');
+    const ms = [match('2026-11-01'), match('2026-12-01')];
+    const l = linkTeams(ms, squads);
+    const after = new Map([['Hemma', '2026-11-01'], ['Borta', '2026-11-01']]);
+    const k = keyMatches(ms, l, squads, after);
+    expect(Object.keys(k.matches)).toEqual(['espn-2026-12-01']);
+    expect([k.matches['espn-2026-12-01'].h, k.matches['espn-2026-12-01'].xg, k.matches['espn-2026-12-01'].p.length]).toEqual([100, null, 22]);
+    // Samma efternamn men inte samma förnamn: kan vara vår spelare under annat namn
+    const bad = match('2026-12-08');
+    bad.p[0] = row('h99', 'Zlatko Hemasson', 'h');
+    expect(keyMatches([bad], l, squads, after)).toMatchObject({ matches: {}, skipped: 1 });
+  });
+});

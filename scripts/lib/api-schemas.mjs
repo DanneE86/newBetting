@@ -60,7 +60,7 @@ export async function fotmobGet(url, o = {}) {
   };
   // API:et spärrat (401 sedan 2026-12-04): läs samma data ur webbsidan (lib/fotmob-sida.mjs). Har sidan en gång
   // svarat när API:et inte gjorde det går resten av körningen direkt till sidan.
-  // Robotskydd (403 TURNSTILE, sedan 2026-12-19): fråga inte mer den här körningen, vare sig API:et eller sidan.
+  // Robotskydd (403 TURNSTILE, sedan 2026-12-20): fråga inte mer den här körningen, vare sig API:et eller sidan.
   // Anroparna byter till 365scores/Transfermarkt eller behåller sparad data.
   const nekad = () => {
     if (opts.orNull === false) throw new Error('FotMob nekar (robotskydd)');

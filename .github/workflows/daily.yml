@@ -117,6 +117,11 @@ jobs:
         timeout-minutes: 30
         run: node scripts/fetch-matchstats.mjs --recent
 
+      # Spelardata när FotMob nekar: minuter, mål, skott m.m. ur matchstatistiken (data/spelare, data/nyckelspelare)
+      - name: Spelardata (ESPN/365scores)
+        continue-on-error: true
+        run: node scripts/fetch-spelare-reserv.mjs
+
       # En CSV per liga (spelade + kommande, odds och franvaro fore matchen sparas) for traning, se data/matcher/README.md
       - name: Matcher per liga
         continue-on-error: true

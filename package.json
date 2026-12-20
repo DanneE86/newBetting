@@ -64,6 +64,7 @@
     "trupper": "node scripts/fetch-squads.mjs",
     "trupper:kontroll": "node scripts/verify-squads-tm.mjs",
     "spelare": "node scripts/fetch-player-stats-fotmob.mjs",
+    "spelare:reserv": "node scripts/fetch-spelare-reserv.mjs",
     "elvor": "node scripts/fetch-startelvor.mjs",
     "sync": "npm run fetch && npm run store && npm run tipslogg",
     "gui": "node gui/server.mjs",
