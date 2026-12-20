@@ -1,10 +1,10 @@
 {
     "source":  "fantasy.premierleague.com/api/bootstrap-static/",
     "league":  "PL",
-    "updatedAt":  "2026-12-19T18:26:09.8876078+01:00",
+    "updatedAt":  "2026-12-20T11:21:47.5293410+01:00",
     "teamCount":  20,
     "playerCount":  683,
-    "missingOrDoubtful":  210,
+    "missingOrDoubtful":  212,
     "keyOuts":  [
                     {
                         "team":  "Arsenal",
@@ -317,6 +317,16 @@
                         "isKey":  true
                     },
                     {
+                        "team":  "Liverpool",
+                        "player":  "Araujo",
+                        "position":  "DEF",
+                        "status":  "s",
+                        "chanceNext":  0,
+                        "news":  "Suspended until 30 Dec",
+                        "severity":  "out",
+                        "isKey":  true
+                    },
+                    {
                         "team":  "Man City",
                         "player":  "Kovačić",
                         "position":  "MID",
@@ -475,7 +485,7 @@
                                           "news":  "",
                                           "form":  "1.7",
                                           "points":  70,
-                                          "selectedBy":  "42.6"
+                                          "selectedBy":  "42.7"
                                       },
                                       {
                                           "id":  2,
@@ -514,7 +524,7 @@
                                           "news":  "",
                                           "form":  "2.7",
                                           "points":  82,
-                                          "selectedBy":  "30.2"
+                                          "selectedBy":  "30.3"
                                       },
                                       {
                                           "id":  5,
@@ -657,7 +667,7 @@
                                           "news":  "",
                                           "form":  "4.2",
                                           "points":  75,
-                                          "selectedBy":  "19.4"
+                                          "selectedBy":  "19.5"
                                       },
                                       {
                                           "id":  16,
@@ -813,7 +823,7 @@
                                           "news":  "",
                                           "form":  "0.8",
                                           "points":  62,
-                                          "selectedBy":  "17.1"
+                                          "selectedBy":  "17.0"
                                       },
                                       {
                                           "id":  452,
@@ -1579,7 +1589,7 @@
                                           "news":  "",
                                           "form":  "6.7",
                                           "points":  82,
-                                          "selectedBy":  "13.0"
+                                          "selectedBy":  "13.1"
                                       },
                                       {
                                           "id":  61,
@@ -1592,7 +1602,7 @@
                                           "news":  "",
                                           "form":  "2.5",
                                           "points":  48,
-                                          "selectedBy":  "3.5"
+                                          "selectedBy":  "3.4"
                                       },
                                       {
                                           "id":  62,
@@ -1683,7 +1693,7 @@
                                           "news":  "",
                                           "form":  "4.3",
                                           "points":  84,
-                                          "selectedBy":  "37.7"
+                                          "selectedBy":  "37.4"
                                       },
                                       {
                                           "id":  69,
@@ -1746,8 +1756,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "3.2",
-                                          "points":  45,
+                                          "form":  "3.5",
+                                          "points":  47,
                                           "selectedBy":  "0.3"
                                       },
                                       {
@@ -1826,7 +1836,7 @@
                                           "news":  "",
                                           "form":  "3.5",
                                           "points":  82,
-                                          "selectedBy":  "33.2"
+                                          "selectedBy":  "32.7"
                                       },
                                       {
                                           "id":  80,
@@ -1990,7 +2000,7 @@
                                           "news":  "Suspended until 30 Dec",
                                           "form":  "4.7",
                                           "points":  63,
-                                          "selectedBy":  "6.6"
+                                          "selectedBy":  "6.5"
                                       },
                                       {
                                           "id":  83,
@@ -2042,7 +2052,7 @@
                                           "news":  "",
                                           "form":  "5.7",
                                           "points":  73,
-                                          "selectedBy":  "4.0"
+                                          "selectedBy":  "4.1"
                                       },
                                       {
                                           "id":  87,
@@ -2133,7 +2143,7 @@
                                           "news":  "",
                                           "form":  "1.8",
                                           "points":  57,
-                                          "selectedBy":  "6.9"
+                                          "selectedBy":  "6.8"
                                       },
                                       {
                                           "id":  95,
@@ -2146,7 +2156,7 @@
                                           "news":  "",
                                           "form":  "7.0",
                                           "points":  68,
-                                          "selectedBy":  "3.0"
+                                          "selectedBy":  "3.1"
                                       },
                                       {
                                           "id":  96,
@@ -2263,7 +2273,7 @@
                                           "news":  "",
                                           "form":  "2.7",
                                           "points":  46,
-                                          "selectedBy":  "7.9"
+                                          "selectedBy":  "8.1"
                                       },
                                       {
                                           "id":  107,
@@ -2302,7 +2312,7 @@
                                           "news":  "",
                                           "form":  "2.5",
                                           "points":  47,
-                                          "selectedBy":  "4.6"
+                                          "selectedBy":  "4.5"
                                       },
                                       {
                                           "id":  620,
@@ -2687,7 +2697,7 @@
                                           "news":  "",
                                           "form":  "1.7",
                                           "points":  56,
-                                          "selectedBy":  "1.7"
+                                          "selectedBy":  "1.6"
                                       },
                                       {
                                           "id":  130,
@@ -2817,7 +2827,7 @@
                                           "news":  "",
                                           "form":  "3.2",
                                           "points":  89,
-                                          "selectedBy":  "14.5"
+                                          "selectedBy":  "14.6"
                                       },
                                       {
                                           "id":  594,
@@ -3276,7 +3286,7 @@
                                           "news":  "",
                                           "form":  "3.0",
                                           "points":  65,
-                                          "selectedBy":  "16.8"
+                                          "selectedBy":  "16.9"
                                       },
                                       {
                                           "id":  156,
@@ -3419,7 +3429,7 @@
                                           "news":  "Hamstring injury - Unknown return date",
                                           "form":  "4.5",
                                           "points":  28,
-                                          "selectedBy":  "0.8"
+                                          "selectedBy":  "0.7"
                                       },
                                       {
                                           "id":  200,
@@ -4352,7 +4362,7 @@
                                           "news":  "Knee injury - 25% chance of playing",
                                           "form":  "0.5",
                                           "points":  36,
-                                          "selectedBy":  "2.8"
+                                          "selectedBy":  "2.7"
                                       },
                                       {
                                           "id":  205,
@@ -5172,7 +5182,7 @@
                                           "news":  "",
                                           "form":  "3.2",
                                           "points":  74,
-                                          "selectedBy":  "11.3"
+                                          "selectedBy":  "11.4"
                                       },
                                       {
                                           "id":  649,
@@ -5976,7 +5986,7 @@
                                           "news":  "",
                                           "form":  "3.7",
                                           "points":  70,
-                                          "selectedBy":  "7.0"
+                                          "selectedBy":  "6.9"
                                       },
                                       {
                                           "id":  287,
@@ -6015,7 +6025,7 @@
                                           "news":  "",
                                           "form":  "2.7",
                                           "points":  22,
-                                          "selectedBy":  "0.4"
+                                          "selectedBy":  "0.5"
                                       },
                                       {
                                           "id":  290,
@@ -6093,7 +6103,7 @@
                                           "news":  "Thigh injury - Unknown return date",
                                           "form":  "5.8",
                                           "points":  73,
-                                          "selectedBy":  "2.8"
+                                          "selectedBy":  "2.7"
                                       },
                                       {
                                           "id":  296,
@@ -6197,7 +6207,7 @@
                                           "news":  "",
                                           "form":  "5.8",
                                           "points":  84,
-                                          "selectedBy":  "14.6"
+                                          "selectedBy":  "14.7"
                                       },
                                       {
                                           "id":  574,
@@ -6247,8 +6257,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "4.7",
-                                          "points":  62,
+                                          "form":  "5.0",
+                                          "points":  64,
                                           "selectedBy":  "4.3"
                                       },
                                       {
@@ -6541,7 +6551,7 @@
                                           "news":  "",
                                           "form":  "0.7",
                                           "points":  25,
-                                          "selectedBy":  "8.3"
+                                          "selectedBy":  "8.2"
                                       },
                                       {
                                           "id":  267,
@@ -7226,7 +7236,7 @@
                                           "news":  "",
                                           "form":  "4.8",
                                           "points":  85,
-                                          "selectedBy":  "14.5"
+                                          "selectedBy":  "14.6"
                                       },
                                       {
                                           "id":  335,
@@ -7369,7 +7379,7 @@
                                           "news":  "",
                                           "form":  "7.3",
                                           "points":  83,
-                                          "selectedBy":  "26.3"
+                                          "selectedBy":  "27.0"
                                       },
                                       {
                                           "id":  347,
@@ -7421,7 +7431,7 @@
                                           "news":  "",
                                           "form":  "4.8",
                                           "points":  83,
-                                          "selectedBy":  "11.0"
+                                          "selectedBy":  "11.1"
                                       },
                                       {
                                           "id":  598,
@@ -7628,9 +7638,9 @@
                                           "status":  "a",
                                           "chanceNext":  null,
                                           "news":  "",
-                                          "form":  "3.5",
-                                          "points":  63,
-                                          "selectedBy":  "4.8"
+                                          "form":  "4.0",
+                                          "points":  66,
+                                          "selectedBy":  "4.9"
                                       },
                                       {
                                           "id":  351,
@@ -7708,7 +7718,7 @@
                                           "news":  "Knee injury - 25% chance of playing",
                                           "form":  "2.2",
                                           "points":  56,
-                                          "selectedBy":  "12.6"
+                                          "selectedBy":  "12.5"
                                       },
                                       {
                                           "id":  357,
@@ -7719,8 +7729,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "0.3",
-                                          "points":  6,
+                                          "form":  "0.5",
+                                          "points":  7,
                                           "selectedBy":  "1.1"
                                       },
                                       {
@@ -7732,8 +7742,8 @@
                                           "status":  "a",
                                           "chanceNext":  null,
                                           "news":  "",
-                                          "form":  "3.0",
-                                          "points":  43,
+                                          "form":  "3.2",
+                                          "points":  44,
                                           "selectedBy":  "1.7"
                                       },
                                       {
@@ -7745,8 +7755,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "1.2",
-                                          "points":  10,
+                                          "form":  "1.3",
+                                          "points":  11,
                                           "selectedBy":  "0.1"
                                       },
                                       {
@@ -7784,9 +7794,9 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "3.8",
-                                          "points":  67,
-                                          "selectedBy":  "8.2"
+                                          "form":  "4.3",
+                                          "points":  70,
+                                          "selectedBy":  "8.3"
                                       },
                                       {
                                           "id":  363,
@@ -7836,9 +7846,9 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "6.0",
-                                          "points":  82,
-                                          "selectedBy":  "36.9"
+                                          "form":  "7.0",
+                                          "points":  88,
+                                          "selectedBy":  "37.0"
                                       },
                                       {
                                           "id":  367,
@@ -7849,9 +7859,9 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "0.5",
-                                          "points":  43,
-                                          "selectedBy":  "4.7"
+                                          "form":  "3.0",
+                                          "points":  58,
+                                          "selectedBy":  "4.9"
                                       },
                                       {
                                           "id":  368,
@@ -7862,9 +7872,9 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "4.3",
-                                          "points":  55,
-                                          "selectedBy":  "17.2"
+                                          "form":  "4.7",
+                                          "points":  57,
+                                          "selectedBy":  "17.1"
                                       },
                                       {
                                           "id":  369,
@@ -7875,8 +7885,8 @@
                                           "status":  "a",
                                           "chanceNext":  null,
                                           "news":  "",
-                                          "form":  "3.0",
-                                          "points":  27,
+                                          "form":  "3.2",
+                                          "points":  28,
                                           "selectedBy":  "0.7"
                                       },
                                       {
@@ -7914,8 +7924,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "1.7",
-                                          "points":  37,
+                                          "form":  "2.3",
+                                          "points":  41,
                                           "selectedBy":  "1.1"
                                       },
                                       {
@@ -7953,8 +7963,8 @@
                                           "status":  "a",
                                           "chanceNext":  null,
                                           "news":  "",
-                                          "form":  "1.3",
-                                          "points":  16,
+                                          "form":  "2.0",
+                                          "points":  20,
                                           "selectedBy":  "0.1"
                                       },
                                       {
@@ -7979,8 +7989,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "2.7",
-                                          "points":  43,
+                                          "form":  "2.8",
+                                          "points":  44,
                                           "selectedBy":  "0.6"
                                       },
                                       {
@@ -7992,8 +8002,8 @@
                                           "status":  "a",
                                           "chanceNext":  null,
                                           "news":  "",
-                                          "form":  "0.2",
-                                          "points":  1,
+                                          "form":  "0.3",
+                                          "points":  2,
                                           "selectedBy":  "0.2"
                                       },
                                       {
@@ -8005,9 +8015,9 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "2.2",
-                                          "points":  74,
-                                          "selectedBy":  "24.8"
+                                          "form":  "2.5",
+                                          "points":  76,
+                                          "selectedBy":  "24.3"
                                       },
                                       {
                                           "id":  380,
@@ -8067,12 +8077,12 @@
                                           "fullName":  "Ronald Araujo",
                                           "position":  "DEF",
                                           "team":  "Liverpool",
-                                          "status":  "a",
-                                          "chanceNext":  null,
-                                          "news":  "",
-                                          "form":  "3.2",
-                                          "points":  63,
-                                          "selectedBy":  "5.6"
+                                          "status":  "s",
+                                          "chanceNext":  0,
+                                          "news":  "Suspended until 30 Dec",
+                                          "form":  "3.3",
+                                          "points":  64,
+                                          "selectedBy":  "5.4"
                                       },
                                       {
                                           "id":  627,
@@ -8083,8 +8093,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "2.0",
-                                          "points":  37,
+                                          "form":  "2.8",
+                                          "points":  42,
                                           "selectedBy":  "2.4"
                                       },
                                       {
@@ -8114,10 +8124,11 @@
                                           "selectedBy":  "0.0"
                                       }
                                   ],
-                      "missingCount":  12,
+                      "missingCount":  13,
                       "keyMissing":  [
                                          "Virgil",
-                                         "Gravenberch"
+                                         "Gravenberch",
+                                         "Araujo"
                                      ],
                       "availabilityFlags":  [
                                                 {
@@ -8239,6 +8250,16 @@
                                                     "news":  "Has joined Valencia on loan for the rest of the season",
                                                     "severity":  "out",
                                                     "isKey":  false
+                                                },
+                                                {
+                                                    "team":  "Liverpool",
+                                                    "player":  "Araujo",
+                                                    "position":  "DEF",
+                                                    "status":  "s",
+                                                    "chanceNext":  0,
+                                                    "news":  "Suspended until 30 Dec",
+                                                    "severity":  "out",
+                                                    "isKey":  true
                                                 }
                                             ]
                   },
@@ -8310,7 +8331,7 @@
                                           "news":  "",
                                           "form":  "2.7",
                                           "points":  31,
-                                          "selectedBy":  "7.5"
+                                          "selectedBy":  "7.4"
                                       },
                                       {
                                           "id":  388,
@@ -8466,7 +8487,7 @@
                                           "news":  "",
                                           "form":  "1.0",
                                           "points":  60,
-                                          "selectedBy":  "18.6"
+                                          "selectedBy":  "18.5"
                                       },
                                       {
                                           "id":  400,
@@ -8583,7 +8604,7 @@
                                           "news":  "",
                                           "form":  "7.3",
                                           "points":  114,
-                                          "selectedBy":  "78.5"
+                                          "selectedBy":  "78.6"
                                       },
                                       {
                                           "id":  481,
@@ -8975,7 +8996,7 @@
                                           "news":  "",
                                           "form":  "1.5",
                                           "points":  21,
-                                          "selectedBy":  "2.8"
+                                          "selectedBy":  "2.7"
                                       },
                                       {
                                           "id":  424,
@@ -9014,7 +9035,7 @@
                                           "news":  "",
                                           "form":  "4.3",
                                           "points":  71,
-                                          "selectedBy":  "19.8"
+                                          "selectedBy":  "19.7"
                                       },
                                       {
                                           "id":  427,
@@ -9464,7 +9485,7 @@
                                           "news":  "",
                                           "form":  "5.3",
                                           "points":  78,
-                                          "selectedBy":  "17.5"
+                                          "selectedBy":  "17.6"
                                       },
                                       {
                                           "id":  450,
@@ -9503,7 +9524,7 @@
                                           "news":  "",
                                           "form":  "9.0",
                                           "points":  98,
-                                          "selectedBy":  "23.2"
+                                          "selectedBy":  "23.6"
                                       },
                                       {
                                           "id":  454,
@@ -9693,12 +9714,12 @@
                                           "fullName":  "Amar Dedic",
                                           "position":  "DEF",
                                           "team":  "Newcastle",
-                                          "status":  "a",
-                                          "chanceNext":  100,
-                                          "news":  "",
+                                          "status":  "d",
+                                          "chanceNext":  75,
+                                          "news":  "Hamstring injury - 75% chance of playing",
                                           "form":  "0.2",
                                           "points":  30,
-                                          "selectedBy":  "0.8"
+                                          "selectedBy":  "0.7"
                                       },
                                       {
                                           "id":  609,
@@ -9724,7 +9745,7 @@
                                           "news":  "",
                                           "form":  "3.5",
                                           "points":  29,
-                                          "selectedBy":  "0.2"
+                                          "selectedBy":  "0.3"
                                       },
                                       {
                                           "id":  659,
@@ -9890,6 +9911,16 @@
                                                     "news":  "Has joined Wolves on loan for the rest of the season",
                                                     "severity":  "out",
                                                     "isKey":  false
+                                                },
+                                                {
+                                                    "team":  "Newcastle",
+                                                    "player":  "Dedić",
+                                                    "position":  "DEF",
+                                                    "status":  "d",
+                                                    "chanceNext":  75,
+                                                    "news":  "Hamstring injury - 75% chance of playing",
+                                                    "severity":  "doubtful",
+                                                    "isKey":  true
                                                 },
                                                 {
                                                     "team":  "Newcastle",
@@ -11042,9 +11073,9 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "2.5",
-                                          "points":  72,
-                                          "selectedBy":  "20.6"
+                                          "form":  "3.0",
+                                          "points":  75,
+                                          "selectedBy":  "20.5"
                                       },
                                       {
                                           "id":  147,
@@ -11068,8 +11099,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "1.7",
-                                          "points":  34,
+                                          "form":  "1.8",
+                                          "points":  35,
                                           "selectedBy":  "1.6"
                                       },
                                       {
@@ -11094,8 +11125,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "1.3",
-                                          "points":  42,
+                                          "form":  "1.7",
+                                          "points":  44,
                                           "selectedBy":  "1.4"
                                       },
                                       {
@@ -11133,8 +11164,8 @@
                                           "status":  "a",
                                           "chanceNext":  null,
                                           "news":  "",
-                                          "form":  "3.2",
-                                          "points":  59,
+                                          "form":  "3.5",
+                                          "points":  61,
                                           "selectedBy":  "16.7"
                                       },
                                       {
@@ -11172,8 +11203,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "2.3",
-                                          "points":  30,
+                                          "form":  "2.5",
+                                          "points":  31,
                                           "selectedBy":  "5.2"
                                       },
                                       {
@@ -11198,8 +11229,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "3.2",
-                                          "points":  57,
+                                          "form":  "3.5",
+                                          "points":  59,
                                           "selectedBy":  "3.1"
                                       },
                                       {
@@ -11211,8 +11242,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "1.7",
-                                          "points":  41,
+                                          "form":  "2.2",
+                                          "points":  44,
                                           "selectedBy":  "3.6"
                                       },
                                       {
@@ -11237,8 +11268,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "1.7",
-                                          "points":  20,
+                                          "form":  "1.8",
+                                          "points":  21,
                                           "selectedBy":  "0.3"
                                       },
                                       {
@@ -11315,9 +11346,9 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "3.0",
-                                          "points":  46,
-                                          "selectedBy":  "1.4"
+                                          "form":  "3.7",
+                                          "points":  50,
+                                          "selectedBy":  "1.3"
                                       },
                                       {
                                           "id":  513,
@@ -11341,8 +11372,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "0.2",
-                                          "points":  25,
+                                          "form":  "0.3",
+                                          "points":  26,
                                           "selectedBy":  "0.2"
                                       },
                                       {
@@ -11354,8 +11385,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "3.7",
-                                          "points":  36,
+                                          "form":  "5.2",
+                                          "points":  45,
                                           "selectedBy":  "1.3"
                                       },
                                       {
@@ -11419,8 +11450,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "1.5",
-                                          "points":  15,
+                                          "form":  "1.7",
+                                          "points":  16,
                                           "selectedBy":  "0.1"
                                       },
                                       {
@@ -11432,8 +11463,8 @@
                                           "status":  "a",
                                           "chanceNext":  100,
                                           "news":  "",
-                                          "form":  "0.7",
-                                          "points":  8,
+                                          "form":  "0.8",
+                                          "points":  9,
                                           "selectedBy":  "0.0"
                                       },
                                       {
@@ -11484,8 +11515,8 @@
                                           "status":  "a",
                                           "chanceNext":  null,
                                           "news":  "",
-                                          "form":  "1.2",
-                                          "points":  31,
+                                          "form":  "1.7",
+                                          "points":  34,
                                           "selectedBy":  "0.6"
                                       },
                                       {
@@ -11497,8 +11528,8 @@
                                           "status":  "a",
                                           "chanceNext":  null,
                                           "news":  "",
-                                          "form":  "2.2",
-                                          "points":  35,
+                                          "form":  "2.5",
+                                          "points":  37,
                                           "selectedBy":  "1.0"
                                       },
                                       {

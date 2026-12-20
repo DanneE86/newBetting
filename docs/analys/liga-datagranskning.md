@@ -1,11 +1,12 @@
 # Datagranskning per liga
 
-Genererad 2026-12-19 13:08:31 av `node scripts/audit-leagues.mjs`. Sorterad med sämst täckning först.
+Genererad 2026-12-20 11:44:38 av `node scripts/audit-leagues.mjs`. Sorterad med sämst täckning först.
 
 "Odds ≤7 d" = andel tips inom 7 dagar som har odds (bolagen prissätter sällan längre fram).
 
 | Liga | Täckning | Matcher (säsong) | Senaste res. | Tips (≤7 d) | Odds ≤7 d | Closing-odds hist. | Skott | Hörn-tips | DC känner | Hitrate |
 |---|---|---|---|---|---|---|---|---|---|---|
+| HR HNL | 35 | 275 (87) | 2026-12-19 | 1 (1) | 0 % | 0 % | 0 % | 0 % | 100 % | 53 % (n=239) |
 | SE2 Superettan | 41 | 479 (239) | 2026-11-07 | 0 (0) | — | 0 % | 0 % | — | — | 52 % (n=685) |
 | SE3N Div 1 Norra | 41 | 480 (240) | 2026-11-08 | 0 (0) | — | 0 % | 0 % | — | — | 56 % (n=688) |
 | SE3S Div 1 Södra | 41 | 480 (240) | 2026-11-07 | 0 (0) | — | 0 % | 0 % | — | — | 54 % (n=688) |
@@ -14,7 +15,6 @@ Genererad 2026-12-19 13:08:31 av `node scripts/audit-leagues.mjs`. Sorterad med 
 | KR K League 1 | 41 | 456 (228) | 2026-12-06 | 0 (0) | — | 0 % | 0 % | — | — | 48 % (n=656) |
 | CAN Canadian Premier League | 41 | 234 (117) | 2026-11-21 | 0 (0) | — | 0 % | 0 % | — | — | 54 % (n=333) |
 | URU Primera División | 42 | 600 (300) | 2026-12-06 | 0 (0) | — | 0 % | 0 % | — | — | 50 % (n=868) |
-| HR HNL | 50 | 272 (84) | 2026-12-18 | 4 (4) | 75 % | 0 % | 0 % | 0 % | 100 % | 53 % (n=230) |
 | AS Allsvenskan | 56 | 722 (240) | 2026-11-29 | 0 (0) | — | 100 % | 0 % | — | — | 52 % (n=688) |
 | BR Brasileirão Série A | 56 | 1140 (380) | 2026-12-03 | 0 (0) | — | 100 % | 0 % | — | — | 53 % (n=1098) |
 | NO Eliteserien | 56 | 722 (240) | 2026-12-13 | 0 (0) | — | 100 % | 0 % | — | — | 60 % (n=684) |
@@ -25,24 +25,24 @@ Genererad 2026-12-19 13:08:31 av `node scripts/audit-leagues.mjs`. Sorterad med 
 | AR Liga Profesional | 56 | 1600 (509) | 2026-12-12 | 0 (0) | — | 100 % | 0 % | — | — | 50 % (n=1467) |
 | BR2 Brasileirão Série B | 58 | 763 (383) | 2026-11-28 | 0 (0) | — | 0 % | 99 % | — | — | 53 % (n=1109) |
 | COL Primera A | 60 | 865 (414) | 2026-12-17 | 0 (0) | — | 0 % | 99 % | — | — | 49 % (n=1200) |
-| MX Liga MX | 66 | 843 (167) | 2026-12-14 | 4 (0) | — | 100 % | 0 % | 0 % | 100 % | 47 % (n=465) |
-| AUS A-League | 66 | 204 (41) | 2026-12-19 | 19 (3) | 100 % | 0 % | 100 % | 0 % | 100 % | 45 % (n=91) |
+| MX Liga MX | 66 | 843 (167) | 2026-12-14 | 7 (0) | — | 100 % | 0 % | 0 % | 100 % | 47 % (n=465) |
+| AUS A-League | 66 | 205 (42) | 2026-12-20 | 19 (4) | 100 % | 0 % | 100 % | 0 % | 100 % | 45 % (n=94) |
 | SAU Saudi Pro League | 73 | 439 (133) | 2026-12-18 | 20 (2) | 100 % | 0 % | 97 % | 0 % | 100 % | 55 % (n=363) |
-| EL1 League One | 86 | 1323 (219) | 2026-12-15 | 58 (24) | 50 % | 100 % | 100 % | 100 % | 100 % | 50 % (n=609) |
-| BL2 2. Bundesliga | 88 | 747 (135) | 2026-12-13 | 7 (7) | 57 % | 100 % | 100 % | 100 % | 100 % | 54 % (n=369) |
-| SA Serie A | 89 | 910 (150) | 2026-12-14 | 20 (10) | 80 % | 100 % | 100 % | 50 % | 100 % | 56 % (n=410) |
-| BE Pro League | 91 | 749 (126) | 2026-12-13 | 17 (13) | 62 % | 100 % | 100 % | 100 % | 100 % | 53 % (n=342) |
-| PL Premier League | 93 | 1290 (150) | 2026-12-14 | 30 (17) | 100 % | 100 % | 100 % | 33 % | 100 % | 51 % (n=410) |
-| LL La Liga | 93 | 922 (162) | 2026-12-14 | 20 (10) | 100 % | 100 % | 100 % | 50 % | 100 % | 56 % (n=446) |
-| SB Serie B | 94 | 930 (170) | 2026-12-13 | 27 (10) | 90 % | 100 % | 100 % | 100 % | 100 % | 46 % (n=470) |
+| SB Serie B | 81 | 930 (170) | 2026-12-13 | 22 (12) | 25 % | 100 % | 100 % | 100 % | 100 % | 46 % (n=470) |
+| SA Serie A | 82 | 910 (150) | 2026-12-14 | 30 (10) | 50 % | 100 % | 100 % | 33 % | 100 % | 56 % (n=410) |
+| LL La Liga | 85 | 922 (162) | 2026-12-14 | 20 (10) | 60 % | 100 % | 100 % | 50 % | 100 % | 56 % (n=446) |
+| PL Premier League | 92 | 1290 (150) | 2026-12-14 | 29 (15) | 100 % | 100 % | 100 % | 34 % | 90 % | 51 % (n=410) |
+| ED Eredivisie | 93 | 754 (142) | 2026-12-13 | 10 (5) | 100 % | 100 % | 100 % | 50 % | 100 % | 59 % (n=390) |
+| BE Pro League | 93 | 749 (126) | 2026-12-13 | 13 (13) | 69 % | 100 % | 100 % | 100 % | 100 % | 53 % (n=342) |
+| BL Bundesliga | 94 | 729 (117) | 2026-12-13 | 11 (2) | 100 % | 100 % | 100 % | 82 % | 82 % | 61 % (n=315) |
 | L1 Ligue 1 | 94 | 738 (126) | 2026-12-13 | 9 (0) | — | 100 % | 100 % | 100 % | 100 % | 57 % (n=342) |
-| BL Bundesliga | 95 | 729 (117) | 2026-12-13 | 10 (9) | 89 % | 100 % | 100 % | 90 % | 100 % | 61 % (n=315) |
-| LL2 LaLiga 2 | 97 | 1122 (198) | 2026-12-14 | 22 (11) | 100 % | 100 % | 100 % | 100 % | 100 % | 53 % (n=550) |
-| ED Eredivisie | 97 | 754 (142) | 2026-12-13 | 9 (8) | 100 % | 100 % | 100 % | 89 % | 100 % | 59 % (n=390) |
-| CH Championship | 98 | 1908 (252) | 2026-12-13 | 11 (11) | 100 % | 100 % | 100 % | 100 % | 100 % | 51 % (n=708) |
-| PT Primeira Liga | 98 | 737 (125) | 2026-12-14 | 20 (9) | 100 % | 100 % | 100 % | 100 % | 100 % | 51 % (n=337) |
-| GR Super League | 98 | 566 (97) | 2026-12-16 | 12 (8) | 100 % | 100 % | 100 % | 100 % | 100 % | 59 % (n=261) |
-| SC Premiership | 99 | 561 (105) | 2026-12-13 | 30 (11) | 100 % | 100 % | 100 % | 100 % | 100 % | 55 % (n=291) |
+| EL1 League One | 96 | 1323 (219) | 2026-12-15 | 47 (13) | 100 % | 100 % | 100 % | 100 % | 100 % | 50 % (n=609) |
+| PT Primeira Liga | 96 | 737 (125) | 2026-12-14 | 24 (8) | 88 % | 100 % | 100 % | 100 % | 100 % | 51 % (n=337) |
+| LL2 LaLiga 2 | 97 | 1122 (198) | 2026-12-14 | 28 (6) | 100 % | 100 % | 100 % | 100 % | 100 % | 53 % (n=550) |
+| BL2 2. Bundesliga | 97 | 747 (135) | 2026-12-13 | 3 (3) | 100 % | 100 % | 100 % | 100 % | 100 % | 54 % (n=369) |
+| CH Championship | 98 | 1908 (252) | 2026-12-13 | 12 (12) | 100 % | 100 % | 100 % | 100 % | 100 % | 51 % (n=708) |
+| GR Super League | 98 | 566 (97) | 2026-12-16 | 12 (5) | 100 % | 100 % | 100 % | 100 % | 100 % | 59 % (n=261) |
+| SC Premiership | 99 | 561 (105) | 2026-12-13 | 26 (8) | 100 % | 100 % | 100 % | 100 % | 100 % | 55 % (n=291) |
 | CL Champions League | cup | 0 (0) | — | 0 (0) | — | — | — | — | — | — |
 | EL Europa League | cup | 0 (0) | — | 0 (0) | — | — | — | — | — | — |
 | ECL Conference League | cup | 0 (0) | — | 0 (0) | — | — | — | — | — | — |
@@ -52,6 +52,13 @@ Genererad 2026-12-19 13:08:31 av `node scripts/audit-leagues.mjs`. Sorterad med 
 | SUD Copa Sudamericana | cup | 0 (0) | — | 0 (0) | — | — | — | — | — | — |
 
 ## Luckor per liga
+
+### HR — HNL
+- !! Odds saknas pa 100 % av tipsen inom 7 dagar → kor odds/oddsportal
+- !! Historiska closing-odds saknas (ingen CLV/facit) → begransat av kallan
+- ! Inga O/U-odds inom 7 dagar → bara 1X2 fran reservkallan
+- ! Skottdata saknas (ingen xG-proxy) → begransat av kallan
+- ! Horntips saknas (ingen hornhistorik) → kallan saknar HC/AC
 
 ### SE2 — Superettan
 - !! Inga kommande matcher → spelschema saknas (sasongsuppehall?)
@@ -92,12 +99,6 @@ Genererad 2026-12-19 13:08:31 av `node scripts/audit-leagues.mjs`. Sorterad med 
 - !! Inga kommande matcher → spelschema saknas (sasongsuppehall?)
 - !! Historiska closing-odds saknas (ingen CLV/facit) → begransat av kallan
 - ! Skottdata saknas (ingen xG-proxy) → begransat av kallan
-
-### HR — HNL
-- !! Historiska closing-odds saknas (ingen CLV/facit) → begransat av kallan
-- ! Inga O/U-odds inom 7 dagar → bara 1X2 fran reservkallan
-- ! Skottdata saknas (ingen xG-proxy) → begransat av kallan
-- ! Horntips saknas (ingen hornhistorik) → kallan saknar HC/AC
 
 ### AS — Allsvenskan
 - !! Inga kommande matcher → spelschema saknas (sasongsuppehall?)
@@ -145,7 +146,7 @@ Genererad 2026-12-19 13:08:31 av `node scripts/audit-leagues.mjs`. Sorterad med 
 
 ### AUS — A-League
 - !! Historiska closing-odds saknas (ingen CLV/facit) → begransat av kallan
-- !! Svag traffsakerhet 45 % (n=91) → sank vikt/krav hogre edge i ligan
+- !! Svag traffsakerhet 45 % (n=94) → sank vikt/krav hogre edge i ligan
 - ! Horntips saknas (ingen hornhistorik) → kallan saknar HC/AC
 
 ### SAU — Saudi Pro League
@@ -153,8 +154,7 @@ Genererad 2026-12-19 13:08:31 av `node scripts/audit-leagues.mjs`. Sorterad med 
 - ! Inga O/U-odds inom 7 dagar → bara 1X2 fran reservkallan
 - ! Horntips saknas (ingen hornhistorik) → kallan saknar HC/AC
 
-### BL2 — 2. Bundesliga
-- ! Inga O/U-odds inom 7 dagar → bara 1X2 fran reservkallan
-
 ### SB — Serie B
+- !! Odds saknas pa 75 % av tipsen inom 7 dagar → kor odds/oddsportal
 - !! Svag traffsakerhet 46 % (n=470) → sank vikt/krav hogre edge i ligan
+- ! Inga O/U-odds inom 7 dagar → bara 1X2 fran reservkallan

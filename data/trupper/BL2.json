@@ -869,12 +869,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "muscular problems",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1178504,
@@ -1350,12 +1345,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Knock",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1635701,
@@ -1412,12 +1402,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Ill",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1302920,
@@ -2788,12 +2773,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "strain",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1581718,
@@ -3401,7 +3381,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Knee injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 462863,
@@ -12431,5 +12416,6 @@
     }
    ]
   }
- }
+ },
+ "injuriesAt": "2026-12-20T10:44:54.635Z"
 }

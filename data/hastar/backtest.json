@@ -1,39 +1,39 @@
 {
- "updatedAt": "2026-12-19T10:21:53.908Z",
- "games": 47,
- "races": 360,
- "topHitRate": 0.336,
- "favHitRate": 0.336,
- "logLoss": 1.925,
- "marketLogLoss": 1.955,
+ "updatedAt": "2026-12-20T09:54:26.471Z",
+ "games": 48,
+ "races": 367,
+ "topHitRate": 0.338,
+ "favHitRate": 0.338,
+ "logLoss": 1.937,
+ "marketLogLoss": 1.957,
  "calibration": [
   {
    "from": 0,
    "to": 0.1,
-   "n": 2811,
+   "n": 2878,
    "avgP": 0.032,
-   "winRate": 0.038
+   "winRate": 0.039
   },
   {
    "from": 0.1,
    "to": 0.2,
-   "n": 624,
+   "n": 634,
    "avgP": 0.142,
-   "winRate": 0.127
+   "winRate": 0.125
   },
   {
    "from": 0.2,
    "to": 0.3,
-   "n": 300,
+   "n": 307,
    "avgP": 0.244,
-   "winRate": 0.257
+   "winRate": 0.251
   },
   {
    "from": 0.3,
    "to": 0.4,
-   "n": 140,
-   "avgP": 0.343,
-   "winRate": 0.321
+   "n": 144,
+   "avgP": 0.344,
+   "winRate": 0.333
   },
   {
    "from": 0.4,
@@ -45,9 +45,9 @@
   {
    "from": 0.5,
    "to": 0.6,
-   "n": 40,
-   "avgP": 0.545,
-   "winRate": 0.55
+   "n": 41,
+   "avgP": 0.546,
+   "winRate": 0.537
   },
   {
    "from": 0.6,
@@ -66,29 +66,29 @@
  ],
  "rank": {
   "A": {
-   "n": 567,
-   "wins": 173,
-   "sumP": 183.24099999999993,
+   "n": 579,
+   "wins": 176,
+   "sumP": 186.96899999999988,
    "stake": 0,
    "ret": 0,
-   "hitRate": 0.305,
+   "hitRate": 0.304,
    "roi": null,
    "avgP": 0.323
   },
   "B": {
-   "n": 704,
+   "n": 715,
    "wins": 91,
-   "sumP": 95.48999999999997,
+   "sumP": 96.958,
    "stake": 0,
    "ret": 0,
-   "hitRate": 0.129,
+   "hitRate": 0.127,
    "roi": null,
    "avgP": 0.136
   },
   "C": {
-   "n": 914,
-   "wins": 54,
-   "sumP": 53.321999999999925,
+   "n": 932,
+   "wins": 55,
+   "sumP": 54.35399999999993,
    "stake": 0,
    "ret": 0,
    "hitRate": 0.059,
@@ -96,35 +96,35 @@
    "avgP": 0.058
   },
   "D": {
-   "n": 1808,
-   "wins": 42,
-   "sumP": 27.953000000000003,
+   "n": 1856,
+   "wins": 45,
+   "sumP": 28.727999999999994,
    "stake": 0,
    "ret": 0,
-   "hitRate": 0.023,
+   "hitRate": 0.024,
    "roi": null,
    "avgP": 0.015
   }
  },
  "valueBets": {
-  "n": 890,
-  "wins": 85,
-  "stake": 890,
-  "ret": 1349.3500000000004,
-  "hitRate": 0.096,
-  "roi": 0.516
+  "n": 911,
+  "wins": 86,
+  "stake": 911,
+  "ret": 1360.0800000000002,
+  "hitRate": 0.094,
+  "roi": 0.493
  },
  "spikes": {
   "sakerhet": {
-   "n": 45,
+   "n": 46,
    "wins": 17,
-   "hitRate": 0.378,
+   "hitRate": 0.37,
    "roi": null
   },
   "varde": {
-   "n": 21,
+   "n": 22,
    "wins": 6,
-   "hitRate": 0.286,
+   "hitRate": 0.273,
    "roi": null
   },
   "chans": {
@@ -135,16 +135,16 @@
   }
  },
  "upsets": {
-  "n": 245,
+  "n": 250,
   "wins": 14,
-  "hitRate": 0.057
+  "hitRate": 0.056
  },
  "dd": {
-  "n": 129,
+  "n": 132,
   "hits": 3,
-  "stake": 129,
+  "stake": 132,
   "ret": 27.290000000000003,
-  "roi": -0.788
+  "roi": -0.793
  },
  "byTrack": {
   "Tingsryd": {
@@ -211,13 +211,13 @@
    "roi": 0.588
   },
   "Halmstad": {
-   "n": 14,
-   "wins": 3,
+   "n": 35,
+   "wins": 4,
    "sumP": 0,
-   "stake": 14,
-   "ret": 13.11,
-   "hitRate": 0.214,
-   "roi": -0.064
+   "stake": 35,
+   "ret": 23.84,
+   "hitRate": 0.114,
+   "roi": -0.319
   },
   "Åby": {
    "n": 88,
@@ -330,42 +330,42 @@
    "roi": 1.744
   },
   "kort (≤1700)": {
-   "n": 187,
+   "n": 189,
    "wins": 15,
    "sumP": 0,
-   "stake": 187,
+   "stake": 189,
    "ret": 146.53,
-   "hitRate": 0.08,
-   "roi": -0.216
+   "hitRate": 0.079,
+   "roi": -0.225
   },
   "medel (1701–2200)": {
-   "n": 510,
-   "wins": 48,
+   "n": 529,
+   "wins": 49,
    "sumP": 0,
-   "stake": 510,
-   "ret": 673.18,
-   "hitRate": 0.094,
-   "roi": 0.32
+   "stake": 529,
+   "ret": 683.91,
+   "hitRate": 0.093,
+   "roi": 0.293
   }
  },
  "byStartMethod": {
   "Autostart": {
-   "n": 682,
-   "wins": 64,
+   "n": 695,
+   "wins": 65,
    "sumP": 0,
-   "stake": 682,
-   "ret": 934.06,
+   "stake": 695,
+   "ret": 944.79,
    "hitRate": 0.094,
-   "roi": 0.37
+   "roi": 0.359
   },
   "Voltstart": {
-   "n": 183,
+   "n": 191,
    "wins": 19,
    "sumP": 0,
-   "stake": 183,
+   "stake": 191,
    "ret": 393.2200000000001,
-   "hitRate": 0.104,
-   "roi": 1.149
+   "hitRate": 0.099,
+   "roi": 1.059
   },
   "galopp/okänd": {
    "n": 25,

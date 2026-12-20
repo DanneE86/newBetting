@@ -102,7 +102,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "unknown injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1513910,
@@ -1706,7 +1711,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Calf problems",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 519951,
@@ -1785,7 +1795,12 @@
      "penalties": 0,
      "yellow": 1,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "10/12/2027",
+      "name": "Groin injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1437937,
@@ -4783,7 +4798,12 @@
      "penalties": 0,
      "yellow": 1,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Knee surgery",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 803760,
@@ -6338,7 +6358,12 @@
      "penalties": 0,
      "yellow": 1,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Groin strain",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1052343,
@@ -8926,5 +8951,6 @@
     }
    ]
   }
- }
+ },
+ "injuriesAt": "2026-12-20T10:44:54.635Z"
 }

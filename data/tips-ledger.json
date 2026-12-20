@@ -1,9 +1,9 @@
 {
-    "updatedAt":  "2026-12-19T20:09:18.0869687+01:00",
+    "updatedAt":  "2026-12-20T11:43:34.8305973+01:00",
     "addedThisRun":  0,
     "settledThisRun":  0,
-    "entryCount":  812,
-    "openCount":  182,
+    "entryCount":  820,
+    "openCount":  190,
     "settledCount":  630,
     "liveHitRates":  {
                          "1X2":  {
@@ -28,7 +28,7 @@
                     "positiveRate":  0.234,
                     "valueBets":  {
                                       "n":  347,
-                                      "open":  129,
+                                      "open":  138,
                                       "profitUnits":  -14.07,
                                       "profitSek":  -7035,
                                       "roi":  -0.0405,
@@ -84655,6 +84655,13 @@
                                           "over25":  "Unibet (SE)",
                                           "under25":  "Unibet (SE)"
                                       },
+                        "availabilityNotes":  [
+
+                                              ],
+                        "createdAt":  "2026-12-19T16:36:28.4901151+01:00",
+                        "settled":  false,
+                        "actual":  null,
+                        "hit":  null,
                         "proValueBets":  [
                                              {
                                                  "market":  "1X2",
@@ -84668,15 +84675,21 @@
                                                  "ev":  0.0536,
                                                  "stakeSek":  500,
                                                  "flaggedAt":  "2026-12-19T16:36:28.4901151+01:00"
+                                             },
+                                             {
+                                                 "market":  "OU25",
+                                                 "pick":  "OVER 2.5",
+                                                 "odds":  1.94,
+                                                 "bookmaker":  "Unibet (SE)",
+                                                 "strategy":  "consensusAtBestPrice",
+                                                 "fairSource":  "pinnacle",
+                                                 "p":  0.5326,
+                                                 "modelP":  0.4534,
+                                                 "ev":  0.0333,
+                                                 "stakeSek":  500,
+                                                 "flaggedAt":  "2026-12-20T11:42:44.0365508+01:00"
                                              }
-                                         ],
-                        "availabilityNotes":  [
-
-                                              ],
-                        "createdAt":  "2026-12-19T16:36:28.4901151+01:00",
-                        "settled":  false,
-                        "actual":  null,
-                        "hit":  null
+                                         ]
                     },
                     {
                         "id":  "2026-12-26|SC|Dundee vs St Mirren",
@@ -85944,6 +85957,740 @@
                                          ],
                         "availabilityNotes":  null,
                         "createdAt":  "2026-12-19T18:36:36.8842859+01:00",
+                        "settled":  false,
+                        "actual":  null,
+                        "hit":  null
+                    },
+                    {
+                        "id":  "2027-01-09|BL|M\u0027gladbach vs Bayern Munich",
+                        "date":  "2027-01-09",
+                        "league":  "BL",
+                        "match":  "M\u0027gladbach vs Bayern Munich",
+                        "home":  "M\u0027gladbach",
+                        "away":  "Bayern Munich",
+                        "tipScore":  0.593,
+                        "tips":  {
+                                     "CORNERS":  {
+                                                     "confidence":  0.623,
+                                                     "lambdaHome":  4.92,
+                                                     "pOver":  0.623,
+                                                     "lambdaAway":  6.9,
+                                                     "line":  10.5,
+                                                     "expCorners":  11.22,
+                                                     "pick":  "OVER 10.5"
+                                                 },
+                                     "OU25":  {
+                                                  "confidence":  0.752,
+                                                  "usedPlayerAttack":  false,
+                                                  "expGoals":  3.2,
+                                                  "pOver":  0.752,
+                                                  "usedXg":  true,
+                                                  "pick":  "OVER 2.5"
+                                              },
+                                     "1X2":  {
+                                                 "pick":  "2",
+                                                 "confidence":  0.678,
+                                                 "probs":  {
+                                                               "home":  0.156,
+                                                               "draw":  0.166,
+                                                               "away":  0.678
+                                                           },
+                                                 "source":  "dc"
+                                             },
+                                     "BTTS":  {
+                                                  "pick":  "JA",
+                                                  "confidence":  0.65,
+                                                  "pYes":  0.65,
+                                                  "source":  "dc"
+                                              }
+                                 },
+                        "value":  null,
+                        "edge":  null,
+                        "oddsTaken":  {
+                                          "home":  8.4,
+                                          "draw":  6.1,
+                                          "away":  1.28,
+                                          "over25":  1.27,
+                                          "under25":  3.85
+                                      },
+                        "bookmaker":  {
+                                          "home":  "Nordic Bet",
+                                          "draw":  "Betsson",
+                                          "away":  "Betsson",
+                                          "over25":  "Betsson",
+                                          "under25":  "Betsson"
+                                      },
+                        "proValueBets":  [
+
+                                         ],
+                        "availabilityNotes":  [
+
+                                              ],
+                        "createdAt":  "2026-12-20T11:42:44.0365508+01:00",
+                        "settled":  false,
+                        "actual":  null,
+                        "hit":  null
+                    },
+                    {
+                        "id":  "2027-01-02|L1|Lille vs Strasbourg",
+                        "date":  "2027-01-02",
+                        "league":  "L1",
+                        "match":  "Lille vs Strasbourg",
+                        "home":  "Lille",
+                        "away":  "Strasbourg",
+                        "tipScore":  0.543,
+                        "tips":  {
+                                     "CORNERS":  {
+                                                     "confidence":  0.66,
+                                                     "lambdaHome":  5.02,
+                                                     "pOver":  0.34,
+                                                     "lambdaAway":  3.57,
+                                                     "line":  9.5,
+                                                     "expCorners":  8.79,
+                                                     "pick":  "UNDER 9.5"
+                                                 },
+                                     "OU25":  {
+                                                  "confidence":  0.509,
+                                                  "usedPlayerAttack":  false,
+                                                  "expGoals":  2.37,
+                                                  "pOver":  0.491,
+                                                  "usedXg":  true,
+                                                  "pick":  "UNDER 2.5"
+                                              },
+                                     "1X2":  {
+                                                 "pick":  "1",
+                                                 "confidence":  0.494,
+                                                 "probs":  {
+                                                               "home":  0.494,
+                                                               "draw":  0.26,
+                                                               "away":  0.246
+                                                           },
+                                                 "source":  "dc"
+                                             },
+                                     "BTTS":  {
+                                                  "pick":  "JA",
+                                                  "confidence":  0.567,
+                                                  "pYes":  0.567,
+                                                  "source":  "dc"
+                                              },
+                                     "CARDS":  {
+                                                   "line":  3.5,
+                                                   "pick":  "OVER 3.5",
+                                                   "pOver":  {
+                                                                 "3.5":  0.571,
+                                                                 "4.5":  0.381,
+                                                                 "5.5":  0.22
+                                                             },
+                                                   "confidence":  0.571,
+                                                   "expCards":  4.01,
+                                                   "lambdaHome":  1.96,
+                                                   "lambdaAway":  2.05,
+                                                   "leagueAvg":  3.81,
+                                                   "dataTo":  "2026-12-13",
+                                                   "referee":  null,
+                                                   "dispersion":  37.12,
+                                                   "pBoth":  0.791
+                                               },
+                                     "BOTH_CARDS":  {
+                                                        "pick":  "JA",
+                                                        "pYes":  0.791,
+                                                        "confidence":  0.791
+                                                    }
+                                 },
+                        "value":  {
+                                      "bookmaker":  "Unibet (FR)",
+                                      "odds":  {
+                                                   "away":  3.5,
+                                                   "over25":  null,
+                                                   "draw":  3.3,
+                                                   "under25":  null,
+                                                   "home":  1.83
+                                               },
+                                      "edge1x2":  -0.0554,
+                                      "edgeOu":  null,
+                                      "bestEdge":  -0.0554
+                                  },
+                        "edge":  -0.0554,
+                        "oddsTaken":  {
+                                          "home":  1.95,
+                                          "draw":  3.85,
+                                          "away":  4.4,
+                                          "over25":  1.93,
+                                          "under25":  2.02
+                                      },
+                        "bookmaker":  {
+                                          "home":  "Betsson",
+                                          "draw":  "Unibet (SE)",
+                                          "away":  "Unibet (SE)",
+                                          "over25":  "Betsson",
+                                          "under25":  "Unibet (SE)"
+                                      },
+                        "proValueBets":  [
+                                             {
+                                                 "market":  "1X2",
+                                                 "pick":  "2",
+                                                 "odds":  4.4,
+                                                 "bookmaker":  "Unibet (SE)",
+                                                 "strategy":  "consensusAtBestPrice",
+                                                 "fairSource":  "pinnacle",
+                                                 "p":  0.2484,
+                                                 "modelP":  0.2685,
+                                                 "ev":  0.0927,
+                                                 "stakeSek":  500,
+                                                 "flaggedAt":  "2026-12-20T11:42:44.0365508+01:00"
+                                             },
+                                             {
+                                                 "market":  "1X2",
+                                                 "pick":  "X",
+                                                 "odds":  3.85,
+                                                 "bookmaker":  "Unibet (SE)",
+                                                 "strategy":  "consensusAtBestPrice",
+                                                 "fairSource":  "pinnacle",
+                                                 "p":  0.2725,
+                                                 "modelP":  0.2508,
+                                                 "ev":  0.0493,
+                                                 "stakeSek":  500,
+                                                 "flaggedAt":  "2026-12-20T11:42:44.0365508+01:00"
+                                             }
+                                         ],
+                        "availabilityNotes":  [
+
+                                              ],
+                        "createdAt":  "2026-12-20T11:42:44.0365508+01:00",
+                        "settled":  false,
+                        "actual":  null,
+                        "hit":  null
+                    },
+                    {
+                        "id":  "2026-12-20|PL|Sunderland vs Crystal Palace",
+                        "date":  "2026-12-20",
+                        "league":  "PL",
+                        "match":  "Sunderland vs Crystal Palace",
+                        "home":  "Sunderland",
+                        "away":  "Crystal Palace",
+                        "tipScore":  0.472,
+                        "tips":  {
+                                     "1X2":  {
+                                                 "pick":  "1",
+                                                 "confidence":  0.402,
+                                                 "probs":  {
+                                                               "home":  0.402,
+                                                               "draw":  0.298,
+                                                               "away":  0.3
+                                                           }
+                                             },
+                                     "BTTS":  {
+                                                  "pick":  null,
+                                                  "confidence":  null,
+                                                  "pYes":  null
+                                              },
+                                     "OU25":  {
+                                                  "pick":  "UNDER 2.5",
+                                                  "confidence":  0.542,
+                                                  "pOver":  0.458
+                                              },
+                                     "CARDS":  {
+                                                   "line":  4.5,
+                                                   "pick":  "UNDER 4.5",
+                                                   "pOver":  {
+                                                                 "3.5":  0.654,
+                                                                 "4.5":  0.461,
+                                                                 "5.5":  0.282
+                                                             },
+                                                   "confidence":  0.539,
+                                                   "expCards":  4.45,
+                                                   "lambdaHome":  1.95,
+                                                   "lambdaAway":  2.49,
+                                                   "leagueAvg":  4.41,
+                                                   "dataTo":  "2026-12-14",
+                                                   "referee":  null,
+                                                   "dispersion":  null,
+                                                   "pBoth":  0.827
+                                               },
+                                     "BOTH_CARDS":  {
+                                                        "pick":  "JA",
+                                                        "pYes":  0.827,
+                                                        "confidence":  0.827
+                                                    }
+                                 },
+                        "value":  null,
+                        "edge":  null,
+                        "oddsTaken":  {
+                                          "home":  2.51,
+                                          "draw":  3.5,
+                                          "away":  3.1,
+                                          "over25":  2.08,
+                                          "under25":  1.85
+                                      },
+                        "bookmaker":  {
+                                          "home":  "Coolbet",
+                                          "draw":  "Unibet (SE)",
+                                          "away":  "Unibet (SE)",
+                                          "over25":  "Nordic Bet",
+                                          "under25":  "LeoVegas (SE)"
+                                      },
+                        "proValueBets":  [
+                                             {
+                                                 "market":  "1X2",
+                                                 "pick":  "X",
+                                                 "odds":  3.5,
+                                                 "bookmaker":  "Unibet (SE)",
+                                                 "strategy":  "consensusAtBestPrice",
+                                                 "fairSource":  "pinnacle",
+                                                 "p":  0.2975,
+                                                 "modelP":  0.2987,
+                                                 "ev":  0.0411,
+                                                 "stakeSek":  500,
+                                                 "flaggedAt":  "2026-12-20T11:42:44.0365508+01:00"
+                                             }
+                                         ],
+                        "availabilityNotes":  null,
+                        "createdAt":  "2026-12-20T11:42:44.0365508+01:00",
+                        "settled":  false,
+                        "actual":  null,
+                        "hit":  null
+                    },
+                    {
+                        "id":  "2026-12-21|PL|Chelsea vs Aston Villa",
+                        "date":  "2026-12-21",
+                        "league":  "PL",
+                        "match":  "Chelsea vs Aston Villa",
+                        "home":  "Chelsea",
+                        "away":  "Aston Villa",
+                        "tipScore":  0.468,
+                        "tips":  {
+                                     "1X2":  {
+                                                 "pick":  "1",
+                                                 "confidence":  0.468,
+                                                 "probs":  {
+                                                               "home":  0.468,
+                                                               "draw":  0.258,
+                                                               "away":  0.274
+                                                           }
+                                             },
+                                     "BTTS":  {
+                                                  "pick":  null,
+                                                  "confidence":  null,
+                                                  "pYes":  null
+                                              },
+                                     "OU25":  {
+                                                  "pick":  null,
+                                                  "confidence":  null,
+                                                  "pOver":  null
+                                              },
+                                     "CARDS":  {
+                                                   "line":  5.5,
+                                                   "pick":  "UNDER 5.5",
+                                                   "pOver":  {
+                                                                 "3.5":  0.784,
+                                                                 "4.5":  0.622,
+                                                                 "5.5":  0.445
+                                                             },
+                                                   "confidence":  0.555,
+                                                   "expCards":  5.42,
+                                                   "lambdaHome":  2.6,
+                                                   "lambdaAway":  2.83,
+                                                   "leagueAvg":  4.41,
+                                                   "dataTo":  "2026-12-14",
+                                                   "referee":  null,
+                                                   "dispersion":  null,
+                                                   "pBoth":  0.901
+                                               },
+                                     "BOTH_CARDS":  {
+                                                        "pick":  "JA",
+                                                        "pYes":  0.901,
+                                                        "confidence":  0.901
+                                                    }
+                                 },
+                        "value":  null,
+                        "edge":  null,
+                        "oddsTaken":  {
+                                          "home":  2.08,
+                                          "draw":  3.95,
+                                          "away":  3.65,
+                                          "over25":  1.51,
+                                          "under25":  2.59
+                                      },
+                        "bookmaker":  {
+                                          "home":  "Nordic Bet",
+                                          "draw":  "Unibet (SE)",
+                                          "away":  "Unibet (SE)",
+                                          "over25":  "Betsson",
+                                          "under25":  "Betsson"
+                                      },
+                        "proValueBets":  [
+                                             {
+                                                 "market":  "1X2",
+                                                 "pick":  "2",
+                                                 "odds":  3.65,
+                                                 "bookmaker":  "Unibet (SE)",
+                                                 "strategy":  "consensusAtBestPrice",
+                                                 "fairSource":  "pinnacle",
+                                                 "p":  0.2907,
+                                                 "modelP":  0.2811,
+                                                 "ev":  0.0609,
+                                                 "stakeSek":  500,
+                                                 "flaggedAt":  "2026-12-20T11:42:44.0365508+01:00"
+                                             }
+                                         ],
+                        "availabilityNotes":  null,
+                        "createdAt":  "2026-12-20T11:42:44.0365508+01:00",
+                        "settled":  false,
+                        "actual":  null,
+                        "hit":  null
+                    },
+                    {
+                        "id":  "2027-01-03|SA|Bologna vs Juventus",
+                        "date":  "2027-01-03",
+                        "league":  "SA",
+                        "match":  "Bologna vs Juventus",
+                        "home":  "Bologna",
+                        "away":  "Juventus",
+                        "tipScore":  0.418,
+                        "tips":  {
+                                     "1X2":  {
+                                                 "pick":  "2",
+                                                 "confidence":  0.418,
+                                                 "probs":  {
+                                                               "home":  0.317,
+                                                               "draw":  0.264,
+                                                               "away":  0.418
+                                                           }
+                                             },
+                                     "BTTS":  {
+                                                  "pick":  null,
+                                                  "confidence":  null,
+                                                  "pYes":  null
+                                              },
+                                     "OU25":  {
+                                                  "pick":  null,
+                                                  "confidence":  null,
+                                                  "pOver":  null
+                                              },
+                                     "CARDS":  {
+                                                   "line":  3.5,
+                                                   "pick":  "UNDER 3.5",
+                                                   "pOver":  {
+                                                                 "3.5":  0.477,
+                                                                 "4.5":  0.308,
+                                                                 "5.5":  0.176
+                                                             },
+                                                   "confidence":  0.523,
+                                                   "expCards":  3.55,
+                                                   "lambdaHome":  1.67,
+                                                   "lambdaAway":  1.88,
+                                                   "leagueAvg":  3.55,
+                                                   "dataTo":  "2026-12-19",
+                                                   "referee":  null,
+                                                   "dispersion":  9.25,
+                                                   "pBoth":  0.734
+                                               },
+                                     "BOTH_CARDS":  {
+                                                        "pick":  "JA",
+                                                        "pYes":  0.734,
+                                                        "confidence":  0.734
+                                                    }
+                                 },
+                        "value":  null,
+                        "edge":  null,
+                        "oddsTaken":  {
+                                          "home":  3.65,
+                                          "draw":  3.3,
+                                          "away":  2.18,
+                                          "over25":  2.18,
+                                          "under25":  1.7
+                                      },
+                        "bookmaker":  {
+                                          "home":  "Unibet (SE)",
+                                          "draw":  "Nordic Bet",
+                                          "away":  "Unibet (SE)",
+                                          "over25":  "Betsson",
+                                          "under25":  "Betsson"
+                                      },
+                        "proValueBets":  [
+                                             {
+                                                 "market":  "1X2",
+                                                 "pick":  "2",
+                                                 "odds":  2.18,
+                                                 "bookmaker":  "Unibet (SE)",
+                                                 "strategy":  "consensusAtBestPrice",
+                                                 "fairSource":  "pinnacle",
+                                                 "p":  0.4762,
+                                                 "modelP":  0.434,
+                                                 "ev":  0.0382,
+                                                 "stakeSek":  500,
+                                                 "flaggedAt":  "2026-12-20T11:42:44.0365508+01:00"
+                                             }
+                                         ],
+                        "availabilityNotes":  null,
+                        "createdAt":  "2026-12-20T11:42:44.0365508+01:00",
+                        "settled":  false,
+                        "actual":  null,
+                        "hit":  null
+                    },
+                    {
+                        "id":  "2027-01-03|LL|Santander vs Ath Bilbao",
+                        "date":  "2027-01-03",
+                        "league":  "LL",
+                        "match":  "Santander vs Ath Bilbao",
+                        "home":  "Santander",
+                        "away":  "Ath Bilbao",
+                        "tipScore":  0.487,
+                        "tips":  {
+                                     "1X2":  {
+                                                 "pick":  "2",
+                                                 "confidence":  0.487,
+                                                 "probs":  {
+                                                               "home":  0.287,
+                                                               "draw":  0.226,
+                                                               "away":  0.487
+                                                           }
+                                             },
+                                     "BTTS":  {
+                                                  "pick":  null,
+                                                  "confidence":  null,
+                                                  "pYes":  null
+                                              },
+                                     "OU25":  {
+                                                  "pick":  null,
+                                                  "confidence":  null,
+                                                  "pOver":  null
+                                              },
+                                     "CARDS":  {
+                                                   "line":  4.5,
+                                                   "pick":  "UNDER 4.5",
+                                                   "pOver":  {
+                                                                 "3.5":  0.676,
+                                                                 "4.5":  0.486,
+                                                                 "5.5":  0.305
+                                                             },
+                                                   "confidence":  0.514,
+                                                   "expCards":  4.59,
+                                                   "lambdaHome":  2.3,
+                                                   "lambdaAway":  2.29,
+                                                   "leagueAvg":  4.79,
+                                                   "dataTo":  "2026-12-19",
+                                                   "referee":  null,
+                                                   "dispersion":  null,
+                                                   "pBoth":  0.846
+                                               },
+                                     "BOTH_CARDS":  {
+                                                        "pick":  "JA",
+                                                        "pYes":  0.846,
+                                                        "confidence":  0.846
+                                                    }
+                                 },
+                        "value":  null,
+                        "edge":  null,
+                        "oddsTaken":  {
+                                          "home":  4.3,
+                                          "draw":  4.05,
+                                          "away":  1.87,
+                                          "over25":  1.52,
+                                          "under25":  2.56
+                                      },
+                        "bookmaker":  {
+                                          "home":  "Betsson",
+                                          "draw":  "Betsson",
+                                          "away":  "Unibet (SE)",
+                                          "over25":  "Betsson",
+                                          "under25":  "Betsson"
+                                      },
+                        "proValueBets":  [
+                                             {
+                                                 "market":  "1X2",
+                                                 "pick":  "2",
+                                                 "odds":  1.87,
+                                                 "bookmaker":  "Unibet (SE)",
+                                                 "strategy":  "consensusAtBestPrice",
+                                                 "fairSource":  "pinnacle",
+                                                 "p":  0.5604,
+                                                 "modelP":  0.4985,
+                                                 "ev":  0.0479,
+                                                 "stakeSek":  500,
+                                                 "flaggedAt":  "2026-12-20T11:42:44.0365508+01:00"
+                                             }
+                                         ],
+                        "availabilityNotes":  null,
+                        "createdAt":  "2026-12-20T11:42:44.0365508+01:00",
+                        "settled":  false,
+                        "actual":  null,
+                        "hit":  null
+                    },
+                    {
+                        "id":  "2026-12-20|BL|SC Freiburg vs VfB Stuttgart",
+                        "date":  "2026-12-20",
+                        "league":  "BL",
+                        "match":  "SC Freiburg vs VfB Stuttgart",
+                        "home":  "SC Freiburg",
+                        "away":  "VfB Stuttgart",
+                        "tipScore":  0.387,
+                        "tips":  {
+                                     "1X2":  {
+                                                 "pick":  "1",
+                                                 "confidence":  0.387,
+                                                 "probs":  {
+                                                               "home":  0.387,
+                                                               "draw":  0.29,
+                                                               "away":  0.324
+                                                           }
+                                             },
+                                     "BTTS":  {
+                                                  "pick":  null,
+                                                  "confidence":  null,
+                                                  "pYes":  null
+                                              },
+                                     "OU25":  {
+                                                  "pick":  null,
+                                                  "confidence":  null,
+                                                  "pOver":  null
+                                              },
+                                     "CARDS":  {
+                                                   "line":  3.5,
+                                                   "pick":  "OVER 3.5",
+                                                   "pOver":  {
+                                                                 "3.5":  0.527,
+                                                                 "4.5":  0.328,
+                                                                 "5.5":  0.171
+                                                             },
+                                                   "confidence":  0.527,
+                                                   "expCards":  3.72,
+                                                   "lambdaHome":  1.8,
+                                                   "lambdaAway":  1.92,
+                                                   "leagueAvg":  3.77,
+                                                   "dataTo":  "2026-12-19",
+                                                   "referee":  null,
+                                                   "dispersion":  null,
+                                                   "pBoth":  0.758
+                                               },
+                                     "BOTH_CARDS":  {
+                                                        "pick":  "JA",
+                                                        "pYes":  0.758,
+                                                        "confidence":  0.758
+                                                    }
+                                 },
+                        "value":  null,
+                        "edge":  null,
+                        "oddsTaken":  {
+                                          "home":  2.08,
+                                          "draw":  4,
+                                          "away":  3.7,
+                                          "over25":  1.58,
+                                          "under25":  2.41
+                                      },
+                        "bookmaker":  {
+                                          "home":  "Coolbet",
+                                          "draw":  "Unibet (SE)",
+                                          "away":  "Unibet (SE)",
+                                          "over25":  "Betsson",
+                                          "under25":  "Betsson"
+                                      },
+                        "proValueBets":  [
+                                             {
+                                                 "market":  "1X2",
+                                                 "pick":  "X",
+                                                 "odds":  4,
+                                                 "bookmaker":  "Unibet (SE)",
+                                                 "strategy":  "consensusAtBestPrice",
+                                                 "fairSource":  "pinnacle",
+                                                 "p":  0.2638,
+                                                 "modelP":  0.259,
+                                                 "ev":  0.0553,
+                                                 "stakeSek":  500,
+                                                 "flaggedAt":  "2026-12-20T11:42:44.0365508+01:00"
+                                             }
+                                         ],
+                        "availabilityNotes":  null,
+                        "createdAt":  "2026-12-20T11:42:44.0365508+01:00",
+                        "settled":  false,
+                        "actual":  null,
+                        "hit":  null
+                    },
+                    {
+                        "id":  "2026-12-20|BL|Union Berlin vs TSG Hoffenheim",
+                        "date":  "2026-12-20",
+                        "league":  "BL",
+                        "match":  "Union Berlin vs TSG Hoffenheim",
+                        "home":  "Union Berlin",
+                        "away":  "TSG Hoffenheim",
+                        "tipScore":  0.372,
+                        "tips":  {
+                                     "1X2":  {
+                                                 "pick":  "1",
+                                                 "confidence":  0.372,
+                                                 "probs":  {
+                                                               "home":  0.372,
+                                                               "draw":  0.29,
+                                                               "away":  0.338
+                                                           }
+                                             },
+                                     "BTTS":  {
+                                                  "pick":  null,
+                                                  "confidence":  null,
+                                                  "pYes":  null
+                                              },
+                                     "OU25":  {
+                                                  "pick":  null,
+                                                  "confidence":  null,
+                                                  "pOver":  null
+                                              },
+                                     "CARDS":  {
+                                                   "line":  3.5,
+                                                   "pick":  "OVER 3.5",
+                                                   "pOver":  {
+                                                                 "3.5":  0.553,
+                                                                 "4.5":  0.353,
+                                                                 "5.5":  0.19
+                                                             },
+                                                   "confidence":  0.553,
+                                                   "expCards":  3.85,
+                                                   "lambdaHome":  1.87,
+                                                   "lambdaAway":  1.99,
+                                                   "leagueAvg":  3.77,
+                                                   "dataTo":  "2026-12-19",
+                                                   "referee":  null,
+                                                   "dispersion":  null,
+                                                   "pBoth":  0.774
+                                               },
+                                     "BOTH_CARDS":  {
+                                                        "pick":  "JA",
+                                                        "pYes":  0.774,
+                                                        "confidence":  0.774
+                                                    }
+                                 },
+                        "value":  null,
+                        "edge":  null,
+                        "oddsTaken":  {
+                                          "home":  4.1,
+                                          "draw":  4.3,
+                                          "away":  1.83,
+                                          "over25":  1.46,
+                                          "under25":  2.76
+                                      },
+                        "bookmaker":  {
+                                          "home":  "Unibet (SE)",
+                                          "draw":  "Coolbet",
+                                          "away":  "Coolbet",
+                                          "over25":  "Betsson",
+                                          "under25":  "Betsson"
+                                      },
+                        "proValueBets":  [
+                                             {
+                                                 "market":  "1X2",
+                                                 "pick":  "1",
+                                                 "odds":  4.1,
+                                                 "bookmaker":  "Unibet (SE)",
+                                                 "strategy":  "consensusAtBestPrice",
+                                                 "fairSource":  "pinnacle",
+                                                 "p":  0.2516,
+                                                 "modelP":  0.3374,
+                                                 "ev":  0.0315,
+                                                 "stakeSek":  500,
+                                                 "flaggedAt":  "2026-12-20T11:42:44.0365508+01:00"
+                                             }
+                                         ],
+                        "availabilityNotes":  null,
+                        "createdAt":  "2026-12-20T11:42:44.0365508+01:00",
                         "settled":  false,
                         "actual":  null,
                         "hit":  null

@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-19T11:22:18.3707111+01:00",
+    "updatedAt":  "2026-12-20T10:59:17.2158027+01:00",
     "sources":  [
                     {
                         "name":  "csv:PL_2627.csv",
@@ -272,7 +272,7 @@
                         "url":  "https://www.football-data.co.uk/mmz4281/2627/G1.csv",
                         "path":  "data\\raw\\GR_2627.csv",
                         "ok":  true,
-                        "bytes":  46041
+                        "bytes":  46049
                     },
                     {
                         "name":  "csv:GR_2526.csv",
@@ -408,7 +408,7 @@
                         "bytes":  41499
                     }
                 ],
-    "upcomingCount":  1510,
+    "upcomingCount":  1477,
     "extraLeagues":  true,
     "referees":  true,
     "bolldata":  true,
@@ -417,16 +417,5 @@
     "fpl":  true,
     "clubElo":  true,
     "espnLineups":  true,
-    "odds":  true,
-    "playerStats":  true,
-    "playerStatsCounts":  {
-                              "PL":  683,
-                              "LL":  0,
-                              "SA":  0,
-                              "BL":  0,
-                              "L1":  0,
-                              "ED":  456,
-                              "CH":  580
-                          },
-    "playerImpact":  false
+    "odds":  true
 }

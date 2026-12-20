@@ -1671,7 +1671,12 @@
      "penalties": 0,
      "yellow": 2,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Patellar tendon rupture",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1988780,
@@ -3319,12 +3324,7 @@
      "penalties": 0,
      "yellow": 1,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "muscular problems",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1076647,
@@ -4593,12 +4593,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Finger injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 538501,
@@ -6449,12 +6444,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Stress reaction of the bone",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 579747,
@@ -8772,7 +8762,12 @@
      "penalties": 0,
      "yellow": 1,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "muscular problems",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 613334,
@@ -9518,12 +9513,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Hamstring muscle injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1762472,
@@ -12716,7 +12706,12 @@
      "penalties": 0,
      "yellow": 2,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Adductor pain",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 875133,
@@ -14739,12 +14734,7 @@
      "penalties": 0,
      "yellow": 2,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Hamstring injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1269329,
@@ -14972,12 +14962,7 @@
      "penalties": 0,
      "yellow": 2,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "01/01/2027",
-      "name": "Calf injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 837847,
@@ -15113,12 +15098,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "11/01/2027",
-      "name": "Injury to the ankle",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 724368,
@@ -15378,5 +15358,6 @@
     }
    ]
   }
- }
+ },
+ "injuriesAt": "2026-12-20T10:44:54.635Z"
 }

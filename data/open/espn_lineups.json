@@ -1,10 +1,10 @@
 {
-    "updatedAt":  "2026-12-19T12:29:18.2191505+01:00",
+    "updatedAt":  "2026-12-20T11:27:38.7608961+01:00",
     "source":  "https://site.web.api.espn.com (eng.1 + eng.2)",
     "note":  "Elvor bekraftas nar ESPN publicerar starters (~1h fore kickoff). pending = ej slappta an.",
-    "fixtureCount":  88,
-    "confirmedCount":  1,
-    "pendingCount":  87,
+    "fixtureCount":  87,
+    "confirmedCount":  16,
+    "pendingCount":  71,
     "fixtures":  [
                      {
                          "espnEventId":  "401880073",
@@ -34,18 +34,126 @@
                          "league":  "CH",
                          "home":  "Southampton",
                          "away":  "Blackburn",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-2-3-1",
+                         "awayFormation":  "3-4-1-2",
                          "homeStarters":  [
-
+                                              {
+                                                  "name":  "Daniel Peretz",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Keven Schlotterbeck",
+                                                  "jersey":  "13",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Jack Stephens",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Welington",
+                                                  "jersey":  "34",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Ryan Manning",
+                                                  "jersey":  "3",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Finn Azaz",
+                                                  "jersey":  "10",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "James Ward-Prowse",
+                                                  "jersey":  "30",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Cameron Bragg",
+                                                  "jersey":  "26",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Cyle Larin",
+                                                  "jersey":  "9",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Lewis Dobbin",
+                                                  "jersey":  "11",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Kuryu Matsuki",
+                                                  "jersey":  "27",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
                          "awayStarters":  [
-
+                                              {
+                                                  "name":  "Aynsley Pears",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Sean McLoughlin",
+                                                  "jersey":  "15",
+                                                  "position":  "CD"
+                                              },
+                                              {
+                                                  "name":  "Harry Pickering",
+                                                  "jersey":  "3",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Matty Litherland",
+                                                  "jersey":  "40",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Jake Garrett",
+                                                  "jersey":  "30",
+                                                  "position":  "CM-L"
+                                              },
+                                              {
+                                                  "name":  "Moussa Baradji",
+                                                  "jersey":  "24",
+                                                  "position":  "CM-R"
+                                              },
+                                              {
+                                                  "name":  "Todd Cantwell",
+                                                  "jersey":  "10",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Yuri Ribeiro",
+                                                  "jersey":  "4",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Gady Beyuku",
+                                                  "jersey":  "27",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Yuki Ohashi",
+                                                  "jersey":  "23",
+                                                  "position":  "CF-L"
+                                              },
+                                              {
+                                                  "name":  "Jayden Fevrier",
+                                                  "jersey":  "11",
+                                                  "position":  "CF-R"
+                                              }
                                           ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
@@ -55,18 +163,126 @@
                          "league":  "CH",
                          "home":  "Norwich",
                          "away":  "Wolves",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-2-3-1",
+                         "awayFormation":  "4-2-3-1",
                          "homeStarters":  [
-
+                                              {
+                                                  "name":  "Daniel Grimshaw",
+                                                  "jersey":  "32",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "José Córdoba",
+                                                  "jersey":  "33",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Harry Darling",
+                                                  "jersey":  "6",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Benjamin Chrisene",
+                                                  "jersey":  "14",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Jack Stacey",
+                                                  "jersey":  "3",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Jacob Wright",
+                                                  "jersey":  "16",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Sam Field",
+                                                  "jersey":  "26",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Kenny McLean",
+                                                  "jersey":  "23",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Mathias Kvistgaarden",
+                                                  "jersey":  "30",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Anthony Musaba",
+                                                  "jersey":  "49",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Andre Brooks",
+                                                  "jersey":  "11",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
                          "awayStarters":  [
-
+                                              {
+                                                  "name":  "José Sá",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Ladislav Krejcí",
+                                                  "jersey":  "37",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Nasser Djiga",
+                                                  "jersey":  "34",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Hugo Bueno",
+                                                  "jersey":  "3",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Kieran Trippier",
+                                                  "jersey":  "2",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Fernando López",
+                                                  "jersey":  "28",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "André",
+                                                  "jersey":  "7",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Tommy Doyle",
+                                                  "jersey":  "20",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Adam Armstrong",
+                                                  "jersey":  "10",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Rodrigo Gomes",
+                                                  "jersey":  "21",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Mateus Mané",
+                                                  "jersey":  "36",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
@@ -112,177 +328,6 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880076",
-                         "date":  "2026-12-26",
-                         "kickoffUtc":  "2026-12-26T15:00Z",
-                         "league":  "CH",
-                         "home":  "Blackburn",
-                         "away":  "Birmingham",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880085",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T15:00Z",
-                         "league":  "CH",
-                         "home":  "Derby",
-                         "away":  "Lincoln City",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880078",
-                         "date":  "2026-12-18",
-                         "kickoffUtc":  "2026-12-18T20:00Z",
-                         "league":  "CH",
-                         "home":  "West Brom",
-                         "away":  "Sheffield United",
-                         "matchStatus":  "STATUS_FULL_TIME",
-                         "lineupStatus":  "confirmed",
-                         "homeFormation":  "4-4-2",
-                         "awayFormation":  "3-1-4-2",
-                         "homeStarters":  [
-                                              {
-                                                  "name":  "Max O\u0027Leary",
-                                                  "jersey":  "1",
-                                                  "position":  "G"
-                                              },
-                                              {
-                                                  "name":  "Nathaniel Phillips",
-                                                  "jersey":  "3",
-                                                  "position":  "CD-L"
-                                              },
-                                              {
-                                                  "name":  "Chris Mepham",
-                                                  "jersey":  "2",
-                                                  "position":  "CD-R"
-                                              },
-                                              {
-                                                  "name":  "Callum Styles",
-                                                  "jersey":  "4",
-                                                  "position":  "LB"
-                                              },
-                                              {
-                                                  "name":  "George Campbell",
-                                                  "jersey":  "6",
-                                                  "position":  "RB"
-                                              },
-                                              {
-                                                  "name":  "Jayson Molumby",
-                                                  "jersey":  "8",
-                                                  "position":  "CM-L"
-                                              },
-                                              {
-                                                  "name":  "Rabby Nzingoula",
-                                                  "jersey":  "20",
-                                                  "position":  "CM-R"
-                                              },
-                                              {
-                                                  "name":  "Tammer Bany",
-                                                  "jersey":  "23",
-                                                  "position":  "LM"
-                                              },
-                                              {
-                                                  "name":  "Harry Whitwell",
-                                                  "jersey":  "29",
-                                                  "position":  "RM"
-                                              },
-                                              {
-                                                  "name":  "Felix Horn Myhre",
-                                                  "jersey":  "7",
-                                                  "position":  "CF-L"
-                                              },
-                                              {
-                                                  "name":  "Jimmy Morgan",
-                                                  "jersey":  "11",
-                                                  "position":  "CF-R"
-                                              }
-                                          ],
-                         "awayStarters":  [
-                                              {
-                                                  "name":  "Michael Cooper",
-                                                  "jersey":  "1",
-                                                  "position":  "G"
-                                              },
-                                              {
-                                                  "name":  "Liam Kitching",
-                                                  "jersey":  "15",
-                                                  "position":  "CD"
-                                              },
-                                              {
-                                                  "name":  "Rhys Norrington-Davies",
-                                                  "jersey":  "30",
-                                                  "position":  "CD-L"
-                                              },
-                                              {
-                                                  "name":  "Japhet Tanganga",
-                                                  "jersey":  "5",
-                                                  "position":  "CD-R"
-                                              },
-                                              {
-                                                  "name":  "Kalvin Phillips",
-                                                  "jersey":  "27",
-                                                  "position":  "SW"
-                                              },
-                                              {
-                                                  "name":  "Jairo Riedewald",
-                                                  "jersey":  "44",
-                                                  "position":  "CM-L"
-                                              },
-                                              {
-                                                  "name":  "Sydie Peck",
-                                                  "jersey":  "42",
-                                                  "position":  "CM-R"
-                                              },
-                                              {
-                                                  "name":  "Harrison Burrows",
-                                                  "jersey":  "14",
-                                                  "position":  "LM"
-                                              },
-                                              {
-                                                  "name":  "Hamza Choudhury",
-                                                  "jersey":  "8",
-                                                  "position":  "RM"
-                                              },
-                                              {
-                                                  "name":  "Jordan Ayew",
-                                                  "jersey":  "10",
-                                                  "position":  "CF-L"
-                                              },
-                                              {
-                                                  "name":  "Ben Brereton Díaz",
-                                                  "jersey":  "22",
-                                                  "position":  "CF-R"
-                                              }
-                                          ],
-                         "homeStarterCount":  11,
-                         "awayStarterCount":  11,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
                          "espnEventId":  "401879180",
                          "date":  "2027-01-03",
                          "kickoffUtc":  "2027-01-03T16:30Z",
@@ -304,24 +349,132 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880088",
+                         "espnEventId":  "401880085",
                          "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T12:30Z",
+                         "kickoffUtc":  "2026-12-19T15:00Z",
                          "league":  "CH",
-                         "home":  "Birmingham",
-                         "away":  "West Ham",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
+                         "home":  "Derby",
+                         "away":  "Lincoln City",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "5-3-2",
+                         "awayFormation":  "3-4-2-1",
                          "homeStarters":  [
-
+                                              {
+                                                  "name":  "Jacob Widell Zetterström",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Shane Duffy",
+                                                  "jersey":  "25",
+                                                  "position":  "CD"
+                                              },
+                                              {
+                                                  "name":  "Matthew Clarke",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Dion Sanderson",
+                                                  "jersey":  "28",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Ryan Hedges",
+                                                  "jersey":  "26",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Joe Ward",
+                                                  "jersey":  "23",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Alex Mowatt",
+                                                  "jersey":  "20",
+                                                  "position":  "CM"
+                                              },
+                                              {
+                                                  "name":  "Bobby Clark",
+                                                  "jersey":  "8",
+                                                  "position":  "CM-L"
+                                              },
+                                              {
+                                                  "name":  "Oscar Fraulo",
+                                                  "jersey":  "29",
+                                                  "position":  "CM-R"
+                                              },
+                                              {
+                                                  "name":  "Carlton Morris",
+                                                  "jersey":  "9",
+                                                  "position":  "CF-L"
+                                              },
+                                              {
+                                                  "name":  "Sammie Szmodics",
+                                                  "jersey":  "11",
+                                                  "position":  "CF-R"
+                                              }
                                           ],
                          "awayStarters":  [
-
+                                              {
+                                                  "name":  "George Wickens",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Sonny Bradley",
+                                                  "jersey":  "15",
+                                                  "position":  "CD"
+                                              },
+                                              {
+                                                  "name":  "Andrei Coubis",
+                                                  "jersey":  "4",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Thomas Hamer",
+                                                  "jersey":  "22",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Tom Bayliss",
+                                                  "jersey":  "8",
+                                                  "position":  "CM-L"
+                                              },
+                                              {
+                                                  "name":  "Ivan Varfolomeev",
+                                                  "jersey":  "24",
+                                                  "position":  "CM-R"
+                                              },
+                                              {
+                                                  "name":  "Adam Reach",
+                                                  "jersey":  "3",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Daniel Oyegoke",
+                                                  "jersey":  "33",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Freddie Draper",
+                                                  "jersey":  "34",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Ben House",
+                                                  "jersey":  "18",
+                                                  "position":  "CF-L"
+                                              },
+                                              {
+                                                  "name":  "Recco Hackett-Fairchild",
+                                                  "jersey":  "7",
+                                                  "position":  "CF-R"
+                                              }
                                           ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
@@ -343,6 +496,285 @@
                                           ],
                          "homeStarterCount":  0,
                          "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880076",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "CH",
+                         "home":  "Blackburn",
+                         "away":  "Birmingham",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880088",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T12:30Z",
+                         "league":  "CH",
+                         "home":  "Birmingham",
+                         "away":  "West Ham",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-2-3-1",
+                         "awayFormation":  "4-3-3",
+                         "homeStarters":  [
+                                              {
+                                                  "name":  "James Beadle",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Christoph Klarer",
+                                                  "jersey":  "4",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Phil Neumann",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Alex Cochrane",
+                                                  "jersey":  "20",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Bright Osayi-Samuel",
+                                                  "jersey":  "26",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Jay Stansfield",
+                                                  "jersey":  "28",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Max Bird",
+                                                  "jersey":  "18",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Jhon Solis",
+                                                  "jersey":  "14",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "August Priske",
+                                                  "jersey":  "9",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Liam Millar",
+                                                  "jersey":  "17",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Patrick Roberts",
+                                                  "jersey":  "16",
+                                                  "position":  "AM-R"
+                                              }
+                                          ],
+                         "awayStarters":  [
+                                              {
+                                                  "name":  "Mads Hermansen",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Morato",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Konstantinos Mavropanos",
+                                                  "jersey":  "15",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Oliver Scarles",
+                                                  "jersey":  "30",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Airidas Golambeckis",
+                                                  "jersey":  "58",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Soungoutou Magassa",
+                                                  "jersey":  "27",
+                                                  "position":  "CM"
+                                              },
+                                              {
+                                                  "name":  "Tomás Soucek",
+                                                  "jersey":  "28",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Divine Mukasa",
+                                                  "jersey":  "14",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Pablo",
+                                                  "jersey":  "19",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Manor Solomon",
+                                                  "jersey":  "10",
+                                                  "position":  "LF"
+                                              },
+                                              {
+                                                  "name":  "Joshua Ajala",
+                                                  "jersey":  "66",
+                                                  "position":  "RF"
+                                              }
+                                          ],
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401878740",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T15:00Z",
+                         "league":  "PL",
+                         "home":  "Bournemouth",
+                         "away":  "Coventry",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-2-3-1",
+                         "awayFormation":  "3-4-2-1",
+                         "homeStarters":  [
+                                              {
+                                                  "name":  "Djordje Petrovic",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "António Silva",
+                                                  "jersey":  "14",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "James Hill",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Adrien Truffert",
+                                                  "jersey":  "3",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Adam Smith",
+                                                  "jersey":  "15",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Justin Kluivert",
+                                                  "jersey":  "19",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Alex Scott",
+                                                  "jersey":  "8",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Tyler Adams",
+                                                  "jersey":  "12",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Evanilson",
+                                                  "jersey":  "9",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Marcus Tavernier",
+                                                  "jersey":  "16",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Amine Adli",
+                                                  "jersey":  "21",
+                                                  "position":  "AM-R"
+                                              }
+                                          ],
+                         "awayStarters":  [
+                                              {
+                                                  "name":  "Carl Rushworth",
+                                                  "jersey":  "19",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Bobby Thomas",
+                                                  "jersey":  "4",
+                                                  "position":  "CD"
+                                              },
+                                              {
+                                                  "name":  "Ethan Pinnock",
+                                                  "jersey":  "2",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Aurèle Amenda",
+                                                  "jersey":  "24",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Gustavo Hamer",
+                                                  "jersey":  "38",
+                                                  "position":  "CM-L"
+                                              },
+                                              {
+                                                  "name":  "Victor Torp",
+                                                  "jersey":  "29",
+                                                  "position":  "CM-R"
+                                              },
+                                              {
+                                                  "name":  "Stephen Mfuni",
+                                                  "jersey":  "12",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Milan van Ewijk",
+                                                  "jersey":  "27",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Brandon Thomas-Asante",
+                                                  "jersey":  "23",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Jack Rudoni",
+                                                  "jersey":  "5",
+                                                  "position":  "CF-L"
+                                              },
+                                              {
+                                                  "name":  "Caleb Yirenkyi",
+                                                  "jersey":  "8",
+                                                  "position":  "CF-R"
+                                              }
+                                          ],
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
@@ -451,12 +883,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879675",
-                         "date":  "2026-12-29",
-                         "kickoffUtc":  "2026-12-29T19:45Z",
-                         "league":  "CH",
-                         "home":  "Burnley",
-                         "away":  "Lincoln City",
+                         "espnEventId":  "401879196",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "PL",
+                         "home":  "Ipswich",
+                         "away":  "Brentford",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -493,12 +925,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401878740",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T15:00Z",
+                         "espnEventId":  "401879190",
+                         "date":  "2026-12-29",
+                         "kickoffUtc":  "2026-12-29T19:30Z",
                          "league":  "PL",
-                         "home":  "Bournemouth",
-                         "away":  "Coventry",
+                         "home":  "Hull",
+                         "away":  "Leeds",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -514,12 +946,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879196",
-                         "date":  "2026-12-26",
-                         "kickoffUtc":  "2026-12-26T15:00Z",
-                         "league":  "PL",
-                         "home":  "Ipswich",
-                         "away":  "Brentford",
+                         "espnEventId":  "401879675",
+                         "date":  "2026-12-29",
+                         "kickoffUtc":  "2026-12-29T19:45Z",
+                         "league":  "CH",
+                         "home":  "Burnley",
+                         "away":  "Lincoln City",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -556,45 +988,132 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879190",
-                         "date":  "2026-12-29",
-                         "kickoffUtc":  "2026-12-29T19:30Z",
-                         "league":  "PL",
-                         "home":  "Hull",
-                         "away":  "Leeds",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
+                         "espnEventId":  "401880086",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T15:00Z",
+                         "league":  "CH",
+                         "home":  "Burnley",
+                         "away":  "Stoke",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-3-3",
+                         "awayFormation":  "4-2-3-1",
                          "homeStarters":  [
-
+                                              {
+                                                  "name":  "Max Weiß",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Bashir Humphreys",
+                                                  "jersey":  "6",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Anel Ahmedhodzic",
+                                                  "jersey":  "15",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Lucas Pires",
+                                                  "jersey":  "23",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Connor Roberts",
+                                                  "jersey":  "14",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Josh Cullen",
+                                                  "jersey":  "24",
+                                                  "position":  "CM"
+                                              },
+                                              {
+                                                  "name":  "Reo Hatate",
+                                                  "jersey":  "5",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Josh Laurent",
+                                                  "jersey":  "29",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Andreas Hountondji",
+                                                  "jersey":  "17",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Jaydon Banel",
+                                                  "jersey":  "34",
+                                                  "position":  "LF"
+                                              },
+                                              {
+                                                  "name":  "Enock Agyei",
+                                                  "jersey":  "48",
+                                                  "position":  "RF"
+                                              }
                                           ],
                          "awayStarters":  [
-
+                                              {
+                                                  "name":  "Viktor Johansson",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Luke Graham",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Ben Wilmot",
+                                                  "jersey":  "16",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Luca Bombino",
+                                                  "jersey":  "21",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Ben Johnson",
+                                                  "jersey":  "2",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Jack McGlynn",
+                                                  "jersey":  "7",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Ethan Galbraith",
+                                                  "jersey":  "8",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Bosun Lawal",
+                                                  "jersey":  "18",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "George Hirst",
+                                                  "jersey":  "15",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Bae Jun-Ho",
+                                                  "jersey":  "10",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Junior Tchamadeu",
+                                                  "jersey":  "22",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879202",
-                         "date":  "2026-12-21",
-                         "kickoffUtc":  "2026-12-21T20:00Z",
-                         "league":  "PL",
-                         "home":  "Chelsea",
-                         "away":  "Aston Villa",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
@@ -619,33 +1138,141 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879194",
-                         "date":  "2026-12-30",
-                         "kickoffUtc":  "2026-12-30T20:15Z",
+                         "espnEventId":  "401879199",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T15:00Z",
                          "league":  "PL",
-                         "home":  "Aston Villa",
-                         "away":  "Liverpool",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
+                         "home":  "Man City",
+                         "away":  "Hull",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-2-3-1",
+                         "awayFormation":  "5-3-2",
                          "homeStarters":  [
-
+                                              {
+                                                  "name":  "Gianluigi Donnarumma",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Marc Guéhi",
+                                                  "jersey":  "6",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Rúben Dias",
+                                                  "jersey":  "3",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Josko Gvardiol",
+                                                  "jersey":  "24",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Abdukodir Khusanov",
+                                                  "jersey":  "45",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Rayan Cherki",
+                                                  "jersey":  "10",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Elliot Anderson",
+                                                  "jersey":  "5",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Enzo Fernández",
+                                                  "jersey":  "17",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Erling Haaland",
+                                                  "jersey":  "9",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Jérémy Doku",
+                                                  "jersey":  "11",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Iliman Ndiaye",
+                                                  "jersey":  "7",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
                          "awayStarters":  [
-
+                                              {
+                                                  "name":  "Konstantinos Tzolakis",
+                                                  "jersey":  "19",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "John Egan",
+                                                  "jersey":  "15",
+                                                  "position":  "CD"
+                                              },
+                                              {
+                                                  "name":  "Nobel Mendy",
+                                                  "jersey":  "32",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Semi Ajayi",
+                                                  "jersey":  "6",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Lewie Coyle",
+                                                  "jersey":  "2",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Brooke Norton-Cuffy",
+                                                  "jersey":  "18",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Lucas Gourna-Douath",
+                                                  "jersey":  "29",
+                                                  "position":  "CM"
+                                              },
+                                              {
+                                                  "name":  "Regan Slater",
+                                                  "jersey":  "27",
+                                                  "position":  "CM-L"
+                                              },
+                                              {
+                                                  "name":  "Matt Crooks",
+                                                  "jersey":  "25",
+                                                  "position":  "CM-R"
+                                              },
+                                              {
+                                                  "name":  "Sorba Thomas",
+                                                  "jersey":  "7",
+                                                  "position":  "CF-L"
+                                              },
+                                              {
+                                                  "name":  "Mohamed Belloumi",
+                                                  "jersey":  "10",
+                                                  "position":  "CF-R"
+                                              }
                                           ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879197",
-                         "date":  "2026-12-26",
-                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "espnEventId":  "401879202",
+                         "date":  "2026-12-21",
+                         "kickoffUtc":  "2026-12-21T20:00Z",
                          "league":  "PL",
-                         "home":  "Everton",
-                         "away":  "Sunderland",
+                         "home":  "Chelsea",
+                         "away":  "Aston Villa",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -682,12 +1309,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879199",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T15:00Z",
+                         "espnEventId":  "401879194",
+                         "date":  "2026-12-30",
+                         "kickoffUtc":  "2026-12-30T20:15Z",
                          "league":  "PL",
-                         "home":  "Man City",
-                         "away":  "Hull",
+                         "home":  "Aston Villa",
+                         "away":  "Liverpool",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -808,12 +1435,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879200",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T17:30Z",
+                         "espnEventId":  "401879197",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
                          "league":  "PL",
-                         "home":  "Liverpool",
-                         "away":  "Tottenham",
+                         "home":  "Everton",
+                         "away":  "Sunderland",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -850,12 +1477,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880562",
-                         "date":  "2027-01-01",
-                         "kickoffUtc":  "2027-01-01T15:00Z",
-                         "league":  "CH",
-                         "home":  "Watford",
-                         "away":  "QPR",
+                         "espnEventId":  "401879191",
+                         "date":  "2026-12-30",
+                         "kickoffUtc":  "2026-12-30T19:30Z",
+                         "league":  "PL",
+                         "home":  "Fulham",
+                         "away":  "Arsenal",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -871,24 +1498,132 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880086",
+                         "espnEventId":  "401879200",
                          "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T15:00Z",
-                         "league":  "CH",
-                         "home":  "Burnley",
-                         "away":  "Stoke",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
+                         "kickoffUtc":  "2026-12-19T17:30Z",
+                         "league":  "PL",
+                         "home":  "Liverpool",
+                         "away":  "Tottenham",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-2-3-1",
+                         "awayFormation":  "4-2-3-1",
                          "homeStarters":  [
-
+                                              {
+                                                  "name":  "Alisson Becker",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Jérémy Jacquet",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Ronald Araujo",
+                                                  "jersey":  "33",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Milos Kerkez",
+                                                  "jersey":  "6",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Dominik Szoboszlai",
+                                                  "jersey":  "8",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Florian Wirtz",
+                                                  "jersey":  "7",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Trey Nyoni",
+                                                  "jersey":  "42",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Alexis Mac Allister",
+                                                  "jersey":  "10",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Alexander Isak",
+                                                  "jersey":  "9",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Cody Gakpo",
+                                                  "jersey":  "18",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Bradley Barcola",
+                                                  "jersey":  "29",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
                          "awayStarters":  [
-
+                                              {
+                                                  "name":  "Antonín Kinsky",
+                                                  "jersey":  "31",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Micky van de Ven",
+                                                  "jersey":  "37",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Jan Paul van Hecke",
+                                                  "jersey":  "6",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Andy Robertson",
+                                                  "jersey":  "3",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Pedro Porro",
+                                                  "jersey":  "23",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "James Maddison",
+                                                  "jersey":  "10",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Mateus Fernandes",
+                                                  "jersey":  "18",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Sandro Tonali",
+                                                  "jersey":  "16",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Dominic Solanke",
+                                                  "jersey":  "19",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Mathys Tel",
+                                                  "jersey":  "11",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Mohammed Kudus",
+                                                  "jersey":  "20",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
@@ -913,12 +1648,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879191",
-                         "date":  "2026-12-30",
-                         "kickoffUtc":  "2026-12-30T19:30Z",
-                         "league":  "PL",
-                         "home":  "Fulham",
-                         "away":  "Arsenal",
+                         "espnEventId":  "401880562",
+                         "date":  "2027-01-01",
+                         "kickoffUtc":  "2027-01-01T15:00Z",
+                         "league":  "CH",
+                         "home":  "Watford",
+                         "away":  "QPR",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1039,12 +1774,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879201",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T15:00Z",
+                         "espnEventId":  "401878732",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T20:00Z",
                          "league":  "PL",
-                         "home":  "Leeds",
-                         "away":  "Fulham",
+                         "home":  "Newcastle",
+                         "away":  "Man City",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1057,6 +1792,135 @@
                                           ],
                          "homeStarterCount":  0,
                          "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401879201",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T15:00Z",
+                         "league":  "PL",
+                         "home":  "Leeds",
+                         "away":  "Fulham",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-2-3-1",
+                         "awayFormation":  "3-4-2-1",
+                         "homeStarters":  [
+                                              {
+                                                  "name":  "James Trafford",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Tarik Muharemovic",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Nico Elvedi",
+                                                  "jersey":  "30",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Gabriel Gudmundsson",
+                                                  "jersey":  "3",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "James Justin",
+                                                  "jersey":  "24",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Sean Longstaff",
+                                                  "jersey":  "8",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Ao Tanaka",
+                                                  "jersey":  "22",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Ethan Ampadu",
+                                                  "jersey":  "4",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Dominic Calvert-Lewin",
+                                                  "jersey":  "9",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Harry Wilson",
+                                                  "jersey":  "10",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Jayden Bogle",
+                                                  "jersey":  "2",
+                                                  "position":  "AM-R"
+                                              }
+                                          ],
+                         "awayStarters":  [
+                                              {
+                                                  "name":  "Bernd Leno",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "David Affengruber",
+                                                  "jersey":  "22",
+                                                  "position":  "CD"
+                                              },
+                                              {
+                                                  "name":  "Calvin Bassey",
+                                                  "jersey":  "3",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Kenny Tete",
+                                                  "jersey":  "2",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Shea Charles",
+                                                  "jersey":  "19",
+                                                  "position":  "CM-L"
+                                              },
+                                              {
+                                                  "name":  "Sander Berge",
+                                                  "jersey":  "16",
+                                                  "position":  "CM-R"
+                                              },
+                                              {
+                                                  "name":  "Antonee Robinson",
+                                                  "jersey":  "33",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Timothy Castagne",
+                                                  "jersey":  "21",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Rodrigo Muniz",
+                                                  "jersey":  "9",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Alex Iwobi",
+                                                  "jersey":  "17",
+                                                  "position":  "CF-L"
+                                              },
+                                              {
+                                                  "name":  "Tom Cairney",
+                                                  "jersey":  "10",
+                                                  "position":  "CF-R"
+                                              }
+                                          ],
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
@@ -1087,18 +1951,126 @@
                          "league":  "CH",
                          "home":  "Millwall",
                          "away":  "Charlton",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-4-2",
+                         "awayFormation":  "4-2-3-1",
                          "homeStarters":  [
-
+                                              {
+                                                  "name":  "Lukas Jensen",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Jake Cooper",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Caleb Taylor",
+                                                  "jersey":  "6",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Jordi Osei-Tutu",
+                                                  "jersey":  "2",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Mark Sykes",
+                                                  "jersey":  "17",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Casper de Norre",
+                                                  "jersey":  "24",
+                                                  "position":  "CM-L"
+                                              },
+                                              {
+                                                  "name":  "Jenson Metcalfe",
+                                                  "jersey":  "14",
+                                                  "position":  "CM-R"
+                                              },
+                                              {
+                                                  "name":  "Luke Cundle",
+                                                  "jersey":  "25",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Camiel Neghli",
+                                                  "jersey":  "10",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Taïryk Arconte",
+                                                  "jersey":  "7",
+                                                  "position":  "CF-L"
+                                              },
+                                              {
+                                                  "name":  "Lyndon Dykes",
+                                                  "jersey":  "13",
+                                                  "position":  "CF-R"
+                                              }
                                           ],
                          "awayStarters":  [
-
+                                              {
+                                                  "name":  "Arthur Okonkwo",
+                                                  "jersey":  "13",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Billy Koumetio",
+                                                  "jersey":  "12",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Tyler Bindon",
+                                                  "jersey":  "44",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Ivan Mesik",
+                                                  "jersey":  "18",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Dan McNamara",
+                                                  "jersey":  "20",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Sonny Carey",
+                                                  "jersey":  "14",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Conor Coventry",
+                                                  "jersey":  "6",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Joe Rankin-Costello",
+                                                  "jersey":  "26",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Matthew Godden",
+                                                  "jersey":  "24",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Karlan Grant",
+                                                  "jersey":  "9",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Tyreece Campbell",
+                                                  "jersey":  "7",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
@@ -1144,12 +2116,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879187",
+                         "espnEventId":  "401879189",
                          "date":  "2026-12-30",
-                         "kickoffUtc":  "2026-12-30T19:30Z",
+                         "kickoffUtc":  "2026-12-30T20:15Z",
                          "league":  "PL",
-                         "home":  "Newcastle",
-                         "away":  "Nott\u0027m Forest",
+                         "home":  "Ipswich",
+                         "away":  "Chelsea",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1186,12 +2158,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401878733",
+                         "espnEventId":  "401879680",
                          "date":  "2026-12-26",
-                         "kickoffUtc":  "2026-12-26T17:30Z",
-                         "league":  "PL",
-                         "home":  "Hull",
-                         "away":  "Liverpool",
+                         "kickoffUtc":  "2026-12-26T15:00Z",
+                         "league":  "CH",
+                         "home":  "Stoke",
+                         "away":  "Wrexham",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1207,12 +2179,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879189",
+                         "espnEventId":  "401879187",
                          "date":  "2026-12-30",
-                         "kickoffUtc":  "2026-12-30T20:15Z",
+                         "kickoffUtc":  "2026-12-30T19:30Z",
                          "league":  "PL",
-                         "home":  "Ipswich",
-                         "away":  "Chelsea",
+                         "home":  "Newcastle",
+                         "away":  "Nott\u0027m Forest",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1249,12 +2221,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879680",
-                         "date":  "2026-12-26",
-                         "kickoffUtc":  "2026-12-26T15:00Z",
-                         "league":  "CH",
-                         "home":  "Stoke",
-                         "away":  "Wrexham",
+                         "espnEventId":  "401879181",
+                         "date":  "2027-01-02",
+                         "kickoffUtc":  "2027-01-02T15:00Z",
+                         "league":  "PL",
+                         "home":  "Liverpool",
+                         "away":  "Coventry",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1297,18 +2269,126 @@
                          "league":  "CH",
                          "home":  "Bristol City",
                          "away":  "Cardiff City",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-4-2",
+                         "awayFormation":  "4-1-4-1",
                          "homeStarters":  [
-
+                                              {
+                                                  "name":  "Bradley Collins",
+                                                  "jersey":  "40",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Robert Atkinson",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Noah Eile",
+                                                  "jersey":  "38",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Rio Cardines",
+                                                  "jersey":  "21",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "George Tanner",
+                                                  "jersey":  "19",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Adam Randell",
+                                                  "jersey":  "4",
+                                                  "position":  "CM-L"
+                                              },
+                                              {
+                                                  "name":  "Joe Williams",
+                                                  "jersey":  "8",
+                                                  "position":  "CM-R"
+                                              },
+                                              {
+                                                  "name":  "Scott Twine",
+                                                  "jersey":  "10",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Jason Knight",
+                                                  "jersey":  "12",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Sam Bell",
+                                                  "jersey":  "11",
+                                                  "position":  "CF-L"
+                                              },
+                                              {
+                                                  "name":  "Dominic Ballard",
+                                                  "jersey":  "23",
+                                                  "position":  "CF-R"
+                                              }
                                           ],
                          "awayStarters":  [
-
+                                              {
+                                                  "name":  "Nathan Trott",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Joel Bagan",
+                                                  "jersey":  "3",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Krystian Bielik",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "David Turnbull",
+                                                  "jersey":  "14",
+                                                  "position":  "DM"
+                                              },
+                                              {
+                                                  "name":  "Calum Scanlon",
+                                                  "jersey":  "23",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Joel Colwill",
+                                                  "jersey":  "27",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Jack Moylan",
+                                                  "jersey":  "8",
+                                                  "position":  "CM-L"
+                                              },
+                                              {
+                                                  "name":  "Rubin Colwill",
+                                                  "jersey":  "10",
+                                                  "position":  "CM-R"
+                                              },
+                                              {
+                                                  "name":  "Chris Willock",
+                                                  "jersey":  "16",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Cian Ashford",
+                                                  "jersey":  "45",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Yousef Salech",
+                                                  "jersey":  "9",
+                                                  "position":  "F"
+                                              }
                                           ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
@@ -1339,18 +2419,126 @@
                          "league":  "CH",
                          "home":  "Swansea",
                          "away":  "Preston",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-2-3-1",
+                         "awayFormation":  "3-4-2-1",
                          "homeStarters":  [
-
+                                              {
+                                                  "name":  "Lawrence Vigouroux",
+                                                  "jersey":  "22",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Stephen Welsh",
+                                                  "jersey":  "23",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Ben Cabango",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Josh Tymon",
+                                                  "jersey":  "14",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Joshua Key",
+                                                  "jersey":  "2",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Melker Widell",
+                                                  "jersey":  "7",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Marko Stamenic",
+                                                  "jersey":  "6",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Stephen Eustáquio",
+                                                  "jersey":  "46",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Zan Vipotnik",
+                                                  "jersey":  "9",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Eom Ji-Sung",
+                                                  "jersey":  "10",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Elijah Just",
+                                                  "jersey":  "8",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
                          "awayStarters":  [
-
+                                              {
+                                                  "name":  "Lee Nicholls",
+                                                  "jersey":  "21",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Lewis Gibson",
+                                                  "jersey":  "19",
+                                                  "position":  "CD"
+                                              },
+                                              {
+                                                  "name":  "Andrew Hughes",
+                                                  "jersey":  "16",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Odeluga Offiah",
+                                                  "jersey":  "24",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Jordan Thompson",
+                                                  "jersey":  "15",
+                                                  "position":  "CM-L"
+                                              },
+                                              {
+                                                  "name":  "Greg Docherty",
+                                                  "jersey":  "5",
+                                                  "position":  "CM-R"
+                                              },
+                                              {
+                                                  "name":  "Thierry Small",
+                                                  "jersey":  "11",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Stanley Mills",
+                                                  "jersey":  "17",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Delano Burgzorg",
+                                                  "jersey":  "37",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Andy Moran",
+                                                  "jersey":  "23",
+                                                  "position":  "CF-L"
+                                              },
+                                              {
+                                                  "name":  "Alfie Devine",
+                                                  "jersey":  "7",
+                                                  "position":  "CF-R"
+                                              }
                                           ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
@@ -1360,69 +2548,6 @@
                          "league":  "CH",
                          "home":  "Cardiff City",
                          "away":  "Millwall",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879669",
-                         "date":  "2026-12-29",
-                         "kickoffUtc":  "2026-12-29T19:45Z",
-                         "league":  "CH",
-                         "home":  "Swansea",
-                         "away":  "QPR",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879182",
-                         "date":  "2027-01-01",
-                         "kickoffUtc":  "2027-01-01T20:00Z",
-                         "league":  "PL",
-                         "home":  "Leeds",
-                         "away":  "Everton",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401879181",
-                         "date":  "2027-01-02",
-                         "kickoffUtc":  "2027-01-02T15:00Z",
-                         "league":  "PL",
-                         "home":  "Liverpool",
-                         "away":  "Coventry",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1459,12 +2584,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880563",
+                         "espnEventId":  "401879182",
                          "date":  "2027-01-01",
-                         "kickoffUtc":  "2027-01-01T15:00Z",
-                         "league":  "CH",
-                         "home":  "West Brom",
-                         "away":  "Stoke",
+                         "kickoffUtc":  "2027-01-01T20:00Z",
+                         "league":  "PL",
+                         "home":  "Leeds",
+                         "away":  "Everton",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1501,11 +2626,11 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880077",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T15:00Z",
+                         "espnEventId":  "401879669",
+                         "date":  "2026-12-29",
+                         "kickoffUtc":  "2026-12-29T19:45Z",
                          "league":  "CH",
-                         "home":  "Wrexham",
+                         "home":  "Swansea",
                          "away":  "QPR",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
@@ -1519,6 +2644,177 @@
                                           ],
                          "homeStarterCount":  0,
                          "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880563",
+                         "date":  "2027-01-01",
+                         "kickoffUtc":  "2027-01-01T15:00Z",
+                         "league":  "CH",
+                         "home":  "West Brom",
+                         "away":  "Stoke",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401878733",
+                         "date":  "2026-12-26",
+                         "kickoffUtc":  "2026-12-26T17:30Z",
+                         "league":  "PL",
+                         "home":  "Hull",
+                         "away":  "Liverpool",
+                         "matchStatus":  "STATUS_SCHEDULED",
+                         "lineupStatus":  "pending",
+                         "homeFormation":  "",
+                         "awayFormation":  "",
+                         "homeStarters":  [
+
+                                          ],
+                         "awayStarters":  [
+
+                                          ],
+                         "homeStarterCount":  0,
+                         "awayStarterCount":  0,
+                         "source":  "espn-site-web-api"
+                     },
+                     {
+                         "espnEventId":  "401880077",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T15:00Z",
+                         "league":  "CH",
+                         "home":  "Wrexham",
+                         "away":  "QPR",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "3-4-2-1",
+                         "awayFormation":  "4-4-2",
+                         "homeStarters":  [
+                                              {
+                                                  "name":  "Anthony Patterson",
+                                                  "jersey":  "22",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Joe Worrall",
+                                                  "jersey":  "6",
+                                                  "position":  "CD"
+                                              },
+                                              {
+                                                  "name":  "Callum Doyle",
+                                                  "jersey":  "2",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Max Cleworth",
+                                                  "jersey":  "4",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Benjamin Whiteman",
+                                                  "jersey":  "8",
+                                                  "position":  "CM-L"
+                                              },
+                                              {
+                                                  "name":  "George Dobson",
+                                                  "jersey":  "15",
+                                                  "position":  "CM-R"
+                                              },
+                                              {
+                                                  "name":  "Jacques Ekomie",
+                                                  "jersey":  "3",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Issa Kaboré",
+                                                  "jersey":  "12",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Kieffer Moore",
+                                                  "jersey":  "19",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Nathan Broadhead",
+                                                  "jersey":  "33",
+                                                  "position":  "CF-L"
+                                              },
+                                              {
+                                                  "name":  "George Thomason",
+                                                  "jersey":  "14",
+                                                  "position":  "CF-R"
+                                              }
+                                          ],
+                         "awayStarters":  [
+                                              {
+                                                  "name":  "Pierce Charles",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Ronnie Edwards",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Liam Morrison",
+                                                  "jersey":  "4",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Boy Kemper",
+                                                  "jersey":  "12",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Tariq Lamptey",
+                                                  "jersey":  "48",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Nicolas Madsen",
+                                                  "jersey":  "24",
+                                                  "position":  "CM-L"
+                                              },
+                                              {
+                                                  "name":  "Jonathan Varane",
+                                                  "jersey":  "40",
+                                                  "position":  "CM-R"
+                                              },
+                                              {
+                                                  "name":  "Ilias Chair",
+                                                  "jersey":  "10",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Harvey Vale",
+                                                  "jersey":  "20",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Rumarn Burrell",
+                                                  "jersey":  "16",
+                                                  "position":  "CF-L"
+                                              },
+                                              {
+                                                  "name":  "Richard Kone",
+                                                  "jersey":  "22",
+                                                  "position":  "CF-R"
+                                              }
+                                          ],
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
@@ -1591,27 +2887,135 @@
                          "league":  "PL",
                          "home":  "Brentford",
                          "away":  "Newcastle",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-2-3-1",
+                         "awayFormation":  "4-2-3-1",
                          "homeStarters":  [
-
+                                              {
+                                                  "name":  "Caoimhín Kelleher",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Sepp van den Berg",
+                                                  "jersey":  "4",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Kristoffer Ajer",
+                                                  "jersey":  "20",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Keane Lewis-Potter",
+                                                  "jersey":  "23",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Michael Kayode",
+                                                  "jersey":  "33",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Mikkel Damsgaard",
+                                                  "jersey":  "24",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Vitaly Janelt",
+                                                  "jersey":  "27",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Mamadou Sangare",
+                                                  "jersey":  "18",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Igor Thiago",
+                                                  "jersey":  "9",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Jaidon Anthony",
+                                                  "jersey":  "19",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Dango Ouattara",
+                                                  "jersey":  "11",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
                          "awayStarters":  [
-
+                                              {
+                                                  "name":  "Lukás Hornícek",
+                                                  "jersey":  "21",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Dan Burn",
+                                                  "jersey":  "33",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Malick Thiaw",
+                                                  "jersey":  "12",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Lewis Hall",
+                                                  "jersey":  "3",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Lewis Miley",
+                                                  "jersey":  "67",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Joelinton",
+                                                  "jersey":  "7",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Jacob Ramsey",
+                                                  "jersey":  "41",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Nico González",
+                                                  "jersey":  "6",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Matias Fernandez-Pardo",
+                                                  "jersey":  "20",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Harvey Barnes",
+                                                  "jersey":  "11",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Jacob Murphy",
+                                                  "jersey":  "23",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879186",
-                         "date":  "2026-12-29",
-                         "kickoffUtc":  "2026-12-29T19:30Z",
+                         "espnEventId":  "401879185",
+                         "date":  "2027-01-02",
+                         "kickoffUtc":  "2027-01-02T15:00Z",
                          "league":  "PL",
-                         "home":  "Tottenham",
-                         "away":  "Brighton",
+                         "home":  "Arsenal",
+                         "away":  "Ipswich",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1648,33 +3052,141 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401878732",
-                         "date":  "2026-12-26",
-                         "kickoffUtc":  "2026-12-26T20:00Z",
-                         "league":  "PL",
-                         "home":  "Newcastle",
-                         "away":  "Man City",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
+                         "espnEventId":  "401880079",
+                         "date":  "2026-12-19",
+                         "kickoffUtc":  "2026-12-19T12:30Z",
+                         "league":  "CH",
+                         "home":  "Watford",
+                         "away":  "Bolton Wanderers",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-2-3-1",
+                         "awayFormation":  "4-2-3-1",
                          "homeStarters":  [
-
+                                              {
+                                                  "name":  "Federico Ravaglia",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Branimir Mlacic",
+                                                  "jersey":  "29",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Matthew Pollock",
+                                                  "jersey":  "6",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Edo Kayembe",
+                                                  "jersey":  "39",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Jeremy Ngakia",
+                                                  "jersey":  "2",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Iker Bravo",
+                                                  "jersey":  "17",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Hector Kyprianou",
+                                                  "jersey":  "5",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Edoardo Bove",
+                                                  "jersey":  "8",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Myron Boadu",
+                                                  "jersey":  "10",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Stephy Mavididi",
+                                                  "jersey":  "45",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Kwadwo Baah",
+                                                  "jersey":  "14",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
                          "awayStarters":  [
-
+                                              {
+                                                  "name":  "Gavin Bazunu",
+                                                  "jersey":  "31",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Ben Davies",
+                                                  "jersey":  "6",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Christian Forino Joseph",
+                                                  "jersey":  "3",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Max Conway",
+                                                  "jersey":  "25",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Luca Stephenson",
+                                                  "jersey":  "27",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Ruben Rodrigues",
+                                                  "jersey":  "20",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Josh Sheehan",
+                                                  "jersey":  "8",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Xavier Simons",
+                                                  "jersey":  "4",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Thelonius Bair",
+                                                  "jersey":  "9",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Samuel Iling-Junior",
+                                                  "jersey":  "16",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Gaizka Larrazabal",
+                                                  "jersey":  "22",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879185",
-                         "date":  "2027-01-02",
-                         "kickoffUtc":  "2027-01-02T15:00Z",
+                         "espnEventId":  "401879186",
+                         "date":  "2026-12-29",
+                         "kickoffUtc":  "2026-12-29T19:30Z",
                          "league":  "PL",
-                         "home":  "Arsenal",
-                         "away":  "Ipswich",
+                         "home":  "Tottenham",
+                         "away":  "Brighton",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1696,27 +3208,135 @@
                          "league":  "CH",
                          "home":  "Middlesbrough",
                          "away":  "Portsmouth",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
+                         "matchStatus":  "STATUS_FULL_TIME",
+                         "lineupStatus":  "confirmed",
+                         "homeFormation":  "4-2-3-1",
+                         "awayFormation":  "4-2-3-1",
                          "homeStarters":  [
-
+                                              {
+                                                  "name":  "Radek Vítek",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Adilson Malanda",
+                                                  "jersey":  "29",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Ashley Phillips",
+                                                  "jersey":  "4",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Max Arfsten",
+                                                  "jersey":  "17",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Sam Byram",
+                                                  "jersey":  "3",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Leo Castledine",
+                                                  "jersey":  "19",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Sebastian Berhalter",
+                                                  "jersey":  "6",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Aidan Morris",
+                                                  "jersey":  "10",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Kyle Joseph",
+                                                  "jersey":  "22",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Tommy Conway",
+                                                  "jersey":  "9",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Amario Cozier-Duberry",
+                                                  "jersey":  "11",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
                          "awayStarters":  [
-
+                                              {
+                                                  "name":  "Nicolas Schmid",
+                                                  "jersey":  "1",
+                                                  "position":  "G"
+                                              },
+                                              {
+                                                  "name":  "Madiodio Dia",
+                                                  "jersey":  "55",
+                                                  "position":  "CD-L"
+                                              },
+                                              {
+                                                  "name":  "Regan Poole",
+                                                  "jersey":  "5",
+                                                  "position":  "CD-R"
+                                              },
+                                              {
+                                                  "name":  "Zak Swanson",
+                                                  "jersey":  "22",
+                                                  "position":  "LB"
+                                              },
+                                              {
+                                                  "name":  "Terry Devlin",
+                                                  "jersey":  "24",
+                                                  "position":  "RB"
+                                              },
+                                              {
+                                                  "name":  "Odin Bailey",
+                                                  "jersey":  "27",
+                                                  "position":  "AM"
+                                              },
+                                              {
+                                                  "name":  "Iyad Mohamed",
+                                                  "jersey":  "37",
+                                                  "position":  "LM"
+                                              },
+                                              {
+                                                  "name":  "Ebrima Adams",
+                                                  "jersey":  "38",
+                                                  "position":  "RM"
+                                              },
+                                              {
+                                                  "name":  "Tyrese Shade",
+                                                  "jersey":  "17",
+                                                  "position":  "F"
+                                              },
+                                              {
+                                                  "name":  "Adrian Segecic",
+                                                  "jersey":  "10",
+                                                  "position":  "AM-L"
+                                              },
+                                              {
+                                                  "name":  "Abu Kamara",
+                                                  "jersey":  "11",
+                                                  "position":  "AM-R"
+                                              }
                                           ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
+                         "homeStarterCount":  11,
+                         "awayStarterCount":  11,
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401880079",
-                         "date":  "2026-12-19",
-                         "kickoffUtc":  "2026-12-19T12:30Z",
-                         "league":  "CH",
-                         "home":  "Watford",
-                         "away":  "Bolton Wanderers",
+                         "espnEventId":  "401878735",
+                         "date":  "2026-12-27",
+                         "kickoffUtc":  "2026-12-27T19:00Z",
+                         "league":  "PL",
+                         "home":  "Crystal Palace",
+                         "away":  "Arsenal",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1837,12 +3457,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879659",
-                         "date":  "2027-01-01",
-                         "kickoffUtc":  "2027-01-01T15:00Z",
-                         "league":  "CH",
-                         "home":  "Norwich",
-                         "away":  "Lincoln City",
+                         "espnEventId":  "401879195",
+                         "date":  "2026-12-27",
+                         "kickoffUtc":  "2026-12-27T16:30Z",
+                         "league":  "PL",
+                         "home":  "Man United",
+                         "away":  "Nott\u0027m Forest",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1879,12 +3499,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401878735",
-                         "date":  "2026-12-27",
-                         "kickoffUtc":  "2026-12-27T19:00Z",
-                         "league":  "PL",
-                         "home":  "Crystal Palace",
-                         "away":  "Arsenal",
+                         "espnEventId":  "401880564",
+                         "date":  "2027-01-01",
+                         "kickoffUtc":  "2027-01-01T15:00Z",
+                         "league":  "CH",
+                         "home":  "Wrexham",
+                         "away":  "Bolton Wanderers",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1900,12 +3520,12 @@
                          "source":  "espn-site-web-api"
                      },
                      {
-                         "espnEventId":  "401879195",
-                         "date":  "2026-12-27",
-                         "kickoffUtc":  "2026-12-27T16:30Z",
-                         "league":  "PL",
-                         "home":  "Man United",
-                         "away":  "Nott\u0027m Forest",
+                         "espnEventId":  "401879659",
+                         "date":  "2027-01-01",
+                         "kickoffUtc":  "2027-01-01T15:00Z",
+                         "league":  "CH",
+                         "home":  "Norwich",
+                         "away":  "Lincoln City",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",
@@ -1927,27 +3547,6 @@
                          "league":  "CH",
                          "home":  "West Ham",
                          "away":  "Norwich",
-                         "matchStatus":  "STATUS_SCHEDULED",
-                         "lineupStatus":  "pending",
-                         "homeFormation":  "",
-                         "awayFormation":  "",
-                         "homeStarters":  [
-
-                                          ],
-                         "awayStarters":  [
-
-                                          ],
-                         "homeStarterCount":  0,
-                         "awayStarterCount":  0,
-                         "source":  "espn-site-web-api"
-                     },
-                     {
-                         "espnEventId":  "401880564",
-                         "date":  "2027-01-01",
-                         "kickoffUtc":  "2027-01-01T15:00Z",
-                         "league":  "CH",
-                         "home":  "Wrexham",
-                         "away":  "Bolton Wanderers",
                          "matchStatus":  "STATUS_SCHEDULED",
                          "lineupStatus":  "pending",
                          "homeFormation":  "",

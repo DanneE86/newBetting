@@ -8184,12 +8184,7 @@
      "penalties": 0,
      "yellow": 3,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "01/01/2027",
-      "name": "Calf injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 814663,
@@ -13692,5 +13687,6 @@
     }
    ]
   }
- }
+ },
+ "injuriesAt": "2026-12-20T10:44:54.635Z"
 }

@@ -1,7 +1,7 @@
 {
  "product": "stryktipset",
  "month": "2026-12",
- "updatedAt": "2026-12-19T14:07:00.209Z",
+ "updatedAt": "2026-12-20T10:44:36.432Z",
  "items": {
   "stryktipset-4982-1": {
    "id": "stryktipset-4982-1",
@@ -2211,7 +2211,11 @@
     },
     "lineupStatus": "pending"
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "2-1"
+   },
+   "settledAt": "2026-12-20T10:44:36.432Z"
   },
   "stryktipset-4984-2": {
    "id": "stryktipset-4984-2",
@@ -2289,7 +2293,11 @@
     },
     "lineupStatus": "pending"
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "2-1"
+   },
+   "settledAt": "2026-12-20T10:44:36.432Z"
   },
   "stryktipset-4984-3": {
    "id": "stryktipset-4984-3",
@@ -2367,7 +2375,11 @@
     },
     "lineupStatus": "pending"
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "3-0"
+   },
+   "settledAt": "2026-12-20T10:44:36.432Z"
   },
   "stryktipset-4984-4": {
    "id": "stryktipset-4984-4",
@@ -2445,7 +2457,11 @@
     },
     "lineupStatus": "pending"
    },
-   "result": null
+   "result": {
+    "outcome": "X",
+    "score": "1-1"
+   },
+   "settledAt": "2026-12-20T10:44:36.432Z"
   },
   "stryktipset-4984-5": {
    "id": "stryktipset-4984-5",
@@ -2523,7 +2539,11 @@
     },
     "lineupStatus": "pending"
    },
-   "result": null
+   "result": {
+    "outcome": "X",
+    "score": "3-3"
+   },
+   "settledAt": "2026-12-20T10:44:36.432Z"
   },
   "stryktipset-4984-6": {
    "id": "stryktipset-4984-6",
@@ -2601,7 +2621,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "X",
+    "score": "1-1"
+   },
+   "settledAt": "2026-12-20T10:44:36.432Z"
   },
   "stryktipset-4984-7": {
    "id": "stryktipset-4984-7",
@@ -2679,7 +2703,11 @@
     },
     "lineupStatus": "pending"
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "1-0"
+   },
+   "settledAt": "2026-12-20T10:44:36.432Z"
   },
   "stryktipset-4984-8": {
    "id": "stryktipset-4984-8",
@@ -2757,7 +2785,11 @@
     },
     "lineupStatus": "pending"
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "3-1"
+   },
+   "settledAt": "2026-12-20T10:44:36.432Z"
   },
   "stryktipset-4984-9": {
    "id": "stryktipset-4984-9",
@@ -2835,7 +2867,11 @@
     },
     "lineupStatus": "pending"
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "3-2"
+   },
+   "settledAt": "2026-12-20T10:44:36.432Z"
   },
   "stryktipset-4984-10": {
    "id": "stryktipset-4984-10",
@@ -2913,7 +2949,11 @@
     },
     "lineupStatus": "pending"
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "2-1"
+   },
+   "settledAt": "2026-12-20T10:44:36.432Z"
   },
   "stryktipset-4984-11": {
    "id": "stryktipset-4984-11",
@@ -2991,7 +3031,11 @@
     },
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "outcome": "2",
+    "score": "0-1"
+   },
+   "settledAt": "2026-12-20T10:44:36.432Z"
   },
   "stryktipset-4984-12": {
    "id": "stryktipset-4984-12",
@@ -3069,7 +3113,11 @@
     },
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "2-1"
+   },
+   "settledAt": "2026-12-20T10:44:36.432Z"
   },
   "stryktipset-4984-13": {
    "id": "stryktipset-4984-13",
@@ -3147,7 +3195,11 @@
     },
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "outcome": "X",
+    "score": "1-1"
+   },
+   "settledAt": "2026-12-20T10:44:36.432Z"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:07:02.209Z",
+  "updatedAt": "2026-12-20T10:00:07.778Z",
   "leagues": {
     "PL": {
       "name": "Premier League",
@@ -21,7 +21,7 @@
     "LL2": {
       "name": "LaLiga 2",
       "history": "fd-main",
-      "upcoming": 20
+      "upcoming": 28
     },
     "SA": {
       "name": "Serie A",
@@ -39,7 +39,7 @@
     "BL2": {
       "name": "2. Bundesliga",
       "history": "fd-main",
-      "upcoming": 4
+      "upcoming": 3
     },
     "L1": {
       "name": "Ligue 1",
@@ -59,6 +59,7 @@
       "name": "Superettan",
       "history": "fotmob",
       "historyMatches": 479,
+      "fromCache": true,
       "upcoming": 0
     },
     "SE3N": {
@@ -148,12 +149,12 @@
     "PT": {
       "name": "Primeira Liga",
       "history": "fd-main",
-      "upcoming": 20
+      "upcoming": 24
     },
     "GR": {
       "name": "Super League",
       "history": "fd-main",
-      "upcoming": 11
+      "upcoming": 12
     },
     "HR": {
       "name": "HNL",
@@ -172,7 +173,7 @@
       "name": "Liga MX",
       "history": "fd-new",
       "historyMatches": 4822,
-      "upcoming": 7
+      "upcoming": 9
     },
     "MLS": {
       "name": "MLS",
@@ -190,7 +191,7 @@
       "name": "Primera A",
       "history": "espn",
       "historyMatches": 865,
-      "daysFetchedNow": 2,
+      "daysFetchedNow": 1,
       "upcoming": 0
     },
     "AR": {
@@ -202,7 +203,7 @@
     "BE": {
       "name": "Pro League",
       "history": "fd-main",
-      "upcoming": 16
+      "upcoming": 13
     },
     "SC": {
       "name": "Premiership",
@@ -219,7 +220,7 @@
     "AUS": {
       "name": "A-League",
       "history": "espn",
-      "historyMatches": 204,
+      "historyMatches": 205,
       "daysFetchedNow": 4,
       "upcoming": 19
     },
@@ -227,12 +228,14 @@
       "name": "K League 1",
       "history": "fotmob",
       "historyMatches": 456,
+      "fromCache": true,
       "upcoming": 0
     },
     "CAN": {
       "name": "Canadian Premier League",
       "history": "fotmob",
       "historyMatches": 234,
+      "fromCache": true,
       "upcoming": 0
     },
     "URU": {

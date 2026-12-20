@@ -852,7 +852,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "23/12/2026",
+      "name": "Ill",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1479742,
@@ -12379,5 +12384,6 @@
     }
    ]
   }
- }
+ },
+ "injuriesAt": "2026-12-20T10:44:54.635Z"
 }
