@@ -1,6 +1,6 @@
 # Betting-tips (1X2 / BTTS / O-U 2.5)
 
-Uppdaterad: 2026-12-20T11:39:05.9911884+01:00
+Uppdaterad: 2026-12-20T13:03:15.1102053+01:00
 
 ## Modelltraffsakerhet (2026/27, rolling backtest)
 - **1X2:** 48.3% (3346/6929)
@@ -749,6 +749,8 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2027-01-09 Willem II vs Ajax (ED) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
 | 2027-01-09 AZ Alkmaar vs Heerenveen (ED) | 1X2 | 1 | 1.68 | Ej varde | 1.93 | 500 kr -> +340 kr (1:0.68, EV -28 kr) | 56.1% / 59.5% | - |
 | 2027-01-09 AZ Alkmaar vs Heerenveen (ED) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2027-01-10 Nijmegen vs Cambuur (ED) | 1X2 | 1 | 1.58 | Ej varde | 1.8 | 500 kr -> +290 kr (1:0.58, EV -24 kr) | 60.2% / 63.3% | - |
+| 2027-01-10 Nijmegen vs Cambuur (ED) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
 | 2026-12-29 Tottenham vs Brighton (PL) | 1X2 | 2 | 2.62 | Ej varde | 2.98 | 500 kr -> +810 kr (1:1.62, EV -25 kr) | 36.3% / 38.2% | - |
 | 2026-12-29 Tottenham vs Brighton (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
 | 2026-12-29 Hull vs Leeds (PL) | 1X2 | X | 3.6 | Ej varde | 4.22 | 500 kr -> +1300 kr (1:2.6, EV -39 kr) | 25.6% / 27.8% | - |

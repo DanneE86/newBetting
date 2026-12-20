@@ -1,7 +1,7 @@
 {
  "product": "oddset",
  "month": "2027-01",
- "updatedAt": "2026-12-20T10:43:36.853Z",
+ "updatedAt": "2026-12-20T12:03:47.764Z",
  "items": {
   "2027-01-01|EL1|Reading|Milton Keynes Dons": {
    "id": "2027-01-01|EL1|Reading|Milton Keynes Dons",
@@ -14631,6 +14631,78 @@
      }
     },
     "tipScore": 0.639,
+    "topTip": false,
+    "valueBets": [],
+    "lineupStatus": null
+   },
+   "result": null
+  },
+  "2027-01-10|ED|Nijmegen|Cambuur": {
+   "id": "2027-01-10|ED|Nijmegen|Cambuur",
+   "product": "oddset",
+   "date": "2027-01-10",
+   "kickoff": "2027-01-10T11:15:00.000Z",
+   "league": "ED",
+   "home": "Nijmegen",
+   "away": "Cambuur",
+   "firstAt": "2026-12-20T12:03:47.764Z",
+   "first": {
+    "markets": {
+     "1X2": {
+      "pick": "1",
+      "p": 0.57,
+      "odds": 1.58,
+      "value": "Ej värde",
+      "probs": {
+       "home": 0.57,
+       "draw": 0.217,
+       "away": 0.212
+      }
+     },
+     "CARDS": {
+      "pick": "OVER 3.5",
+      "line": 3.5,
+      "p": 0.562,
+      "expCards": 4.06,
+      "referee": null
+     },
+     "BOTH_CARDS": {
+      "pick": "JA",
+      "p": 0.789
+     }
+    },
+    "tipScore": 0.57,
+    "topTip": false,
+    "valueBets": [],
+    "lineupStatus": null
+   },
+   "latestAt": "2026-12-20T12:03:47.764Z",
+   "latest": {
+    "markets": {
+     "1X2": {
+      "pick": "1",
+      "p": 0.57,
+      "odds": 1.58,
+      "value": "Ej värde",
+      "probs": {
+       "home": 0.57,
+       "draw": 0.217,
+       "away": 0.212
+      }
+     },
+     "CARDS": {
+      "pick": "OVER 3.5",
+      "line": 3.5,
+      "p": 0.562,
+      "expCards": 4.06,
+      "referee": null
+     },
+     "BOTH_CARDS": {
+      "pick": "JA",
+      "p": 0.789
+     }
+    },
+    "tipScore": 0.57,
     "topTip": false,
     "valueBets": [],
     "lineupStatus": null

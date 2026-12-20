@@ -305197,8 +305197,89 @@
           }
         }
       ]
+    },
+    "2027-01-10|ED|Nijmegen|Cambuur": {
+      "league": "ED",
+      "date": "2027-01-10",
+      "match": "Nijmegen vs Cambuur",
+      "kickoffUtc": "2027-01-10T11:15:00.000Z",
+      "first": {
+        "at": "2026-12-20T12:03:41.593Z",
+        "odds": {
+          "home": 1.58,
+          "draw": 4.6,
+          "away": 4.95,
+          "over25": null,
+          "under25": null
+        },
+        "books": {
+          "home": "OddsPortal (snitt)",
+          "draw": "OddsPortal (snitt)",
+          "away": "OddsPortal (snitt)",
+          "over25": null,
+          "under25": null
+        },
+        "fair": {
+          "home": 0.6024,
+          "draw": 0.2151,
+          "away": 0.1825,
+          "over25": null,
+          "under25": null
+        },
+        "fairSource": "OddsPortal-snitt",
+        "fairSourceOu": null,
+        "oddsAt": "2026-12-19T11:37:08.706Z"
+      },
+      "last": {
+        "at": "2026-12-20T12:03:41.593Z",
+        "odds": {
+          "home": 1.58,
+          "draw": 4.6,
+          "away": 4.95,
+          "over25": null,
+          "under25": null
+        },
+        "books": {
+          "home": "OddsPortal (snitt)",
+          "draw": "OddsPortal (snitt)",
+          "away": "OddsPortal (snitt)",
+          "over25": null,
+          "under25": null
+        },
+        "fair": {
+          "home": 0.6024,
+          "draw": 0.2151,
+          "away": 0.1825,
+          "over25": null,
+          "under25": null
+        },
+        "fairSource": "OddsPortal-snitt",
+        "fairSourceOu": null,
+        "oddsAt": "2026-12-19T11:37:08.706Z"
+      },
+      "snapshots": 1,
+      "points": [
+        {
+          "at": "2026-12-19T11:37:08.706Z",
+          "src": "op",
+          "odds": {
+            "home": 1.58,
+            "draw": 4.6,
+            "away": 4.95,
+            "over25": null,
+            "under25": null
+          },
+          "fair": {
+            "home": 0.6024,
+            "draw": 0.2151,
+            "away": 0.1825,
+            "over25": null,
+            "under25": null
+          }
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-20T10:42:10.719Z",
+  "updatedAt": "2026-12-20T12:03:41.593Z",
   "note": "first = forsta sedda odds, last = senaste fore avspark (proxy for stangning dar closing saknas). Nyckel: datum|liga|hemma|borta."
 }
