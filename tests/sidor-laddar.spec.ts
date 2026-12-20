@@ -239,6 +239,20 @@ test('Stryktipset i mobil: inget sticker ut, lagnamn och Lås syns hela', async 
   expect(fel, fel.join('\n')).toEqual([]);
 });
 
+// Låst fördelning är nedtonad som 1/X/2-knapparna på varje match (användaren 2026-12-20). Europatipset har inget hänglås.
+test('Stryktipset: låst fördelning är utgråad på alla 13 matcher', async ({ page }) => {
+  test.setTimeout(300_000);
+  await oppna(page, 'stryktipset');
+  const view = page.locator('#stryktips-view');
+  await expect(view.locator('.sb-row')).toHaveCount(13, { timeout: 30_000 });
+  await expect(page.locator('#sb-generate')).toBeEnabled({ timeout: 120_000 });
+  await lasAlla(page);
+  const rutor = view.locator('.sb-defall.is-locked .sb-defall-line');
+  await expect(rutor).toHaveCount(13);
+  const synlighet = await rutor.evaluateAll((els) => els.map((el) => getComputedStyle(el).opacity));
+  expect(synlighet).toEqual(Array(13).fill('0.4'));
+});
+
 test('Stryktipset: hänglås per match – låst går inte att ändra, Generera kräver inte alla låsta', async ({ page }) => {
   test.setTimeout(300_000);
   const fel = await oppna(page, 'stryktipset');

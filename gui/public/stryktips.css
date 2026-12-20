@@ -474,6 +474,9 @@ body.view-stryktips main { display: none !important; }
 .sb-defall.is-locked .seg-x { background: color-mix(in srgb, var(--color-text-muted) 30%, var(--color-surface)); }
 .sb-defall.is-locked .seg-2 { background: color-mix(in srgb, var(--color-text-muted) 18%, var(--color-surface)); }
 .sb-defall.is-locked .sb-defall-seg { color: var(--color-text); }
+/* Hela fördelningen nedtonad som 1/X/2-knapparna, så det syns att rutan är helt låst (användaren 2026-12-20) */
+.sb-defall.is-locked .sb-defall-line { opacity: 0.4; cursor: not-allowed; filter: grayscale(1); }
+.sb-defall.is-locked .sb-defall-who { background: transparent; color: var(--color-text-muted); }
 .sb-row.is-sealed .sb-sign.on:disabled { opacity: 1; border-color: var(--color-success); box-shadow: inset 0 0 0 1px var(--color-success); }
 .sb-row.is-error { border-width: 2px; border-color: var(--color-danger); box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-danger) 25%, transparent); }
 .sb-row-err { grid-column: 1 / -1; margin: 0; color: var(--color-danger); font-size: var(--font-size-sm); font-weight: var(--font-weight-bold); }
