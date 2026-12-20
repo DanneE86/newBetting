@@ -55,7 +55,7 @@ export async function request(url, o = {}) {
     as = 'json', method = 'GET', headers = {}, body, redirect,
     retries = 3, timeoutMs = 30_000, retryDelayMs = 1000, throttleMs = 15_000, maxThrottleMs = 120_000,
     throttleStatus = [429], orNull = false, schema, label = new URL(url).hostname,
-    onResponse, log = (s) => console.log(s),
+    onResponse, onBotWall, log = (s) => console.log(s),
   } = o;
   const host = new URL(url).host;
   let lastErr = null;
@@ -94,6 +94,8 @@ export async function request(url, o = {}) {
     }
     lastErr = new HttpError(res.status, url);
     if (res.status === 404 && orNull) return null;
+    // Robotskydd (Cloudflare Turnstile): väntan och omförsök hjälper inte, anroparen får byta källa
+    if (onBotWall && res.status === 403 && /turnstile/i.test(await res.text().catch(() => ''))) { onBotWall(); break; }
     if (throttleStatus.includes(res.status)) {
       const ms = Math.min(maxThrottleMs, retryAfterMs(res) ?? throttleMs * attempt);
       pausedUntil.set(host, Math.max(pausedUntil.get(host) || 0, Date.now() + ms));

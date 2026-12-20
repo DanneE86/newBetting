@@ -5,7 +5,8 @@
 //   const ctx = await fetchMatchContext({ kickoff, home, away, homeCountry, awayCountry })
 // Matchning: FotMobs matchlista for avsparksdagen (UTC), avspark +-2 h och lagnamn (svenska landsnamn oversatta
 // till engelska via Intl.DisplayNames). Returnerar null om matchen inte hittas.
-import { fotmobGet as getJson } from './api-schemas.mjs';
+import { fotmobGet as getJson, fotmobBlocked } from './api-schemas.mjs';
+import { context365, games365 } from './scores365.mjs';
 const FM = 'https://www.fotmob.com/api/data';
 
 // Svenska landsnamn -> engelska (FotMob). Hemnationerna ar inte ISO-regioner.
@@ -33,7 +34,7 @@ const STOP = /\b(fc|cf|afc|ac|sc|if|ff|bk|fk|sk|ik|club|de|the|cd|ssc|as|us|rc|v
 // Vanliga kortformer -> fullt ord (engelska klubbar m.fl.)
 const ALIAS = { wolves: 'wolverhampton', man: 'manchester', utd: 'united', nottm: 'nottingham', nott: 'nottingham', spurs: 'tottenham', qpr: 'queens', sheff: 'sheffield', espanol: 'espanyol', koln: 'cologne', cologne: 'cologne', rvs: 'rovers' };
 // Hela namn som inte gar att harleda ordvis (football-data -> Understat/odds)
-const FULL_ALIAS = { athbilbao: 'athletic club', athmadrid: 'atletico madrid', mgladbach: 'borussia gladbach', borussiamgladbach: 'borussia gladbach', fckoln: 'cologne', koln: 'cologne', fccologne: 'cologne', sociedad: 'real sociedad', betis: 'real betis' };
+const FULL_ALIAS = { athbilbao: 'athletic club', athmadrid: 'atletico madrid', mgladbach: 'borussia gladbach', borussiamgladbach: 'borussia gladbach', fckoln: 'cologne', koln: 'cologne', fccologne: 'cologne', sociedad: 'real sociedad', betis: 'real betis', royaleunionsg: 'union st gilloise', unionsaintgilloise: 'union st gilloise' };
 // Ord (minst 3 tecken) och initialer (1-2 tecken, t.ex. "Sheffield U" / "Sheffield W")
 function tokens(s) {
   s = FULL_ALIAS[key(String(s || '').replace(/'/g, ''))] || s;
@@ -95,13 +96,13 @@ async function matchesOn(ymd) {
   return dayCache.get(ymd);
 }
 
-export async function findMatch({ kickoff, home, away, homeCountry, awayCountry }, tolHours = 2) {
+export async function findMatch({ kickoff, home, away, homeCountry, awayCountry }, tolHours = 2, listOn = matchesOn) {
   const t = new Date(kickoff).getTime();
   if (!Number.isFinite(t)) return null;
   const days = [...new Set([-1, 0, 1].map((d) => new Date(t + d * 86400e3).toISOString().slice(0, 10)))];
   let best = null;
   for (const ymd of days) {
-    for (const m of await matchesOn(ymd)) {
+    for (const m of await listOn(ymd)) {
       const mt = new Date(m.status?.utcTime || m.time).getTime();
       if (!Number.isFinite(mt) || Math.abs(mt - t) > tolHours * 3600e3) continue;
       // Bada lagen maste likna (annars t.ex. "Malmo FF - Hammarby" for "Malmo FF - IFK Goteborg" vid samma tid)
@@ -159,6 +160,10 @@ async function side(team, kickoff, isHome) {
 
 export async function fetchMatchContext(ev) {
   const hit = await findMatch(ev);
+  if (!hit && fotmobBlocked()) {
+    const alt = await findMatch(ev, 2, games365);
+    return alt ? context365(alt, ev.kickoff) : null;
+  }
   if (!hit) return null;
   const md = await getJson(`${FM}/matchDetails?matchId=${hit.id}`);
   if (!md?.content) return { fotmobMatchId: hit.id, league: hit.leagueName };
@@ -200,7 +205,9 @@ export function contextNotes(cx, homeName, awayName) {
   if (!cx?.home) return [];
   const out = [];
   const pct = (x) => `${Math.round(x * 100)} %`;
-  out.push(cx.lineupConfirmed ? 'Startelvorna är bekräftade (FotMob).' : 'Elvorna är inte bekräftade än (FotMob visar senaste elvan).');
+  out.push(cx.source === '365scores'
+    ? (cx.lineupConfirmed ? 'Startelvorna är bekräftade (365scores).' : 'Elvorna är inte bekräftade än (frånvaro från 365scores).')
+    : cx.lineupConfirmed ? 'Startelvorna är bekräftade (FotMob).' : 'Elvorna är inte bekräftade än (FotMob visar senaste elvan).');
   const other = (s) => (s === cx.home ? cx.away : cx.home);
   for (const [s, name] of [[cx.home, homeName], [cx.away, awayName]]) {
     if (!s) continue;

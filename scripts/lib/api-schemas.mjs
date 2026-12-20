@@ -60,6 +60,17 @@ export async function fotmobGet(url, o = {}) {
   };
   // API:et spärrat (401 sedan 2026-12-04): läs samma data ur webbsidan (lib/fotmob-sida.mjs). Har sidan en gång
   // svarat när API:et inte gjorde det går resten av körningen direkt till sidan.
+  // Robotskydd (403 TURNSTILE, sedan 2026-12-19): fråga inte mer den här körningen, vare sig API:et eller sidan.
+  // Anroparna byter till 365scores/Transfermarkt eller behåller sparad data.
+  const nekad = () => {
+    if (opts.orNull === false) throw new Error('FotMob nekar (robotskydd)');
+    return null;
+  };
+  if (botWall) return nekad();
+  opts.onBotWall = () => {
+    if (!botWall) console.log('  FotMob nekar (robotskydd) – använder andra källor eller sparad data');
+    botWall = true;
+  };
   const hasPage = !!pageFor(url);
   if (!hasPage) return getJson(url, opts);
   // orNull: false (anroparen vill ha felet): kastas först om även sidan saknar data
@@ -70,6 +81,7 @@ export async function fotmobGet(url, o = {}) {
       if (data != null) return data;
     } catch (e) { apiErr = e; }
   }
+  if (botWall) return nekad();
   const data = await fotmobPage(url);
   const fail = () => {
     if (opts.orNull === false) throw apiErr ?? new Error(`FotMob: ingen data varken från API:et eller sidan (${url})`);
@@ -86,6 +98,9 @@ export async function fotmobGet(url, o = {}) {
   return data;
 }
 let fotmobApiBlocked = false;
+let botWall = false;
+/** Har FotMob svarat med robotskydd under körningen? */
+export const fotmobBlocked = () => botWall;
 
 // ---------- Svenska Spel ----------
 const drawEvent = z.object({ eventNumber: z.number(), cancelled: z.boolean().optional() });

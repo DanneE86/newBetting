@@ -14,7 +14,7 @@ import { fold, mapTable } from './lib/fotmob-names.mjs';
 import { FOTMOB_LEAGUES as FOTMOB } from './lib/fotmob-leagues.mjs';
 import { TM_COMP, TM_INJURY_LEAGUES, TM_TEAM_ID, mergeTmInjuries, sameName, tmClubs, tmInjuries, tmSquad } from './lib/transfermarkt.mjs';
 import { mergeClubInjuries } from './lib/klubbtrupper.mjs';
-import { fotmobGet as getJson } from './lib/api-schemas.mjs';
+import { fotmobGet as getJson, fotmobBlocked } from './lib/api-schemas.mjs';
 import { isCup } from './lib/cups.mjs';
 
 const FM = 'https://www.fotmob.com/api/data';
@@ -102,6 +102,18 @@ for (const [code, spec] of Object.entries(FOTMOB)) {
   const [id, group] = Array.isArray(spec) ? spec : [spec, null];
   const lgDoc = await getJson(`${FM}/leagues?id=${id}`);
   const rows = tableRows(lgDoc, group);
+  // FotMob nekar: sparade trupper behålls (updatedAt/fetchedAt rörs inte), bara Transfermarkts skadelista förnyas
+  if (!rows.length && fotmobBlocked()) {
+    const f = path.join(DIR_SQ, `${code}.json`);
+    const doc = readJson(f);
+    const inj = doc && TM_INJURY_LEAGUES.includes(code) ? await tmInjuries(code) : [];
+    if (inj.length) {
+      const n = mergeTmInjuries(doc.teams, inj);
+      fs.writeFileSync(f, JSON.stringify({ ...doc, injuriesAt: now }, null, 1), 'utf8');
+      console.log(`${code}: sparade trupper, ${n} skador från Transfermarkt (${inj.length} i listan)`);
+    } else console.log(`${code}: sparade trupper behålls`);
+    continue;
+  }
   if (!rows.length) { console.warn(`${code}: ingen tabell från FotMob (behåller befintliga filer)`); continue; }
   const names = ourTeams(code);
   const sqFile = path.join(DIR_SQ, `${code}.json`);

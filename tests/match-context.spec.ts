@@ -247,3 +247,44 @@ test('contextNotes: domare alltid, aldrig väder (påverkar inte utfallet)', asy
   expect(w(20, 0).some((s: string) => s.startsWith('Väder'))).toBe(false);
   expect(w(0, 90).some((s: string) => s.startsWith('Väder'))).toBe(false);
 });
+
+// Reserven när FotMob nekar med robotskydd (2026-12-20): 365scores i samma form
+const libUrl = (f: string) => `${pathToFileURL(path.resolve(__dirname, '..', 'scripts', 'lib', f)).href}?t=${Date.now()}-${n++}`;
+
+test('FotMob robotskydd (403 TURNSTILE): ett enda anrop, sedan null respektive fel utan nya försök', async () => {
+  const { fotmobGet, fotmobBlocked } = await import(libUrl('api-schemas.mjs'));
+  let hits = 0;
+  globalThis.fetch = (async () => { hits++; return new Response('{"code":"TURNSTILE_SILENT"}', { status: 403 }); }) as any;
+  const url = 'https://www.fotmob.com/api/data/leagues?id=47';
+  expect(fotmobBlocked()).toBe(false);
+  expect(await fotmobGet(url)).toBeNull();
+  expect(fotmobBlocked()).toBe(true);
+  expect(await fotmobGet('https://www.fotmob.com/api/data/matches?date=20261220')).toBeNull();
+  await expect(fotmobGet(url, { orNull: false })).rejects.toThrow('FotMob nekar');
+  expect(hits).toBe(1);
+});
+
+test('side365: elva, frånvaro utan gissat marknadsvärde, vila och nästa match; uppskjutna räknas inte', async () => {
+  const { side365, game365 } = await import(libUrl('scores365.mjs'));
+  const g = (id: number, day: string, statusText = 'Ended') => game365({
+    id, startTime: `${day}T18:45:00+00:00`, statusGroup: 4, statusText, competitionDisplayName: 'Europa League',
+    homeCompetitor: { id: 7, name: 'Hemma' }, awayCompetitor: { id: 8, name: `M${id}` },
+  });
+  const game = {
+    id: 1, members: [{ id: 10, name: 'Start' }, { id: 11, name: 'Skadad' }, { id: 12, name: 'Avstängd' }],
+    homeCompetitor: { id: 7, name: 'Hemma', lineups: { formation: '4-3-3', members: [
+      { id: 10, status: 1 }, { id: 11, status: 3, injury: { expectedReturn: 'Januari' } }, { id: 12, status: 3, suspension: {} }, { id: 99, status: 3 }] } },
+    awayCompetitor: { id: 8, name: 'Borta' },
+  };
+  const s = side365(game, true, '2026-10-01T18:45:00Z', [g(2, '2026-09-24'), g(3, '2026-09-28'), g(4, '2026-09-30', 'Postponed'), g(1, '2026-10-01'), g(5, '2026-10-04')]);
+  expect(s.starters).toEqual(['Start']);
+  expect(s.unavailable.map((p: any) => [p.name, p.type, p.expectedReturn])).toEqual([['Skadad', 'injury', 'Januari'], ['Avstängd', 'suspension', null]]);
+  expect([s.missingValueShare, s.restDays, s.daysToNext, s.nextMatch.opponent]).toEqual([null, 3, 3, 'M5']);
+  const b = side365(game, false, '2026-10-01T18:45:00Z');
+  expect([b.starters, b.unavailable, b.restDays]).toEqual([[], [], null]); // uppställning saknas
+});
+
+test('contextNotes: 365scores anges som källa när den användes', async () => {
+  const { contextNotes } = await load();
+  expect(contextNotes(cxOf(side(), side(), { source: '365scores', lineupConfirmed: false }), 'A', 'B')[0]).toContain('365scores');
+});

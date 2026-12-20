@@ -78,12 +78,14 @@ const FD = {
   netherlands: { ED: 'N1' },
   portugal: { PT: 'P1' },
   greece: { GR: 'G1' },
+  belgium: { BE: 'B1' }, scotland: { SC: 'SC0' },
 };
 // STRYK_SEASONS (t.ex. "2627,2526,2425") anvands av backtestet for aldre omgangar
 const SEASONS = (process.env.STRYK_SEASONS || '2627,2526').split(',');
 const COUNTRY_GROUP = {
   England: 'england', Spanien: 'spain', Italien: 'italy', Tyskland: 'germany', Frankrike: 'france',
   Nederländerna: 'netherlands', Holland: 'netherlands', Portugal: 'portugal', Grekland: 'greece',
+  Belgien: 'belgium', Skottland: 'scotland',
 };
 // Svenska Spels liganamn -> var ligakod (England har fyra nivaer med egna namn)
 const LEAGUE_CODE = {
@@ -92,7 +94,7 @@ const LEAGUE_CODE = {
 const LEAGUE_NAME = {
   PL: 'Premier League', CH: 'Championship', EL1: 'League One', EL2: 'League Two', LL: 'La Liga', LL2: 'LaLiga 2',
   SA: 'Serie A', SB: 'Serie B', BL: 'Bundesliga', BL2: '2. Bundesliga', L1: 'Ligue 1', ED: 'Eredivisie',
-  PT: 'Primeira Liga', GR: 'Super League',
+  PT: 'Primeira Liga', GR: 'Super League', BE: 'Pro League', SC: 'Premiership',
 };
 
 async function ensureCsv(code, fdCode, season) {
@@ -305,6 +307,7 @@ const ALIAS = {
   psveindhoven: 'PSV Eindhoven', feyenoord: 'Feyenoord', ajax: 'Ajax', azalkmaar: 'AZ Alkmaar', az: 'AZ Alkmaar',
   sportinglissabon: 'Sp Lisbon', sporting: 'Sp Lisbon', sportingcp: 'Sp Lisbon', benfica: 'Benfica', porto: 'Porto',
   sportingbraga: 'Sp Braga', braga: 'Sp Braga',
+  royaleunionsg: 'St. Gilloise', unionsg: 'St. Gilloise', unionsaintgilloise: 'St. Gilloise', clubbrugge: 'Club Brugge',
 };
 
 function matchTeam(svsNames, pool, preferLeague, leagueOf) {
@@ -730,7 +733,7 @@ async function analyzeDraw(product, draw, ctx, result) {
         if (cx) matchCtx.set(ev.eventNumber, cx);
       }));
     }
-    log(`  FotMob-kontext: ${matchCtx.size}/${events.length} matcher`);
+    log(`  Matchkontext: ${matchCtx.size}/${events.length} matcher (365scores: ${[...matchCtx.values()].filter((c) => c.source === '365scores').length}, resten FotMob)`);
   }
   for (const ev of events) {
     const m = ev.match || {};

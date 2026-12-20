@@ -13,7 +13,8 @@ import { uniqueBest } from './lib/team-match.mjs';
 import { teamId } from './lib/team-ids.mjs';
 import { POSTPONE_LOOKBACK_DAYS, mergePostponed, postponedState, withinLookback } from './lib/postponed.mjs';
 import { getText } from './lib/http.mjs';
-import { fotmobGet } from './lib/api-schemas.mjs';
+import { fotmobGet, fotmobBlocked } from './lib/api-schemas.mjs';
+import { fixtures365 } from './lib/scores365.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const REG = JSON.parse(fs.readFileSync(path.join(root, 'config', 'leagues.json'), 'utf8'));
@@ -185,7 +186,17 @@ async function espnHistory(code, lg, r) {
 async function fotmobHistory(code, lg, r) {
   const file = path.join(RAW, `ESPN_${code}.json`);
   const base = `https://www.fotmob.com/api/data/leagues?id=${lg.fotmobId}`;
-  const first = await get(base);
+  let first;
+  try { first = await get(base); } catch (e) {
+    // FotMob nekar: sparad historik behålls
+    if (!fotmobBlocked() || !fs.existsSync(file)) throw e;
+    const old = JSON.parse(fs.readFileSync(file, 'utf8')).matches ?? [];
+    teamNames[code] = new Set(old.flatMap((m) => [m.home, m.away]));
+    r.historyMatches = old.length;
+    r.fromCache = true;
+    console.log(`  ${code} FotMob nekar: sparad historik (${old.length} matcher)`);
+    return;
+  }
   const seasons = (first.allAvailableSeasons ?? []).slice(0, 2); // t.ex. ["2026", "2025"] eller ["2026/2027", "2025/2026"]
   const matches = [];
   for (const [i, s] of seasons.entries()) {
@@ -301,7 +312,16 @@ for (const code of new Set(tsdbFixtures.map((f) => f.league))) console.log(`  ${
 
 /** Fotmob: hela ligans spelschema i ett anrop (t.ex. Ekstraklasa dar ESPN saknas). */
 async function fotmobUpcoming(code, lg, r) {
-  const d = await get(`https://www.fotmob.com/api/data/leagues?id=${lg.fotmobId}`);
+  let d, src = 'fotmob';
+  try { d = await get(`https://www.fotmob.com/api/data/leagues?id=${lg.fotmobId}`); } catch (e) {
+    if (!fotmobBlocked() || !lg.s365) throw e;
+    src = '365scores';
+    // Lag-ID:n är 365scores egna och får inte jämföras med FotMobs: bara namnen följer med
+    d = { fixtures: { allMatches: (await fixtures365(lg.s365)).filter((g) => !g.started).map((g) => ({
+      home: { name: g.home.name }, away: { name: g.away.name }, round: g.round,
+      status: { utcTime: g.status.utcTime, finished: g.finished, cancelled: /cancel|aband/i.test(g.statusText ?? ''), reason: { long: g.statusText } },
+    })) } };
+  }
   const today = new Date().toISOString().slice(0, 10);
   const horizon = new Date(Date.now() + HORIZON_DAYS * 86_400_000).toISOString().slice(0, 10);
   const known = teamNames[code] ?? new Set();
@@ -326,7 +346,7 @@ async function fotmobUpcoming(code, lg, r) {
     if (idFel(homeId, m.home?.id)) { unmapped.add(`${m.home?.name} (blev ${home}, fel ID)`); continue; }
     if (idFel(awayId, m.away?.id)) { unmapped.add(`${m.away?.name} (blev ${away}, fel ID)`); continue; }
     const fx = {
-      date, league: code, home, away, homeId, awayId, source: 'fotmob',
+      date, league: code, home, away, homeId, awayId, source: src,
       kickoffUtc: m.status?.utcTime || null,
       round: m.round ? `Omg ${m.round}` : null,
       fotmobMatchId: m.id ? String(m.id) : null,
@@ -336,7 +356,7 @@ async function fotmobUpcoming(code, lg, r) {
   }
   r.upcoming = n;
   if (unmapped.size) r.unmapped = [...unmapped];
-  console.log(`  ${code} ${lg.name}: ${n} kommande (Fotmob)${unmapped.size ? ` (omappade: ${[...unmapped].join(', ')})` : ''}${r.historyMatches ? `, historik ${r.historyMatches}` : ''}`);
+  console.log(`  ${code} ${lg.name}: ${n} kommande (${src === 'fotmob' ? 'Fotmob' : src})${unmapped.size ? ` (omappade: ${[...unmapped].join(', ')})` : ''}${r.historyMatches ? `, historik ${r.historyMatches}` : ''}`);
 }
 
 for (const [code, lg] of Object.entries(REG.leagues)) {
