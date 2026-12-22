@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:37:12.076Z",
+  "updatedAt": "2026-12-22T08:00:09.566Z",
   "source": "football-data.co.uk Referee/HY/AY/HR/AR/HF/AF",
   "count": 143,
   "referees": [
@@ -147,17 +147,6 @@
       "homeWinRate": 0.375
     },
     {
-      "league": "EL1",
-      "referee": "R Ricardo",
-      "matches": 14,
-      "yellowPg": 4.43,
-      "redPg": 0.143,
-      "bookingPointsPg": 47.9,
-      "foulsPg": 21.7,
-      "goalsPg": 3.07,
-      "homeWinRate": 0.429
-    },
-    {
       "league": "CH",
       "referee": "E Duckworth",
       "matches": 14,
@@ -244,6 +233,17 @@
       "foulsPg": 27.9,
       "goalsPg": 2.38,
       "homeWinRate": 0.5
+    },
+    {
+      "league": "EL1",
+      "referee": "R Ricardo",
+      "matches": 13,
+      "yellowPg": 4.23,
+      "redPg": 0.077,
+      "bookingPointsPg": 44.2,
+      "foulsPg": 21.5,
+      "goalsPg": 2.69,
+      "homeWinRate": 0.462
     },
     {
       "league": "EL1",
@@ -983,17 +983,6 @@
       "homeWinRate": 0.333
     },
     {
-      "league": "EL1",
-      "referee": "E Bell",
-      "matches": 30,
-      "yellowPg": 3.53,
-      "redPg": 0.167,
-      "bookingPointsPg": 39.5,
-      "foulsPg": 24.1,
-      "goalsPg": 2.3,
-      "homeWinRate": 0.667
-    },
-    {
       "league": "CH",
       "referee": "S Allison",
       "matches": 47,
@@ -1003,6 +992,17 @@
       "foulsPg": 22.6,
       "goalsPg": 2.49,
       "homeWinRate": 0.489
+    },
+    {
+      "league": "EL1",
+      "referee": "E Bell",
+      "matches": 29,
+      "yellowPg": 3.52,
+      "redPg": 0.172,
+      "bookingPointsPg": 39.5,
+      "foulsPg": 24.2,
+      "goalsPg": 2.17,
+      "homeWinRate": 0.69
     },
     {
       "league": "EL1",

@@ -219,11 +219,11 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-21 Celta B vs Eldense (LL2) | O/U 2.5 | OVER 2.5 | 1.9 | Ej varde | 2.14 | 500 kr -> +450 kr (1:0.9, EV -19 kr) | 50.6% / 52.6% | - |
 | 2026-12-21 Al Riyadh vs Al Hilal (SAU) | 1X2 | 2 | 1.11 | Ej varde | 1.22 | 500 kr -> +55 kr (1:0.11, EV -29 kr) | 84.9% / 90.1% | - |
 | 2026-12-21 Al Riyadh vs Al Hilal (SAU) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2026-12-22 Sp Braga vs Academico Viseu (PT) | 1X2 | 1 | 1.43 | Ej varde | 1.44 | 500 kr -> +215 kr (1:0.43, EV +14 kr) | 71.8% / 69.9% | - |
+| 2026-12-22 Sp Braga vs Academico Viseu (PT) | 1X2 | 1 | 1.43 | Ej varde | 1.53 | 500 kr -> +215 kr (1:0.43, EV -17 kr) | 67.6% / 69.9% | - |
 | 2026-12-22 Sp Braga vs Academico Viseu (PT) | O/U 2.5 | OVER 2.5 | 1.71 | Ej varde | 1.88 | 500 kr -> +355 kr (1:0.71, EV -22 kr) | 55.9% / 58.5% | - |
-| 2026-12-22 Sp Lisbon vs Estoril (PT) | 1X2 | 1 | 1.18 | Ej varde | 1.22 | 500 kr -> +90 kr (1:0.18, EV +1 kr) | 85.0% / 84.8% | - |
+| 2026-12-22 Sp Lisbon vs Estoril (PT) | 1X2 | 1 | 1.18 | Ej varde | 1.29 | 500 kr -> +90 kr (1:0.18, EV -25 kr) | 80.4% / 84.8% | - |
 | 2026-12-22 Sp Lisbon vs Estoril (PT) | O/U 2.5 | OVER 2.5 | 1.34 | Ej varde | 1.56 | 500 kr -> +170 kr (1:0.34, EV -35 kr) | 69.5% / 74.6% | - |
-| 2026-12-22 Mansfield vs Leyton Orient (EL1) | 1X2 | 1 | 2.02 | Ej varde | 2.14 | 500 kr -> +510 kr (1:1.02, EV -13 kr) | 48.2% / 49.5% | - |
+| 2026-12-22 Mansfield vs Leyton Orient (EL1) | 1X2 | 1 | 2.02 | Ej varde | 2.21 | 500 kr -> +510 kr (1:1.02, EV -28 kr) | 46.7% / 49.5% | - |
 | 2026-12-22 Mansfield vs Leyton Orient (EL1) | O/U 2.5 | OVER 2.5 | 1.67 | Ej varde | 1.86 | 500 kr -> +335 kr (1:0.67, EV -26 kr) | 56.8% / 59.9% | - |
 | 2026-12-23 Olympiakos vs AEK (GR) | 1X2 | X | 3.4 | Ej varde | 3.52 | 500 kr -> +1200 kr (1:2.4, EV +7 kr) | 29.8% / 29.4% | - |
 | 2026-12-23 Olympiakos vs AEK (GR) | O/U 2.5 | UNDER 2.5 | 1.85 | Ej varde | 2.01 | 500 kr -> +425 kr (1:0.85, EV -15 kr) | 52.4% / 54.0% | - |
@@ -683,8 +683,6 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2027-01-10 Sabadell vs Valladolid (LL2) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
 | 2027-01-10 Ceuta vs Girona (LL2) | 1X2 | 2 | - | Inga odds | - | - | - | - |
 | 2027-01-10 Ceuta vs Girona (LL2) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2026-12-21 Chelsea vs Aston Villa (PL) | 1X2 | 1 | 2.08 | Ej varde | 2.23 | 500 kr -> +540 kr (1:1.08, EV -19 kr) | 46.2% / 48.1% | 2 @ 3.65 |
-| 2026-12-21 Chelsea vs Aston Villa (PL) | O/U 2.5 | - | 2.59 | Ej varde | 2.94 | 500 kr -> +795 kr (1:1.59, EV -23 kr) | 36.8% / 38.6% | - |
 | 2027-01-02 Sunderland vs Hull (PL) | 1X2 | X | - | Inga odds | - | - | - | - |
 | 2027-01-02 Sunderland vs Hull (PL) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
 | 2027-01-03 Cagliari vs Genoa (SA) | 1X2 | 1 | 2.85 | Ej varde | 3.39 | 500 kr -> +925 kr (1:1.85, EV -66 kr) | 30.4% / 35.1% | X @ 3.15 |
@@ -803,6 +801,8 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2027-01-10 Ath Bilbao vs Villarreal (LL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
 | 2027-01-10 Osasuna vs Barcelona (LL) | 1X2 | 2 | 1.27 | Ej varde | 1.44 | 500 kr -> +135 kr (1:0.27, EV -22 kr) | 75.3% / 78.7% | - |
 | 2027-01-10 Osasuna vs Barcelona (LL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
+| 2027-01-10 Sevilla vs Celta (LL) | 1X2 | 1 | 1.85 | Ej varde | 2.11 | 500 kr -> +425 kr (1:0.85, EV -25 kr) | 51.3% / 54.0% | - |
+| 2027-01-10 Sevilla vs Celta (LL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
 
 Varde = forvantad avkastning >= 3 % till dagens odds. BTTS saknar odds.
 
