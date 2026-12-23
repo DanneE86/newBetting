@@ -225,7 +225,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-22 Sp Lisbon vs Estoril (PT) | O/U 2.5 | OVER 2.5 | 1.34 | Ej varde | 1.56 | 500 kr -> +170 kr (1:0.34, EV -35 kr) | 69.5% / 74.6% | - |
 | 2026-12-22 Mansfield vs Leyton Orient (EL1) | 1X2 | 1 | 2.02 | Ej varde | 2.21 | 500 kr -> +510 kr (1:1.02, EV -28 kr) | 46.7% / 49.5% | - |
 | 2026-12-22 Mansfield vs Leyton Orient (EL1) | O/U 2.5 | OVER 2.5 | 1.67 | Ej varde | 1.86 | 500 kr -> +335 kr (1:0.67, EV -26 kr) | 56.8% / 59.9% | - |
-| 2026-12-23 Olympiakos vs AEK (GR) | 1X2 | X | 3.4 | Ej varde | 3.52 | 500 kr -> +1200 kr (1:2.4, EV +7 kr) | 29.8% / 29.4% | - |
+| 2026-12-23 Olympiakos vs AEK (GR) | 1X2 | X | 3.4 | Ej varde | 3.74 | 500 kr -> +1200 kr (1:2.4, EV -23 kr) | 28.1% / 29.4% | - |
 | 2026-12-23 Olympiakos vs AEK (GR) | O/U 2.5 | UNDER 2.5 | 1.85 | Ej varde | 2.01 | 500 kr -> +425 kr (1:0.85, EV -15 kr) | 52.4% / 54.0% | - |
 | 2026-12-26 Celtic vs Motherwell (SC) | 1X2 | 1 | 1.22 | Ej varde | 1.42 | 500 kr -> +110 kr (1:0.22, EV -46 kr) | 74.4% / 82.0% | - |
 | 2026-12-26 Celtic vs Motherwell (SC) | O/U 2.5 | OVER 2.5 | 1.35 | Ej varde | 1.56 | 500 kr -> +175 kr (1:0.35, EV -32 kr) | 69.3% / 74.1% | - |
