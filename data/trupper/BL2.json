@@ -2811,12 +2811,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "21/12/2026",
-      "name": "influenza",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1256224,
@@ -3384,7 +3379,7 @@
      "injury": {
       "typeId": null,
       "expectedReturn": "Unknown",
-      "name": "Knee injury",
+      "name": "Inner knee ligament tear",
       "source": "Transfermarkt"
      }
     },
@@ -7113,12 +7108,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Calf problems",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     }
    ],
    "fetchedAt": "2026-12-19T12:15:50.875Z",
@@ -7361,12 +7351,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "22/12/2026",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 2504484,
@@ -7583,12 +7568,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Ill",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 2488148,
@@ -7874,7 +7854,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "muscular problems",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1512828,
@@ -11286,7 +11271,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "muscular problems",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1437477,
@@ -12417,5 +12407,5 @@
    ]
   }
  },
- "injuriesAt": "2026-12-20T10:44:54.635Z"
+ "injuriesAt": "2026-12-25T23:17:52.101Z"
 }

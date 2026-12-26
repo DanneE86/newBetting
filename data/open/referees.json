@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-25T12:41:19.229Z",
+  "updatedAt": "2026-12-25T23:16:19.386Z",
   "source": "football-data.co.uk Referee/HY/AY/HR/AR/HF/AF",
-  "count": 143,
+  "count": 144,
   "referees": [
+    {
+      "league": "CH",
+      "referee": "S Attwell",
+      "matches": 5,
+      "yellowPg": 5.2,
+      "redPg": 0.2,
+      "bookingPointsPg": 57,
+      "foulsPg": 23,
+      "goalsPg": 2.8,
+      "homeWinRate": 0.6
+    },
     {
       "league": "EL1",
       "referee": "B Atkinson",
@@ -15,6 +26,28 @@
       "homeWinRate": 0.308
     },
     {
+      "league": "CH",
+      "referee": "T Robinson",
+      "matches": 24,
+      "yellowPg": 4.79,
+      "redPg": 0.083,
+      "bookingPointsPg": 50,
+      "foulsPg": 25.9,
+      "goalsPg": 2.42,
+      "homeWinRate": 0.417
+    },
+    {
+      "league": "PL",
+      "referee": "J Brooks",
+      "matches": 38,
+      "yellowPg": 4.76,
+      "redPg": 0.237,
+      "bookingPointsPg": 53.6,
+      "foulsPg": 22.2,
+      "goalsPg": 2.84,
+      "homeWinRate": 0.553
+    },
+    {
       "league": "EL1",
       "referee": "O Yates",
       "matches": 36,
@@ -24,28 +57,6 @@
       "foulsPg": 23,
       "goalsPg": 3.08,
       "homeWinRate": 0.444
-    },
-    {
-      "league": "CH",
-      "referee": "T Robinson",
-      "matches": 23,
-      "yellowPg": 4.74,
-      "redPg": 0.087,
-      "bookingPointsPg": 49.6,
-      "foulsPg": 25.5,
-      "goalsPg": 2.43,
-      "homeWinRate": 0.435
-    },
-    {
-      "league": "PL",
-      "referee": "J Brooks",
-      "matches": 37,
-      "yellowPg": 4.7,
-      "redPg": 0.216,
-      "bookingPointsPg": 52.4,
-      "foulsPg": 21.9,
-      "goalsPg": 2.86,
-      "homeWinRate": 0.568
     },
     {
       "league": "EL1",
@@ -105,13 +116,13 @@
     {
       "league": "PL",
       "referee": "S Hooper",
-      "matches": 39,
-      "yellowPg": 4.51,
-      "redPg": 0.128,
-      "bookingPointsPg": 48.3,
+      "matches": 40,
+      "yellowPg": 4.53,
+      "redPg": 0.125,
+      "bookingPointsPg": 48.4,
       "foulsPg": 21.6,
       "goalsPg": 3.05,
-      "homeWinRate": 0.487
+      "homeWinRate": 0.5
     },
     {
       "league": "EL1",
@@ -148,17 +159,6 @@
     },
     {
       "league": "CH",
-      "referee": "E Duckworth",
-      "matches": 14,
-      "yellowPg": 4.43,
-      "redPg": 0,
-      "bookingPointsPg": 44.3,
-      "foulsPg": 21.1,
-      "goalsPg": 2.21,
-      "homeWinRate": 0.143
-    },
-    {
-      "league": "CH",
       "referee": "L Doughty",
       "matches": 30,
       "yellowPg": 4.4,
@@ -167,6 +167,17 @@
       "foulsPg": 22.2,
       "goalsPg": 2.63,
       "homeWinRate": 0.333
+    },
+    {
+      "league": "CH",
+      "referee": "E Duckworth",
+      "matches": 15,
+      "yellowPg": 4.4,
+      "redPg": 0.067,
+      "bookingPointsPg": 45.7,
+      "foulsPg": 21.1,
+      "goalsPg": 2.4,
+      "homeWinRate": 0.2
     },
     {
       "league": "SC",
@@ -214,6 +225,17 @@
     },
     {
       "league": "EL1",
+      "referee": "S Jackson",
+      "matches": 14,
+      "yellowPg": 4.29,
+      "redPg": 0.143,
+      "bookingPointsPg": 46.4,
+      "foulsPg": 22.6,
+      "goalsPg": 2.14,
+      "homeWinRate": 0.5
+    },
+    {
+      "league": "EL1",
       "referee": "D Bourne",
       "matches": 12,
       "yellowPg": 4.25,
@@ -246,15 +268,15 @@
       "homeWinRate": 0.462
     },
     {
-      "league": "EL1",
-      "referee": "S Jackson",
-      "matches": 13,
-      "yellowPg": 4.23,
-      "redPg": 0.154,
-      "bookingPointsPg": 46.2,
-      "foulsPg": 22.9,
-      "goalsPg": 2.15,
-      "homeWinRate": 0.538
+      "league": "CH",
+      "referee": "S Martin",
+      "matches": 52,
+      "yellowPg": 4.19,
+      "redPg": 0.077,
+      "bookingPointsPg": 43.8,
+      "foulsPg": 23.3,
+      "goalsPg": 2.56,
+      "homeWinRate": 0.288
     },
     {
       "league": "PL",
@@ -279,17 +301,6 @@
       "homeWinRate": 0.364
     },
     {
-      "league": "CH",
-      "referee": "S Martin",
-      "matches": 51,
-      "yellowPg": 4.18,
-      "redPg": 0.078,
-      "bookingPointsPg": 43.7,
-      "foulsPg": 23.4,
-      "goalsPg": 2.57,
-      "homeWinRate": 0.294
-    },
-    {
       "league": "EL1",
       "referee": "A Backhouse",
       "matches": 6,
@@ -303,13 +314,24 @@
     {
       "league": "EL1",
       "referee": "C Brook",
-      "matches": 37,
+      "matches": 38,
+      "yellowPg": 4.16,
+      "redPg": 0.184,
+      "bookingPointsPg": 46.2,
+      "foulsPg": 22.6,
+      "goalsPg": 2.92,
+      "homeWinRate": 0.395
+    },
+    {
+      "league": "CH",
+      "referee": "T Kirk",
+      "matches": 36,
       "yellowPg": 4.14,
-      "redPg": 0.135,
-      "bookingPointsPg": 44.7,
-      "foulsPg": 22.5,
-      "goalsPg": 2.97,
-      "homeWinRate": 0.405
+      "redPg": 0.167,
+      "bookingPointsPg": 45.6,
+      "foulsPg": 21.9,
+      "goalsPg": 2.83,
+      "homeWinRate": 0.333
     },
     {
       "league": "CH",
@@ -321,17 +343,6 @@
       "foulsPg": 23.4,
       "goalsPg": 2.57,
       "homeWinRate": 0.429
-    },
-    {
-      "league": "CH",
-      "referee": "T Kirk",
-      "matches": 35,
-      "yellowPg": 4.09,
-      "redPg": 0.114,
-      "bookingPointsPg": 43.7,
-      "foulsPg": 21.8,
-      "goalsPg": 2.8,
-      "homeWinRate": 0.314
     },
     {
       "league": "SC",
@@ -358,46 +369,24 @@
     {
       "league": "SC",
       "referee": "D Dickinson",
-      "matches": 48,
+      "matches": 49,
       "yellowPg": 4.08,
-      "redPg": 0.104,
+      "redPg": 0.102,
       "bookingPointsPg": 43.4,
-      "foulsPg": 22,
-      "goalsPg": 2.79,
-      "homeWinRate": 0.5
-    },
-    {
-      "league": "CH",
-      "referee": "T Reeves",
-      "matches": 15,
-      "yellowPg": 4.07,
-      "redPg": 0.067,
-      "bookingPointsPg": 42.3,
-      "foulsPg": 21.1,
-      "goalsPg": 2.27,
-      "homeWinRate": 0.533
-    },
-    {
-      "league": "SC",
-      "referee": "D Nicolson",
-      "matches": 27,
-      "yellowPg": 4.04,
-      "redPg": 0.111,
-      "bookingPointsPg": 43.1,
-      "foulsPg": 24.9,
-      "goalsPg": 2.74,
-      "homeWinRate": 0.407
+      "foulsPg": 22.2,
+      "goalsPg": 2.82,
+      "homeWinRate": 0.49
     },
     {
       "league": "CH",
       "referee": "R Madley",
-      "matches": 36,
+      "matches": 37,
       "yellowPg": 4,
-      "redPg": 0.25,
-      "bookingPointsPg": 46.3,
-      "foulsPg": 21.4,
-      "goalsPg": 2.28,
-      "homeWinRate": 0.444
+      "redPg": 0.243,
+      "bookingPointsPg": 46.1,
+      "foulsPg": 21.1,
+      "goalsPg": 2.35,
+      "homeWinRate": 0.432
     },
     {
       "league": "EL1",
@@ -409,17 +398,6 @@
       "foulsPg": 27.3,
       "goalsPg": 1.9,
       "homeWinRate": 0.5
-    },
-    {
-      "league": "EL1",
-      "referee": "R Madley",
-      "matches": 5,
-      "yellowPg": 4,
-      "redPg": 0,
-      "bookingPointsPg": 40,
-      "foulsPg": 21,
-      "goalsPg": 2.8,
-      "homeWinRate": 0.6
     },
     {
       "league": "CH",
@@ -434,6 +412,17 @@
     },
     {
       "league": "EL1",
+      "referee": "R Madley",
+      "matches": 5,
+      "yellowPg": 4,
+      "redPg": 0,
+      "bookingPointsPg": 40,
+      "foulsPg": 21,
+      "goalsPg": 2.8,
+      "homeWinRate": 0.6
+    },
+    {
+      "league": "EL1",
       "referee": "C Breakspear",
       "matches": 18,
       "yellowPg": 4,
@@ -444,26 +433,59 @@
       "homeWinRate": 0.333
     },
     {
-      "league": "EL1",
-      "referee": "H Blair",
-      "matches": 5,
+      "league": "SC",
+      "referee": "D Nicolson",
+      "matches": 28,
       "yellowPg": 4,
-      "redPg": 0.2,
-      "bookingPointsPg": 45,
-      "foulsPg": 26.4,
-      "goalsPg": 1.8,
-      "homeWinRate": 0.4
+      "redPg": 0.107,
+      "bookingPointsPg": 42.7,
+      "foulsPg": 24.5,
+      "goalsPg": 2.68,
+      "homeWinRate": 0.429
+    },
+    {
+      "league": "CH",
+      "referee": "T Reeves",
+      "matches": 16,
+      "yellowPg": 4,
+      "redPg": 0.063,
+      "bookingPointsPg": 41.6,
+      "foulsPg": 21.1,
+      "goalsPg": 2.31,
+      "homeWinRate": 0.563
     },
     {
       "league": "PL",
       "referee": "P Bankes",
-      "matches": 51,
-      "yellowPg": 3.94,
-      "redPg": 0.216,
-      "bookingPointsPg": 44.8,
-      "foulsPg": 21.9,
-      "goalsPg": 2.8,
-      "homeWinRate": 0.588
+      "matches": 52,
+      "yellowPg": 3.98,
+      "redPg": 0.231,
+      "bookingPointsPg": 45.6,
+      "foulsPg": 21.8,
+      "goalsPg": 2.81,
+      "homeWinRate": 0.596
+    },
+    {
+      "league": "PL",
+      "referee": "C Kavanagh",
+      "matches": 61,
+      "yellowPg": 3.93,
+      "redPg": 0.148,
+      "bookingPointsPg": 43,
+      "foulsPg": 22.4,
+      "goalsPg": 2.48,
+      "homeWinRate": 0.443
+    },
+    {
+      "league": "CH",
+      "referee": "M Donohue",
+      "matches": 53,
+      "yellowPg": 3.92,
+      "redPg": 0.17,
+      "bookingPointsPg": 43.5,
+      "foulsPg": 22,
+      "goalsPg": 2.17,
+      "homeWinRate": 0.453
     },
     {
       "league": "CH",
@@ -522,14 +544,14 @@
     },
     {
       "league": "PL",
-      "referee": "C Kavanagh",
-      "matches": 60,
-      "yellowPg": 3.88,
-      "redPg": 0.15,
-      "bookingPointsPg": 42.6,
-      "foulsPg": 22.3,
-      "goalsPg": 2.47,
-      "homeWinRate": 0.433
+      "referee": "J Gillett",
+      "matches": 45,
+      "yellowPg": 3.89,
+      "redPg": 0.022,
+      "bookingPointsPg": 39.4,
+      "foulsPg": 21.2,
+      "goalsPg": 3,
+      "homeWinRate": 0.289
     },
     {
       "league": "EL1",
@@ -543,15 +565,15 @@
       "homeWinRate": 0.625
     },
     {
-      "league": "CH",
-      "referee": "F Hallam",
-      "matches": 42,
+      "league": "SC",
+      "referee": "J Beaton",
+      "matches": 50,
       "yellowPg": 3.86,
-      "redPg": 0.024,
-      "bookingPointsPg": 39.2,
-      "foulsPg": 23.3,
-      "goalsPg": 2.33,
-      "homeWinRate": 0.31
+      "redPg": 0.16,
+      "bookingPointsPg": 42.6,
+      "foulsPg": 22.8,
+      "goalsPg": 3.38,
+      "homeWinRate": 0.56
     },
     {
       "league": "EL1",
@@ -587,15 +609,15 @@
       "homeWinRate": 0.419
     },
     {
-      "league": "PL",
-      "referee": "J Gillett",
-      "matches": 44,
+      "league": "CH",
+      "referee": "F Hallam",
+      "matches": 43,
       "yellowPg": 3.84,
       "redPg": 0.023,
       "bookingPointsPg": 39,
-      "foulsPg": 21.2,
-      "goalsPg": 2.95,
-      "homeWinRate": 0.273
+      "foulsPg": 23.4,
+      "goalsPg": 2.3,
+      "homeWinRate": 0.326
     },
     {
       "league": "EL1",
@@ -607,17 +629,6 @@
       "foulsPg": 22.2,
       "goalsPg": 2.29,
       "homeWinRate": 0.4
-    },
-    {
-      "league": "CH",
-      "referee": "M Donohue",
-      "matches": 52,
-      "yellowPg": 3.83,
-      "redPg": 0.173,
-      "bookingPointsPg": 42.6,
-      "foulsPg": 22,
-      "goalsPg": 2.17,
-      "homeWinRate": 0.442
     },
     {
       "league": "EL1",
@@ -642,15 +653,15 @@
       "homeWinRate": 0.512
     },
     {
-      "league": "SC",
-      "referee": "J Beaton",
+      "league": "PL",
+      "referee": "A Madley",
       "matches": 49,
       "yellowPg": 3.82,
-      "redPg": 0.163,
-      "bookingPointsPg": 42.2,
-      "foulsPg": 22.7,
-      "goalsPg": 3.35,
-      "homeWinRate": 0.551
+      "redPg": 0.102,
+      "bookingPointsPg": 40.7,
+      "foulsPg": 23.5,
+      "goalsPg": 2.82,
+      "homeWinRate": 0.367
     },
     {
       "league": "PL",
@@ -673,17 +684,6 @@
       "foulsPg": 20.5,
       "goalsPg": 2.82,
       "homeWinRate": 0.455
-    },
-    {
-      "league": "PL",
-      "referee": "A Madley",
-      "matches": 48,
-      "yellowPg": 3.81,
-      "redPg": 0.104,
-      "bookingPointsPg": 40.7,
-      "foulsPg": 23.4,
-      "goalsPg": 2.79,
-      "homeWinRate": 0.375
     },
     {
       "league": "CH",
@@ -721,13 +721,24 @@
     {
       "league": "PL",
       "referee": "S Barrott",
-      "matches": 53,
-      "yellowPg": 3.72,
-      "redPg": 0.057,
-      "bookingPointsPg": 38.6,
-      "foulsPg": 19.8,
+      "matches": 54,
+      "yellowPg": 3.74,
+      "redPg": 0.056,
+      "bookingPointsPg": 38.8,
+      "foulsPg": 19.9,
       "goalsPg": 3.19,
-      "homeWinRate": 0.396
+      "homeWinRate": 0.407
+    },
+    {
+      "league": "EL1",
+      "referee": "M Woods",
+      "matches": 33,
+      "yellowPg": 3.7,
+      "redPg": 0.152,
+      "bookingPointsPg": 40.8,
+      "foulsPg": 23.8,
+      "goalsPg": 2.64,
+      "homeWinRate": 0.606
     },
     {
       "league": "CH",
@@ -741,26 +752,15 @@
       "homeWinRate": 0.462
     },
     {
-      "league": "CH",
-      "referee": "J Bell",
-      "matches": 41,
-      "yellowPg": 3.68,
-      "redPg": 0.073,
-      "bookingPointsPg": 38.7,
-      "foulsPg": 21.4,
-      "goalsPg": 2.61,
-      "homeWinRate": 0.537
-    },
-    {
       "league": "PL",
       "referee": "T Bramall",
-      "matches": 40,
+      "matches": 41,
       "yellowPg": 3.68,
-      "redPg": 0.175,
-      "bookingPointsPg": 41.1,
-      "foulsPg": 21.1,
-      "goalsPg": 2.55,
-      "homeWinRate": 0.45
+      "redPg": 0.195,
+      "bookingPointsPg": 41.7,
+      "foulsPg": 21,
+      "goalsPg": 2.61,
+      "homeWinRate": 0.439
     },
     {
       "league": "CH",
@@ -819,14 +819,14 @@
     },
     {
       "league": "EL1",
-      "referee": "B Toner",
-      "matches": 21,
+      "referee": "H Blair",
+      "matches": 6,
       "yellowPg": 3.67,
-      "redPg": 0.238,
-      "bookingPointsPg": 42.6,
-      "foulsPg": 25.1,
-      "goalsPg": 2.29,
-      "homeWinRate": 0.524
+      "redPg": 0.167,
+      "bookingPointsPg": 40.8,
+      "foulsPg": 24.8,
+      "goalsPg": 1.67,
+      "homeWinRate": 0.5
     },
     {
       "league": "CH",
@@ -862,6 +862,28 @@
       "homeWinRate": 0.45
     },
     {
+      "league": "CH",
+      "referee": "J Bell",
+      "matches": 42,
+      "yellowPg": 3.62,
+      "redPg": 0.071,
+      "bookingPointsPg": 38,
+      "foulsPg": 21.3,
+      "goalsPg": 2.6,
+      "homeWinRate": 0.524
+    },
+    {
+      "league": "EL1",
+      "referee": "D Drysdale",
+      "matches": 31,
+      "yellowPg": 3.61,
+      "redPg": 0.161,
+      "bookingPointsPg": 40.2,
+      "foulsPg": 22.1,
+      "goalsPg": 2.39,
+      "homeWinRate": 0.29
+    },
+    {
       "league": "SC",
       "referee": "C Steven",
       "matches": 10,
@@ -884,17 +906,6 @@
       "homeWinRate": 0.2
     },
     {
-      "league": "EL1",
-      "referee": "D Drysdale",
-      "matches": 30,
-      "yellowPg": 3.6,
-      "redPg": 0.167,
-      "bookingPointsPg": 40.2,
-      "foulsPg": 21.9,
-      "goalsPg": 2.4,
-      "homeWinRate": 0.3
-    },
-    {
       "league": "CH",
       "referee": "J Gillett",
       "matches": 5,
@@ -904,6 +915,17 @@
       "foulsPg": 22.6,
       "goalsPg": 3.2,
       "homeWinRate": 0.4
+    },
+    {
+      "league": "EL1",
+      "referee": "B Toner",
+      "matches": 22,
+      "yellowPg": 3.59,
+      "redPg": 0.227,
+      "bookingPointsPg": 41.6,
+      "foulsPg": 25.1,
+      "goalsPg": 2.27,
+      "homeWinRate": 0.5
     },
     {
       "league": "EL1",
@@ -926,17 +948,6 @@
       "foulsPg": 23.3,
       "goalsPg": 2.78,
       "homeWinRate": 0.459
-    },
-    {
-      "league": "EL1",
-      "referee": "M Woods",
-      "matches": 32,
-      "yellowPg": 3.56,
-      "redPg": 0.125,
-      "bookingPointsPg": 38.8,
-      "foulsPg": 23.8,
-      "goalsPg": 2.5,
-      "homeWinRate": 0.625
     },
     {
       "league": "EL1",
@@ -983,17 +994,6 @@
       "homeWinRate": 0.333
     },
     {
-      "league": "CH",
-      "referee": "S Allison",
-      "matches": 47,
-      "yellowPg": 3.53,
-      "redPg": 0.106,
-      "bookingPointsPg": 38,
-      "foulsPg": 22.6,
-      "goalsPg": 2.49,
-      "homeWinRate": 0.489
-    },
-    {
       "league": "EL1",
       "referee": "E Bell",
       "matches": 29,
@@ -1003,17 +1003,6 @@
       "foulsPg": 24.2,
       "goalsPg": 2.17,
       "homeWinRate": 0.69
-    },
-    {
-      "league": "EL1",
-      "referee": "J Durkin",
-      "matches": 14,
-      "yellowPg": 3.5,
-      "redPg": 0.214,
-      "bookingPointsPg": 40.4,
-      "foulsPg": 24.1,
-      "goalsPg": 2.43,
-      "homeWinRate": 0.214
     },
     {
       "league": "CH",
@@ -1027,15 +1016,15 @@
       "homeWinRate": 0.471
     },
     {
-      "league": "PL",
-      "referee": "C Pawson",
-      "matches": 46,
+      "league": "EL1",
+      "referee": "J Durkin",
+      "matches": 14,
       "yellowPg": 3.5,
-      "redPg": 0.13,
-      "bookingPointsPg": 38.3,
-      "foulsPg": 22.4,
-      "goalsPg": 2.8,
-      "homeWinRate": 0.348
+      "redPg": 0.214,
+      "bookingPointsPg": 40.4,
+      "foulsPg": 24.1,
+      "goalsPg": 2.43,
+      "homeWinRate": 0.214
     },
     {
       "league": "EL1",
@@ -1047,6 +1036,17 @@
       "foulsPg": 27.4,
       "goalsPg": 2.38,
       "homeWinRate": 0.375
+    },
+    {
+      "league": "CH",
+      "referee": "S Allison",
+      "matches": 48,
+      "yellowPg": 3.48,
+      "redPg": 0.104,
+      "bookingPointsPg": 37.4,
+      "foulsPg": 22.6,
+      "goalsPg": 2.56,
+      "homeWinRate": 0.479
     },
     {
       "league": "CH",
@@ -1069,6 +1069,17 @@
       "foulsPg": 22,
       "goalsPg": 2.5,
       "homeWinRate": 0.4
+    },
+    {
+      "league": "PL",
+      "referee": "C Pawson",
+      "matches": 47,
+      "yellowPg": 3.47,
+      "redPg": 0.128,
+      "bookingPointsPg": 37.9,
+      "foulsPg": 22.2,
+      "goalsPg": 2.79,
+      "homeWinRate": 0.34
     },
     {
       "league": "EL1",
@@ -1127,17 +1138,6 @@
     },
     {
       "league": "EL1",
-      "referee": "M Barlow",
-      "matches": 5,
-      "yellowPg": 3.4,
-      "redPg": 0,
-      "bookingPointsPg": 34,
-      "foulsPg": 22.6,
-      "goalsPg": 2,
-      "homeWinRate": 0.4
-    },
-    {
-      "league": "EL1",
       "referee": "J Busby",
       "matches": 5,
       "yellowPg": 3.4,
@@ -1172,13 +1172,24 @@
     {
       "league": "SC",
       "referee": "K Clancy",
-      "matches": 29,
-      "yellowPg": 3.34,
-      "redPg": 0.172,
+      "matches": 30,
+      "yellowPg": 3.37,
+      "redPg": 0.167,
       "bookingPointsPg": 37.8,
-      "foulsPg": 22.3,
-      "goalsPg": 2.76,
-      "homeWinRate": 0.448
+      "foulsPg": 22.2,
+      "goalsPg": 2.8,
+      "homeWinRate": 0.433
+    },
+    {
+      "league": "EL1",
+      "referee": "B Speedie",
+      "matches": 35,
+      "yellowPg": 3.34,
+      "redPg": 0.057,
+      "bookingPointsPg": 34.9,
+      "foulsPg": 24.2,
+      "goalsPg": 2.6,
+      "homeWinRate": 0.371
     },
     {
       "league": "PL",
@@ -1203,6 +1214,17 @@
       "homeWinRate": 0.5
     },
     {
+      "league": "EL1",
+      "referee": "M Barlow",
+      "matches": 6,
+      "yellowPg": 3.33,
+      "redPg": 0,
+      "bookingPointsPg": 33.3,
+      "foulsPg": 24.2,
+      "goalsPg": 1.83,
+      "homeWinRate": 0.333
+    },
+    {
       "league": "PL",
       "referee": "F Hallam",
       "matches": 9,
@@ -1223,17 +1245,6 @@
       "foulsPg": 20.8,
       "goalsPg": 2.68,
       "homeWinRate": 0.375
-    },
-    {
-      "league": "EL1",
-      "referee": "B Speedie",
-      "matches": 34,
-      "yellowPg": 3.32,
-      "redPg": 0.059,
-      "bookingPointsPg": 34.7,
-      "foulsPg": 24,
-      "goalsPg": 2.56,
-      "homeWinRate": 0.382
     },
     {
       "league": "EL1",
@@ -1269,6 +1280,17 @@
       "homeWinRate": 0.484
     },
     {
+      "league": "EL1",
+      "referee": "L Sandoe",
+      "matches": 7,
+      "yellowPg": 3.29,
+      "redPg": 0.143,
+      "bookingPointsPg": 36.4,
+      "foulsPg": 26,
+      "goalsPg": 1.57,
+      "homeWinRate": 0.286
+    },
+    {
       "league": "SC",
       "referee": "S McLean",
       "matches": 53,
@@ -1278,17 +1300,6 @@
       "foulsPg": 22.2,
       "goalsPg": 2.74,
       "homeWinRate": 0.302
-    },
-    {
-      "league": "SC",
-      "referee": "R Lee",
-      "matches": 25,
-      "yellowPg": 3.28,
-      "redPg": 0.2,
-      "bookingPointsPg": 37.8,
-      "foulsPg": 25,
-      "goalsPg": 3,
-      "homeWinRate": 0.44
     },
     {
       "league": "CH",
@@ -1346,6 +1357,17 @@
       "homeWinRate": 0.282
     },
     {
+      "league": "SC",
+      "referee": "R Lee",
+      "matches": 26,
+      "yellowPg": 3.15,
+      "redPg": 0.192,
+      "bookingPointsPg": 36.3,
+      "foulsPg": 24.7,
+      "goalsPg": 3,
+      "homeWinRate": 0.423
+    },
+    {
       "league": "EL1",
       "referee": "K Dowle",
       "matches": 7,
@@ -1368,6 +1390,17 @@
       "homeWinRate": 0.333
     },
     {
+      "league": "CH",
+      "referee": "A Kitchen",
+      "matches": 57,
+      "yellowPg": 3.07,
+      "redPg": 0.088,
+      "bookingPointsPg": 32.9,
+      "foulsPg": 22.8,
+      "goalsPg": 2.46,
+      "homeWinRate": 0.439
+    },
+    {
       "league": "EL1",
       "referee": "W Finnie",
       "matches": 22,
@@ -1388,17 +1421,6 @@
       "foulsPg": 21.3,
       "goalsPg": 3.23,
       "homeWinRate": 0.484
-    },
-    {
-      "league": "CH",
-      "referee": "A Kitchen",
-      "matches": 56,
-      "yellowPg": 3.02,
-      "redPg": 0.071,
-      "bookingPointsPg": 32,
-      "foulsPg": 22.9,
-      "goalsPg": 2.46,
-      "homeWinRate": 0.446
     },
     {
       "league": "EL1",
@@ -1434,17 +1456,6 @@
       "homeWinRate": 0.5
     },
     {
-      "league": "EL1",
-      "referee": "M Russell",
-      "matches": 21,
-      "yellowPg": 3,
-      "redPg": 0.048,
-      "bookingPointsPg": 31.2,
-      "foulsPg": 23,
-      "goalsPg": 2.57,
-      "homeWinRate": 0.429
-    },
-    {
       "league": "PL",
       "referee": "A Kitchen",
       "matches": 7,
@@ -1454,6 +1465,17 @@
       "foulsPg": 24,
       "goalsPg": 2.29,
       "homeWinRate": 0.571
+    },
+    {
+      "league": "EL1",
+      "referee": "M Russell",
+      "matches": 22,
+      "yellowPg": 2.95,
+      "redPg": 0.045,
+      "bookingPointsPg": 30.7,
+      "foulsPg": 23.2,
+      "goalsPg": 2.5,
+      "homeWinRate": 0.409
     },
     {
       "league": "EL1",
@@ -1476,17 +1498,6 @@
       "foulsPg": 22.4,
       "goalsPg": 1.92,
       "homeWinRate": 0.385
-    },
-    {
-      "league": "EL1",
-      "referee": "N Hair",
-      "matches": 17,
-      "yellowPg": 2.88,
-      "redPg": 0.118,
-      "bookingPointsPg": 31.8,
-      "foulsPg": 24.5,
-      "goalsPg": 2.59,
-      "homeWinRate": 0.353
     },
     {
       "league": "CH",
@@ -1512,14 +1523,14 @@
     },
     {
       "league": "EL1",
-      "referee": "L Sandoe",
-      "matches": 6,
+      "referee": "N Hair",
+      "matches": 18,
       "yellowPg": 2.83,
       "redPg": 0.167,
       "bookingPointsPg": 32.5,
-      "foulsPg": 25.7,
-      "goalsPg": 1.67,
-      "homeWinRate": 0.333
+      "foulsPg": 23.8,
+      "goalsPg": 2.56,
+      "homeWinRate": 0.389
     },
     {
       "league": "EL1",
@@ -1555,17 +1566,6 @@
       "homeWinRate": 0.2
     },
     {
-      "league": "EL1",
-      "referee": "C Hicks",
-      "matches": 21,
-      "yellowPg": 2.57,
-      "redPg": 0,
-      "bookingPointsPg": 25.7,
-      "foulsPg": 22.8,
-      "goalsPg": 2.43,
-      "homeWinRate": 0.429
-    },
-    {
       "league": "CH",
       "referee": "B Speedie",
       "matches": 18,
@@ -1575,6 +1575,17 @@
       "foulsPg": 21.8,
       "goalsPg": 2.33,
       "homeWinRate": 0.278
+    },
+    {
+      "league": "EL1",
+      "referee": "C Hicks",
+      "matches": 22,
+      "yellowPg": 2.55,
+      "redPg": 0,
+      "bookingPointsPg": 25.5,
+      "foulsPg": 22.7,
+      "goalsPg": 2.45,
+      "homeWinRate": 0.455
     }
   ]
 }

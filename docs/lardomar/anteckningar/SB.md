@@ -4,16 +4,16 @@ En fil per liga. Den automatiska delen visar hur tipsen gått och vad som blivit
 
 <!-- AUTO:START (skrivs om av scripts/tips-felanalys.mjs, ändra inte här) -->
 
-Uppdaterad 2026-12-19. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/SB.csv`.
+Uppdaterad 2026-12-25. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/SB.csv`.
 
 ### Tipsens träff (1X2, samma motor som live)
 
 | Säsong | Matcher | Träff | Väntat (tipsens procent) | Skillnad (z) | Alltid hemma | Missar: kryss / skräll | Styrs av |
 |---|---|---|---|---|---|---|---|
 | 2025/26 | 380 | 47,6 % | 46,5 % | +1,1 pe (0,5) | 45,0 % | 112 / 87 | modell (inga odds) |
-| 2026/27 | 170 | 40,6 % | 45,8 % | −5,2 pe (−1,4) | 41,8 % | 51 / 50 | modell (inga odds) |
+| 2026/27 | 180 | 41,1 % | 45,8 % | −4,7 pe (−1,3) | 41,7 % | 54 / 52 | modell (inga odds) |
 
-Bedömning 2026/27: inom slumpen (z −1,4). Tipsen träffar sämre än att alltid tippa hemma – granska.
+Bedömning 2026/27: inom slumpen (z −1,3). Tipsen träffar sämre än att alltid tippa hemma – granska.
 
 ### Oddsfavoriten och kryssen per säsong
 
@@ -23,16 +23,16 @@ Bedömning 2026/27: inom slumpen (z −1,4). Tipsen träffar sämre än att allt
 | 2023/24 | 380 | 45,5 % | 45,0 % | 0,2 | 32,1 % | 29,8 % | 1,0 |
 | 2024/25 | 380 | 43,4 % | 44,4 % | −0,4 | 33,9 % | 30,6 % | 1,4 |
 | 2025/26 | 380 | 49,2 % | 46,7 % | 1,0 | 31,1 % | 29,2 % | 0,8 |
-| 2026/27 | 170 | 43,5 % | 46,7 % | −0,8 | 30,0 % | 28,3 % | 0,5 |
+| 2026/27 | 180 | 43,9 % | 47,4 % | −1,0 | 30,0 % | 28,2 % | 0,5 |
 
 ### 2026/27: vad gick fel
 
-- Kryss: 51 av 170 (30,0 %) mot väntat 48,0 (z 0,5).
-- Hemmafavoriter vann 56 av 124 (väntat 60,0), bortafavoriter 18 av 46 (väntat 19,4), favoriter ≥ 60 % 12 av 13 (väntat 8,4).
-- Lag sämst mot oddsen (poäng mot förväntat): Virtus Entella −8,2 (17 m), Vicenza −7,5 (17 m), Verona −7,3 (17 m), Empoli −6,9 (17 m).
-- Lag bäst mot oddsen: Palermo +7,3 (17 m), Sudtirol +5,7 (17 m), Modena +5,6 (17 m), Mantova +5,5 (17 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
-- Grundmodellen och oddsen var oense i 33 matcher: grundmodellen rätt 11, oddsen rätt 11.
-- Dixon-Coles och oddsen var oense i 23 matcher: DC rätt 5.
+- Kryss: 54 av 180 (30,0 %) mot väntat 50,7 (z 0,5).
+- Hemmafavoriter vann 60 av 131 (väntat 64,6), bortafavoriter 21 av 49 (väntat 20,4), favoriter ≥ 60 % 15 av 17 (väntat 11,5).
+- Lag sämst mot oddsen (poäng mot förväntat): Virtus Entella −8,8 (18 m), Vicenza −8,6 (18 m), Verona −8,0 (18 m), Empoli −5,8 (18 m).
+- Lag bäst mot oddsen: Palermo +8,1 (18 m), Sudtirol +7,3 (18 m), Mantova +7,2 (18 m), Modena +7,0 (18 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
+- Grundmodellen och oddsen var oense i 37 matcher: grundmodellen rätt 12, oddsen rätt 14.
+- Dixon-Coles och oddsen var oense i 25 matcher: DC rätt 6.
 
 ### Vad systemet kan missa: situationer mot öppningsoddsen
 
@@ -42,9 +42,9 @@ Favoritens vinst och kryss mot oddsens förväntan. Träning = före 2023/24, ko
 |---|---|---|---|---|---|---|
 | Målsnål match (över 2,5 < 45 %) | 1178 / 712 | −1,1 pe (−0,7) | −4,0 pe (−2,2) | +4,1 pe (3,1) | +5,1 pe (2,9) | bekräftad: kryss underskattat |
 | Omgång 1–5 | 306 / 205 | +3,4 pe (1,2) | −4,1 pe (−1,2) | +1,4 pe (0,5) | +2,8 pe (0,9) | ingen säker effekt |
-| Oddsen rör sig bort från favoriten (öppning → stängning) | 985 / 465 | −5,6 pe (−3,5) | −5,1 pe (−2,2) | +5,7 pe (3,9) | +4,0 pe (1,9) | bekräftad: favoriten överskattad |
-| Jämn match (favorit < 45 %) | 1295 / 746 | −0,8 pe (−0,6) | −3,7 pe (−2,1) | +4,3 pe (3,4) | +5,8 pe (3,4) | bekräftad: kryss underskattat |
-| Bortafavorit | 493 / 331 | +1,0 pe (0,4) | −0,2 pe (−0,1) | +3,4 pe (1,6) | +2,3 pe (0,9) | ingen säker effekt |
+| Oddsen rör sig bort från favoriten (öppning → stängning) | 985 / 468 | −5,6 pe (−3,5) | −5,1 pe (−2,2) | +5,7 pe (3,9) | +3,8 pe (1,8) | bekräftad: favoriten överskattad |
+| Jämn match (favorit < 45 %) | 1295 / 753 | −0,8 pe (−0,6) | −3,7 pe (−2,1) | +4,3 pe (3,4) | +5,6 pe (3,3) | bekräftad: kryss underskattat |
+| Bortafavorit | 493 / 335 | +1,0 pe (0,4) | −0,1 pe (−0,0) | +3,4 pe (1,6) | +1,9 pe (0,8) | ingen säker effekt |
 | Uppflyttad favorit | 66 / 37 | −4,4 pe (−0,7) | −3,9 pe (−0,5) | +2,6 pe (0,5) | +10,8 pe (1,4) | ingen säker effekt |
 
 Oddsrörelser mot favoriten är redan inräknade när tipset bygger på de senaste oddsen (motorn läser om oddsen vid varje körning). Storfavoriters underskattning ändrar inte vilket tecken som tippas.

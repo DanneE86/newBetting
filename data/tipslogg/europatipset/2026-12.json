@@ -1,7 +1,7 @@
 {
  "product": "europatipset",
  "month": "2026-12",
- "updatedAt": "2026-12-20T12:04:24.707Z",
+ "updatedAt": "2026-12-26T06:50:14.727Z",
  "items": {
   "europatipset-2631-1": {
    "id": "europatipset-2631-1",
@@ -2211,7 +2211,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "3-2"
+   },
+   "settledAt": "2026-12-25T22:49:27.093Z"
   },
   "europatipset-2635-2": {
    "id": "europatipset-2635-2",
@@ -2289,7 +2293,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "4-0"
+   },
+   "settledAt": "2026-12-25T22:49:27.093Z"
   },
   "europatipset-2635-3": {
    "id": "europatipset-2635-3",
@@ -2367,7 +2375,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "2-1"
+   },
+   "settledAt": "2026-12-25T22:49:27.093Z"
   },
   "europatipset-2635-4": {
    "id": "europatipset-2635-4",
@@ -2445,7 +2457,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "X",
+    "score": "2-2"
+   },
+   "settledAt": "2026-12-25T22:49:27.093Z"
   },
   "europatipset-2635-5": {
    "id": "europatipset-2635-5",
@@ -2523,7 +2539,11 @@
     },
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "outcome": "X",
+    "score": "2-2"
+   },
+   "settledAt": "2026-12-25T22:49:27.093Z"
   },
   "europatipset-2635-6": {
    "id": "europatipset-2635-6",
@@ -2601,7 +2621,11 @@
     },
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "outcome": "2",
+    "score": "0-2"
+   },
+   "settledAt": "2026-12-25T22:49:27.093Z"
   },
   "europatipset-2635-7": {
    "id": "europatipset-2635-7",
@@ -2679,7 +2703,11 @@
     },
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "1-0"
+   },
+   "settledAt": "2026-12-25T22:49:27.093Z"
   },
   "europatipset-2635-8": {
    "id": "europatipset-2635-8",
@@ -2757,7 +2785,11 @@
     },
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "outcome": "2",
+    "score": "0-2"
+   },
+   "settledAt": "2026-12-25T22:49:27.093Z"
   },
   "europatipset-2635-9": {
    "id": "europatipset-2635-9",
@@ -2835,7 +2867,11 @@
     },
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "outcome": "2",
+    "score": "0-3"
+   },
+   "settledAt": "2026-12-25T22:49:27.093Z"
   },
   "europatipset-2635-10": {
    "id": "europatipset-2635-10",
@@ -2913,7 +2949,11 @@
     },
     "lineupStatus": "none"
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "1-0"
+   },
+   "settledAt": "2026-12-25T22:49:27.093Z"
   },
   "europatipset-2635-11": {
    "id": "europatipset-2635-11",
@@ -2991,7 +3031,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "2-1"
+   },
+   "settledAt": "2026-12-25T22:49:27.093Z"
   },
   "europatipset-2635-12": {
    "id": "europatipset-2635-12",
@@ -3069,7 +3113,11 @@
     },
     "lineupStatus": null
    },
-   "result": null
+   "result": {
+    "outcome": "1",
+    "score": "2-1"
+   },
+   "settledAt": "2026-12-25T22:49:27.093Z"
   },
   "europatipset-2635-13": {
    "id": "europatipset-2635-13",
@@ -3137,6 +3185,1024 @@
      0.323
     ],
     "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "result": {
+    "outcome": "X",
+    "score": "2-2"
+   },
+   "settledAt": "2026-12-25T22:49:27.093Z"
+  },
+  "europatipset-2636-1": {
+   "id": "europatipset-2636-1",
+   "product": "europatipset",
+   "draw": 2636,
+   "event": 1,
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T20:00:00+01:00",
+   "league": "Premier League",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "firstAt": "2026-12-25T22:49:25.873Z",
+   "first": {
+    "probs": [
+     0.172,
+     0.22,
+     0.608
+    ],
+    "folk": [
+     0.08,
+     0.16,
+     0.76
+    ],
+    "odds": [
+     9,
+     5.25,
+     1.38
+    ],
+    "market": [
+     0.142,
+     0.199,
+     0.659
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "2",
+      "type": "Spik"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-25T23:17:37.591Z",
+   "latest": {
+    "probs": [
+     0.172,
+     0.22,
+     0.608
+    ],
+    "folk": [
+     0.08,
+     0.16,
+     0.76
+    ],
+    "odds": [
+     9,
+     5.25,
+     1.38
+    ],
+    "market": [
+     0.124,
+     0.19,
+     0.686
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "2",
+      "type": "Spik"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "europatipset-2636-2": {
+   "id": "europatipset-2636-2",
+   "product": "europatipset",
+   "draw": 2636,
+   "event": 2,
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T17:30:00+01:00",
+   "league": "Premier League",
+   "home": "Manchester United",
+   "away": "Nottingham",
+   "firstAt": "2026-12-25T22:49:25.873Z",
+   "first": {
+    "probs": [
+     0.436,
+     0.245,
+     0.319
+    ],
+    "folk": [
+     0.51,
+     0.26,
+     0.23
+    ],
+    "odds": [
+     2.08,
+     3.9,
+     3.5
+    ],
+    "market": [
+     0.45,
+     0.26,
+     0.289
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-25T23:17:37.591Z",
+   "latest": {
+    "probs": [
+     0.436,
+     0.245,
+     0.319
+    ],
+    "folk": [
+     0.51,
+     0.26,
+     0.23
+    ],
+    "odds": [
+     2.08,
+     3.9,
+     3.5
+    ],
+    "market": [
+     0.47,
+     0.255,
+     0.275
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "europatipset-2636-3": {
+   "id": "europatipset-2636-3",
+   "product": "europatipset",
+   "draw": 2636,
+   "event": 3,
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T15:00:00+01:00",
+   "league": "Premier League",
+   "home": "Coventry",
+   "away": "Chelsea",
+   "firstAt": "2026-12-25T22:49:25.873Z",
+   "first": {
+    "probs": [
+     0.354,
+     0.243,
+     0.402
+    ],
+    "folk": [
+     0.1,
+     0.16,
+     0.74
+    ],
+    "odds": [
+     5,
+     4.5,
+     1.67
+    ],
+    "market": [
+     0.22,
+     0.221,
+     0.559
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1",
+      "type": "Spik"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-25T23:17:37.591Z",
+   "latest": {
+    "probs": [
+     0.354,
+     0.243,
+     0.402
+    ],
+    "folk": [
+     0.1,
+     0.16,
+     0.74
+    ],
+    "odds": [
+     5,
+     4.5,
+     1.67
+    ],
+    "market": [
+     0.204,
+     0.22,
+     0.576
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1",
+      "type": "Spik"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "europatipset-2636-4": {
+   "id": "europatipset-2636-4",
+   "product": "europatipset",
+   "draw": 2636,
+   "event": 4,
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T16:00:00+01:00",
+   "league": "Pro League",
+   "home": "Genk",
+   "away": "Lommel SK",
+   "firstAt": "2026-12-25T22:49:25.873Z",
+   "first": {
+    "probs": [
+     0.585,
+     0.234,
+     0.181
+    ],
+    "folk": [
+     0.83,
+     0.12,
+     0.05
+    ],
+    "odds": [
+     1.38,
+     5.5,
+     8
+    ],
+    "market": [
+     0.687,
+     0.184,
+     0.129
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1",
+      "type": "Spik"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-12-25T23:17:37.591Z",
+   "latest": {
+    "probs": [
+     0.585,
+     0.234,
+     0.181
+    ],
+    "folk": [
+     0.83,
+     0.12,
+     0.05
+    ],
+    "odds": [
+     1.38,
+     5.5,
+     8
+    ],
+    "market": [
+     0.699,
+     0.172,
+     0.129
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1",
+      "type": "Spik"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "result": null
+  },
+  "europatipset-2636-5": {
+   "id": "europatipset-2636-5",
+   "product": "europatipset",
+   "draw": 2636,
+   "event": 5,
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T18:30:00+01:00",
+   "league": "Pro League",
+   "home": "Gent",
+   "away": "Royal Antwerp",
+   "firstAt": "2026-12-25T22:49:25.873Z",
+   "first": {
+    "probs": [
+     0.53,
+     0.261,
+     0.209
+    ],
+    "folk": [
+     0.69,
+     0.2,
+     0.11
+    ],
+    "odds": [
+     1.68,
+     4.1,
+     5.1
+    ],
+    "market": [
+     0.552,
+     0.242,
+     0.207
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X",
+      "type": "Halvgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-12-25T23:17:37.591Z",
+   "latest": {
+    "probs": [
+     0.53,
+     0.261,
+     0.209
+    ],
+    "folk": [
+     0.69,
+     0.2,
+     0.11
+    ],
+    "odds": [
+     1.68,
+     4.1,
+     5.1
+    ],
+    "market": [
+     0.59,
+     0.228,
+     0.182
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X",
+      "type": "Halvgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "result": null
+  },
+  "europatipset-2636-6": {
+   "id": "europatipset-2636-6",
+   "product": "europatipset",
+   "draw": 2636,
+   "event": 6,
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T19:15:00+01:00",
+   "league": "Pro League",
+   "home": "Mechelen",
+   "away": "Zulte Waregem",
+   "firstAt": "2026-12-25T22:49:25.873Z",
+   "first": {
+    "probs": [
+     0.333,
+     0.333,
+     0.333
+    ],
+    "folk": [
+     0.47,
+     0.25,
+     0.28
+    ],
+    "odds": [
+     3,
+     3.65,
+     2.38
+    ],
+    "market": [
+     0.324,
+     0.267,
+     0.409
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "latestAt": "2026-12-25T22:49:25.873Z",
+   "latest": {
+    "probs": [
+     0.333,
+     0.333,
+     0.333
+    ],
+    "folk": [
+     0.47,
+     0.25,
+     0.28
+    ],
+    "odds": [
+     3,
+     3.65,
+     2.38
+    ],
+    "market": [
+     0.324,
+     0.267,
+     0.409
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "result": null
+  },
+  "europatipset-2636-7": {
+   "id": "europatipset-2636-7",
+   "product": "europatipset",
+   "draw": 2636,
+   "event": 7,
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T16:30:00+01:00",
+   "league": "Primeira Liga",
+   "home": "Santa Clara",
+   "away": "Estrela Amadora",
+   "firstAt": "2026-12-25T22:49:25.873Z",
+   "first": {
+    "probs": [
+     0.471,
+     0.286,
+     0.243
+    ],
+    "folk": [
+     0.73,
+     0.19,
+     0.08
+    ],
+    "odds": [
+     1.97,
+     3.4,
+     3.85
+    ],
+    "market": [
+     0.487,
+     0.27,
+     0.243
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-12-25T23:17:37.591Z",
+   "latest": {
+    "probs": [
+     0.471,
+     0.286,
+     0.243
+    ],
+    "folk": [
+     0.73,
+     0.19,
+     0.08
+    ],
+    "odds": [
+     1.97,
+     3.4,
+     3.85
+    ],
+    "market": [
+     0.488,
+     0.268,
+     0.244
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "result": null
+  },
+  "europatipset-2636-8": {
+   "id": "europatipset-2636-8",
+   "product": "europatipset",
+   "draw": 2636,
+   "event": 8,
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T15:00:00+01:00",
+   "league": "Serie B",
+   "home": "Catanzaro",
+   "away": "Empoli",
+   "firstAt": "2026-12-25T22:49:25.873Z",
+   "first": {
+    "probs": [
+     0.549,
+     0.233,
+     0.218
+    ],
+    "folk": [
+     0.47,
+     0.28,
+     0.25
+    ],
+    "odds": [
+     1.83,
+     3.7,
+     3.95
+    ],
+    "market": [
+     0.531,
+     0.253,
+     0.216
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X",
+      "type": "Halvgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-12-25T23:17:37.591Z",
+   "latest": {
+    "probs": [
+     0.549,
+     0.233,
+     0.218
+    ],
+    "folk": [
+     0.47,
+     0.28,
+     0.25
+    ],
+    "odds": [
+     1.83,
+     3.7,
+     3.95
+    ],
+    "market": [
+     0.529,
+     0.247,
+     0.223
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X",
+      "type": "Halvgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "result": null
+  },
+  "europatipset-2636-9": {
+   "id": "europatipset-2636-9",
+   "product": "europatipset",
+   "draw": 2636,
+   "event": 9,
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T17:15:00+01:00",
+   "league": "Serie B",
+   "home": "Cesena",
+   "away": "Pisa",
+   "firstAt": "2026-12-25T22:49:25.873Z",
+   "first": {
+    "probs": [
+     0.331,
+     0.274,
+     0.394
+    ],
+    "folk": [
+     0.31,
+     0.34,
+     0.35
+    ],
+    "odds": [
+     3.2,
+     3.35,
+     2.16
+    ],
+    "market": [
+     0.281,
+     0.275,
+     0.444
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-12-26T06:43:53.469Z",
+   "latest": {
+    "probs": [
+     0.331,
+     0.274,
+     0.394
+    ],
+    "folk": [
+     0.3,
+     0.34,
+     0.36
+    ],
+    "odds": [
+     3.2,
+     3.35,
+     2.16
+    ],
+    "market": [
+     0.281,
+     0.281,
+     0.438
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "result": null
+  },
+  "europatipset-2636-10": {
+   "id": "europatipset-2636-10",
+   "product": "europatipset",
+   "draw": 2636,
+   "event": 10,
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T15:00:00+01:00",
+   "league": "Serie B",
+   "home": "Cremonese",
+   "away": "Ascoli",
+   "firstAt": "2026-12-25T22:49:25.873Z",
+   "first": {
+    "probs": [
+     0.459,
+     0.262,
+     0.279
+    ],
+    "folk": [
+     0.65,
+     0.22,
+     0.13
+    ],
+    "odds": [
+     1.92,
+     3.7,
+     3.6
+    ],
+    "market": [
+     0.456,
+     0.265,
+     0.278
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-12-26T06:50:14.727Z",
+   "latest": {
+    "probs": [
+     0.459,
+     0.262,
+     0.279
+    ],
+    "folk": [
+     0.64,
+     0.23,
+     0.13
+    ],
+    "odds": [
+     1.92,
+     3.7,
+     3.6
+    ],
+    "market": [
+     0.475,
+     0.262,
+     0.263
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "result": null
+  },
+  "europatipset-2636-11": {
+   "id": "europatipset-2636-11",
+   "product": "europatipset",
+   "draw": 2636,
+   "event": 11,
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T19:30:00+01:00",
+   "league": "Serie B",
+   "home": "Sampdoria",
+   "away": "Verona",
+   "firstAt": "2026-12-25T22:49:25.873Z",
+   "first": {
+    "probs": [
+     0.335,
+     0.305,
+     0.36
+    ],
+    "folk": [
+     0.6,
+     0.23,
+     0.17
+    ],
+    "odds": [
+     2.88,
+     3.2,
+     2.43
+    ],
+    "market": [
+     0.327,
+     0.3,
+     0.373
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-12-25T23:17:37.591Z",
+   "latest": {
+    "probs": [
+     0.335,
+     0.305,
+     0.36
+    ],
+    "folk": [
+     0.6,
+     0.23,
+     0.17
+    ],
+    "odds": [
+     2.88,
+     3.2,
+     2.43
+    ],
+    "market": [
+     0.318,
+     0.318,
+     0.365
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "result": null
+  },
+  "europatipset-2636-12": {
+   "id": "europatipset-2636-12",
+   "product": "europatipset",
+   "draw": 2636,
+   "event": 12,
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T15:00:00+01:00",
+   "league": "Serie B",
+   "home": "SS Arezzo",
+   "away": "Vicenza",
+   "firstAt": "2026-12-25T22:49:25.873Z",
+   "first": {
+    "probs": [
+     0.447,
+     0.279,
+     0.274
+    ],
+    "folk": [
+     0.47,
+     0.27,
+     0.26
+    ],
+    "odds": [
+     2.23,
+     3.25,
+     3.15
+    ],
+    "market": [
+     0.426,
+     0.297,
+     0.277
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-12-25T23:17:37.591Z",
+   "latest": {
+    "probs": [
+     0.447,
+     0.279,
+     0.274
+    ],
+    "folk": [
+     0.47,
+     0.27,
+     0.26
+    ],
+    "odds": [
+     2.23,
+     3.25,
+     3.15
+    ],
+    "market": [
+     0.421,
+     0.309,
+     0.27
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "result": null
+  },
+  "europatipset-2636-13": {
+   "id": "europatipset-2636-13",
+   "product": "europatipset",
+   "draw": 2636,
+   "event": 13,
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T15:00:00+01:00",
+   "league": "Serie B",
+   "home": "Südtirol",
+   "away": "Carrarese",
+   "firstAt": "2026-12-25T22:49:25.873Z",
+   "first": {
+    "probs": [
+     0.339,
+     0.316,
+     0.346
+    ],
+    "folk": [
+     0.44,
+     0.36,
+     0.2
+    ],
+    "odds": [
+     2.63,
+     3.05,
+     2.75
+    ],
+    "market": [
+     0.336,
+     0.311,
+     0.352
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "none"
+   },
+   "latestAt": "2026-12-25T23:17:37.591Z",
+   "latest": {
+    "probs": [
+     0.339,
+     0.316,
+     0.346
+    ],
+    "folk": [
+     0.44,
+     0.36,
+     0.2
+    ],
+    "odds": [
+     2.63,
+     3.05,
+     2.75
+    ],
+    "market": [
+     0.307,
+     0.354,
+     0.339
+    ],
+    "single": "2",
     "coupons": {
      "A": {
       "signs": "1X2",

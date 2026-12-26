@@ -1,7 +1,7 @@
 {
  "product": "stryktipset",
  "month": "2026-12",
- "updatedAt": "2026-12-20T10:44:36.432Z",
+ "updatedAt": "2026-12-26T06:49:50.336Z",
  "items": {
   "stryktipset-4982-1": {
    "id": "stryktipset-4982-1",
@@ -3200,6 +3200,1020 @@
     "score": "1-1"
    },
    "settledAt": "2026-12-20T10:44:36.432Z"
+  },
+  "stryktipset-4985-1": {
+   "id": "stryktipset-4985-1",
+   "product": "stryktipset",
+   "draw": 4985,
+   "event": 1,
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T21:00:00+01:00",
+   "league": "Premier League",
+   "home": "Newcastle",
+   "away": "Manchester City",
+   "firstAt": "2026-12-25T22:48:46.659Z",
+   "first": {
+    "probs": [
+     0.25,
+     0.26,
+     0.49
+    ],
+    "folk": [
+     0.25,
+     0.26,
+     0.49
+    ],
+    "odds": [
+     4,
+     4.2,
+     1.88
+    ],
+    "market": [
+     0.245,
+     0.232,
+     0.523
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-25T23:17:11.249Z",
+   "latest": {
+    "probs": [
+     0.25,
+     0.26,
+     0.49
+    ],
+    "folk": [
+     0.25,
+     0.26,
+     0.49
+    ],
+    "odds": [
+     4,
+     4.2,
+     1.88
+    ],
+    "market": [
+     0.265,
+     0.241,
+     0.495
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "stryktipset-4985-2": {
+   "id": "stryktipset-4985-2",
+   "product": "stryktipset",
+   "draw": 4985,
+   "event": 2,
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T18:30:00+01:00",
+   "league": "Premier League",
+   "home": "Hull",
+   "away": "Liverpool",
+   "firstAt": "2026-12-25T22:48:46.659Z",
+   "first": {
+    "probs": [
+     0.16,
+     0.22,
+     0.62
+    ],
+    "folk": [
+     0.16,
+     0.22,
+     0.62
+    ],
+    "odds": [
+     6.5,
+     4.8,
+     1.5
+    ],
+    "market": [
+     0.169,
+     0.214,
+     0.617
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-26T06:43:11.331Z",
+   "latest": {
+    "probs": [
+     0.16,
+     0.21,
+     0.63
+    ],
+    "folk": [
+     0.16,
+     0.21,
+     0.63
+    ],
+    "odds": [
+     6.5,
+     5,
+     1.48
+    ],
+    "market": [
+     0.15,
+     0.2,
+     0.65
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "stryktipset-4985-3": {
+   "id": "stryktipset-4985-3",
+   "product": "stryktipset",
+   "draw": 4985,
+   "event": 3,
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T16:00:00+01:00",
+   "league": "Premier League",
+   "home": "Everton",
+   "away": "Sunderland",
+   "firstAt": "2026-12-25T22:48:46.659Z",
+   "first": {
+    "probs": [
+     0.64,
+     0.23,
+     0.13
+    ],
+    "folk": [
+     0.64,
+     0.23,
+     0.13
+    ],
+    "odds": [
+     1.87,
+     3.6,
+     4.8
+    ],
+    "market": [
+     0.512,
+     0.27,
+     0.218
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-26T06:49:50.336Z",
+   "latest": {
+    "probs": [
+     0.65,
+     0.23,
+     0.12
+    ],
+    "folk": [
+     0.65,
+     0.23,
+     0.12
+    ],
+    "odds": [
+     1.88,
+     3.55,
+     4.8
+    ],
+    "market": [
+     0.501,
+     0.28,
+     0.219
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "stryktipset-4985-4": {
+   "id": "stryktipset-4985-4",
+   "product": "stryktipset",
+   "draw": 4985,
+   "event": 4,
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T16:00:00+01:00",
+   "league": "Premier League",
+   "home": "Fulham",
+   "away": "Brighton",
+   "firstAt": "2026-12-25T22:48:46.659Z",
+   "first": {
+    "probs": [
+     0.17,
+     0.23,
+     0.6
+    ],
+    "folk": [
+     0.17,
+     0.23,
+     0.6
+    ],
+    "odds": [
+     4.25,
+     3.85,
+     1.89
+    ],
+    "market": [
+     0.249,
+     0.267,
+     0.484
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-25T23:17:11.249Z",
+   "latest": {
+    "probs": [
+     0.17,
+     0.23,
+     0.6
+    ],
+    "folk": [
+     0.17,
+     0.23,
+     0.6
+    ],
+    "odds": [
+     4.25,
+     3.85,
+     1.89
+    ],
+    "market": [
+     0.224,
+     0.254,
+     0.523
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "stryktipset-4985-5": {
+   "id": "stryktipset-4985-5",
+   "product": "stryktipset",
+   "draw": 4985,
+   "event": 5,
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T16:00:00+01:00",
+   "league": "Premier League",
+   "home": "Tottenham",
+   "away": "Bournemouth",
+   "firstAt": "2026-12-25T22:48:46.659Z",
+   "first": {
+    "probs": [
+     0.5,
+     0.27,
+     0.23
+    ],
+    "folk": [
+     0.5,
+     0.27,
+     0.23
+    ],
+    "odds": [
+     2.28,
+     3.65,
+     3.25
+    ],
+    "market": [
+     0.457,
+     0.262,
+     0.282
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-26T06:43:11.331Z",
+   "latest": {
+    "probs": [
+     0.5,
+     0.27,
+     0.23
+    ],
+    "folk": [
+     0.5,
+     0.27,
+     0.23
+    ],
+    "odds": [
+     2.28,
+     3.6,
+     3.25
+    ],
+    "market": [
+     0.429,
+     0.274,
+     0.297
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "stryktipset-4985-6": {
+   "id": "stryktipset-4985-6",
+   "product": "stryktipset",
+   "draw": 4985,
+   "event": 6,
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T16:00:00+01:00",
+   "league": "Premier League",
+   "home": "Ipswich",
+   "away": "Brentford",
+   "firstAt": "2026-12-25T22:48:46.659Z",
+   "first": {
+    "probs": [
+     0.16,
+     0.19,
+     0.65
+    ],
+    "folk": [
+     0.16,
+     0.19,
+     0.65
+    ],
+    "odds": [
+     4.9,
+     4.3,
+     1.7
+    ],
+    "market": [
+     0.241,
+     0.234,
+     0.526
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-26T06:43:11.331Z",
+   "latest": {
+    "probs": [
+     0.16,
+     0.19,
+     0.65
+    ],
+    "folk": [
+     0.16,
+     0.19,
+     0.65
+    ],
+    "odds": [
+     4.9,
+     4.35,
+     1.68
+    ],
+    "market": [
+     0.198,
+     0.225,
+     0.576
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "stryktipset-4985-7": {
+   "id": "stryktipset-4985-7",
+   "product": "stryktipset",
+   "draw": 4985,
+   "event": 7,
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T16:00:00+01:00",
+   "league": "Championship",
+   "home": "Blackburn",
+   "away": "Birmingham",
+   "firstAt": "2026-12-25T22:48:46.659Z",
+   "first": {
+    "probs": [
+     0.28,
+     0.27,
+     0.45
+    ],
+    "folk": [
+     0.28,
+     0.27,
+     0.45
+    ],
+    "odds": [
+     3.45,
+     3.55,
+     2.18
+    ],
+    "market": [
+     0.277,
+     0.262,
+     0.461
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-26T06:43:11.331Z",
+   "latest": {
+    "probs": [
+     0.28,
+     0.26,
+     0.46
+    ],
+    "folk": [
+     0.28,
+     0.26,
+     0.46
+    ],
+    "odds": [
+     3.45,
+     3.55,
+     2.18
+    ],
+    "market": [
+     0.275,
+     0.266,
+     0.459
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "stryktipset-4985-8": {
+   "id": "stryktipset-4985-8",
+   "product": "stryktipset",
+   "draw": 4985,
+   "event": 8,
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T16:00:00+01:00",
+   "league": "Championship",
+   "home": "Cardiff",
+   "away": "Millwall",
+   "firstAt": "2026-12-25T22:48:46.659Z",
+   "first": {
+    "probs": [
+     0.55,
+     0.25,
+     0.2
+    ],
+    "folk": [
+     0.55,
+     0.25,
+     0.2
+    ],
+    "odds": [
+     2.07,
+     4,
+     3.3
+    ],
+    "market": [
+     0.463,
+     0.238,
+     0.299
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "2",
+      "type": "Spik"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "latestAt": "2026-12-25T23:17:11.249Z",
+   "latest": {
+    "probs": [
+     0.55,
+     0.25,
+     0.2
+    ],
+    "folk": [
+     0.55,
+     0.25,
+     0.2
+    ],
+    "odds": [
+     2.07,
+     4,
+     3.3
+    ],
+    "market": [
+     0.454,
+     0.238,
+     0.308
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "2",
+      "type": "Spik"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "result": null
+  },
+  "stryktipset-4985-9": {
+   "id": "stryktipset-4985-9",
+   "product": "stryktipset",
+   "draw": 4985,
+   "event": 9,
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T16:00:00+01:00",
+   "league": "Championship",
+   "home": "Charlton",
+   "away": "Southampton",
+   "firstAt": "2026-12-25T22:48:46.659Z",
+   "first": {
+    "probs": [
+     0.22,
+     0.27,
+     0.51
+    ],
+    "folk": [
+     0.22,
+     0.27,
+     0.51
+    ],
+    "odds": [
+     4,
+     3.8,
+     1.93
+    ],
+    "market": [
+     0.251,
+     0.252,
+     0.497
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-25T23:17:11.249Z",
+   "latest": {
+    "probs": [
+     0.22,
+     0.27,
+     0.51
+    ],
+    "folk": [
+     0.22,
+     0.27,
+     0.51
+    ],
+    "odds": [
+     4,
+     3.8,
+     1.93
+    ],
+    "market": [
+     0.25,
+     0.243,
+     0.507
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "stryktipset-4985-10": {
+   "id": "stryktipset-4985-10",
+   "product": "stryktipset",
+   "draw": 4985,
+   "event": 10,
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T16:00:00+01:00",
+   "league": "Championship",
+   "home": "Lincoln",
+   "away": "West Bromwich",
+   "firstAt": "2026-12-25T22:48:46.659Z",
+   "first": {
+    "probs": [
+     0.16,
+     0.22,
+     0.62
+    ],
+    "folk": [
+     0.16,
+     0.22,
+     0.62
+    ],
+    "odds": [
+     3.95,
+     3.5,
+     2.02
+    ],
+    "market": [
+     0.227,
+     0.284,
+     0.489
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "latestAt": "2026-12-26T06:43:11.331Z",
+   "latest": {
+    "probs": [
+     0.15,
+     0.22,
+     0.63
+    ],
+    "folk": [
+     0.15,
+     0.22,
+     0.63
+    ],
+    "odds": [
+     3.95,
+     3.5,
+     2.02
+    ],
+    "market": [
+     0.228,
+     0.275,
+     0.497
+    ],
+    "single": "2",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": null
+   },
+   "result": null
+  },
+  "stryktipset-4985-11": {
+   "id": "stryktipset-4985-11",
+   "product": "stryktipset",
+   "draw": 4985,
+   "event": 11,
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T16:00:00+01:00",
+   "league": "Championship",
+   "home": "Stoke",
+   "away": "Wrexham",
+   "firstAt": "2026-12-25T22:48:46.659Z",
+   "first": {
+    "probs": [
+     0.57,
+     0.25,
+     0.18
+    ],
+    "folk": [
+     0.57,
+     0.25,
+     0.18
+    ],
+    "odds": [
+     2.28,
+     3.25,
+     3.5
+    ],
+    "market": [
+     0.425,
+     0.305,
+     0.27
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-25T23:17:11.249Z",
+   "latest": {
+    "probs": [
+     0.57,
+     0.25,
+     0.18
+    ],
+    "folk": [
+     0.57,
+     0.25,
+     0.18
+    ],
+    "odds": [
+     2.28,
+     3.25,
+     3.5
+    ],
+    "market": [
+     0.423,
+     0.315,
+     0.261
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "stryktipset-4985-12": {
+   "id": "stryktipset-4985-12",
+   "product": "stryktipset",
+   "draw": 4985,
+   "event": 12,
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T16:00:00+01:00",
+   "league": "Championship",
+   "home": "Preston",
+   "away": "Derby",
+   "firstAt": "2026-12-25T22:48:46.659Z",
+   "first": {
+    "probs": [
+     0.38,
+     0.32,
+     0.3
+    ],
+    "folk": [
+     0.38,
+     0.32,
+     0.3
+    ],
+    "odds": [
+     2.6,
+     3.4,
+     2.85
+    ],
+    "market": [
+     0.39,
+     0.286,
+     0.324
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-25T23:17:11.249Z",
+   "latest": {
+    "probs": [
+     0.38,
+     0.32,
+     0.3
+    ],
+    "folk": [
+     0.38,
+     0.32,
+     0.3
+    ],
+    "odds": [
+     2.6,
+     3.4,
+     2.85
+    ],
+    "market": [
+     0.372,
+     0.283,
+     0.345
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
+  },
+  "stryktipset-4985-13": {
+   "id": "stryktipset-4985-13",
+   "product": "stryktipset",
+   "draw": 4985,
+   "event": 13,
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T16:00:00+01:00",
+   "league": "Championship",
+   "home": "West Ham",
+   "away": "Norwich",
+   "firstAt": "2026-12-25T22:48:46.659Z",
+   "first": {
+    "probs": [
+     0.64,
+     0.22,
+     0.14
+    ],
+    "folk": [
+     0.64,
+     0.22,
+     0.14
+    ],
+    "odds": [
+     1.73,
+     4.1,
+     4.7
+    ],
+    "market": [
+     0.552,
+     0.233,
+     0.215
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "latestAt": "2026-12-25T23:17:11.249Z",
+   "latest": {
+    "probs": [
+     0.64,
+     0.22,
+     0.14
+    ],
+    "folk": [
+     0.64,
+     0.22,
+     0.14
+    ],
+    "odds": [
+     1.73,
+     4.1,
+     4.7
+    ],
+    "market": [
+     0.566,
+     0.229,
+     0.205
+    ],
+    "single": "1",
+    "coupons": {
+     "A": {
+      "signs": "1X2",
+      "type": "Helgardering"
+     },
+     "B": null,
+     "C": null
+    },
+    "lineupStatus": "pending"
+   },
+   "result": null
   }
  }
 }

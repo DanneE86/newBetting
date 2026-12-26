@@ -4162,7 +4162,12 @@
      "penalties": 0,
      "yellow": 1,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "01/10/2027",
+      "name": "Cruciate ligament tear",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 950545,
@@ -4200,7 +4205,12 @@
      "penalties": 0,
      "yellow": 5,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "09/01/2027",
+      "name": "Muscle injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1553099,
@@ -4257,7 +4267,12 @@
      "penalties": 0,
      "yellow": 6,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "09/01/2027",
+      "name": "Muscle injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1355668,
@@ -9580,7 +9595,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "18/01/2027",
+      "name": "Muscle injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1194892,
@@ -13688,5 +13708,5 @@
    ]
   }
  },
- "injuriesAt": "2026-12-21T09:36:12.083Z"
+ "injuriesAt": "2026-12-25T23:17:52.101Z"
 }

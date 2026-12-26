@@ -2637,7 +2637,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Knee problems",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1815791,
@@ -6627,12 +6632,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Leg injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 763974,
@@ -11174,7 +11174,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Appendicitis",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1362622,
@@ -11903,5 +11908,5 @@
    ]
   }
  },
- "injuriesAt": "2026-12-20T10:44:54.635Z"
+ "injuriesAt": "2026-12-25T23:17:52.101Z"
 }

@@ -13253,7 +13253,12 @@
      "penalties": 0,
      "yellow": 2,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Calf injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1120224,
@@ -13766,5 +13771,5 @@
    "left": []
   }
  },
- "injuriesAt": "2026-12-21T09:36:12.083Z"
+ "injuriesAt": "2026-12-25T23:17:52.101Z"
 }

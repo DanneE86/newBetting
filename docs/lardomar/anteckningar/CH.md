@@ -4,16 +4,16 @@ En fil per liga. Den automatiska delen visar hur tipsen gått och vad som blivit
 
 <!-- AUTO:START (skrivs om av scripts/tips-felanalys.mjs, ändra inte här) -->
 
-Uppdaterad 2026-12-19. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/CH.csv`.
+Uppdaterad 2026-12-25. Källor: `data/reports/pro-evaluation.json` (tipAccuracy), `data/reports/tips-backtest.json`, `data/matcher/CH.csv`.
 
 ### Tipsens träff (1X2, samma motor som live)
 
 | Säsong | Matcher | Träff | Väntat (tipsens procent) | Skillnad (z) | Alltid hemma | Missar: kryss / skräll | Styrs av |
 |---|---|---|---|---|---|---|---|
 | 2025/26 | 552 | 44,8 % | 46,4 % | −1,7 pe (−0,8) | 41,7 % | 146 / 159 | modell (inga odds) |
-| 2026/27 | 252 | 45,2 % | 45,9 % | −0,7 pe (−0,2) | 43,3 % | 69 / 69 | modell (inga odds) |
+| 2026/27 | 264 | 44,7 % | 46,0 % | −1,3 pe (−0,4) | 43,6 % | 73 / 73 | modell (inga odds) |
 
-Bedömning 2026/27: inom slumpen (z −0,2). Tipsen slår att alltid tippa hemma.
+Bedömning 2026/27: inom slumpen (z −0,4). Tipsen slår att alltid tippa hemma.
 
 ### Oddsfavoriten och kryssen per säsong
 
@@ -23,16 +23,16 @@ Bedömning 2026/27: inom slumpen (z −0,2). Tipsen slår att alltid tippa hemma
 | 2023/24 | 552 | 48,9 % | 49,7 % | −0,4 | 23,4 % | 25,8 % | −1,3 |
 | 2024/25 | 552 | 47,8 % | 48,0 % | −0,1 | 28,3 % | 27,1 % | 0,6 |
 | 2025/26 | 552 | 46,2 % | 48,0 % | −0,8 | 26,4 % | 26,5 % | −0,0 |
-| 2026/27 | 252 | 48,0 % | 48,5 % | −0,2 | 27,4 % | 25,7 % | 0,6 |
+| 2026/27 | 264 | 48,1 % | 48,6 % | −0,2 | 27,7 % | 25,7 % | 0,7 |
 
 ### 2026/27: vad gick fel
 
-- Kryss: 69 av 252 (27,4 %) mot väntat 64,7 (z 0,6).
-- Hemmafavoriter vann 86 av 170 (väntat 85,9), bortafavoriter 35 av 82 (väntat 36,4), favoriter ≥ 60 % 18 av 36 (väntat 23,9).
-- Lag sämst mot oddsen (poäng mot förväntat): Burnley −12,0 (21 m), West Ham −9,3 (21 m), Bristol City −8,0 (21 m), Preston −6,8 (21 m).
-- Lag bäst mot oddsen: Stoke +13,2 (21 m), Bolton +8,0 (21 m), West Brom +7,5 (21 m), Swansea +4,8 (21 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
-- Grundmodellen och oddsen var oense i 53 matcher: grundmodellen rätt 9, oddsen rätt 32.
-- Dixon-Coles och oddsen var oense i 43 matcher: DC rätt 10.
+- Kryss: 73 av 264 (27,7 %) mot väntat 67,9 (z 0,7).
+- Hemmafavoriter vann 91 av 179 (väntat 90,2), bortafavoriter 36 av 85 (väntat 38,1), favoriter ≥ 60 % 19 av 40 (väntat 26,5).
+- Lag sämst mot oddsen (poäng mot förväntat): Burnley −11,7 (22 m), Bristol City −9,3 (22 m), West Ham −7,6 (22 m), Preston −6,5 (22 m).
+- Lag bäst mot oddsen: Stoke +12,2 (22 m), West Brom +8,8 (22 m), Bolton +6,7 (22 m), Blackburn +3,9 (22 m). Beskrivande: lagens avvikelse mot oddsen håller inte i sig (se ligafilen), så den används inte i tipsen.
+- Grundmodellen och oddsen var oense i 57 matcher: grundmodellen rätt 10, oddsen rätt 34.
+- Dixon-Coles och oddsen var oense i 45 matcher: DC rätt 11.
 
 ### Vad systemet kan missa: situationer mot öppningsoddsen
 
@@ -41,10 +41,10 @@ Favoritens vinst och kryss mot oddsens förväntan. Träning = före 2023/24, ko
 | Situation | n tr / ko | Favorit tr (z) | Favorit ko (z) | Kryss tr (z) | Kryss ko (z) | Bedömning |
 |---|---|---|---|---|---|---|
 | Omgång 1–5 | 363 / 240 | −2,1 pe (−0,8) | −5,3 pe (−1,7) | +0,4 pe (0,2) | +1,3 pe (0,4) | ingen säker effekt |
-| Oddsen rör sig bort från favoriten (öppning → stängning) | 1248 / 615 | −1,6 pe (−1,2) | −4,3 pe (−2,2) | −0,1 pe (−0,1) | −0,5 pe (−0,3) | ingen säker effekt |
-| Jämn match (favorit < 45 %) | 1670 / 904 | +0,3 pe (0,2) | −0,7 pe (−0,4) | −2,2 pe (−2,0) | −1,8 pe (−1,2) | ingen säker effekt |
-| Målsnål match (över 2,5 < 45 %) | 1263 / 460 | −1,0 pe (−0,7) | −1,7 pe (−0,7) | −1,6 pe (−1,3) | −2,8 pe (−1,3) | ingen säker effekt |
-| Bortafavorit | 956 / 546 | +1,3 pe (0,8) | −2,3 pe (−1,1) | −2,4 pe (−1,6) | −0,1 pe (−0,0) | ingen säker effekt |
+| Oddsen rör sig bort från favoriten (öppning → stängning) | 1248 / 620 | −1,6 pe (−1,2) | −4,2 pe (−2,1) | −0,1 pe (−0,1) | −0,4 pe (−0,2) | ingen säker effekt |
+| Jämn match (favorit < 45 %) | 1670 / 912 | +0,3 pe (0,2) | −0,5 pe (−0,3) | −2,2 pe (−2,0) | −1,8 pe (−1,2) | ingen säker effekt |
+| Målsnål match (över 2,5 < 45 %) | 1263 / 462 | −1,0 pe (−0,7) | −1,4 pe (−0,6) | −1,6 pe (−1,3) | −2,9 pe (−1,4) | ingen säker effekt |
+| Bortafavorit | 956 / 549 | +1,3 pe (0,8) | −2,2 pe (−1,0) | −2,4 pe (−1,6) | −0,2 pe (−0,1) | ingen säker effekt |
 
 Oddsrörelser mot favoriten är redan inräknade när tipset bygger på de senaste oddsen (motorn läser om oddsen vid varje körning). Storfavoriters underskattning ändrar inte vilket tecken som tippas.
 

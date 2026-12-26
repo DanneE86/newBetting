@@ -145,7 +145,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "Hamstring injury",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1130805,
@@ -17954,5 +17959,5 @@
    ]
   }
  },
- "injuriesAt": "2026-12-21T09:36:12.083Z"
+ "injuriesAt": "2026-12-25T23:17:52.101Z"
 }

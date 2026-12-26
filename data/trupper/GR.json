@@ -1286,7 +1286,12 @@
      "penalties": 0,
      "yellow": 2,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "29/12/2026",
+      "name": "Ill",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 1197823,
@@ -3824,12 +3829,7 @@
      "penalties": 1,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 774625,
@@ -11633,5 +11633,5 @@
    ]
   }
  },
- "injuriesAt": "2026-12-21T09:36:12.083Z"
+ "injuriesAt": "2026-12-25T23:17:52.101Z"
 }

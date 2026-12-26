@@ -4135,7 +4135,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "30/06/2027",
+      "name": "Cruciate ligament tear",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 860272,
@@ -15478,12 +15483,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "21/12/2026",
-      "name": "sprain",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 1526880,
@@ -15786,5 +15786,5 @@
    "left": []
   }
  },
- "injuriesAt": "2026-12-20T10:44:54.635Z"
+ "injuriesAt": "2026-12-25T23:17:52.101Z"
 }

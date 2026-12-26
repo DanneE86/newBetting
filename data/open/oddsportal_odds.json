@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T12:40:43.829Z",
+  "updatedAt": "2026-12-25T23:14:54.157Z",
   "source": "oddsportal.com (1X2-snitt)",
   "report": {
-    "PL": 0,
+    "PL": 24,
     "KR": 0,
-    "LL2": 7,
+    "LL2": 11,
     "SE3N": 0,
     "SE3S": 0,
     "BR2": 0,
@@ -12,7 +12,7 @@
     "JP2": 11,
     "COL": 0,
     "AR": 0,
-    "EL1": 13,
+    "EL1": 33,
     "BR": 0,
     "MX": 0,
     "MLS": 0,
@@ -35,11 +35,11 @@
     "AS": 0,
     "NO": 0,
     "DK": 6,
-    "PT": 7,
+    "PT": 10,
     "GR": 12,
     "BE": 9,
-    "SC": 14,
-    "SAU": 2,
+    "SC": 12,
+    "SAU": 6,
     "CAN": 0,
     "URU": 0,
     "CH": 0,
@@ -50,7 +50,7 @@
     "ED": 16,
     "AUS": 12
   },
-  "eventCount": 178,
+  "eventCount": 251,
   "events": [
     {
       "league": "L1",
@@ -2723,366 +2723,6 @@
       "fetchedAt": "2026-12-19T11:37:08.706Z"
     },
     {
-      "league": "EL1",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Leicester",
-      "away": "AFC Wimbledon",
-      "homeRaw": "Leicester",
-      "awayRaw": "AFC Wimbledon",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.28,
-        "draw": 5.99,
-        "away": 11.5,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.28,
-          "draw": 5.99,
-          "away": 11.5,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/england/league-one/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "EL1",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Mansfield",
-      "away": "Barnsley",
-      "homeRaw": "Mansfield",
-      "awayRaw": "Barnsley",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.9,
-        "draw": 3.9,
-        "away": 3.7,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.9,
-          "draw": 3.9,
-          "away": 3.7,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/england/league-one/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "EL1",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Huddersfield",
-      "away": "Blackpool",
-      "homeRaw": "Huddersfield",
-      "awayRaw": "Blackpool",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.33,
-        "draw": 5.5,
-        "away": 8.5,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.33,
-          "draw": 5.5,
-          "away": 8.5,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/england/league-one/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "EL1",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Bradford City",
-      "away": "Stockport County",
-      "homeRaw": "Bradford City",
-      "awayRaw": "Stockport County",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 3.3,
-        "draw": 3.56,
-        "away": 2.2,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 3.3,
-          "draw": 3.56,
-          "away": 2.2,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/england/league-one/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "EL1",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Luton",
-      "away": "Bromley",
-      "homeRaw": "Luton",
-      "awayRaw": "Bromley",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.24,
-        "draw": 6.61,
-        "away": 10.5,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.24,
-          "draw": 6.61,
-          "away": 10.5,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/england/league-one/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "EL1",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Burton",
-      "away": "Sheffield Wed",
-      "homeRaw": "Burton",
-      "awayRaw": "Sheffield Wed",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 3.82,
-        "draw": 3.73,
-        "away": 1.91,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 3.82,
-          "draw": 3.73,
-          "away": 1.91,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/england/league-one/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "EL1",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Notts County",
-      "away": "Cambridge Utd",
-      "homeRaw": "Notts County",
-      "awayRaw": "Cambridge Utd",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 2.25,
-        "draw": 3.42,
-        "away": 3.43,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 2.25,
-          "draw": 3.42,
-          "away": 3.43,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/england/league-one/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "EL1",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Doncaster",
-      "away": "Wigan",
-      "homeRaw": "Doncaster",
-      "awayRaw": "Wigan",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 2.16,
-        "draw": 3.5,
-        "away": 3.3,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 2.16,
-          "draw": 3.5,
-          "away": 3.3,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/england/league-one/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "EL1",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "MK Dons",
-      "away": "Leyton Orient",
-      "homeRaw": "MK Dons",
-      "awayRaw": "Leyton Orient",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.8,
-        "draw": 3.9,
-        "away": 4.4,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.8,
-          "draw": 3.9,
-          "away": 4.4,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/england/league-one/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "EL1",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Oxford Utd",
-      "away": "Plymouth",
-      "homeRaw": "Oxford Utd",
-      "awayRaw": "Plymouth",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 2.02,
-        "draw": 3.7,
-        "away": 3.85,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 2.02,
-          "draw": 3.7,
-          "away": 3.85,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/england/league-one/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "EL1",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Peterborough",
-      "away": "Wycombe",
-      "homeRaw": "Peterborough",
-      "awayRaw": "Wycombe",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 2.65,
-        "draw": 3.75,
-        "away": 2.52,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 2.65,
-          "draw": 3.75,
-          "away": 2.52,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/england/league-one/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "EL1",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Stevenage",
-      "away": "Reading",
-      "homeRaw": "Stevenage",
-      "awayRaw": "Reading",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 3.55,
-        "draw": 3.77,
-        "away": 2.08,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 3.55,
-          "draw": 3.77,
-          "away": 2.08,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/england/league-one/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
       "league": "SB",
       "commence": "2026-12-26T16:15:00.000Z",
       "home": "Avellino",
@@ -3110,36 +2750,6 @@
       ],
       "source": "oddsportal",
       "url": "https://www.oddsportal.com/football/italy/serie-b/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "ACL",
-      "commence": "2026-12-27T16:00:00.000Z",
-      "home": "Al Nassr (Sau)",
-      "away": "Al Wasl (Uae)",
-      "homeRaw": "Al Nassr (Sau)",
-      "awayRaw": "Al Wasl (Uae)",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.36,
-        "draw": 5.3,
-        "away": 6.8,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.36,
-          "draw": 5.3,
-          "away": 6.8,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/asia/afc-champions-league/",
       "fetchedAt": "2026-12-20T10:24:05.891Z"
     },
     {
@@ -3500,696 +3110,6 @@
       ],
       "source": "oddsportal",
       "url": "https://www.oddsportal.com/football/belgium/jupiler-pro-league/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "SC",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "St Johnstone",
-      "away": "Aberdeen",
-      "homeRaw": "St Johnstone",
-      "awayRaw": "Aberdeen",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 2.43,
-        "draw": 3.7,
-        "away": 2.7,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 2.43,
-          "draw": 3.7,
-          "away": 2.7,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/scotland/premiership/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "SC",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Celtic",
-      "away": "Motherwell",
-      "homeRaw": "Celtic",
-      "awayRaw": "Motherwell",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.27,
-        "draw": 6.25,
-        "away": 10.5,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.27,
-          "draw": 6.25,
-          "away": 10.5,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/scotland/premiership/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "SC",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Dundee FC",
-      "away": "St. Mirren",
-      "homeRaw": "Dundee FC",
-      "awayRaw": "St. Mirren",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 2.3,
-        "draw": 3.5,
-        "away": 3.1,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 2.3,
-          "draw": 3.5,
-          "away": 3.1,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/scotland/premiership/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "SC",
-      "commence": "2026-12-26T15:00:00.000Z",
-      "home": "Falkirk",
-      "away": "Dundee Utd",
-      "homeRaw": "Falkirk",
-      "awayRaw": "Dundee Utd",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 2.72,
-        "draw": 3.7,
-        "away": 2.55,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 2.72,
-          "draw": 3.7,
-          "away": 2.55,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/scotland/premiership/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "SC",
-      "commence": "2026-12-26T17:45:00.000Z",
-      "home": "Kilmarnock",
-      "away": "Rangers",
-      "homeRaw": "Kilmarnock",
-      "awayRaw": "Rangers",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 9.7,
-        "draw": 6.1,
-        "away": 1.32,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 9.7,
-          "draw": 6.1,
-          "away": 1.32,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/scotland/premiership/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "SC",
-      "commence": "2026-12-27T12:00:00.000Z",
-      "home": "Hearts",
-      "away": "Hibernian",
-      "homeRaw": "Hearts",
-      "awayRaw": "Hibernian",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.58,
-        "draw": 4.2,
-        "away": 5.2,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.58,
-          "draw": 4.2,
-          "away": 5.2,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/scotland/premiership/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "SC",
-      "commence": "2026-12-30T19:45:00.000Z",
-      "home": "Aberdeen",
-      "away": "Motherwell",
-      "homeRaw": "Aberdeen",
-      "awayRaw": "Motherwell",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 2.1,
-        "draw": 3.6,
-        "away": 3.1,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 2.1,
-          "draw": 3.6,
-          "away": 3.1,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/scotland/premiership/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "SC",
-      "commence": "2026-12-30T19:45:00.000Z",
-      "home": "Dundee Utd",
-      "away": "Celtic",
-      "homeRaw": "Dundee Utd",
-      "awayRaw": "Celtic",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 5.5,
-        "draw": 4.75,
-        "away": 1.45,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 5.5,
-          "draw": 4.75,
-          "away": 1.45,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/scotland/premiership/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "SC",
-      "commence": "2026-12-30T19:45:00.000Z",
-      "home": "Rangers",
-      "away": "Dundee FC",
-      "homeRaw": "Rangers",
-      "awayRaw": "Dundee FC",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.14,
-        "draw": 8,
-        "away": 15,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.14,
-          "draw": 8,
-          "away": 15,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/scotland/premiership/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "SC",
-      "commence": "2026-12-30T19:45:00.000Z",
-      "home": "Kilmarnock",
-      "away": "Falkirk",
-      "homeRaw": "Kilmarnock",
-      "awayRaw": "Falkirk",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 2,
-        "draw": 3.7,
-        "away": 3.25,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 2,
-          "draw": 3.7,
-          "away": 3.25,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/scotland/premiership/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "SC",
-      "commence": "2026-12-30T19:45:00.000Z",
-      "home": "St Johnstone",
-      "away": "Hearts",
-      "homeRaw": "St Johnstone",
-      "awayRaw": "Hearts",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 5,
-        "draw": 4.2,
-        "away": 1.55,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 5,
-          "draw": 4.2,
-          "away": 1.55,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/scotland/premiership/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "SC",
-      "commence": "2026-12-30T19:45:00.000Z",
-      "home": "Hibernian",
-      "away": "St. Mirren",
-      "homeRaw": "Hibernian",
-      "awayRaw": "St. Mirren",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.62,
-        "draw": 4.1,
-        "away": 5,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.62,
-          "draw": 4.1,
-          "away": 5,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/scotland/premiership/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "AUS",
-      "commence": "2026-12-26T08:40:00.000Z",
-      "home": "WS Wanderers",
-      "away": "Newcastle Jets",
-      "homeRaw": "WS Wanderers",
-      "awayRaw": "Newcastle Jets",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.79,
-        "draw": 4.3,
-        "away": 3.95,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.79,
-          "draw": 4.3,
-          "away": 3.95,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/australia/a-league/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "AUS",
-      "commence": "2026-12-27T07:00:00.000Z",
-      "home": "Melbourne City",
-      "away": "Auckland FC",
-      "homeRaw": "Melbourne City",
-      "awayRaw": "Auckland FC",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 2.06,
-        "draw": 3.65,
-        "away": 3.55,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 2.06,
-          "draw": 3.65,
-          "away": 3.55,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/australia/a-league/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "AUS",
-      "commence": "2026-12-27T09:00:00.000Z",
-      "home": "Adelaide United",
-      "away": "Central Coast Mariners",
-      "homeRaw": "Adelaide United",
-      "awayRaw": "Central Coast Mariners",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.66,
-        "draw": 4.6,
-        "away": 5,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.66,
-          "draw": 4.6,
-          "away": 5,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/australia/a-league/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "AUS",
-      "commence": "2026-12-28T08:00:00.000Z",
-      "home": "Sydney FC",
-      "away": "Macarthur FC",
-      "homeRaw": "Sydney FC",
-      "awayRaw": "Macarthur FC",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.86,
-        "draw": 3.7,
-        "away": 3.95,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.86,
-          "draw": 3.7,
-          "away": 3.95,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/australia/a-league/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "AUS",
-      "commence": "2026-12-29T08:00:00.000Z",
-      "home": "Melbourne Victory",
-      "away": "Wellington Phoenix",
-      "homeRaw": "Melbourne Victory",
-      "awayRaw": "Wellington Phoenix",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 2.16,
-        "draw": 3.75,
-        "away": 3,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 2.16,
-          "draw": 3.75,
-          "away": 3,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/australia/a-league/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "AUS",
-      "commence": "2026-12-31T08:00:00.000Z",
-      "home": "Central Coast Mariners",
-      "away": "Melbourne City",
-      "homeRaw": "Central Coast Mariners",
-      "awayRaw": "Melbourne City",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 3.9,
-        "draw": 3.7,
-        "away": 1.79,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 3.9,
-          "draw": 3.7,
-          "away": 1.79,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/australia/a-league/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "AUS",
-      "commence": "2027-01-01T04:00:00.000Z",
-      "home": "Auckland FC",
-      "away": "Adelaide United",
-      "homeRaw": "Auckland FC",
-      "awayRaw": "Adelaide United",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.66,
-        "draw": 4,
-        "away": 4.33,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.66,
-          "draw": 4,
-          "away": 4.33,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/australia/a-league/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "AUS",
-      "commence": "2027-01-01T08:00:00.000Z",
-      "home": "WS Wanderers",
-      "away": "Macarthur FC",
-      "homeRaw": "WS Wanderers",
-      "awayRaw": "Macarthur FC",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.62,
-        "draw": 4.1,
-        "away": 4.33,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.62,
-          "draw": 4.1,
-          "away": 4.33,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/australia/a-league/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "AUS",
-      "commence": "2027-01-02T04:00:00.000Z",
-      "home": "Wellington Phoenix",
-      "away": "Newcastle Jets",
-      "homeRaw": "Wellington Phoenix",
-      "awayRaw": "Newcastle Jets",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.71,
-        "draw": 4.1,
-        "away": 3.9,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.71,
-          "draw": 4.1,
-          "away": 3.9,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/australia/a-league/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "AUS",
-      "commence": "2027-01-02T08:40:00.000Z",
-      "home": "Sydney FC",
-      "away": "Brisbane Roar",
-      "homeRaw": "Sydney FC",
-      "awayRaw": "Brisbane Roar",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.76,
-        "draw": 3.7,
-        "away": 4,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.76,
-          "draw": 3.7,
-          "away": 4,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/australia/a-league/",
-      "fetchedAt": "2026-12-20T10:24:05.891Z"
-    },
-    {
-      "league": "AUS",
-      "commence": "2027-01-03T06:00:00.000Z",
-      "home": "Melbourne Victory",
-      "away": "Perth Glory",
-      "homeRaw": "Melbourne Victory",
-      "awayRaw": "Perth Glory",
-      "bookmaker": "OddsPortal (snitt)",
-      "odds": {
-        "home": 1.53,
-        "draw": 4.1,
-        "away": 5.25,
-        "over25": null,
-        "under25": null
-      },
-      "books": [
-        {
-          "key": "oddsportal",
-          "bookmaker": "OddsPortal (snitt)",
-          "home": 1.53,
-          "draw": 4.1,
-          "away": 5.25,
-          "over25": null,
-          "under25": null
-        }
-      ],
-      "source": "oddsportal",
-      "url": "https://www.oddsportal.com/football/australia/a-league/",
       "fetchedAt": "2026-12-20T10:24:05.891Z"
     },
     {
@@ -5391,6 +4311,3276 @@
       "source": "oddsportal",
       "url": "https://www.oddsportal.com/football/spain/laliga/",
       "fetchedAt": "2026-12-21T09:36:14.915Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-26T12:30:00.000Z",
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "homeRaw": "Aston Villa",
+      "awayRaw": "Leeds",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.18,
+        "draw": 3.7,
+        "away": 3.5,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.18,
+          "draw": 3.7,
+          "away": 3.5,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "homeRaw": "Tottenham",
+      "awayRaw": "Bournemouth",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.28,
+        "draw": 3.65,
+        "away": 3.25,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.28,
+          "draw": 3.65,
+          "away": 3.25,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Ipswich",
+      "away": "Brentford",
+      "homeRaw": "Ipswich",
+      "awayRaw": "Brentford",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 5.05,
+        "draw": 4.3,
+        "away": 1.7,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 5.05,
+          "draw": 4.3,
+          "away": 1.7,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Fulham",
+      "away": "Brighton",
+      "homeRaw": "Fulham",
+      "awayRaw": "Brighton",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 4.33,
+        "draw": 3.85,
+        "away": 1.89,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 4.33,
+          "draw": 3.85,
+          "away": 1.89,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Everton",
+      "away": "Sunderland",
+      "homeRaw": "Everton",
+      "awayRaw": "Sunderland",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.92,
+        "draw": 3.6,
+        "away": 4.8,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.92,
+          "draw": 3.6,
+          "away": 4.8,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-26T17:30:00.000Z",
+      "home": "Hull",
+      "away": "Liverpool",
+      "homeRaw": "Hull",
+      "awayRaw": "Liverpool",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 6.75,
+        "draw": 4.8,
+        "away": 1.5,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 6.75,
+          "draw": 4.8,
+          "away": 1.5,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-26T20:00:00.000Z",
+      "home": "Newcastle",
+      "away": "Manchester City",
+      "homeRaw": "Newcastle",
+      "awayRaw": "Manchester City",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 4,
+        "draw": 4.2,
+        "away": 1.95,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 4,
+          "draw": 4.2,
+          "away": 1.95,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-27T14:00:00.000Z",
+      "home": "Coventry",
+      "away": "Chelsea",
+      "homeRaw": "Coventry",
+      "awayRaw": "Chelsea",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 5,
+        "draw": 4.5,
+        "away": 1.67,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 5,
+          "draw": 4.5,
+          "away": 1.67,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-27T16:30:00.000Z",
+      "home": "Manchester Utd",
+      "away": "Nottingham",
+      "homeRaw": "Manchester Utd",
+      "awayRaw": "Nottingham",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.08,
+        "draw": 3.9,
+        "away": 3.55,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.08,
+          "draw": 3.9,
+          "away": 3.55,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-27T19:00:00.000Z",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "homeRaw": "Crystal Palace",
+      "awayRaw": "Arsenal",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 9,
+        "draw": 5.25,
+        "away": 1.4,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 9,
+          "draw": 5.25,
+          "away": 1.4,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-29T19:30:00.000Z",
+      "home": "Tottenham",
+      "away": "Brighton",
+      "homeRaw": "Tottenham",
+      "awayRaw": "Brighton",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.6,
+        "draw": 3.65,
+        "away": 2.7,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.6,
+          "draw": 3.65,
+          "away": 2.7,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-29T19:30:00.000Z",
+      "home": "Hull",
+      "away": "Leeds",
+      "homeRaw": "Hull",
+      "awayRaw": "Leeds",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 5,
+        "draw": 3.8,
+        "away": 1.76,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 5,
+          "draw": 3.8,
+          "away": 1.76,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-29T20:15:00.000Z",
+      "home": "Everton",
+      "away": "Manchester City",
+      "homeRaw": "Everton",
+      "awayRaw": "Manchester City",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 5,
+        "draw": 4.3,
+        "away": 1.72,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 5,
+          "draw": 4.3,
+          "away": 1.72,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-30T19:30:00.000Z",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "homeRaw": "Fulham",
+      "awayRaw": "Arsenal",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 5.9,
+        "draw": 4.25,
+        "away": 1.64,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 5.9,
+          "draw": 4.25,
+          "away": 1.64,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-30T19:30:00.000Z",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "homeRaw": "Crystal Palace",
+      "awayRaw": "Bournemouth",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3.7,
+        "draw": 3.85,
+        "away": 1.98,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3.7,
+          "draw": 3.85,
+          "away": 1.98,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-30T19:30:00.000Z",
+      "home": "Coventry",
+      "away": "Brentford",
+      "homeRaw": "Coventry",
+      "awayRaw": "Brentford",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 4,
+        "draw": 4.1,
+        "away": 1.88,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 4,
+          "draw": 4.1,
+          "away": 1.88,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-30T19:30:00.000Z",
+      "home": "Manchester Utd",
+      "away": "Sunderland",
+      "homeRaw": "Manchester Utd",
+      "awayRaw": "Sunderland",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.68,
+        "draw": 4.15,
+        "away": 5.45,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.68,
+          "draw": 4.15,
+          "away": 5.45,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-30T19:30:00.000Z",
+      "home": "Newcastle",
+      "away": "Nottingham",
+      "homeRaw": "Newcastle",
+      "awayRaw": "Nottingham",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.12,
+        "draw": 3.8,
+        "away": 3.45,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.12,
+          "draw": 3.8,
+          "away": 3.45,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-30T20:15:00.000Z",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "homeRaw": "Aston Villa",
+      "awayRaw": "Liverpool",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.72,
+        "draw": 4.2,
+        "away": 2.38,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.72,
+          "draw": 4.2,
+          "away": 2.38,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2026-12-30T20:15:00.000Z",
+      "home": "Ipswich",
+      "away": "Chelsea",
+      "homeRaw": "Ipswich",
+      "awayRaw": "Chelsea",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 4.8,
+        "draw": 4.35,
+        "away": 1.73,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 4.8,
+          "draw": 4.35,
+          "away": 1.73,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2027-01-02T12:30:00.000Z",
+      "home": "Brighton",
+      "away": "Manchester Utd",
+      "homeRaw": "Brighton",
+      "awayRaw": "Manchester Utd",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.76,
+        "draw": 3.8,
+        "away": 4.2,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.76,
+          "draw": 3.8,
+          "away": 4.2,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2027-01-02T15:00:00.000Z",
+      "home": "Liverpool",
+      "away": "Coventry",
+      "homeRaw": "Liverpool",
+      "awayRaw": "Coventry",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.28,
+        "draw": 5.1,
+        "away": 10.25,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.28,
+          "draw": 5.1,
+          "away": 10.25,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2027-01-02T15:00:00.000Z",
+      "home": "Sunderland",
+      "away": "Hull",
+      "homeRaw": "Sunderland",
+      "awayRaw": "Hull",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.96,
+        "draw": 3.3,
+        "away": 3.9,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.96,
+          "draw": 3.3,
+          "away": 3.9,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PL",
+      "commence": "2027-01-02T17:30:00.000Z",
+      "home": "Bournemouth",
+      "away": "Aston Villa",
+      "homeRaw": "Bournemouth",
+      "awayRaw": "Aston Villa",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.25,
+        "draw": 3.45,
+        "away": 2.96,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.25,
+          "draw": 3.45,
+          "away": 2.96,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/premier-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Leicester",
+      "away": "AFC Wimbledon",
+      "homeRaw": "Leicester",
+      "awayRaw": "AFC Wimbledon",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.29,
+        "draw": 6,
+        "away": 12,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.29,
+          "draw": 6,
+          "away": 12,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Mansfield",
+      "away": "Barnsley",
+      "homeRaw": "Mansfield",
+      "awayRaw": "Barnsley",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.01,
+        "draw": 3.95,
+        "away": 3.5,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.01,
+          "draw": 3.95,
+          "away": 3.5,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Huddersfield",
+      "away": "Blackpool",
+      "homeRaw": "Huddersfield",
+      "awayRaw": "Blackpool",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.35,
+        "draw": 5.83,
+        "away": 9.18,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.35,
+          "draw": 5.83,
+          "away": 9.18,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Bradford City",
+      "away": "Stockport County",
+      "homeRaw": "Bradford City",
+      "awayRaw": "Stockport County",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3.3,
+        "draw": 3.55,
+        "away": 2.25,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3.3,
+          "draw": 3.55,
+          "away": 2.25,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Luton",
+      "away": "Bromley",
+      "homeRaw": "Luton",
+      "awayRaw": "Bromley",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.25,
+        "draw": 6.85,
+        "away": 14,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.25,
+          "draw": 6.85,
+          "away": 14,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Burton",
+      "away": "Sheffield Wed",
+      "homeRaw": "Burton",
+      "awayRaw": "Sheffield Wed",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3.55,
+        "draw": 3.7,
+        "away": 2.06,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3.55,
+          "draw": 3.7,
+          "away": 2.06,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Notts County",
+      "away": "Cambridge Utd",
+      "homeRaw": "Notts County",
+      "awayRaw": "Cambridge Utd",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.95,
+        "draw": 3.54,
+        "away": 4.2,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.95,
+          "draw": 3.54,
+          "away": 4.2,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Doncaster",
+      "away": "Wigan",
+      "homeRaw": "Doncaster",
+      "awayRaw": "Wigan",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.2,
+        "draw": 3.52,
+        "away": 3.4,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.2,
+          "draw": 3.52,
+          "away": 3.4,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "MK Dons",
+      "away": "Leyton Orient",
+      "homeRaw": "MK Dons",
+      "awayRaw": "Leyton Orient",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.79,
+        "draw": 4,
+        "away": 4.75,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.79,
+          "draw": 4,
+          "away": 4.75,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Oxford Utd",
+      "away": "Plymouth",
+      "homeRaw": "Oxford Utd",
+      "awayRaw": "Plymouth",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.84,
+        "draw": 4,
+        "away": 4.33,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.84,
+          "draw": 4,
+          "away": 4.33,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Peterborough",
+      "away": "Wycombe",
+      "homeRaw": "Peterborough",
+      "awayRaw": "Wycombe",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.75,
+        "draw": 3.8,
+        "away": 2.45,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.75,
+          "draw": 3.8,
+          "away": 2.45,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Stevenage",
+      "away": "Reading",
+      "homeRaw": "Stevenage",
+      "awayRaw": "Reading",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3.6,
+        "draw": 3.68,
+        "away": 2.1,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3.6,
+          "draw": 3.68,
+          "away": 2.1,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-29T19:45:00.000Z",
+      "home": "AFC Wimbledon",
+      "away": "Luton",
+      "homeRaw": "AFC Wimbledon",
+      "awayRaw": "Luton",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 5.8,
+        "draw": 4.35,
+        "away": 1.5,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 5.8,
+          "draw": 4.35,
+          "away": 1.5,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-29T19:45:00.000Z",
+      "home": "Barnsley",
+      "away": "Burton",
+      "homeRaw": "Barnsley",
+      "awayRaw": "Burton",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.78,
+        "draw": 3.95,
+        "away": 4,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.78,
+          "draw": 3.95,
+          "away": 4,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-29T19:45:00.000Z",
+      "home": "Blackpool",
+      "away": "Bradford City",
+      "homeRaw": "Blackpool",
+      "awayRaw": "Bradford City",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3.55,
+        "draw": 3.5,
+        "away": 2,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3.55,
+          "draw": 3.5,
+          "away": 2,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-29T19:45:00.000Z",
+      "home": "Bromley",
+      "away": "Oxford Utd",
+      "homeRaw": "Bromley",
+      "awayRaw": "Oxford Utd",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 4.1,
+        "draw": 3.8,
+        "away": 1.8,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 4.1,
+          "draw": 3.8,
+          "away": 1.8,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-29T19:45:00.000Z",
+      "home": "Cambridge Utd",
+      "away": "Doncaster",
+      "homeRaw": "Cambridge Utd",
+      "awayRaw": "Doncaster",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.06,
+        "draw": 3.5,
+        "away": 3.4,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.06,
+          "draw": 3.5,
+          "away": 3.4,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-29T19:45:00.000Z",
+      "home": "Stockport County",
+      "away": "Huddersfield",
+      "homeRaw": "Stockport County",
+      "awayRaw": "Huddersfield",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.12,
+        "draw": 3.6,
+        "away": 3.15,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.12,
+          "draw": 3.6,
+          "away": 3.15,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-29T19:45:00.000Z",
+      "home": "Leyton Orient",
+      "away": "Leicester",
+      "homeRaw": "Leyton Orient",
+      "awayRaw": "Leicester",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3.9,
+        "draw": 3.85,
+        "away": 1.83,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3.9,
+          "draw": 3.85,
+          "away": 1.83,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-29T19:45:00.000Z",
+      "home": "Sheffield Wed",
+      "away": "Mansfield",
+      "homeRaw": "Sheffield Wed",
+      "awayRaw": "Mansfield",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.94,
+        "draw": 3.75,
+        "away": 3.55,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.94,
+          "draw": 3.75,
+          "away": 3.55,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-29T19:45:00.000Z",
+      "home": "Plymouth",
+      "away": "MK Dons",
+      "homeRaw": "Plymouth",
+      "awayRaw": "MK Dons",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.18,
+        "draw": 3.65,
+        "away": 3.05,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.18,
+          "draw": 3.65,
+          "away": 3.05,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-29T19:45:00.000Z",
+      "home": "Wigan",
+      "away": "Notts County",
+      "homeRaw": "Wigan",
+      "awayRaw": "Notts County",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.35,
+        "draw": 3.3,
+        "away": 3,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.35,
+          "draw": 3.3,
+          "away": 3,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-29T19:45:00.000Z",
+      "home": "Wycombe",
+      "away": "Stevenage",
+      "homeRaw": "Wycombe",
+      "awayRaw": "Stevenage",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.87,
+        "draw": 3.55,
+        "away": 4,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.87,
+          "draw": 3.55,
+          "away": 4,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2026-12-29T20:00:00.000Z",
+      "home": "Reading",
+      "away": "Peterborough",
+      "homeRaw": "Reading",
+      "awayRaw": "Peterborough",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.6,
+        "draw": 4.3,
+        "away": 4.9,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.6,
+          "draw": 4.3,
+          "away": 4.9,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2027-01-01T15:00:00.000Z",
+      "home": "AFC Wimbledon",
+      "away": "Peterborough",
+      "homeRaw": "AFC Wimbledon",
+      "awayRaw": "Peterborough",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3,
+        "draw": 3.55,
+        "away": 2.23,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3,
+          "draw": 3.55,
+          "away": 2.23,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2027-01-01T15:00:00.000Z",
+      "home": "Barnsley",
+      "away": "Notts County",
+      "homeRaw": "Barnsley",
+      "awayRaw": "Notts County",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.32,
+        "draw": 3.55,
+        "away": 2.85,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.32,
+          "draw": 3.55,
+          "away": 2.85,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2027-01-01T15:00:00.000Z",
+      "home": "Blackpool",
+      "away": "Doncaster",
+      "homeRaw": "Blackpool",
+      "awayRaw": "Doncaster",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.48,
+        "draw": 3.6,
+        "away": 2.63,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.48,
+          "draw": 3.6,
+          "away": 2.63,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2027-01-01T15:00:00.000Z",
+      "home": "Wigan",
+      "away": "Bradford City",
+      "homeRaw": "Wigan",
+      "awayRaw": "Bradford City",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3.1,
+        "draw": 3.35,
+        "away": 2.25,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3.1,
+          "draw": 3.35,
+          "away": 2.25,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2027-01-01T15:00:00.000Z",
+      "home": "Bromley",
+      "away": "Stevenage",
+      "homeRaw": "Bromley",
+      "awayRaw": "Stevenage",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3.25,
+        "draw": 3.25,
+        "away": 2.23,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3.25,
+          "draw": 3.25,
+          "away": 2.23,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2027-01-01T15:00:00.000Z",
+      "home": "Sheffield Wed",
+      "away": "Huddersfield",
+      "homeRaw": "Sheffield Wed",
+      "awayRaw": "Huddersfield",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3.2,
+        "draw": 3.6,
+        "away": 2.1,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3.2,
+          "draw": 3.6,
+          "away": 2.1,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2027-01-01T15:00:00.000Z",
+      "home": "Wycombe",
+      "away": "Leicester",
+      "homeRaw": "Wycombe",
+      "awayRaw": "Leicester",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.8,
+        "draw": 3.65,
+        "away": 2.3,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.8,
+          "draw": 3.65,
+          "away": 2.3,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2027-01-01T15:00:00.000Z",
+      "home": "Leyton Orient",
+      "away": "Oxford Utd",
+      "homeRaw": "Leyton Orient",
+      "awayRaw": "Oxford Utd",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.85,
+        "draw": 3.5,
+        "away": 2.35,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.85,
+          "draw": 3.5,
+          "away": 2.35,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "EL1",
+      "commence": "2027-01-01T15:00:00.000Z",
+      "home": "Reading",
+      "away": "MK Dons",
+      "homeRaw": "Reading",
+      "awayRaw": "MK Dons",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.9,
+        "draw": 3.7,
+        "away": 3.7,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.9,
+          "draw": 3.7,
+          "away": 3.7,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/england/league-one/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "LL2",
+      "commence": "2027-01-02T13:00:00.000Z",
+      "home": "Eibar",
+      "away": "Real Sociedad B",
+      "homeRaw": "Eibar",
+      "awayRaw": "Real Sociedad B",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.66,
+        "draw": 3.92,
+        "away": 5,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.66,
+          "draw": 3.92,
+          "away": 5,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/spain/laliga2/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "LL2",
+      "commence": "2027-01-02T15:15:00.000Z",
+      "home": "Girona",
+      "away": "Sabadell",
+      "homeRaw": "Girona",
+      "awayRaw": "Sabadell",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.87,
+        "draw": 3.51,
+        "away": 4.5,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.87,
+          "draw": 3.51,
+          "away": 4.5,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/spain/laliga2/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "LL2",
+      "commence": "2027-01-02T17:30:00.000Z",
+      "home": "Valladolid",
+      "away": "Burgos CF",
+      "homeRaw": "Valladolid",
+      "awayRaw": "Burgos CF",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.96,
+        "draw": 3.45,
+        "away": 4.33,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.96,
+          "draw": 3.45,
+          "away": 4.33,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/spain/laliga2/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "LL2",
+      "commence": "2027-01-02T20:00:00.000Z",
+      "home": "Granada CF",
+      "away": "Almeria",
+      "homeRaw": "Granada CF",
+      "awayRaw": "Almeria",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.55,
+        "draw": 3.3,
+        "away": 2.72,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.55,
+          "draw": 3.3,
+          "away": 2.72,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/spain/laliga2/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "LL2",
+      "commence": "2027-01-03T13:00:00.000Z",
+      "home": "Cordoba",
+      "away": "Andorra",
+      "homeRaw": "Cordoba",
+      "awayRaw": "Andorra",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.75,
+        "draw": 3.98,
+        "away": 4.2,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.75,
+          "draw": 3.98,
+          "away": 4.2,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/spain/laliga2/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "LL2",
+      "commence": "2027-01-03T15:15:00.000Z",
+      "home": "Cadiz CF",
+      "away": "Albacete",
+      "homeRaw": "Cadiz CF",
+      "awayRaw": "Albacete",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.58,
+        "draw": 3.3,
+        "away": 2.7,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.58,
+          "draw": 3.3,
+          "away": 2.7,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/spain/laliga2/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "LL2",
+      "commence": "2027-01-03T17:30:00.000Z",
+      "home": "Oviedo",
+      "away": "Castellon",
+      "homeRaw": "Oviedo",
+      "awayRaw": "Castellon",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3.95,
+        "draw": 3.45,
+        "away": 1.9,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3.95,
+          "draw": 3.45,
+          "away": 1.9,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/spain/laliga2/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "LL2",
+      "commence": "2027-01-03T17:30:00.000Z",
+      "home": "Las Palmas",
+      "away": "Tenerife",
+      "homeRaw": "Las Palmas",
+      "awayRaw": "Tenerife",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.15,
+        "draw": 3.25,
+        "away": 3.5,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.15,
+          "draw": 3.25,
+          "away": 3.5,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/spain/laliga2/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "LL2",
+      "commence": "2027-01-03T20:00:00.000Z",
+      "home": "Mallorca",
+      "away": "Gijon",
+      "homeRaw": "Mallorca",
+      "awayRaw": "Gijon",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.78,
+        "draw": 3.56,
+        "away": 4.75,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.78,
+          "draw": 3.56,
+          "away": 4.75,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/spain/laliga2/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "LL2",
+      "commence": "2027-01-04T18:00:00.000Z",
+      "home": "Leganes",
+      "away": "Celta Vigo B",
+      "homeRaw": "Leganes",
+      "awayRaw": "Celta Vigo B",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.72,
+        "draw": 3.65,
+        "away": 4.6,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.72,
+          "draw": 3.65,
+          "away": 4.6,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/spain/laliga2/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "LL2",
+      "commence": "2027-01-04T20:00:00.000Z",
+      "home": "Eldense",
+      "away": "Ceuta",
+      "homeRaw": "Eldense",
+      "awayRaw": "Ceuta",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.69,
+        "draw": 3.7,
+        "away": 5,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.69,
+          "draw": 3.7,
+          "away": 5,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/spain/laliga2/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "ACL",
+      "commence": "2026-12-27T16:00:00.000Z",
+      "home": "Al Nassr (Sau)",
+      "away": "Al Wasl (Uae)",
+      "homeRaw": "Al Nassr (Sau)",
+      "awayRaw": "Al Wasl (Uae)",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.74,
+        "draw": 4.2,
+        "away": 5.25,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.74,
+          "draw": 4.2,
+          "away": 5.25,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/asia/afc-champions-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PT",
+      "commence": "2026-12-27T15:30:00.000Z",
+      "home": "Santa Clara",
+      "away": "Estrela",
+      "homeRaw": "Santa Clara",
+      "awayRaw": "Estrela",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2,
+        "draw": 3.53,
+        "away": 3.9,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2,
+          "draw": 3.53,
+          "away": 3.9,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/portugal/liga-portugal/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PT",
+      "commence": "2026-12-28T18:00:00.000Z",
+      "home": "Maritimo",
+      "away": "Braga",
+      "homeRaw": "Maritimo",
+      "awayRaw": "Braga",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 5.5,
+        "draw": 3.9,
+        "away": 1.67,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 5.5,
+          "draw": 3.9,
+          "away": 1.67,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/portugal/liga-portugal/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PT",
+      "commence": "2026-12-28T18:45:00.000Z",
+      "home": "Gil Vicente",
+      "away": "Arouca",
+      "homeRaw": "Gil Vicente",
+      "awayRaw": "Arouca",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.1,
+        "draw": 3.4,
+        "away": 3.8,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.1,
+          "draw": 3.4,
+          "away": 3.8,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/portugal/liga-portugal/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PT",
+      "commence": "2026-12-28T20:45:00.000Z",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "homeRaw": "FC Porto",
+      "awayRaw": "Nacional",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.1,
+        "draw": 11,
+        "away": 25,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.1,
+          "draw": 11,
+          "away": 25,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/portugal/liga-portugal/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PT",
+      "commence": "2026-12-29T18:45:00.000Z",
+      "home": "Casa Pia",
+      "away": "Famalicao",
+      "homeRaw": "Casa Pia",
+      "awayRaw": "Famalicao",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3.1,
+        "draw": 3.44,
+        "away": 2.37,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3.1,
+          "draw": 3.44,
+          "away": 2.37,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/portugal/liga-portugal/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PT",
+      "commence": "2026-12-29T20:45:00.000Z",
+      "home": "Benfica",
+      "away": "Sporting CP",
+      "homeRaw": "Benfica",
+      "awayRaw": "Sporting CP",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.68,
+        "draw": 4.2,
+        "away": 4.55,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.68,
+          "draw": 4.2,
+          "away": 4.55,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/portugal/liga-portugal/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PT",
+      "commence": "2026-12-30T20:15:00.000Z",
+      "home": "Estoril",
+      "away": "Alverca",
+      "homeRaw": "Estoril",
+      "awayRaw": "Alverca",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.6,
+        "draw": 3.4,
+        "away": 2.65,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.6,
+          "draw": 3.4,
+          "away": 2.65,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/portugal/liga-portugal/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PT",
+      "commence": "2027-01-03T15:30:00.000Z",
+      "home": "Moreirense",
+      "away": "Academico Viseu",
+      "homeRaw": "Moreirense",
+      "awayRaw": "Academico Viseu",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.9,
+        "draw": 2.88,
+        "away": 2.68,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.9,
+          "draw": 2.88,
+          "away": 2.68,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/portugal/liga-portugal/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PT",
+      "commence": "2027-01-03T20:30:00.000Z",
+      "home": "Vitoria Guimaraes",
+      "away": "Rio Ave",
+      "homeRaw": "Vitoria Guimaraes",
+      "awayRaw": "Rio Ave",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.65,
+        "draw": 3.6,
+        "away": 5.7,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.65,
+          "draw": 3.6,
+          "away": 5.7,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/portugal/liga-portugal/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "PT",
+      "commence": "2027-01-04T20:15:00.000Z",
+      "home": "Estoril",
+      "away": "Maritimo",
+      "homeRaw": "Estoril",
+      "awayRaw": "Maritimo",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.12,
+        "draw": 3.36,
+        "away": 3.45,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.12,
+          "draw": 3.36,
+          "away": 3.45,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/portugal/liga-portugal/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SC",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "St Johnstone",
+      "away": "Aberdeen",
+      "homeRaw": "St Johnstone",
+      "awayRaw": "Aberdeen",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.43,
+        "draw": 3.6,
+        "away": 2.85,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.43,
+          "draw": 3.6,
+          "away": 2.85,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/scotland/premiership/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SC",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Celtic",
+      "away": "Motherwell",
+      "homeRaw": "Celtic",
+      "awayRaw": "Motherwell",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.2,
+        "draw": 7.45,
+        "away": 12.5,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.2,
+          "draw": 7.45,
+          "away": 12.5,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/scotland/premiership/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SC",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Dundee FC",
+      "away": "St. Mirren",
+      "homeRaw": "Dundee FC",
+      "awayRaw": "St. Mirren",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.55,
+        "draw": 3.5,
+        "away": 2.65,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.55,
+          "draw": 3.5,
+          "away": 2.65,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/scotland/premiership/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SC",
+      "commence": "2026-12-26T15:00:00.000Z",
+      "home": "Falkirk",
+      "away": "Dundee Utd",
+      "homeRaw": "Falkirk",
+      "awayRaw": "Dundee Utd",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.56,
+        "draw": 3.65,
+        "away": 2.55,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.56,
+          "draw": 3.65,
+          "away": 2.55,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/scotland/premiership/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SC",
+      "commence": "2026-12-26T17:45:00.000Z",
+      "home": "Kilmarnock",
+      "away": "Rangers",
+      "homeRaw": "Kilmarnock",
+      "awayRaw": "Rangers",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 9.5,
+        "draw": 6,
+        "away": 1.29,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 9.5,
+          "draw": 6,
+          "away": 1.29,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/scotland/premiership/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SC",
+      "commence": "2026-12-27T12:00:00.000Z",
+      "home": "Hearts",
+      "away": "Hibernian",
+      "homeRaw": "Hearts",
+      "awayRaw": "Hibernian",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.57,
+        "draw": 4.3,
+        "away": 5.7,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.57,
+          "draw": 4.3,
+          "away": 5.7,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/scotland/premiership/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SC",
+      "commence": "2026-12-30T19:45:00.000Z",
+      "home": "Aberdeen",
+      "away": "Motherwell",
+      "homeRaw": "Aberdeen",
+      "awayRaw": "Motherwell",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.16,
+        "draw": 3.65,
+        "away": 3.2,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.16,
+          "draw": 3.65,
+          "away": 3.2,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/scotland/premiership/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SC",
+      "commence": "2026-12-30T19:45:00.000Z",
+      "home": "Dundee Utd",
+      "away": "Celtic",
+      "homeRaw": "Dundee Utd",
+      "awayRaw": "Celtic",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 5.9,
+        "draw": 4.9,
+        "away": 1.48,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 5.9,
+          "draw": 4.9,
+          "away": 1.48,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/scotland/premiership/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SC",
+      "commence": "2026-12-30T19:45:00.000Z",
+      "home": "Rangers",
+      "away": "Dundee FC",
+      "homeRaw": "Rangers",
+      "awayRaw": "Dundee FC",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.14,
+        "draw": 8,
+        "away": 20,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.14,
+          "draw": 8,
+          "away": 20,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/scotland/premiership/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SC",
+      "commence": "2026-12-30T19:45:00.000Z",
+      "home": "Kilmarnock",
+      "away": "Falkirk",
+      "homeRaw": "Kilmarnock",
+      "awayRaw": "Falkirk",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.02,
+        "draw": 3.73,
+        "away": 3.35,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.02,
+          "draw": 3.73,
+          "away": 3.35,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/scotland/premiership/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SC",
+      "commence": "2026-12-30T19:45:00.000Z",
+      "home": "St Johnstone",
+      "away": "Hearts",
+      "homeRaw": "St Johnstone",
+      "awayRaw": "Hearts",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 5.1,
+        "draw": 4.3,
+        "away": 1.6,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 5.1,
+          "draw": 4.3,
+          "away": 1.6,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/scotland/premiership/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SC",
+      "commence": "2026-12-30T19:45:00.000Z",
+      "home": "Hibernian",
+      "away": "St. Mirren",
+      "homeRaw": "Hibernian",
+      "awayRaw": "St. Mirren",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.62,
+        "draw": 4.1,
+        "away": 5.5,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.62,
+          "draw": 4.1,
+          "away": 5.5,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/scotland/premiership/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SAU",
+      "commence": "2026-12-31T13:10:00.000Z",
+      "home": "Al Ettifaq",
+      "away": "Al Fayha",
+      "homeRaw": "Al Ettifaq",
+      "awayRaw": "Al Fayha",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.9,
+        "draw": 3.7,
+        "away": 3.7,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.9,
+          "draw": 3.7,
+          "away": 3.7,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/saudi-arabia/saudi-professional-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SAU",
+      "commence": "2026-12-31T15:10:00.000Z",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "homeRaw": "Al Kholood",
+      "awayRaw": "Al Hazem",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2,
+        "draw": 3.8,
+        "away": 3.6,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2,
+          "draw": 3.8,
+          "away": 3.6,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/saudi-arabia/saudi-professional-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SAU",
+      "commence": "2026-12-31T17:00:00.000Z",
+      "home": "Al Ittihad",
+      "away": "Al Taawon",
+      "homeRaw": "Al Ittihad",
+      "awayRaw": "Al Taawon",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.6,
+        "draw": 4.15,
+        "away": 4.9,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.6,
+          "draw": 4.15,
+          "away": 4.9,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/saudi-arabia/saudi-professional-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SAU",
+      "commence": "2027-01-01T12:50:00.000Z",
+      "home": "Abha",
+      "away": "Al Fateh",
+      "homeRaw": "Abha",
+      "awayRaw": "Al Fateh",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.5,
+        "draw": 3.45,
+        "away": 2.9,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.5,
+          "draw": 3.45,
+          "away": 2.9,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/saudi-arabia/saudi-professional-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SAU",
+      "commence": "2027-01-01T14:00:00.000Z",
+      "home": "Neom SC",
+      "away": "Al Ahli SC",
+      "homeRaw": "Neom SC",
+      "awayRaw": "Al Ahli SC",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3.7,
+        "draw": 4,
+        "away": 1.82,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3.7,
+          "draw": 4,
+          "away": 1.82,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/saudi-arabia/saudi-professional-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "SAU",
+      "commence": "2027-01-01T16:30:00.000Z",
+      "home": "Al Nassr",
+      "away": "Al Hilal",
+      "homeRaw": "Al Nassr",
+      "awayRaw": "Al Hilal",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 3.75,
+        "draw": 3.7,
+        "away": 1.9,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 3.75,
+          "draw": 3.7,
+          "away": 1.9,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/saudi-arabia/saudi-professional-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "AUS",
+      "commence": "2026-12-26T08:40:00.000Z",
+      "home": "WS Wanderers",
+      "away": "Newcastle Jets",
+      "homeRaw": "WS Wanderers",
+      "awayRaw": "Newcastle Jets",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.74,
+        "draw": 4.6,
+        "away": 4.2,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.74,
+          "draw": 4.6,
+          "away": 4.2,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/australia/a-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "AUS",
+      "commence": "2026-12-27T07:00:00.000Z",
+      "home": "Melbourne City",
+      "away": "Auckland FC",
+      "homeRaw": "Melbourne City",
+      "awayRaw": "Auckland FC",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.99,
+        "draw": 3.61,
+        "away": 3.64,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.99,
+          "draw": 3.61,
+          "away": 3.64,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/australia/a-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "AUS",
+      "commence": "2026-12-27T09:00:00.000Z",
+      "home": "Adelaide United",
+      "away": "Central Coast Mariners",
+      "homeRaw": "Adelaide United",
+      "awayRaw": "Central Coast Mariners",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.76,
+        "draw": 4.44,
+        "away": 4.2,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.76,
+          "draw": 4.44,
+          "away": 4.2,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/australia/a-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "AUS",
+      "commence": "2026-12-28T08:00:00.000Z",
+      "home": "Sydney FC",
+      "away": "Macarthur FC",
+      "homeRaw": "Sydney FC",
+      "awayRaw": "Macarthur FC",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.88,
+        "draw": 3.76,
+        "away": 4,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.88,
+          "draw": 3.76,
+          "away": 4,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/australia/a-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "AUS",
+      "commence": "2026-12-29T08:45:00.000Z",
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix",
+      "homeRaw": "Melbourne Victory",
+      "awayRaw": "Wellington Phoenix",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 2.32,
+        "draw": 3.55,
+        "away": 3.05,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 2.32,
+          "draw": 3.55,
+          "away": 3.05,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/australia/a-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "AUS",
+      "commence": "2026-12-30T08:40:00.000Z",
+      "home": "Brisbane Roar",
+      "away": "Perth Glory",
+      "homeRaw": "Brisbane Roar",
+      "awayRaw": "Perth Glory",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.9,
+        "draw": 3.9,
+        "away": 3.95,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.9,
+          "draw": 3.9,
+          "away": 3.95,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/australia/a-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "AUS",
+      "commence": "2026-12-31T08:00:00.000Z",
+      "home": "Central Coast Mariners",
+      "away": "Melbourne City",
+      "homeRaw": "Central Coast Mariners",
+      "awayRaw": "Melbourne City",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 4.1,
+        "draw": 3.75,
+        "away": 1.82,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 4.1,
+          "draw": 3.75,
+          "away": 1.82,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/australia/a-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "AUS",
+      "commence": "2027-01-01T04:00:00.000Z",
+      "home": "Auckland FC",
+      "away": "Adelaide United",
+      "homeRaw": "Auckland FC",
+      "awayRaw": "Adelaide United",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.83,
+        "draw": 4.2,
+        "away": 4.5,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.83,
+          "draw": 4.2,
+          "away": 4.5,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/australia/a-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "AUS",
+      "commence": "2027-01-01T08:00:00.000Z",
+      "home": "WS Wanderers",
+      "away": "Macarthur FC",
+      "homeRaw": "WS Wanderers",
+      "awayRaw": "Macarthur FC",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.7,
+        "draw": 4.3,
+        "away": 4.6,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.7,
+          "draw": 4.3,
+          "away": 4.6,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/australia/a-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "AUS",
+      "commence": "2027-01-02T04:00:00.000Z",
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "homeRaw": "Wellington Phoenix",
+      "awayRaw": "Newcastle Jets",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.76,
+        "draw": 4.15,
+        "away": 4.25,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.76,
+          "draw": 4.15,
+          "away": 4.25,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/australia/a-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "AUS",
+      "commence": "2027-01-02T08:40:00.000Z",
+      "home": "Sydney FC",
+      "away": "Brisbane Roar",
+      "homeRaw": "Sydney FC",
+      "awayRaw": "Brisbane Roar",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.81,
+        "draw": 3.72,
+        "away": 4.4,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.81,
+          "draw": 3.72,
+          "away": 4.4,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/australia/a-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
+    },
+    {
+      "league": "AUS",
+      "commence": "2027-01-03T06:00:00.000Z",
+      "home": "Melbourne Victory",
+      "away": "Perth Glory",
+      "homeRaw": "Melbourne Victory",
+      "awayRaw": "Perth Glory",
+      "bookmaker": "OddsPortal (snitt)",
+      "odds": {
+        "home": 1.57,
+        "draw": 4.2,
+        "away": 5.4,
+        "over25": null,
+        "under25": null
+      },
+      "books": [
+        {
+          "key": "oddsportal",
+          "bookmaker": "OddsPortal (snitt)",
+          "home": 1.57,
+          "draw": 4.2,
+          "away": 5.4,
+          "over25": null,
+          "under25": null
+        }
+      ],
+      "source": "oddsportal",
+      "url": "https://www.oddsportal.com/football/australia/a-league/",
+      "fetchedAt": "2026-12-25T23:13:39.877Z"
     }
   ]
 }

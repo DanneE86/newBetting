@@ -45,12 +45,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "Back problems",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 340020,
@@ -1237,7 +1232,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "31/01/2027",
+      "name": "Muscle tear",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 429265,
@@ -3406,12 +3406,7 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": {
-      "typeId": null,
-      "expectedReturn": "Unknown",
-      "name": "unknown injury",
-      "source": "Transfermarkt"
-     }
+     "injury": null
     },
     {
      "id": 759808,
@@ -4076,7 +4071,12 @@
      "penalties": 0,
      "yellow": 0,
      "red": 0,
-     "injury": null
+     "injury": {
+      "typeId": null,
+      "expectedReturn": "Unknown",
+      "name": "flu",
+      "source": "Transfermarkt"
+     }
     },
     {
      "id": 427062,
@@ -14323,5 +14323,5 @@
    ]
   }
  },
- "injuriesAt": "2026-12-21T09:36:12.083Z"
+ "injuriesAt": "2026-12-25T23:17:52.101Z"
 }
