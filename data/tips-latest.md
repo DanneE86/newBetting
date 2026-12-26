@@ -111,80 +111,80 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-26 Milton Keynes Dons vs Leyton Orient (EL1) | 1X2 | 1 | 1.79 | Ej varde | 1.89 | 500 kr -> +395 kr (1:0.79, EV -10 kr) | 54.7% / 55.9% | - |
 | 2026-12-26 Milton Keynes Dons vs Leyton Orient (EL1) | O/U 2.5 | OVER 2.5 | 1.7 | Ej varde | 1.89 | 500 kr -> +350 kr (1:0.7, EV -25 kr) | 55.8% / 58.8% | - |
-| 2026-12-26 Mansfield vs Barnsley (EL1) | 1X2 | 1 | 1.98 | Ej varde | 2.18 | 500 kr -> +490 kr (1:0.98, EV -30 kr) | 47.4% / 50.5% | - |
-| 2026-12-26 Mansfield vs Barnsley (EL1) | O/U 2.5 | OVER 2.5 | 1.52 | Ej varde | 1.76 | 500 kr -> +260 kr (1:0.52, EV -33 kr) | 61.4% / 65.8% | - |
+| 2026-12-26 Mansfield vs Barnsley (EL1) | 1X2 | 1 | 2.02 | Ej varde | 2.28 | 500 kr -> +510 kr (1:1.02, EV -19 kr) | 47.6% / 49.5% | - |
+| 2026-12-26 Mansfield vs Barnsley (EL1) | O/U 2.5 | OVER 2.5 | 1.58 | Ej varde | 1.77 | 500 kr -> +290 kr (1:0.58, EV -16 kr) | 61.3% / 63.3% | - |
 | 2026-12-26 Luton vs Bromley (EL1) | 1X2 | 1 | 1.24 | Ej varde | 1.35 | 500 kr -> +120 kr (1:0.24, EV -26 kr) | 76.5% / 80.7% | - |
 | 2026-12-26 Luton vs Bromley (EL1) | O/U 2.5 | OVER 2.5 | 1.39 | Ej varde | 1.61 | 500 kr -> +195 kr (1:0.39, EV -33 kr) | 67.2% / 71.9% | - |
-| 2026-12-26 Peterboro vs Wycombe (EL1) | 1X2 | 1 | 2.72 | Ej varde | 2.94 | 500 kr -> +860 kr (1:1.72, EV -23 kr) | 35.1% / 36.8% | - |
-| 2026-12-26 Peterboro vs Wycombe (EL1) | O/U 2.5 | OVER 2.5 | 1.55 | Ej varde | 1.74 | 500 kr -> +275 kr (1:0.55, EV -32 kr) | 60.5% / 64.5% | - |
-| 2026-12-26 Oxford vs Plymouth (EL1) | 1X2 | 1 | 1.83 | Ej varde | 1.95 | 500 kr -> +415 kr (1:0.83, EV -16 kr) | 52.9% / 54.6% | - |
-| 2026-12-26 Oxford vs Plymouth (EL1) | O/U 2.5 | OVER 2.5 | 1.65 | Ej varde | 1.86 | 500 kr -> +325 kr (1:0.65, EV -32 kr) | 56.7% / 60.6% | - |
-| 2026-12-26 Notts County vs Cambridge (EL1) | 1X2 | 1 | 1.93 | Ej varde | 2.08 | 500 kr -> +465 kr (1:0.93, EV -20 kr) | 49.7% / 51.8% | - |
-| 2026-12-26 Notts County vs Cambridge (EL1) | O/U 2.5 | UNDER 2.5 | 1.7 | Ej varde | 1.92 | 500 kr -> +350 kr (1:0.7, EV -34 kr) | 54.8% / 58.8% | - |
-| 2026-12-26 Leicester vs AFC Wimbledon (EL1) | 1X2 | 1 | 1.28 | Ej varde | 1.39 | 500 kr -> +140 kr (1:0.28, EV -24 kr) | 74.3% / 78.1% | - |
-| 2026-12-26 Leicester vs AFC Wimbledon (EL1) | O/U 2.5 | OVER 2.5 | 1.44 | Ej varde | 1.67 | 500 kr -> +220 kr (1:0.44, EV -32 kr) | 65.0% / 69.4% | - |
+| 2026-12-26 Peterboro vs Wycombe (EL1) | 1X2 | 1 | 2.75 | Ej varde | 3.06 | 500 kr -> +875 kr (1:1.75, EV -14 kr) | 35.3% / 36.4% | - |
+| 2026-12-26 Peterboro vs Wycombe (EL1) | O/U 2.5 | OVER 2.5 | 1.58 | Ej varde | 1.79 | 500 kr -> +290 kr (1:0.58, EV -21 kr) | 60.6% / 63.3% | - |
+| 2026-12-26 Oxford vs Plymouth (EL1) | 1X2 | 1 | 1.95 | Ej varde | 2.15 | 500 kr -> +475 kr (1:0.95, EV -9 kr) | 50.4% / 51.3% | - |
+| 2026-12-26 Oxford vs Plymouth (EL1) | O/U 2.5 | OVER 2.5 | 1.67 | Ej varde | 1.91 | 500 kr -> +335 kr (1:0.67, EV -27 kr) | 56.6% / 59.9% | - |
+| 2026-12-26 Notts County vs Cambridge (EL1) | 1X2 | 1 | 1.95 | Ej varde | 2.18 | 500 kr -> +475 kr (1:0.95, EV -16 kr) | 49.7% / 51.3% | - |
+| 2026-12-26 Notts County vs Cambridge (EL1) | O/U 2.5 | UNDER 2.5 | 1.7 | Ej varde | 1.95 | 500 kr -> +350 kr (1:0.7, EV -27 kr) | 55.7% / 58.8% | - |
+| 2026-12-26 Leicester vs AFC Wimbledon (EL1) | 1X2 | 1 | 1.3 | Ej varde | 1.47 | 500 kr -> +150 kr (1:0.3, EV -19 kr) | 74.0% / 76.9% | - |
+| 2026-12-26 Leicester vs AFC Wimbledon (EL1) | O/U 2.5 | OVER 2.5 | 1.45 | Ej varde | 1.65 | 500 kr -> +225 kr (1:0.45, EV -25 kr) | 65.5% / 69.0% | - |
 | 2026-12-26 Bristol City vs West Brom (CH) | 1X2 | 2 | 2.02 | Ej varde | 2.08 | 500 kr -> +510 kr (1:1.02, EV +1 kr) | 49.6% / 49.5% | - |
 | 2026-12-26 Bristol City vs West Brom (CH) | O/U 2.5 | UNDER 2.5 | 1.73 | Ej varde | 1.91 | 500 kr -> +365 kr (1:0.73, EV -23 kr) | 55.2% / 57.8% | - |
 | 2026-12-26 Bristol City vs Millwall (CH) | 1X2 | 2 | 3.3 | Ej varde | 3.35 | 500 kr -> +1150 kr (1:2.3, EV +8 kr) | 30.8% / 30.3% | - |
 | 2026-12-26 Bristol City vs Millwall (CH) | O/U 2.5 | OVER 2.5 | 1.42 | Ej varde | 1.62 | 500 kr -> +210 kr (1:0.42, EV -24 kr) | 67.0% / 70.4% | - |
-| 2026-12-26 Bolton vs Burnley (CH) | 1X2 | 1 | 2.4 | Ej varde | 2.48 | 500 kr -> +700 kr (1:1.4, EV -1 kr) | 41.6% / 41.7% | - |
-| 2026-12-26 Bolton vs Burnley (CH) | O/U 2.5 | OVER 2.5 | 1.62 | Ej varde | 1.82 | 500 kr -> +310 kr (1:0.62, EV -31 kr) | 57.9% / 61.7% | - |
-| 2026-12-26 Huddersfield vs Blackpool (EL1) | 1X2 | 1 | 1.35 | Ej varde | 1.41 | 500 kr -> +175 kr (1:0.35, EV -5 kr) | 73.4% / 74.1% | - |
-| 2026-12-26 Huddersfield vs Blackpool (EL1) | O/U 2.5 | OVER 2.5 | 1.49 | Ej varde | 1.72 | 500 kr -> +245 kr (1:0.49, EV -32 kr) | 62.8% / 67.1% | - |
-| 2026-12-26 Burton vs Sheffield Weds (EL1) | 1X2 | 2 | 2 | Ej varde | 2.23 | 500 kr -> +500 kr (1:1, EV -36 kr) | 46.4% / 50.0% | - |
-| 2026-12-26 Burton vs Sheffield Weds (EL1) | O/U 2.5 | OVER 2.5 | 1.71 | Ej varde | 1.93 | 500 kr -> +355 kr (1:0.71, EV -34 kr) | 54.5% / 58.5% | - |
-| 2026-12-26 Bradford vs Stockport (EL1) | 1X2 | 2 | 2.15 | Ej varde | 2.4 | 500 kr -> +575 kr (1:1.15, EV -37 kr) | 43.0% / 46.5% | - |
-| 2026-12-26 Bradford vs Stockport (EL1) | O/U 2.5 | UNDER 2.5 | 1.94 | Ej varde | 2.06 | 500 kr -> +470 kr (1:0.94, EV -14 kr) | 50.1% / 51.5% | - |
+| 2026-12-26 Bolton vs Burnley (CH) | 1X2 | 1 | 2.3 | Ej varde | 2.6 | 500 kr -> +650 kr (1:1.3, EV -22 kr) | 41.6% / 43.5% | - |
+| 2026-12-26 Bolton vs Burnley (CH) | O/U 2.5 | OVER 2.5 | 1.67 | Ej varde | 1.89 | 500 kr -> +335 kr (1:0.67, EV -21 kr) | 57.4% / 59.9% | - |
+| 2026-12-26 Huddersfield vs Blackpool (EL1) | 1X2 | 1 | 1.38 | Ej varde | 1.54 | 500 kr -> +190 kr (1:0.38, EV -16 kr) | 70.2% / 72.5% | - |
+| 2026-12-26 Huddersfield vs Blackpool (EL1) | O/U 2.5 | OVER 2.5 | 1.53 | Ej varde | 1.75 | 500 kr -> +265 kr (1:0.53, EV -26 kr) | 62.0% / 65.4% | - |
+| 2026-12-26 Burton vs Sheffield Weds (EL1) | 1X2 | 2 | 2.05 | Ej varde | 2.31 | 500 kr -> +525 kr (1:1.05, EV -20 kr) | 46.9% / 48.8% | - |
+| 2026-12-26 Burton vs Sheffield Weds (EL1) | O/U 2.5 | OVER 2.5 | 1.73 | Ej varde | 1.96 | 500 kr -> +365 kr (1:0.73, EV -23 kr) | 55.2% / 57.8% | - |
+| 2026-12-26 Bradford vs Stockport (EL1) | 1X2 | 2 | 2.25 | Ej varde | 2.52 | 500 kr -> +625 kr (1:1.25, EV -17 kr) | 42.9% / 44.4% | - |
+| 2026-12-26 Bradford vs Stockport (EL1) | O/U 2.5 | OVER 2.5 | 1.85 | Ej varde | 2.13 | 500 kr -> +425 kr (1:0.85, EV -29 kr) | 50.9% / 54.0% | - |
 | 2026-12-26 Stevenage vs Reading (EL1) | 1X2 | 2 | 2.08 | Ej varde | 2.27 | 500 kr -> +540 kr (1:1.08, EV -27 kr) | 45.5% / 48.1% | - |
 | 2026-12-26 Stevenage vs Reading (EL1) | O/U 2.5 | OVER 2.5 | 1.85 | Ej varde | 2.06 | 500 kr -> +425 kr (1:0.85, EV -36 kr) | 50.1% / 54.0% | - |
 | 2026-12-26 St Johnstone vs Aberdeen (SC) | 1X2 | 1 | 2.43 | Ej varde | 2.59 | 500 kr -> +715 kr (1:1.43, EV -15 kr) | 39.9% / 41.1% | - |
 | 2026-12-26 St Johnstone vs Aberdeen (SC) | O/U 2.5 | OVER 2.5 | 1.71 | Ej varde | 1.9 | 500 kr -> +355 kr (1:0.71, EV -27 kr) | 55.4% / 58.5% | - |
-| 2026-12-26 Falkirk vs Dundee United (SC) | 1X2 | 1 | 2.6 | Ej varde | 2.82 | 500 kr -> +800 kr (1:1.6, EV -25 kr) | 36.5% / 38.5% | - |
-| 2026-12-26 Falkirk vs Dundee United (SC) | O/U 2.5 | OVER 2.5 | 1.55 | Ej varde | 1.73 | 500 kr -> +275 kr (1:0.55, EV -29 kr) | 60.8% / 64.5% | - |
+| 2026-12-26 Falkirk vs Dundee United (SC) | 1X2 | 1 | 2.62 | Ej varde | 2.97 | 500 kr -> +810 kr (1:1.62, EV -22 kr) | 36.5% / 38.2% | - |
+| 2026-12-26 Falkirk vs Dundee United (SC) | O/U 2.5 | OVER 2.5 | 1.58 | Ej varde | 1.78 | 500 kr -> +290 kr (1:0.58, EV -18 kr) | 61.0% / 63.3% | - |
 | 2026-12-26 Dundee vs St Mirren (SC) | 1X2 | 1 | 2.55 | Ej varde | 2.83 | 500 kr -> +775 kr (1:1.55, EV -36 kr) | 36.4% / 39.2% | - |
 | 2026-12-26 Dundee vs St Mirren (SC) | O/U 2.5 | OVER 2.5 | 1.78 | Ej varde | 1.97 | 500 kr -> +390 kr (1:0.78, EV -24 kr) | 53.4% / 56.2% | - |
-| 2026-12-26 Doncaster vs Wigan (EL1) | 1X2 | 1 | 2.2 | Ej varde | 2.35 | 500 kr -> +600 kr (1:1.2, EV -18 kr) | 43.9% / 45.5% | - |
-| 2026-12-26 Doncaster vs Wigan (EL1) | O/U 2.5 | OVER 2.5 | 1.78 | Ej varde | 1.96 | 500 kr -> +390 kr (1:0.78, EV -32 kr) | 52.6% / 56.2% | - |
-| 2026-12-26 Western Sydney Wanderers FC vs Newcastle Jets (AUS) | 1X2 | 1 | 1.7 | Ej varde | 1.86 | 500 kr -> +350 kr (1:0.7, EV -29 kr) | 55.4% / 58.8% | - |
-| 2026-12-26 Western Sydney Wanderers FC vs Newcastle Jets (AUS) | O/U 2.5 | OVER 2.5 | 1.32 | Ej varde | 1.52 | 500 kr -> +160 kr (1:0.32, EV -31 kr) | 71.1% / 75.8% | - |
+| 2026-12-26 Doncaster vs Wigan (EL1) | 1X2 | 1 | 2.15 | Ej varde | 2.47 | 500 kr -> +575 kr (1:1.15, EV -28 kr) | 43.9% / 46.5% | - |
+| 2026-12-26 Doncaster vs Wigan (EL1) | O/U 2.5 | OVER 2.5 | 1.8 | Ej varde | 2.05 | 500 kr -> +400 kr (1:0.8, EV -26 kr) | 52.7% / 55.6% | - |
+| 2026-12-26 Western Sydney Wanderers FC vs Newcastle Jets (AUS) | 1X2 | 1 | - | Inga odds | - | - | - | - |
+| 2026-12-26 Western Sydney Wanderers FC vs Newcastle Jets (AUS) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2026-12-26 Kilmarnock vs Rangers (SC) | 1X2 | 2 | 1.3 | Ej varde | 1.4 | 500 kr -> +150 kr (1:0.3, EV -20 kr) | 73.9% / 76.9% | - |
 | 2026-12-26 Kilmarnock vs Rangers (SC) | O/U 2.5 | OVER 2.5 | 1.41 | Ej varde | 1.62 | 500 kr -> +205 kr (1:0.41, EV -30 kr) | 66.7% / 70.9% | - |
 | 2026-12-26 Celtic vs Motherwell (SC) | 1X2 | 1 | 1.2 | Ej varde | 1.3 | 500 kr -> +100 kr (1:0.2, EV -22 kr) | 79.7% / 83.3% | - |
 | 2026-12-26 Celtic vs Motherwell (SC) | O/U 2.5 | OVER 2.5 | 1.29 | Ej varde | 1.5 | 500 kr -> +145 kr (1:0.29, EV -34 kr) | 72.2% / 77.5% | - |
-| 2026-12-26 Kortrijk vs Cercle Brugge (BE) | 1X2 | 2 | 2.7 | Ej varde | 2.82 | 500 kr -> +850 kr (1:1.7, EV -5 kr) | 36.6% / 37.0% | - |
-| 2026-12-26 Kortrijk vs Cercle Brugge (BE) | O/U 2.5 | OVER 2.5 | 1.7 | Ej varde | 1.89 | 500 kr -> +350 kr (1:0.7, EV -26 kr) | 55.7% / 58.8% | - |
+| 2026-12-26 Kortrijk vs Cercle Brugge (BE) | 1X2 | 2 | 2.7 | Ej varde | 3.07 | 500 kr -> +850 kr (1:1.7, EV -24 kr) | 35.3% / 37.0% | - |
+| 2026-12-26 Kortrijk vs Cercle Brugge (BE) | O/U 2.5 | OVER 2.5 | 1.7 | Ej varde | 1.94 | 500 kr -> +350 kr (1:0.7, EV -25 kr) | 55.9% / 58.8% | - |
 | 2026-12-26 Club Brugge vs Charleroi (BE) | 1X2 | 1 | 1.34 | Ej varde | 1.43 | 500 kr -> +170 kr (1:0.34, EV -17 kr) | 72.0% / 74.6% | - |
 | 2026-12-26 Club Brugge vs Charleroi (BE) | O/U 2.5 | OVER 2.5 | 1.34 | Ej varde | 1.55 | 500 kr -> +170 kr (1:0.34, EV -30 kr) | 70.1% / 74.6% | - |
 | 2026-12-26 Avellino vs Juve Stabia (SB) | 1X2 | 1 | 1.92 | Ej varde | 1.99 | 500 kr -> +460 kr (1:0.92, EV -1 kr) | 52.0% / 52.1% | - |
 | 2026-12-26 Avellino vs Juve Stabia (SB) | O/U 2.5 | OVER 2.5 | 1.77 | Ej varde | 1.97 | 500 kr -> +385 kr (1:0.77, EV -28 kr) | 53.4% / 56.5% | - |
-| 2026-12-26 Oud-Heverlee Leuven vs Westerlo (BE) | 1X2 | 1 | 2.02 | Ej varde | 2.18 | 500 kr -> +510 kr (1:1.02, EV -23 kr) | 47.3% / 49.5% | - |
-| 2026-12-26 Oud-Heverlee Leuven vs Westerlo (BE) | O/U 2.5 | OVER 2.5 | 1.54 | Ej varde | 1.77 | 500 kr -> +270 kr (1:0.54, EV -29 kr) | 61.1% / 64.9% | - |
-| 2026-12-26 Standard vs St. Gilloise (BE) | 1X2 | 2 | 1.49 | Ej varde | 1.61 | 500 kr -> +245 kr (1:0.49, EV -23 kr) | 64.0% / 67.1% | - |
-| 2026-12-26 Standard vs St. Gilloise (BE) | O/U 2.5 | OVER 2.5 | 1.66 | Ej varde | 1.81 | 500 kr -> +330 kr (1:0.66, EV -17 kr) | 58.2% / 60.2% | - |
-| 2026-12-26 RAAL La Louviere vs Beveren (BE) | 1X2 | 1 | 2.8 | Ej varde | 3.05 | 500 kr -> +900 kr (1:1.8, EV -26 kr) | 33.9% / 35.7% | - |
-| 2026-12-26 RAAL La Louviere vs Beveren (BE) | O/U 2.5 | OVER 2.5 | 1.85 | Ej varde | 1.95 | 500 kr -> +425 kr (1:0.85, EV -11 kr) | 52.8% / 54.0% | - |
+| 2026-12-26 Oud-Heverlee Leuven vs Westerlo (BE) | 1X2 | 1 | 2 | Ej varde | 2.21 | 500 kr -> +500 kr (1:1, EV -10 kr) | 49.0% / 50.0% | - |
+| 2026-12-26 Oud-Heverlee Leuven vs Westerlo (BE) | O/U 2.5 | OVER 2.5 | 1.58 | Ej varde | 1.76 | 500 kr -> +290 kr (1:0.58, EV -15 kr) | 61.4% / 63.3% | - |
+| 2026-12-26 Standard vs St. Gilloise (BE) | 1X2 | 2 | 1.53 | Ej varde | 1.73 | 500 kr -> +265 kr (1:0.53, EV -22 kr) | 62.5% / 65.4% | - |
+| 2026-12-26 Standard vs St. Gilloise (BE) | O/U 2.5 | OVER 2.5 | 1.65 | Ej varde | 1.89 | 500 kr -> +325 kr (1:0.65, EV -26 kr) | 57.4% / 60.6% | - |
+| 2026-12-26 RAAL La Louviere vs Beveren (BE) | 1X2 | 1 | 2.86 | Ej varde | 3.2 | 500 kr -> +930 kr (1:1.86, EV -17 kr) | 33.8% / 35.0% | - |
+| 2026-12-26 RAAL La Louviere vs Beveren (BE) | O/U 2.5 | OVER 2.5 | 1.8 | Ej varde | 2.03 | 500 kr -> +400 kr (1:0.8, EV -20 kr) | 53.4% / 55.6% | - |
 | 2026-12-26 Aston Villa vs Leeds (PL) | 1X2 | 1 | 2.19 | Ej varde | 2.32 | 500 kr -> +595 kr (1:1.19, EV -13 kr) | 44.5% / 45.7% | - |
 | 2026-12-26 Aston Villa vs Leeds (PL) | O/U 2.5 | UNDER 2.5 | 2 | Ej varde | 2.14 | 500 kr -> +500 kr (1:1, EV -17 kr) | 48.3% / 50.0% | - |
 | 2026-12-26 Sheffield United vs Middlesbrough (CH) | 1X2 | 2 | 2.18 | Ej varde | 2.39 | 500 kr -> +590 kr (1:1.18, EV -28 kr) | 43.3% / 45.9% | - |
 | 2026-12-26 Sheffield United vs Middlesbrough (CH) | O/U 2.5 | UNDER 2.5 | 1.94 | Ej varde | 2.05 | 500 kr -> +470 kr (1:0.94, EV -11 kr) | 50.4% / 51.5% | - |
-| 2026-12-26 Charlton vs Southampton (CH) | 1X2 | 2 | 1.93 | Ej varde | 2.04 | 500 kr -> +465 kr (1:0.93, EV -11 kr) | 50.7% / 51.8% | - |
-| 2026-12-26 Charlton vs Southampton (CH) | O/U 2.5 | OVER 2.5 | 1.65 | Ej varde | 1.83 | 500 kr -> +325 kr (1:0.65, EV -25 kr) | 57.6% / 60.6% | - |
+| 2026-12-26 Charlton vs Southampton (CH) | 1X2 | 2 | 1.95 | Ej varde | 2.18 | 500 kr -> +475 kr (1:0.95, EV -16 kr) | 49.7% / 51.3% | - |
+| 2026-12-26 Charlton vs Southampton (CH) | O/U 2.5 | OVER 2.5 | 1.73 | Ej varde | 1.95 | 500 kr -> +365 kr (1:0.73, EV -19 kr) | 55.6% / 57.8% | - |
 | 2026-12-26 Blackburn vs Birmingham (CH) | 1X2 | 2 | 2.18 | Ej varde | 2.25 | 500 kr -> +590 kr (1:1.18, EV +1 kr) | 45.9% / 45.9% | - |
 | 2026-12-26 Blackburn vs Birmingham (CH) | O/U 2.5 | OVER 2.5 | 1.85 | Ej varde | 2 | 500 kr -> +425 kr (1:0.85, EV -23 kr) | 51.5% / 54.0% | - |
 | 2026-12-26 Ipswich vs Brentford (PL) | 1X2 | 2 | 1.71 | Ej varde | 1.79 | 500 kr -> +355 kr (1:0.71, EV -7 kr) | 57.6% / 58.5% | - |
 | 2026-12-26 Ipswich vs Brentford (PL) | O/U 2.5 | UNDER 2.5 | 2.4 | Ej varde | 2.59 | 500 kr -> +700 kr (1:1.4, EV -12 kr) | 40.6% / 41.7% | - |
 | 2026-12-26 Everton vs Sunderland (PL) | 1X2 | 1 | 1.94 | Ej varde | 2.06 | 500 kr -> +470 kr (1:0.94, EV -14 kr) | 50.1% / 51.5% | 2 @ 4.8 |
 | 2026-12-26 Everton vs Sunderland (PL) | O/U 2.5 | UNDER 2.5 | 1.76 | Ej varde | 1.9 | 500 kr -> +380 kr (1:0.76, EV -13 kr) | 55.4% / 56.8% | - |
-| 2026-12-26 Preston vs Derby (CH) | 1X2 | 1 | 2.6 | Ej varde | 2.78 | 500 kr -> +800 kr (1:1.6, EV -17 kr) | 37.2% / 38.5% | - |
-| 2026-12-26 Preston vs Derby (CH) | O/U 2.5 | UNDER 2.5 | 1.86 | Ej varde | 2.01 | 500 kr -> +430 kr (1:0.86, EV -22 kr) | 51.4% / 53.8% | - |
+| 2026-12-26 Preston vs Derby (CH) | 1X2 | 1 | 2.45 | Ej varde | 2.78 | 500 kr -> +725 kr (1:1.45, EV -23 kr) | 39.0% / 40.8% | - |
+| 2026-12-26 Preston vs Derby (CH) | O/U 2.5 | UNDER 2.5 | 1.83 | Ej varde | 2.06 | 500 kr -> +415 kr (1:0.83, EV -20 kr) | 52.5% / 54.6% | - |
 | 2026-12-26 West Ham vs Norwich (CH) | 1X2 | 1 | 1.73 | Ej varde | 1.83 | 500 kr -> +365 kr (1:0.73, EV -11 kr) | 56.6% / 57.8% | - |
 | 2026-12-26 West Ham vs Norwich (CH) | O/U 2.5 | OVER 2.5 | 1.62 | Ej varde | 1.77 | 500 kr -> +310 kr (1:0.62, EV -18 kr) | 59.5% / 61.7% | - |
 | 2026-12-26 Fulham vs Brighton (PL) | 1X2 | 2 | 1.88 | Ej varde | 1.98 | 500 kr -> +440 kr (1:0.88, EV -9 kr) | 52.3% / 53.2% | - |
 | 2026-12-26 Fulham vs Brighton (PL) | O/U 2.5 | UNDER 2.5 | 2.07 | Ej varde | 2.24 | 500 kr -> +535 kr (1:1.07, EV -13 kr) | 47.1% / 48.3% | - |
 | 2026-12-26 Tottenham vs Bournemouth (PL) | 1X2 | 2 | 3.25 | Ej varde | 3.48 | 500 kr -> +1125 kr (1:2.25, EV -18 kr) | 29.7% / 30.8% | - |
 | 2026-12-26 Tottenham vs Bournemouth (PL) | O/U 2.5 | OVER 2.5 | 1.76 | Ej varde | 1.93 | 500 kr -> +380 kr (1:0.76, EV -20 kr) | 54.5% / 56.8% | - |
-| 2026-12-26 Stoke vs Wrexham (CH) | 1X2 | 1 | 2.28 | Ej varde | 2.44 | 500 kr -> +640 kr (1:1.28, EV -18 kr) | 42.3% / 43.9% | - |
-| 2026-12-26 Stoke vs Wrexham (CH) | O/U 2.5 | UNDER 2.5 | 1.56 | Ej varde | 1.73 | 500 kr -> +280 kr (1:0.56, EV -26 kr) | 60.7% / 64.1% | - |
+| 2026-12-26 Stoke vs Wrexham (CH) | 1X2 | 1 | 2.28 | Ej varde | 2.55 | 500 kr -> +640 kr (1:1.28, EV -16 kr) | 42.5% / 43.9% | - |
+| 2026-12-26 Stoke vs Wrexham (CH) | O/U 2.5 | UNDER 2.5 | 1.53 | Ej varde | 1.72 | 500 kr -> +265 kr (1:0.53, EV -19 kr) | 62.9% / 65.4% | - |
 | 2026-12-26 Wolves vs Swansea (CH) | 1X2 | 1 | 1.54 | Ej varde | 1.65 | 500 kr -> +270 kr (1:0.54, EV -17 kr) | 62.7% / 64.9% | - |
 | 2026-12-26 Wolves vs Swansea (CH) | O/U 2.5 | OVER 2.5 | 1.61 | Ej varde | 1.8 | 500 kr -> +305 kr (1:0.61, EV -28 kr) | 58.6% / 62.1% | - |
 | 2026-12-26 QPR vs Bristol City (CH) | 1X2 | 1 | 1.68 | Ej varde | 1.76 | 500 kr -> +340 kr (1:0.68, EV -8 kr) | 58.6% / 59.5% | - |
@@ -197,50 +197,50 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2026-12-26 Newcastle vs Man City (PL) | O/U 2.5 | OVER 2.5 | 1.55 | Ej varde | 1.75 | 500 kr -> +275 kr (1:0.55, EV -21 kr) | 61.9% / 64.5% | - |
 | 2026-12-27 Mantova vs Padova (SB) | 1X2 | 1 | 1.56 | Ej varde | 1.64 | 500 kr -> +280 kr (1:0.56, EV -8 kr) | 63.1% / 64.1% | - |
 | 2026-12-27 Mantova vs Padova (SB) | O/U 2.5 | OVER 2.5 | 1.65 | Ej varde | 1.85 | 500 kr -> +325 kr (1:0.65, EV -30 kr) | 57.0% / 60.6% | - |
-| 2026-12-27 Anderlecht vs St Truiden (BE) | 1X2 | 1 | 1.88 | Ej varde | 2.01 | 500 kr -> +440 kr (1:0.88, EV -17 kr) | 51.4% / 53.2% | - |
-| 2026-12-27 Anderlecht vs St Truiden (BE) | O/U 2.5 | OVER 2.5 | 1.52 | Ej varde | 1.75 | 500 kr -> +260 kr (1:0.52, EV -30 kr) | 61.9% / 65.8% | - |
+| 2026-12-27 Anderlecht vs St Truiden (BE) | 1X2 | 1 | 1.9 | Ej varde | 2.15 | 500 kr -> +450 kr (1:0.9, EV -22 kr) | 50.3% / 52.6% | - |
+| 2026-12-27 Anderlecht vs St Truiden (BE) | O/U 2.5 | OVER 2.5 | 1.55 | Ej varde | 1.75 | 500 kr -> +275 kr (1:0.55, EV -20 kr) | 61.9% / 64.5% | - |
 | 2026-12-27 Hearts vs Hibernian (SC) | 1X2 | 1 | 1.57 | Ej varde | 1.74 | 500 kr -> +285 kr (1:0.57, EV -34 kr) | 59.3% / 63.7% | - |
 | 2026-12-27 Hearts vs Hibernian (SC) | O/U 2.5 | OVER 2.5 | 1.58 | Ej varde | 1.78 | 500 kr -> +290 kr (1:0.58, EV -32 kr) | 59.2% / 63.3% | - |
 | 2026-12-27 Modena vs Palermo (SB) | 1X2 | 1 | 2.2 | Ej varde | 2.56 | 500 kr -> +600 kr (1:1.2, EV -56 kr) | 40.4% / 45.5% | X @ 3.35 |
 | 2026-12-27 Modena vs Palermo (SB) | O/U 2.5 | OVER 2.5 | 1.82 | Ej varde | 2.02 | 500 kr -> +410 kr (1:0.82, EV -34 kr) | 51.2% / 54.9% | - |
-| 2026-12-27 Cesena vs Pisa (SB) | 1X2 | 1 | 3.3 | Ej varde | 4.01 | 500 kr -> +1150 kr (1:2.3, EV -75 kr) | 25.7% / 30.3% | - |
+| 2026-12-27 Cesena vs Pisa (SB) | 1X2 | 2 | 2.16 | Ej varde | 2.33 | 500 kr -> +580 kr (1:1.16, EV -22 kr) | 44.2% / 46.3% | - |
 | 2026-12-27 Cesena vs Pisa (SB) | O/U 2.5 | OVER 2.5 | 1.82 | Ej varde | 2 | 500 kr -> +410 kr (1:0.82, EV -21 kr) | 52.6% / 54.9% | - |
 | 2026-12-27 Arezzo vs Vicenza (SB) | 1X2 | 1 | 2.3 | Ej varde | 2.53 | 500 kr -> +650 kr (1:1.3, EV -31 kr) | 40.8% / 43.5% | X @ 3.25 |
 | 2026-12-27 Arezzo vs Vicenza (SB) | O/U 2.5 | UNDER 2.5 | 1.66 | Ej varde | 1.88 | 500 kr -> +330 kr (1:0.66, EV -36 kr) | 55.9% / 60.2% | - |
 | 2026-12-27 Cremonese vs Ascoli (SB) | 1X2 | 1 | 2.05 | Ej varde | 2.19 | 500 kr -> +525 kr (1:1.05, EV -18 kr) | 47.0% / 48.8% | X @ 3.7 |
 | 2026-12-27 Cremonese vs Ascoli (SB) | O/U 2.5 | OVER 2.5 | 1.72 | Ej varde | 1.9 | 500 kr -> +360 kr (1:0.72, EV -24 kr) | 55.4% / 58.1% | - |
-| 2026-12-27 Catanzaro vs Empoli (SB) | 1X2 | 1 | 1.83 | Ej varde | 1.94 | 500 kr -> +415 kr (1:0.83, EV -14 kr) | 53.1% / 54.6% | - |
-| 2026-12-27 Catanzaro vs Empoli (SB) | O/U 2.5 | OVER 2.5 | 1.7 | Ej varde | 1.9 | 500 kr -> +350 kr (1:0.7, EV -30 kr) | 55.3% / 58.8% | - |
-| 2026-12-27 Sudtirol vs Carrarese (SB) | 1X2 | X | 3.05 | **VARDE** | 2.65 | 500 kr -> +1025 kr (1:2.05, EV +93 kr) | 38.9% / 32.8% | - |
-| 2026-12-27 Sudtirol vs Carrarese (SB) | O/U 2.5 | UNDER 2.5 | 1.66 | Ej varde | 1.85 | 500 kr -> +330 kr (1:0.66, EV -28 kr) | 56.9% / 60.2% | - |
-| 2026-12-27 Virtus Entella vs Benevento (SB) | 1X2 | 2 | 2.2 | Ej varde | 2.43 | 500 kr -> +600 kr (1:1.2, EV -32 kr) | 42.5% / 45.5% | X @ 3.25 |
+| 2026-12-27 Catanzaro vs Empoli (SB) | 1X2 | 1 | 1.84 | Ej varde | 2.03 | 500 kr -> +420 kr (1:0.84, EV -10 kr) | 53.3% / 54.4% | - |
+| 2026-12-27 Catanzaro vs Empoli (SB) | O/U 2.5 | OVER 2.5 | 1.73 | Ej varde | 1.95 | 500 kr -> +365 kr (1:0.73, EV -19 kr) | 55.5% / 57.8% | - |
+| 2026-12-27 Sudtirol vs Carrarese (SB) | 1X2 | X | 3.1 | Ej varde | 3.2 | 500 kr -> +1050 kr (1:2.1, EV +24 kr) | 33.8% / 32.3% | - |
+| 2026-12-27 Sudtirol vs Carrarese (SB) | O/U 2.5 | UNDER 2.5 | 1.65 | Ej varde | 1.9 | 500 kr -> +325 kr (1:0.65, EV -30 kr) | 57.0% / 60.6% | - |
+| 2026-12-27 Virtus Entella vs Benevento (SB) | 1X2 | X | 3.25 | **VARDE** | 3.11 | 500 kr -> +1125 kr (1:2.25, EV +38 kr) | 33.1% / 30.8% | - |
 | 2026-12-27 Virtus Entella vs Benevento (SB) | O/U 2.5 | UNDER 2.5 | 1.68 | Ej varde | 1.91 | 500 kr -> +340 kr (1:0.68, EV -37 kr) | 55.1% / 59.5% | - |
 | 2026-12-27 Melbourne City FC vs Auckland FC (AUS) | 1X2 | 2 | 3.6 | Ej varde | 3.96 | 500 kr -> +1300 kr (1:2.6, EV -31 kr) | 26.1% / 27.8% | - |
 | 2026-12-27 Melbourne City FC vs Auckland FC (AUS) | O/U 2.5 | OVER 2.5 | 1.82 | Ej varde | 1.99 | 500 kr -> +410 kr (1:0.82, EV -28 kr) | 51.8% / 54.9% | - |
 | 2026-12-27 Adelaide United FC vs Central Coast Mariners FC (AUS) | 1X2 | 2 | 4.2 | **VARDE** | 4.16 | 500 kr -> +1600 kr (1:3.2, EV +21 kr) | 24.8% / 23.8% | - |
 | 2026-12-27 Adelaide United FC vs Central Coast Mariners FC (AUS) | O/U 2.5 | UNDER 2.5 | 2.75 | Ej varde | 3.19 | 500 kr -> +875 kr (1:1.75, EV -34 kr) | 33.9% / 36.4% | - |
-| 2026-12-27 Gent vs Antwerp (BE) | 1X2 | 1 | 1.64 | Ej varde | 1.75 | 500 kr -> +320 kr (1:0.64, EV -16 kr) | 59.0% / 61.0% | - |
-| 2026-12-27 Gent vs Antwerp (BE) | O/U 2.5 | OVER 2.5 | 1.72 | Ej varde | 1.91 | 500 kr -> +360 kr (1:0.72, EV -26 kr) | 55.1% / 58.1% | - |
+| 2026-12-27 Gent vs Antwerp (BE) | 1X2 | 1 | 1.73 | Ej varde | 1.96 | 500 kr -> +365 kr (1:0.73, EV -23 kr) | 55.2% / 57.8% | - |
+| 2026-12-27 Gent vs Antwerp (BE) | O/U 2.5 | OVER 2.5 | 1.8 | Ej varde | 2.06 | 500 kr -> +400 kr (1:0.8, EV -26 kr) | 52.6% / 55.6% | - |
 | 2026-12-27 Genk vs Lommel SK (BE) | 1X2 | 1 | 1.36 | Ej varde | 1.48 | 500 kr -> +180 kr (1:0.36, EV -25 kr) | 69.8% / 73.5% | - |
 | 2026-12-27 Genk vs Lommel SK (BE) | O/U 2.5 | OVER 2.5 | 1.39 | Ej varde | 1.6 | 500 kr -> +195 kr (1:0.39, EV -30 kr) | 67.7% / 71.9% | - |
-| 2026-12-27 Mechelen vs Waregem (BE) | 1X2 | 2 | 2.35 | Ej varde | 2.49 | 500 kr -> +675 kr (1:1.35, EV -12 kr) | 41.5% / 42.5% | - |
-| 2026-12-27 Mechelen vs Waregem (BE) | O/U 2.5 | OVER 2.5 | 1.78 | Ej varde | 1.97 | 500 kr -> +390 kr (1:0.78, EV -24 kr) | 53.5% / 56.2% | - |
-| 2026-12-27 Sampdoria vs Verona (SB) | 1X2 | X | 3.2 | **VARDE** | 2.99 | 500 kr -> +1100 kr (1:2.2, EV +52 kr) | 34.5% / 31.3% | - |
-| 2026-12-27 Sampdoria vs Verona (SB) | O/U 2.5 | UNDER 2.5 | 1.74 | Ej varde | 1.95 | 500 kr -> +370 kr (1:0.74, EV -30 kr) | 54.0% / 57.5% | - |
-| 2026-12-27 Santa Clara vs Estrela (PT) | 1X2 | 1 | 1.98 | Ej varde | 2.04 | 500 kr -> +490 kr (1:0.98, EV +2 kr) | 50.7% / 50.5% | - |
-| 2026-12-27 Santa Clara vs Estrela (PT) | O/U 2.5 | UNDER 2.5 | 1.8 | Ej varde | 1.95 | 500 kr -> +400 kr (1:0.8, EV -23 kr) | 53.0% / 55.6% | - |
+| 2026-12-27 Mechelen vs Waregem (BE) | 1X2 | 2 | 2.38 | Ej varde | 2.68 | 500 kr -> +690 kr (1:1.38, EV -20 kr) | 40.4% / 42.0% | - |
+| 2026-12-27 Mechelen vs Waregem (BE) | O/U 2.5 | OVER 2.5 | 1.8 | Ej varde | 2.03 | 500 kr -> +400 kr (1:0.8, EV -21 kr) | 53.2% / 55.6% | - |
+| 2026-12-27 Sampdoria vs Verona (SB) | 1X2 | X | 3.2 | Ej varde | 3.33 | 500 kr -> +1100 kr (1:2.2, EV +19 kr) | 32.5% / 31.3% | - |
+| 2026-12-27 Sampdoria vs Verona (SB) | O/U 2.5 | UNDER 2.5 | 1.73 | Ej varde | 1.97 | 500 kr -> +365 kr (1:0.73, EV -25 kr) | 54.9% / 57.8% | - |
+| 2026-12-27 Santa Clara vs Estrela (PT) | 1X2 | 1 | 2 | Ej varde | 2.15 | 500 kr -> +500 kr (1:1, EV +5 kr) | 50.5% / 50.0% | - |
+| 2026-12-27 Santa Clara vs Estrela (PT) | O/U 2.5 | UNDER 2.5 | 1.8 | Ej varde | 2.02 | 500 kr -> +400 kr (1:0.8, EV -18 kr) | 53.6% / 55.6% | - |
 | 2026-12-27 Coventry vs Chelsea (PL) | 1X2 | 2 | 1.69 | Ej varde | 1.78 | 500 kr -> +345 kr (1:0.69, EV -9 kr) | 58.1% / 59.2% | - |
 | 2026-12-27 Coventry vs Chelsea (PL) | O/U 2.5 | OVER 2.5 | 1.55 | Ej varde | 1.75 | 500 kr -> +275 kr (1:0.55, EV -21 kr) | 61.9% / 64.5% | - |
 | 2026-12-27 Man United vs Nott'm Forest (PL) | 1X2 | 1 | 2.08 | Ej varde | 2.19 | 500 kr -> +540 kr (1:1.08, EV -10 kr) | 47.1% / 48.1% | - |
 | 2026-12-27 Man United vs Nott'm Forest (PL) | O/U 2.5 | OVER 2.5 | 1.65 | Ej varde | 1.79 | 500 kr -> +325 kr (1:0.65, EV -15 kr) | 58.8% / 60.6% | - |
 | 2026-12-27 Crystal Palace vs Arsenal (PL) | 1X2 | 2 | 1.43 | Ej varde | 1.49 | 500 kr -> +215 kr (1:0.43, EV -6 kr) | 69.2% / 69.9% | - |
 | 2026-12-27 Crystal Palace vs Arsenal (PL) | O/U 2.5 | UNDER 2.5 | 2.39 | Ej varde | 2.62 | 500 kr -> +695 kr (1:1.39, EV -21 kr) | 40.1% / 41.8% | - |
-| 2026-12-28 Maritimo vs Sp Braga (PT) | 1X2 | 2 | 1.65 | Ej varde | 1.68 | 500 kr -> +325 kr (1:0.65, EV +7 kr) | 61.4% / 60.6% | - |
-| 2026-12-28 Maritimo vs Sp Braga (PT) | O/U 2.5 | UNDER 2.5 | 1.9 | Ej varde | 2.02 | 500 kr -> +450 kr (1:0.9, EV -15 kr) | 51.0% / 52.6% | - |
+| 2026-12-28 Maritimo vs Sp Braga (PT) | 1X2 | 2 | 1.7 | Ej varde | 1.77 | 500 kr -> +350 kr (1:0.7, EV +21 kr) | 61.3% / 58.8% | - |
+| 2026-12-28 Maritimo vs Sp Braga (PT) | O/U 2.5 | UNDER 2.5 | 1.9 | Ej varde | 2.12 | 500 kr -> +450 kr (1:0.9, EV -16 kr) | 51.0% / 52.6% | - |
 | 2026-12-28 Sydney FC vs Macarthur FC (AUS) | 1X2 | 1 | 1.9 | Ej varde | 2.04 | 500 kr -> +450 kr (1:0.9, EV -18 kr) | 50.7% / 52.6% | - |
 | 2026-12-28 Sydney FC vs Macarthur FC (AUS) | O/U 2.5 | OVER 2.5 | 1.75 | Ej varde | 1.91 | 500 kr -> +375 kr (1:0.75, EV -18 kr) | 55.1% / 57.1% | - |
-| 2026-12-28 Porto vs Nacional (PT) | 1X2 | 1 | 1.11 | Ej varde | 1.14 | 500 kr -> +55 kr (1:0.11, EV +4 kr) | 90.8% / 90.1% | - |
-| 2026-12-28 Porto vs Nacional (PT) | O/U 2.5 | OVER 2.5 | 1.29 | Ej varde | 1.5 | 500 kr -> +145 kr (1:0.29, EV -34 kr) | 72.2% / 77.5% | - |
+| 2026-12-28 Porto vs Nacional (PT) | 1X2 | 1 | 1.11 | Ej varde | 1.19 | 500 kr -> +55 kr (1:0.11, EV +6 kr) | 91.1% / 90.1% | - |
+| 2026-12-28 Porto vs Nacional (PT) | O/U 2.5 | OVER 2.5 | 1.35 | Ej varde | 1.51 | 500 kr -> +175 kr (1:0.35, EV -16 kr) | 71.7% / 74.1% | - |
 | 2026-12-28 Gil Vicente vs Arouca (PT) | 1X2 | 1 | 2.08 | Ej varde | 2.16 | 500 kr -> +540 kr (1:1.08, EV -4 kr) | 47.7% / 48.1% | - |
 | 2026-12-28 Gil Vicente vs Arouca (PT) | O/U 2.5 | UNDER 2.5 | 1.74 | Ej varde | 1.93 | 500 kr -> +370 kr (1:0.74, EV -26 kr) | 54.5% / 57.5% | - |
 | 2026-12-29 Bromley vs Oxford (EL1) | 1X2 | 2 | 1.8 | Ej varde | 1.93 | 500 kr -> +400 kr (1:0.8, EV -10 kr) | 54.4% / 55.6% | - |
@@ -307,7 +307,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2027-01-01 Abha vs Al Fateh (SAU) | O/U 2.5 | UNDER 2.5 | 1.89 | Ej varde | 2.1 | 500 kr -> +445 kr (1:0.89, EV -36 kr) | 49.1% / 52.9% | - |
 | 2027-01-01 Auckland FC vs Adelaide United FC (AUS) | 1X2 | 1 | 1.83 | Ej varde | 2.04 | 500 kr -> +415 kr (1:0.83, EV -27 kr) | 51.7% / 54.6% | - |
 | 2027-01-01 Auckland FC vs Adelaide United FC (AUS) | O/U 2.5 | OVER 2.5 | 1.55 | Ej varde | 1.75 | 500 kr -> +275 kr (1:0.55, EV -34 kr) | 60.1% / 64.5% | - |
-| 2027-01-01 Wigan vs Bradford (EL1) | 1X2 | 2 | 2.25 | Ej varde | 2.52 | 500 kr -> +625 kr (1:1.25, EV -16 kr) | 43.0% / 44.4% | - |
+| 2027-01-01 Wigan vs Bradford (EL1) | 1X2 | X | 3.35 | Ej varde | 3.98 | 500 kr -> +1175 kr (1:2.35, EV -44 kr) | 27.2% / 29.8% | - |
 | 2027-01-01 Wigan vs Bradford (EL1) | O/U 2.5 | UNDER 2.5 | 1.79 | Ej varde | 2.11 | 500 kr -> +395 kr (1:0.79, EV -42 kr) | 51.2% / 55.9% | - |
 | 2027-01-01 Wycombe vs Leicester (EL1) | 1X2 | 2 | 2.3 | Ej varde | 2.58 | 500 kr -> +650 kr (1:1.3, EV -18 kr) | 41.9% / 43.5% | - |
 | 2027-01-01 Wycombe vs Leicester (EL1) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
@@ -579,7 +579,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2027-01-10 Club America vs Necaxa (MX) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2027-01-10 Celta B vs Granada (LL2) | 1X2 | 2 | - | Inga odds | - | - | - | - |
 | 2027-01-10 Celta B vs Granada (LL2) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
-| 2027-01-10 Sociedad B vs Eldense (LL2) | 1X2 | 2 | - | Inga odds | - | - | - | - |
+| 2027-01-10 Sociedad B vs Eldense (LL2) | 1X2 | 1 | - | Inga odds | - | - | - | - |
 | 2027-01-10 Sociedad B vs Eldense (LL2) | O/U 2.5 | OVER 2.5 | - | Inga odds | - | - | - | - |
 | 2027-01-10 Leganes vs Eibar (LL2) | 1X2 | 2 | - | Inga odds | - | - | - | - |
 | 2027-01-10 Leganes vs Eibar (LL2) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
@@ -771,7 +771,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2027-01-10 Real Madrid vs Levante (LL) | O/U 2.5 | - | 5.58 | Ej varde | 6.29 | 500 kr -> +2290 kr (1:4.58, EV -20 kr) | 17.2% / 17.9% | - |
 | 2027-01-10 Alaves vs Sociedad (LL) | 1X2 | 1 | 2.48 | Ej varde | 2.5 | 500 kr -> +740 kr (1:1.48, EV +11 kr) | 41.2% / 40.3% | - |
 | 2027-01-10 Alaves vs Sociedad (LL) | O/U 2.5 | OVER 2.5 | 1.76 | Ej varde | 1.91 | 500 kr -> +380 kr (1:0.76, EV -25 kr) | 54.0% / 56.8% | - |
-| 2027-01-10 Espanol vs Betis (LL) | 1X2 | 1 | 3.25 | Ej varde | 3.31 | 500 kr -> +1125 kr (1:2.25, EV +7 kr) | 31.2% / 30.8% | X @ 3.7 |
+| 2027-01-10 Espanol vs Betis (LL) | 1X2 | 2 | 2.3 | Ej varde | 2.53 | 500 kr -> +650 kr (1:1.3, EV -31 kr) | 40.8% / 43.5% | X @ 3.7 |
 | 2027-01-10 Espanol vs Betis (LL) | O/U 2.5 | - | 2.2 | Ej varde | 2.36 | 500 kr -> +600 kr (1:1.2, EV -10 kr) | 44.5% / 45.5% | - |
 | 2027-01-10 Valencia vs Malaga (LL) | 1X2 | 1 | 1.68 | Ej varde | 1.75 | 500 kr -> +340 kr (1:0.68, EV -4 kr) | 59.1% / 59.5% | - |
 | 2027-01-10 Valencia vs Malaga (LL) | O/U 2.5 | UNDER 2.5 | 1.89 | Ej varde | 2.04 | 500 kr -> +445 kr (1:0.89, EV -21 kr) | 50.6% / 52.9% | - |
@@ -785,7 +785,7 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2027-01-16 Marseille vs Lille (L1) | O/U 2.5 | UNDER 2.5 | - | Inga odds | - | - | - | - |
 | 2027-01-13 RB Leipzig vs Stuttgart (BL) | 1X2 | 1 | 1.77 | Ej varde | 1.82 | 500 kr -> +385 kr (1:0.77, EV +2 kr) | 56.7% / 56.5% | - |
 | 2027-01-13 RB Leipzig vs Stuttgart (BL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
-| 2027-01-13 FC Koln vs Dortmund (BL) | 1X2 | 2 | 1.98 | Ej varde | 2.23 | 500 kr -> +490 kr (1:0.98, EV -41 kr) | 46.3% / 50.5% | 1 @ 3.85 |
+| 2027-01-13 FC Koln vs Dortmund (BL) | 1X2 | 1 | 3.85 | **VARDE** | 3.58 | 500 kr -> +1425 kr (1:2.85, EV +55 kr) | 28.8% / 26.0% | - |
 | 2027-01-13 FC Koln vs Dortmund (BL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
 | 2027-01-13 Augsburg vs M'gladbach (BL) | 1X2 | 1 | 1.74 | Ej varde | 1.89 | 500 kr -> +370 kr (1:0.74, EV -25 kr) | 54.6% / 57.5% | - |
 | 2027-01-13 Augsburg vs M'gladbach (BL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
@@ -801,12 +801,6 @@ Masterdata: data/betting-store.json. Uppdatera: .\scripts\Update-BettingStore.ps
 | 2027-01-13 Union Berlin vs Paderborn (BL) | O/U 2.5 | - | 2.28 | Ej varde | 2.55 | 500 kr -> +640 kr (1:1.28, EV -30 kr) | 41.2% / 43.9% | - |
 | 2027-01-13 Schalke 04 vs Werder Bremen (BL) | 1X2 | 1 | 2.7 | Ej varde | 2.76 | 500 kr -> +850 kr (1:1.7, EV +5 kr) | 37.4% / 37.0% | X @ 3.75 |
 | 2027-01-13 Schalke 04 vs Werder Bremen (BL) | O/U 2.5 | - | 2.23 | Ej varde | 2.55 | 500 kr -> +615 kr (1:1.23, EV -41 kr) | 41.2% / 44.8% | - |
-| 2027-01-02 Brighton vs Man United (PL) | 1X2 | 1 | 1.76 | Ej varde | 2.03 | 500 kr -> +380 kr (1:0.76, EV -32 kr) | 53.2% / 56.8% | - |
-| 2027-01-02 Brighton vs Man United (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
-| 2027-01-02 Liverpool vs Coventry (PL) | 1X2 | 1 | 1.28 | Ej varde | 1.49 | 500 kr -> +140 kr (1:0.28, EV -33 kr) | 72.9% / 78.1% | - |
-| 2027-01-02 Liverpool vs Coventry (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
-| 2027-01-02 Bournemouth vs Aston Villa (PL) | 1X2 | 1 | 2.25 | Ej varde | 2.61 | 500 kr -> +625 kr (1:1.25, EV -34 kr) | 41.4% / 44.4% | - |
-| 2027-01-02 Bournemouth vs Aston Villa (PL) | O/U 2.5 | - | - | Inga odds | - | - | - | - |
 
 Varde = forvantad avkastning >= 3 % till dagens odds. BTTS saknar odds.
 

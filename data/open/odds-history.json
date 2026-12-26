@@ -289552,33 +289552,33 @@
         "oddsAt": "2026-12-19T11:29:20.0325833Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 2.6,
-          "draw": 3.6,
+          "home": 2.62,
+          "draw": 3.75,
           "away": 2.5,
-          "over25": 1.55,
-          "under25": 2.42
+          "over25": 1.58,
+          "under25": 2.5
         },
         "books": {
-          "home": "Coolbet",
-          "draw": "Coolbet",
-          "away": "Coolbet",
-          "over25": "Unibet (SE)",
-          "under25": "Betsson"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.3654,
-          "draw": 0.2593,
-          "away": 0.3753,
-          "over25": 0.6075,
-          "under25": 0.3925
+          "home": 0.3647,
+          "draw": 0.257,
+          "away": 0.3783,
+          "over25": 0.6096,
+          "under25": 0.3904
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 6 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 6,
+      "snapshots": 7,
       "points": [
         {
           "at": "2026-12-19T11:29:20.0325833Z",
@@ -289728,6 +289728,24 @@
             "home": 0.3696,
             "draw": 0.2593,
             "away": 0.3711
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2.62,
+            "draw": 3.75,
+            "away": 2.5,
+            "over25": 1.58,
+            "under25": 2.5
+          },
+          "fair": {
+            "home": 0.3647,
+            "draw": 0.257,
+            "away": 0.3783,
+            "over25": 0.6096,
+            "under25": 0.3904
           }
         }
       ]
@@ -300359,33 +300377,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 1.98,
-          "draw": 3.8,
-          "away": 3.45,
-          "over25": 1.52,
-          "under25": 2.42
+          "home": 2.02,
+          "draw": 3.9,
+          "away": 3.5,
+          "over25": 1.58,
+          "under25": 2.5
         },
         "books": {
-          "home": "Betsson",
-          "draw": "Unibet (SE)",
-          "away": "Unibet (SE)",
-          "over25": "Betsson",
-          "under25": "Betsson"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.4745,
-          "draw": 0.2445,
-          "away": 0.2811,
-          "over25": 0.6142,
-          "under25": 0.3858
+          "home": 0.4758,
+          "draw": 0.2484,
+          "away": 0.2758,
+          "over25": 0.6127,
+          "under25": 0.3873
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 2 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -300503,6 +300521,24 @@
             "home": 0.48,
             "draw": 0.2443,
             "away": 0.2757
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2.02,
+            "draw": 3.9,
+            "away": 3.5,
+            "over25": 1.58,
+            "under25": 2.5
+          },
+          "fair": {
+            "home": 0.4758,
+            "draw": 0.2484,
+            "away": 0.2758,
+            "over25": 0.6127,
+            "under25": 0.3873
           }
         }
       ]
@@ -300703,33 +300739,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 1.35,
-          "draw": 5.5,
-          "away": 8.8,
-          "over25": 1.49,
-          "under25": 2.52
+          "home": 1.38,
+          "draw": 5.4,
+          "away": 8.2,
+          "over25": 1.53,
+          "under25": 2.55
         },
         "books": {
-          "home": "Unibet (SE)",
-          "draw": "Coolbet",
-          "away": "Betsson",
-          "over25": "Betsson",
-          "under25": "Betsson"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.7338,
-          "draw": 0.1628,
-          "away": 0.1035,
-          "over25": 0.6284,
-          "under25": 0.3716
+          "home": 0.7021,
+          "draw": 0.1783,
+          "away": 0.1196,
+          "over25": 0.6196,
+          "under25": 0.3804
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 2 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -300848,6 +300884,24 @@
             "draw": 0.168,
             "away": 0.1067
           }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 1.38,
+            "draw": 5.4,
+            "away": 8.2,
+            "over25": 1.53,
+            "under25": 2.55
+          },
+          "fair": {
+            "home": 0.7021,
+            "draw": 0.1783,
+            "away": 0.1196,
+            "over25": 0.6196,
+            "under25": 0.3804
+          }
         }
       ]
     },
@@ -300884,33 +300938,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 1.28,
+          "home": 1.3,
           "draw": 5.75,
-          "away": 9.7,
-          "over25": 1.44,
-          "under25": 2.68
+          "away": 12,
+          "over25": 1.45,
+          "under25": 2.75
         },
         "books": {
-          "home": "Unibet (SE)",
-          "draw": "Unibet (SE)",
-          "away": "Betsson",
-          "over25": "Betsson",
-          "under25": "Betsson"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.7433,
-          "draw": 0.1581,
-          "away": 0.0986,
-          "over25": 0.6505,
-          "under25": 0.3495
+          "home": 0.7396,
+          "draw": 0.166,
+          "away": 0.0945,
+          "over25": 0.6548,
+          "under25": 0.3452
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 2 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -301029,6 +301083,24 @@
             "draw": 0.1626,
             "away": 0.0813
           }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 1.3,
+            "draw": 5.75,
+            "away": 12,
+            "over25": 1.45,
+            "under25": 2.75
+          },
+          "fair": {
+            "home": 0.7396,
+            "draw": 0.166,
+            "away": 0.0945,
+            "over25": 0.6548,
+            "under25": 0.3452
+          }
         }
       ]
     },
@@ -301065,33 +301137,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 1.83,
-          "draw": 3.85,
-          "away": 4.25,
-          "over25": 1.65,
-          "under25": 2.18
+          "home": 1.95,
+          "draw": 3.8,
+          "away": 4,
+          "over25": 1.67,
+          "under25": 2.2
         },
         "books": {
-          "home": "Unibet (SE)",
-          "draw": "Coolbet",
-          "away": "Betsson",
-          "over25": "Unibet (SE)",
-          "under25": "Betsson"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.529,
-          "draw": 0.2468,
-          "away": 0.2242,
-          "over25": 0.567,
-          "under25": 0.433
+          "home": 0.5036,
+          "draw": 0.2564,
+          "away": 0.24,
+          "over25": 0.5659,
+          "under25": 0.4341
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 9 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -301210,6 +301282,24 @@
             "draw": 0.244,
             "away": 0.2254
           }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 1.95,
+            "draw": 3.8,
+            "away": 4,
+            "over25": 1.67,
+            "under25": 2.2
+          },
+          "fair": {
+            "home": 0.5036,
+            "draw": 0.2564,
+            "away": 0.24,
+            "over25": 0.5659,
+            "under25": 0.4341
+          }
         }
       ]
     },
@@ -301246,33 +301336,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 2.72,
-          "draw": 3.6,
-          "away": 2.4,
-          "over25": 1.55,
-          "under25": 2.35
+          "home": 2.75,
+          "draw": 3.8,
+          "away": 2.45,
+          "over25": 1.58,
+          "under25": 2.4
         },
         "books": {
-          "home": "Betsson",
-          "draw": "Unibet (SE)",
-          "away": "Unibet (SE)",
-          "over25": "Betsson",
-          "under25": "Unibet (SE)"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.3506,
-          "draw": 0.2589,
-          "away": 0.3905,
-          "over25": 0.6045,
-          "under25": 0.3955
+          "home": 0.3534,
+          "draw": 0.2551,
+          "away": 0.3915,
+          "over25": 0.6057,
+          "under25": 0.3943
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 7 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -301391,6 +301481,24 @@
             "draw": 0.2543,
             "away": 0.3944
           }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2.75,
+            "draw": 3.8,
+            "away": 2.45,
+            "over25": 1.58,
+            "under25": 2.4
+          },
+          "fair": {
+            "home": 0.3534,
+            "draw": 0.2551,
+            "away": 0.3915,
+            "over25": 0.6057,
+            "under25": 0.3943
+          }
         }
       ]
     },
@@ -301427,33 +301535,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 1.93,
-          "draw": 3.4,
+          "home": 1.95,
+          "draw": 3.6,
           "away": 4.2,
-          "over25": 2.11,
+          "over25": 2.15,
           "under25": 1.7
         },
         "books": {
-          "home": "Unibet (SE)",
-          "draw": "Betsson",
-          "away": "Coolbet",
-          "over25": "Coolbet",
-          "under25": "Unibet (SE)"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.4974,
-          "draw": 0.2696,
-          "away": 0.233,
-          "over25": 0.452,
-          "under25": 0.548
+          "home": 0.4969,
+          "draw": 0.2744,
+          "away": 0.2287,
+          "over25": 0.4433,
+          "under25": 0.5567
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 11 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -301571,6 +301679,24 @@
             "home": 0.4962,
             "draw": 0.2734,
             "away": 0.2304
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 1.95,
+            "draw": 3.6,
+            "away": 4.2,
+            "over25": 2.15,
+            "under25": 1.7
+          },
+          "fair": {
+            "home": 0.4969,
+            "draw": 0.2744,
+            "away": 0.2287,
+            "over25": 0.4433,
+            "under25": 0.5567
           }
         }
       ]
@@ -302083,33 +302209,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 3.5,
-          "draw": 3.6,
-          "away": 2,
-          "over25": 1.71,
-          "under25": 2.06
+          "home": 3.55,
+          "draw": 3.7,
+          "away": 2.05,
+          "over25": 1.73,
+          "under25": 2.12
         },
         "books": {
-          "home": "Unibet (SE)",
-          "draw": "Unibet (SE)",
-          "away": "Coolbet",
-          "over25": "Unibet (SE)",
-          "under25": "Coolbet"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.2767,
-          "draw": 0.2595,
-          "away": 0.4638,
-          "over25": 0.5451,
-          "under25": 0.4549
+          "home": 0.2681,
+          "draw": 0.2633,
+          "away": 0.4686,
+          "over25": 0.5519,
+          "under25": 0.4481
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 8 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -302228,6 +302354,24 @@
             "draw": 0.2605,
             "away": 0.4679
           }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 3.55,
+            "draw": 3.7,
+            "away": 2.05,
+            "over25": 1.73,
+            "under25": 2.12
+          },
+          "fair": {
+            "home": 0.2681,
+            "draw": 0.2633,
+            "away": 0.4686,
+            "over25": 0.5519,
+            "under25": 0.4481
+          }
         }
       ]
     },
@@ -302264,33 +302408,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 2.2,
-          "draw": 3.4,
-          "away": 3.25,
-          "over25": 1.78,
-          "under25": 2
+          "home": 2.15,
+          "draw": 3.5,
+          "away": 3.4,
+          "over25": 1.8,
+          "under25": 2.02
         },
         "books": {
-          "home": "Unibet (SE)",
-          "draw": "Unibet (SE)",
-          "away": "Coolbet",
-          "over25": "Betsson",
-          "under25": "Unibet (SE)"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.4385,
-          "draw": 0.2713,
-          "away": 0.2902,
-          "over25": 0.5259,
-          "under25": 0.4741
+          "home": 0.4388,
+          "draw": 0.2765,
+          "away": 0.2847,
+          "over25": 0.5271,
+          "under25": 0.4729
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "pinnacle",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -302409,6 +302553,24 @@
             "draw": 0.2751,
             "away": 0.2848
           }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2.15,
+            "draw": 3.5,
+            "away": 3.4,
+            "over25": 1.8,
+            "under25": 2.02
+          },
+          "fair": {
+            "home": 0.4388,
+            "draw": 0.2765,
+            "away": 0.2847,
+            "over25": 0.5271,
+            "under25": 0.4729
+          }
         }
       ]
     },
@@ -302445,33 +302607,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 3.3,
-          "draw": 3.45,
-          "away": 2.15,
+          "home": 3.25,
+          "draw": 3.5,
+          "away": 2.25,
           "over25": 1.85,
-          "under25": 1.94
+          "under25": 1.95
         },
         "books": {
-          "home": "Unibet (SE)",
-          "draw": "Unibet (SE)",
-          "away": "Betsson",
-          "over25": "Betsson",
-          "under25": "LeoVegas (SE)"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.3008,
-          "draw": 0.2688,
-          "away": 0.4303,
-          "over25": 0.4987,
-          "under25": 0.5013
+          "home": 0.2938,
+          "draw": 0.277,
+          "away": 0.4291,
+          "over25": 0.5092,
+          "under25": 0.4908
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "pinnacle",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -302590,6 +302752,24 @@
             "draw": 0.2737,
             "away": 0.4318
           }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 3.25,
+            "draw": 3.5,
+            "away": 2.25,
+            "over25": 1.85,
+            "under25": 1.95
+          },
+          "fair": {
+            "home": 0.2938,
+            "draw": 0.277,
+            "away": 0.4291,
+            "over25": 0.5092,
+            "under25": 0.4908
+          }
         }
       ]
     },
@@ -302626,33 +302806,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 2.58,
-          "draw": 3.5,
+          "home": 2.45,
+          "draw": 3.7,
           "away": 2.7,
           "over25": 1.7,
-          "under25": 2.13
+          "under25": 2.2
         },
         "books": {
-          "home": "Nordic Bet",
-          "draw": "Coolbet",
-          "away": "Unibet (SE)",
-          "over25": "Unibet (SE)",
-          "under25": "Nordic Bet"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.3693,
-          "draw": 0.2641,
-          "away": 0.3665,
-          "over25": 0.5573,
-          "under25": 0.4427
+          "home": 0.3909,
+          "draw": 0.2561,
+          "away": 0.3529,
+          "over25": 0.5588,
+          "under25": 0.4412
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 10 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -302757,6 +302937,24 @@
             "over25": 0.5573,
             "under25": 0.4427
           }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2.45,
+            "draw": 3.7,
+            "away": 2.7,
+            "over25": 1.7,
+            "under25": 2.2
+          },
+          "fair": {
+            "home": 0.3909,
+            "draw": 0.2561,
+            "away": 0.3529,
+            "over25": 0.5588,
+            "under25": 0.4412
+          }
         }
       ]
     },
@@ -302793,33 +302991,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 2.4,
-          "draw": 3.65,
-          "away": 2.95,
-          "over25": 1.62,
-          "under25": 2.29
+          "home": 2.3,
+          "draw": 3.7,
+          "away": 3,
+          "over25": 1.67,
+          "under25": 2.25
         },
         "books": {
-          "home": "LeoVegas (SE)",
-          "draw": "LeoVegas (SE)",
-          "away": "LeoVegas (SE)",
-          "over25": "LeoVegas (SE)",
-          "under25": "Betsson"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.4157,
-          "draw": 0.2551,
-          "away": 0.3292,
-          "over25": 0.5786,
-          "under25": 0.4214
+          "home": 0.4156,
+          "draw": 0.2613,
+          "away": 0.3231,
+          "over25": 0.5737,
+          "under25": 0.4263
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 11 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -302909,6 +303107,24 @@
             "away": 0.3292,
             "over25": 0.5786,
             "under25": 0.4214
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2.3,
+            "draw": 3.7,
+            "away": 3,
+            "over25": 1.67,
+            "under25": 2.25
+          },
+          "fair": {
+            "home": 0.4156,
+            "draw": 0.2613,
+            "away": 0.3231,
+            "over25": 0.5737,
+            "under25": 0.4263
           }
         }
       ]
@@ -303486,33 +303702,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 4,
-          "draw": 3.86,
-          "away": 1.93,
-          "over25": 1.65,
-          "under25": 2.29
+          "home": 3.8,
+          "draw": 3.85,
+          "away": 1.95,
+          "over25": 1.73,
+          "under25": 2.2
         },
         "books": {
-          "home": "LeoVegas (SE)",
-          "draw": "Nordic Bet",
-          "away": "LeoVegas (SE)",
-          "over25": "Unibet (SE)",
-          "under25": "Betsson"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.2502,
-          "draw": 0.2427,
-          "away": 0.5071,
-          "over25": 0.5755,
-          "under25": 0.4245
+          "home": 0.251,
+          "draw": 0.2523,
+          "away": 0.4967,
+          "over25": 0.5565,
+          "under25": 0.4435
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 11 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -303603,6 +303819,24 @@
             "over25": 0.5755,
             "under25": 0.4245
           }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 3.8,
+            "draw": 3.85,
+            "away": 1.95,
+            "over25": 1.73,
+            "under25": 2.2
+          },
+          "fair": {
+            "home": 0.251,
+            "draw": 0.2523,
+            "away": 0.4967,
+            "over25": 0.5565,
+            "under25": 0.4435
+          }
         }
       ]
     },
@@ -303639,33 +303873,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 2.6,
+          "home": 2.45,
           "draw": 3.4,
-          "away": 2.85,
-          "over25": 1.94,
-          "under25": 1.86
+          "away": 3,
+          "over25": 2,
+          "under25": 1.83
         },
         "books": {
-          "home": "LeoVegas (SE)",
-          "draw": "LeoVegas (SE)",
-          "away": "LeoVegas (SE)",
-          "over25": "Betsson",
-          "under25": "Betsson"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.3716,
-          "draw": 0.2833,
-          "away": 0.3451,
-          "over25": 0.4858,
-          "under25": 0.5142
+          "home": 0.3897,
+          "draw": 0.2864,
+          "away": 0.3239,
+          "over25": 0.4754,
+          "under25": 0.5246
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "pinnacle",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -303755,6 +303989,24 @@
             "away": 0.3451,
             "over25": 0.4858,
             "under25": 0.5142
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2.45,
+            "draw": 3.4,
+            "away": 3,
+            "over25": 2,
+            "under25": 1.83
+          },
+          "fair": {
+            "home": 0.3897,
+            "draw": 0.2864,
+            "away": 0.3239,
+            "over25": 0.4754,
+            "under25": 0.5246
           }
         }
       ]
@@ -304197,33 +304449,33 @@
         "oddsAt": "2026-12-19T15:24:29.1295862Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
           "home": 2.28,
-          "draw": 3.25,
-          "away": 3.53,
-          "over25": 2.5,
-          "under25": 1.56
+          "draw": 3.15,
+          "away": 3.5,
+          "over25": 2.63,
+          "under25": 1.53
         },
         "books": {
-          "home": "LeoVegas (SE)",
-          "draw": "LeoVegas (SE)",
-          "away": "Nordic Bet",
-          "over25": "Betsson",
-          "under25": "Unibet (SE)"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.4232,
-          "draw": 0.3153,
-          "away": 0.2615,
-          "over25": 0.3928,
-          "under25": 0.6072
+          "home": 0.4246,
+          "draw": 0.3055,
+          "away": 0.2699,
+          "over25": 0.3714,
+          "under25": 0.6286
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 11 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 5,
+      "snapshots": 6,
       "points": [
         {
           "at": "2026-12-19T15:24:29.1295862Z",
@@ -304313,6 +304565,24 @@
             "away": 0.2615,
             "over25": 0.3928,
             "under25": 0.6072
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2.28,
+            "draw": 3.15,
+            "away": 3.5,
+            "over25": 2.63,
+            "under25": 1.53
+          },
+          "fair": {
+            "home": 0.4246,
+            "draw": 0.3055,
+            "away": 0.2699,
+            "over25": 0.3714,
+            "under25": 0.6286
           }
         }
       ]
@@ -305181,33 +305451,33 @@
         "oddsAt": "2026-12-19T17:26:10.2334290Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 2.02,
-          "draw": 3.85,
-          "away": 3.4,
-          "over25": 1.54,
-          "under25": 2.42
+          "home": 2,
+          "draw": 3.9,
+          "away": 3.65,
+          "over25": 1.58,
+          "under25": 2.5
         },
         "books": {
-          "home": "Betsson",
-          "draw": "Coolbet",
-          "away": "Betsson",
-          "over25": "Betsson",
-          "under25": "Betsson"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.4726,
-          "draw": 0.2472,
-          "away": 0.2802,
-          "over25": 0.6111,
-          "under25": 0.3889
+          "home": 0.4899,
+          "draw": 0.2438,
+          "away": 0.2663,
+          "over25": 0.6137,
+          "under25": 0.3863
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 2 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 4,
+      "snapshots": 5,
       "points": [
         {
           "at": "2026-12-19T17:26:10.2334290Z",
@@ -305293,6 +305563,24 @@
             "away": 0.2802,
             "over25": 0.6111,
             "under25": 0.3889
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2,
+            "draw": 3.9,
+            "away": 3.65,
+            "over25": 1.58,
+            "under25": 2.5
+          },
+          "fair": {
+            "home": 0.4899,
+            "draw": 0.2438,
+            "away": 0.2663,
+            "over25": 0.6137,
+            "under25": 0.3863
           }
         }
       ]
@@ -305726,33 +306014,33 @@
         "oddsAt": "2026-12-20T10:23:49.9996287Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 2.8,
-          "draw": 3.4,
+          "home": 2.86,
+          "draw": 3.5,
           "away": 2.45,
-          "over25": 1.85,
-          "under25": 1.99
+          "over25": 1.8,
+          "under25": 2.1
         },
         "books": {
-          "home": "Unibet (SE)",
-          "draw": "Coolbet",
-          "away": "Nordic Bet",
-          "over25": "Unibet (SE)",
-          "under25": "Coolbet"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.3387,
-          "draw": 0.2766,
-          "away": 0.3846,
-          "over25": 0.5284,
-          "under25": 0.4716
+          "home": 0.3379,
+          "draw": 0.2719,
+          "away": 0.3902,
+          "over25": 0.5336,
+          "under25": 0.4664
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "pinnacle",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 3,
+      "snapshots": 4,
       "points": [
         {
           "at": "2026-12-20T10:23:49.9996287Z",
@@ -305821,6 +306109,24 @@
             "over25": 0.5284,
             "under25": 0.4716
           }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2.86,
+            "draw": 3.5,
+            "away": 2.45,
+            "over25": 1.8,
+            "under25": 2.1
+          },
+          "fair": {
+            "home": 0.3379,
+            "draw": 0.2719,
+            "away": 0.3902,
+            "over25": 0.5336,
+            "under25": 0.4664
+          }
         }
       ]
     },
@@ -305857,33 +306163,33 @@
         "oddsAt": "2026-12-20T10:23:49.9996287Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 6.2,
+          "home": 6,
           "draw": 4.4,
-          "away": 1.49,
-          "over25": 1.66,
-          "under25": 2.3
+          "away": 1.53,
+          "over25": 1.65,
+          "under25": 2.25
         },
         "books": {
-          "home": "Nordic Bet",
-          "draw": "Coolbet",
-          "away": "Nordic Bet",
-          "over25": "Nordic Bet",
-          "under25": "Unibet (SE)"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.1509,
-          "draw": 0.2091,
-          "away": 0.6399,
-          "over25": 0.5824,
-          "under25": 0.4176
+          "home": 0.1594,
+          "draw": 0.2161,
+          "away": 0.6245,
+          "over25": 0.574,
+          "under25": 0.426
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 10 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 3,
+      "snapshots": 4,
       "points": [
         {
           "at": "2026-12-20T10:23:49.9996287Z",
@@ -305937,6 +306243,24 @@
             "away": 0.6399,
             "over25": 0.5824,
             "under25": 0.4176
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 6,
+            "draw": 4.4,
+            "away": 1.53,
+            "over25": 1.65,
+            "under25": 2.25
+          },
+          "fair": {
+            "home": 0.1594,
+            "draw": 0.2161,
+            "away": 0.6245,
+            "over25": 0.574,
+            "under25": 0.426
           }
         }
       ]
@@ -311403,33 +311727,33 @@
         "oddsAt": "2026-12-25T12:40:47.502Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 1.98,
+          "home": 2,
           "draw": 3.5,
-          "away": 3.75,
-          "over25": 2.04,
+          "away": 3.9,
+          "over25": 2.05,
           "under25": 1.8
         },
         "books": {
-          "home": "Coolbet",
-          "draw": "Coolbet",
-          "away": "Coolbet",
-          "over25": "Unibet (SE)",
-          "under25": "Coolbet"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.5067,
-          "draw": 0.2623,
-          "away": 0.231,
-          "over25": 0.4701,
-          "under25": 0.5299
+          "home": 0.5046,
+          "draw": 0.2644,
+          "away": 0.2309,
+          "over25": 0.464,
+          "under25": 0.536
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "pinnacle",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 2 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 2,
+      "snapshots": 3,
       "points": [
         {
           "at": "2026-12-25T12:40:47.502Z",
@@ -311479,6 +311803,24 @@
             "home": 0.4809,
             "draw": 0.2725,
             "away": 0.2466
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2,
+            "draw": 3.5,
+            "away": 3.9,
+            "over25": 2.05,
+            "under25": 1.8
+          },
+          "fair": {
+            "home": 0.5046,
+            "draw": 0.2644,
+            "away": 0.2309,
+            "over25": 0.464,
+            "under25": 0.536
           }
         }
       ]
@@ -311615,33 +311957,33 @@
         "oddsAt": "2026-12-25T12:40:47.502Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 2.95,
+          "home": 2.9,
           "draw": 3.2,
-          "away": 2.5,
-          "over25": 2.06,
-          "under25": 1.74
+          "away": 2.55,
+          "over25": 2.1,
+          "under25": 1.73
         },
         "books": {
-          "home": "Coolbet",
-          "draw": "Unibet (SE)",
-          "away": "Coolbet",
-          "over25": "Coolbet",
-          "under25": "Coolbet"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.2956,
-          "draw": 0.3452,
-          "away": 0.3592,
-          "over25": 0.4598,
-          "under25": 0.5402
+          "home": 0.3059,
+          "draw": 0.3246,
+          "away": 0.3695,
+          "over25": 0.4507,
+          "under25": 0.5493
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 12 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 2,
+      "snapshots": 3,
       "points": [
         {
           "at": "2026-12-25T12:40:47.502Z",
@@ -311677,6 +312019,24 @@
             "away": 0.3592,
             "over25": 0.4598,
             "under25": 0.5402
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2.9,
+            "draw": 3.2,
+            "away": 2.55,
+            "over25": 2.1,
+            "under25": 1.73
+          },
+          "fair": {
+            "home": 0.3059,
+            "draw": 0.3246,
+            "away": 0.3695,
+            "over25": 0.4507,
+            "under25": 0.5493
           }
         }
       ]
@@ -311714,33 +312074,33 @@
         "oddsAt": "2026-12-25T12:40:47.502Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 2.85,
-          "draw": 3.05,
+          "home": 2.9,
+          "draw": 3.1,
           "away": 2.75,
-          "over25": 2.19,
-          "under25": 1.66
+          "over25": 2.2,
+          "under25": 1.65
         },
         "books": {
-          "home": "Coolbet",
-          "draw": "Unibet (SE)",
-          "away": "Unibet (SE)",
-          "over25": "Coolbet",
-          "under25": "Coolbet"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.2825,
-          "draw": 0.3887,
-          "away": 0.3289,
-          "over25": 0.4314,
-          "under25": 0.5686
+          "home": 0.316,
+          "draw": 0.3381,
+          "away": 0.3459,
+          "over25": 0.4303,
+          "under25": 0.5697
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 12 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 2,
+      "snapshots": 3,
       "points": [
         {
           "at": "2026-12-25T12:40:47.502Z",
@@ -311776,6 +312136,24 @@
             "away": 0.3289,
             "over25": 0.4314,
             "under25": 0.5686
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2.9,
+            "draw": 3.1,
+            "away": 2.75,
+            "over25": 2.2,
+            "under25": 1.65
+          },
+          "fair": {
+            "home": 0.316,
+            "draw": 0.3381,
+            "away": 0.3459,
+            "over25": 0.4303,
+            "under25": 0.5697
           }
         }
       ]
@@ -311813,33 +312191,33 @@
         "oddsAt": "2026-12-25T12:40:47.502Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 2.95,
+          "home": 2.9,
           "draw": 3.5,
-          "away": 2.35,
-          "over25": 1.78,
-          "under25": 2.04
+          "away": 2.38,
+          "over25": 1.8,
+          "under25": 2.1
         },
         "books": {
-          "home": "Coolbet",
-          "draw": "Unibet (SE)",
-          "away": "Betsson",
-          "over25": "Coolbet",
-          "under25": "Unibet (SE)"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.308,
-          "draw": 0.2768,
-          "away": 0.4152,
-          "over25": 0.5349,
-          "under25": 0.4651
+          "home": 0.33,
+          "draw": 0.2665,
+          "away": 0.4035,
+          "over25": 0.5324,
+          "under25": 0.4676
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 11 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 2 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 2,
+      "snapshots": 3,
       "points": [
         {
           "at": "2026-12-25T12:40:47.502Z",
@@ -311875,6 +312253,24 @@
             "away": 0.4152,
             "over25": 0.5349,
             "under25": 0.4651
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 2.9,
+            "draw": 3.5,
+            "away": 2.38,
+            "over25": 1.8,
+            "under25": 2.1
+          },
+          "fair": {
+            "home": 0.33,
+            "draw": 0.2665,
+            "away": 0.4035,
+            "over25": 0.5324,
+            "under25": 0.4676
           }
         }
       ]
@@ -312011,33 +312407,33 @@
         "oddsAt": "2026-12-25T12:40:47.502Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 1.88,
-          "draw": 3.85,
-          "away": 3.85,
-          "over25": 1.52,
-          "under25": 2.47
+          "home": 1.9,
+          "draw": 4,
+          "away": 3.8,
+          "over25": 1.55,
+          "under25": 2.5
         },
         "books": {
-          "home": "Nordic Bet",
-          "draw": "Unibet (SE)",
-          "away": "Unibet (SE)",
-          "over25": "Nordic Bet",
-          "under25": "Nordic Bet"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.5136,
-          "draw": 0.2323,
-          "away": 0.2541,
-          "over25": 0.619,
-          "under25": 0.381
+          "home": 0.5035,
+          "draw": 0.2396,
+          "away": 0.2569,
+          "over25": 0.6193,
+          "under25": 0.3807
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 2 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 2,
+      "snapshots": 3,
       "points": [
         {
           "at": "2026-12-25T12:40:47.502Z",
@@ -312073,6 +312469,24 @@
             "away": 0.2541,
             "over25": 0.619,
             "under25": 0.381
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 1.9,
+            "draw": 4,
+            "away": 3.8,
+            "over25": 1.55,
+            "under25": 2.5
+          },
+          "fair": {
+            "home": 0.5035,
+            "draw": 0.2396,
+            "away": 0.2569,
+            "over25": 0.6193,
+            "under25": 0.3807
           }
         }
       ]
@@ -312308,33 +312722,33 @@
         "oddsAt": "2026-12-25T12:40:47.502Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 1.83,
-          "draw": 3.85,
-          "away": 4.2,
-          "over25": 1.7,
-          "under25": 2.12
+          "home": 1.84,
+          "draw": 3.8,
+          "away": 4.5,
+          "over25": 1.73,
+          "under25": 2.1
         },
         "books": {
-          "home": "Unibet (SE)",
-          "draw": "Coolbet",
-          "away": "Coolbet",
-          "over25": "Coolbet",
-          "under25": "Coolbet"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.5313,
-          "draw": 0.2618,
-          "away": 0.2069,
-          "over25": 0.5531,
-          "under25": 0.4469
+          "home": 0.5328,
+          "draw": 0.2682,
+          "away": 0.199,
+          "over25": 0.5555,
+          "under25": 0.4445
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 11 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 3 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 2,
+      "snapshots": 3,
       "points": [
         {
           "at": "2026-12-25T12:40:47.502Z",
@@ -312370,6 +312784,24 @@
             "away": 0.2069,
             "over25": 0.5531,
             "under25": 0.4469
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 1.84,
+            "draw": 3.8,
+            "away": 4.5,
+            "over25": 1.73,
+            "under25": 2.1
+          },
+          "fair": {
+            "home": 0.5328,
+            "draw": 0.2682,
+            "away": 0.199,
+            "over25": 0.5555,
+            "under25": 0.4445
           }
         }
       ]
@@ -312407,33 +312839,33 @@
         "oddsAt": "2026-12-25T12:40:47.502Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 1.64,
-          "draw": 4,
-          "away": 5,
-          "over25": 1.72,
-          "under25": 2.08
+          "home": 1.73,
+          "draw": 3.9,
+          "away": 4.75,
+          "over25": 1.8,
+          "under25": 2
         },
         "books": {
-          "home": "Unibet (SE)",
-          "draw": "Betsson",
-          "away": "Coolbet",
-          "over25": "Unibet (SE)",
-          "under25": "Unibet (SE)"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.5898,
-          "draw": 0.2283,
-          "away": 0.1819,
-          "over25": 0.5512,
-          "under25": 0.4488
+          "home": 0.5517,
+          "draw": 0.2415,
+          "away": 0.2068,
+          "over25": 0.5263,
+          "under25": 0.4737
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "snitt av 11 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 2 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 2,
+      "snapshots": 3,
       "points": [
         {
           "at": "2026-12-25T12:40:47.502Z",
@@ -312469,6 +312901,24 @@
             "away": 0.1819,
             "over25": 0.5512,
             "under25": 0.4488
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 1.73,
+            "draw": 3.9,
+            "away": 4.75,
+            "over25": 1.8,
+            "under25": 2
+          },
+          "fair": {
+            "home": 0.5517,
+            "draw": 0.2415,
+            "away": 0.2068,
+            "over25": 0.5263,
+            "under25": 0.4737
           }
         }
       ]
@@ -312916,33 +313366,33 @@
         "oddsAt": "2026-12-25T12:40:47.502Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
           "home": 1.11,
           "draw": 11,
-          "away": 25,
-          "over25": 1.29,
-          "under25": 3.35
+          "away": 26,
+          "over25": 1.35,
+          "under25": 3.4
         },
         "books": {
-          "home": "Coolbet",
-          "draw": "Coolbet",
-          "away": "Coolbet",
-          "over25": "Nordic Bet",
-          "under25": "Nordic Bet"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.9085,
-          "draw": 0.0643,
-          "away": 0.0273,
-          "over25": 0.722,
-          "under25": 0.278
+          "home": 0.911,
+          "draw": 0.0619,
+          "away": 0.0271,
+          "over25": 0.7173,
+          "under25": 0.2827
         },
-        "fairSource": "pinnacle",
+        "fairSource": "snitt av 3 bolag",
         "fairSourceOu": "snitt av 2 bolag",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 2,
+      "snapshots": 3,
       "points": [
         {
           "at": "2026-12-25T12:40:47.502Z",
@@ -312993,6 +313443,24 @@
             "draw": 0.0874,
             "away": 0.0385
           }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 1.11,
+            "draw": 11,
+            "away": 26,
+            "over25": 1.35,
+            "under25": 3.4
+          },
+          "fair": {
+            "home": 0.911,
+            "draw": 0.0619,
+            "away": 0.0271,
+            "over25": 0.7173,
+            "under25": 0.2827
+          }
         }
       ]
     },
@@ -313029,33 +313497,33 @@
         "oddsAt": "2026-12-25T12:40:47.502Z"
       },
       "last": {
-        "at": "2026-12-25T23:16:22.503Z",
+        "at": "2026-12-26T09:48:43.914Z",
         "odds": {
-          "home": 5.5,
-          "draw": 3.85,
-          "away": 1.65,
-          "over25": 1.88,
+          "home": 5.1,
+          "draw": 3.8,
+          "away": 1.7,
+          "over25": 1.95,
           "under25": 1.9
         },
         "books": {
-          "home": "Unibet (SE)",
-          "draw": "Coolbet",
-          "away": "Coolbet",
-          "over25": "Betsson",
-          "under25": "Coolbet"
+          "home": "Marknadens basta (football-data)",
+          "draw": "Marknadens basta (football-data)",
+          "away": "Marknadens basta (football-data)",
+          "over25": "Marknadens basta (football-data)",
+          "under25": "Marknadens basta (football-data)"
         },
         "fair": {
-          "home": 0.1556,
-          "draw": 0.2302,
-          "away": 0.6142,
-          "over25": 0.4896,
-          "under25": 0.5104
+          "home": 0.155,
+          "draw": 0.2324,
+          "away": 0.6126,
+          "over25": 0.4902,
+          "under25": 0.5098
         },
-        "fairSource": "pinnacle",
-        "fairSourceOu": "pinnacle",
-        "oddsAt": "2026-12-25T23:13:29.7902054Z"
+        "fairSource": "snitt av 3 bolag",
+        "fairSourceOu": "snitt av 2 bolag",
+        "oddsAt": "2026-12-26T09:47:55.268Z"
       },
-      "snapshots": 2,
+      "snapshots": 3,
       "points": [
         {
           "at": "2026-12-25T12:40:47.502Z",
@@ -313105,6 +313573,24 @@
             "home": 0.1753,
             "draw": 0.2473,
             "away": 0.5774
+          }
+        },
+        {
+          "at": "2026-12-26T09:47:55.268Z",
+          "src": "api",
+          "odds": {
+            "home": 5.1,
+            "draw": 3.8,
+            "away": 1.7,
+            "over25": 1.95,
+            "under25": 1.9
+          },
+          "fair": {
+            "home": 0.155,
+            "draw": 0.2324,
+            "away": 0.6126,
+            "over25": 0.4902,
+            "under25": 0.5098
           }
         }
       ]
@@ -320449,6 +320935,6 @@
       ]
     }
   },
-  "updatedAt": "2026-12-25T23:16:22.503Z",
+  "updatedAt": "2026-12-26T09:48:43.914Z",
   "note": "first = forsta sedda odds, last = senaste fore avspark (proxy for stangning dar closing saknas). Nyckel: datum|liga|hemma|borta."
 }
