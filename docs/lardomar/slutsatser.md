@@ -58,6 +58,20 @@ Skript: `scripts/lardomar-spelare-signaler.mjs`. Lagets matcher byggs ur spelarn
 
 Per liga (80–260 lag-matcher per liga, cirka 230 tester): inget |z| över 2,2, alltså vad slumpen ger. Enstaka: PL Europamatch före −0,44 p (n 9), LL hårt roterat +0,58 p (n 18), BL2 hårt roterat −0,67 p (n 10), MX hårt roterat +0,85 p (n 8). För små urval att använda. **Slutsats: rotation, frånvaro, vila, Europamatcher och landslagsresor är inprisade i stängningsoddsen.** Lagen spelar det oddsen säger. Samma mönster som för nyckelspelare 2026-09-28: tappet syns i rådata men inte mot oddsen. Europamatch före (+0,14 p, z 1,6) pekar åt samma håll som tidigare, att marknaden straffar trötthet lite för mycket. Följ upp.
 
+### Testat 2026-12-26, spelarbetyg från 365scores (betygsform)
+Skript: `scripts/lardomar-spelarbetyg.mjs` (lokal data, `data/spelare365`). x = startelvans snittbetyg i lagets 5 senaste matcher (minst 3), hemma − borta, standardiserat (sd 0,27 betygspoäng). 9 038 matcher i 26 ligor, 2025-12 – 2026-12. Mot `data/reports/tips-backtest.json`.
+
+| Mot | Lutning (poäng per sd) | Halvtest (k väljs före ~2026-05-30) |
+|---|---|---|
+| Oddsen (7 998) | +0,010, z 0,8 | k 0, ingen förbättring (z −0,3) |
+| Tipsen utan odds (9 038) | +0,040, z 3,1 | k 0,02: logloss 1,0093 → 1,0086, z −3,0 |
+
+- **Oddsen har det redan.** Samma mönster som rotation, frånvaro och xG-form.
+- **Tipsmotorn (bedöms utan odds) saknar lite av det**, men effekten är mycket liten (k 0,02). Liknar fyndet med truppvärde: motorn vet bara resultat, betyg säger lite om kvalitet utöver dem.
+- Per liga, 26 tester: bara **MLS** sticker ut (mot oddsen +0,18 p, z 3,3; halvtest z −1,7). Med 26 ligor väntas ett sådant av slumpen. Kandidat, följ upp när MLS 2027 spelats.
+- Ligor utan odds (BR2, COL, CZ, HR): inget (|z| ≤ 0,5).
+- **Inte infört.** Följ upp: betyg för den faktiska startelvan (kräver officiell elva före match), och kombination med truppvärdet i ligor utan odds.
+
 ### Förkastat 2026-10-03, Stryktipset: missar A eller B något tecken (1, X, 2) oftare än väntat?
 
 Bakkörning med nuvarande regler, 107 omgångar 2023/24–2026/27, bara PL/Championship/League One (1 294 matcher, `data/stryktips-backtest-*-nya-regler.json`). Missat = utfallet låg utanför systemets tecken. Väntat = summan av våra slutprocent (`final`) för de tecken systemet lämnade ute. z = (missat − väntat) / sd.

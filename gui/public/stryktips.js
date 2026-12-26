@@ -876,13 +876,19 @@ function shareRow(e, raw, i, res, busy, sealed) {
   const dists = SHARE_SYS.map((sys) => egnaDistForMatch(res?.[sys], i));
   // Låst match: bara läsbar sammanfattning, inga knappar eller rutor (användaren 2026-12-12: "mer tydligt när något är låst")
   if (sealed) {
-    const lines = SHARE_SYS.map((sys, k) => shareCouponLine(sys, on ? (dists[k] || { pct: pair[sys] }) : dists[k], busy)).join("");
+    // Egen fördelning: visa alltid den (inte en äldre kupong som genererades före ändringen, användaren 2026-12-26:
+    // 100/0/0 låstes men visades 91/7/2). Antal rader bara när den genererade kupongen följer fördelningen.
+    const follows = (sys, d) => !!d && SIGNS.every((_, j) => d.pct[j] === Number(pair[sys][j]));
+    const own = (sys, d) => ({ pct: pair[sys].map(Number), ...(follows(sys, d) ? { cnt: d.cnt, n: d.n } : {}) });
+    const lines = SHARE_SYS.map((sys, k) => shareCouponLine(sys, on ? own(sys, dists[k]) : dists[k], busy)).join("");
+    const stale = on && !busy && SHARE_SYS.some((sys, k) => dists[k] && !follows(sys, dists[k]));
     return `<div class="sb-defall is-locked" data-ev="${e.eventNumber}">
     <div class="sb-defall-head">
       <span class="sb-defall-k">Fördelning % <span class="sb-defall-who">${on ? "din egen" : "kupongen väljer"}</span></span>
       <span class="sb-defall-lockinfo">🔒 Lås upp för att ändra</span>
     </div>
     ${lines}
+    ${stale ? `<small class="sb-defall-hint" data-defall-stale>Tryck Generera kupong så byggs filen med din fördelning</small>` : ""}
   </div>`;
   }
   const status = busy ? `<span class="sb-defall-status" role="status"><span class="sb-spin" aria-hidden="true"></span>${dists.some(Boolean) ? "uppdaterar…" : "räknar…"}</span>` : "";

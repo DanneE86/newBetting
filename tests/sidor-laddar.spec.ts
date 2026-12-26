@@ -253,6 +253,29 @@ test('Stryktipset: låst fördelning är utgråad på alla 13 matcher', async ({
   expect(synlighet).toEqual(Array(13).fill('0.4'));
 });
 
+// Låst egen fördelning visar det man skrev in, inte förra kupongen (användaren 2026-12-26: 100/0/0 visades 91/7/2)
+test('Stryktipset: låst egen fördelning visar din fördelning', async ({ page }) => {
+  test.setTimeout(300_000);
+  await oppna(page, 'stryktipset');
+  const view = page.locator('#stryktips-view');
+  const r = view.locator('.sb-row').nth(12);
+  await expect(view.locator('.sb-row')).toHaveCount(13, { timeout: 30_000 });
+  await expect(page.locator('#sb-generate')).toBeEnabled({ timeout: 120_000 });
+  await r.locator('[data-defall-toggle]').click();
+  for (const [i, v] of [['1', '0'], ['2', '0'], ['0', '100']]) {
+    const inp = r.locator(`input[data-defall-sys="A"][data-defall="${i}"]`);
+    await inp.fill(v);
+    await inp.dispatchEvent('change');
+  }
+  await r.locator('.sb-seal').click();
+  await expect(r).toHaveClass(/is-sealed/);
+  const keys = r.locator('.sb-defall.is-locked .sb-defall-line').first().locator('.sb-defall-key');
+  await expect(keys.nth(0)).toContainText('100 %');
+  await expect(keys.nth(1)).toContainText('0 %');
+  await expect(keys.nth(2)).toContainText('0 %');
+  await expect(r.locator('[data-defall-stale]')).toHaveCount(1);
+});
+
 test('Stryktipset: hänglås per match – låst går inte att ändra, Generera kräver inte alla låsta', async ({ page }) => {
   test.setTimeout(300_000);
   const fel = await oppna(page, 'stryktipset');
