@@ -184,7 +184,38 @@
    },
    "flagged": [],
    "savedAt": "2026-12-20T16:31:56.761Z"
+  },
+  "2026-12-26|PL|Newcastle|Man City": {
+   "key": "2026-12-26|PL|Newcastle|Man City",
+   "league": "PL",
+   "date": "2026-12-26",
+   "home": "Newcastle",
+   "away": "Man City",
+   "kickoffUtc": "2026-12-26T20:00Z",
+   "src": "op",
+   "firstAt": "2026-12-25T23:13:39.877Z",
+   "lastAt": "2026-12-26T19:50:02.837Z",
+   "minBeforeKick": 10,
+   "moves": {
+    "home": {
+     "from": 4,
+     "to": 3.7,
+     "pp": 1
+    },
+    "draw": {
+     "from": 4.2,
+     "to": 3.9,
+     "pp": 0.9
+    },
+    "away": {
+     "from": 1.95,
+     "to": 1.95,
+     "pp": -1.9
+    }
+   },
+   "flagged": [],
+   "savedAt": "2026-12-26T19:50:59.623Z"
   }
  },
- "updatedAt": "2026-12-20T16:31:56.761Z"
+ "updatedAt": "2026-12-26T19:50:59.624Z"
 }
