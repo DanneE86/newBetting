@@ -28,6 +28,7 @@ export const game365 = (g) => ({
   id: g.id, home: { id: g.homeCompetitor?.id, name: g.homeCompetitor?.name }, away: { id: g.awayCompetitor?.id, name: g.awayCompetitor?.name },
   leagueName: g.competitionDisplayName ?? null, round: g.roundNum ?? null, statusText: g.statusText ?? null,
   finished: g.statusGroup === 4, started: g.statusGroup === 3, status: { utcTime: iso(g.startTime) },
+  score: g.statusGroup === 4 && g.homeCompetitor?.score >= 0 ? [g.homeCompetitor.score, g.awayCompetitor.score] : null,
 });
 
 export async function fixtures365(comp) {

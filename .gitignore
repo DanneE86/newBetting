@@ -52,3 +52,13 @@ data/bet365/
 
 # Hela sasongsfiler for utvecklingsdata (scripts/slabolagen), stora och kan hamtas igen
 data/raw/full/
+
+# Flashscore: spelarstatistik per match hämtad via webbläsare, bara lokalt (aldrig i git eller på webbsidan)
+data/flashscore/
+# 365scores: spelarstatistik per match (betyg, xG m.m.), stor, bara lokalt
+data/spelare365/
+# Flashscore-hämtningen och lagregistret (innehåller Flashscores lag-ID) är bara lokala, som datan
+scripts/fetch-flashscore.mjs
+scripts/flashscore-slinga.mjs
+scripts/lib/flashscore.mjs
+config/team-sources.json

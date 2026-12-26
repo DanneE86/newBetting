@@ -5532,3 +5532,154 @@ test.describe('spelare-reserv: spelardata ur ESPN/365scores när FotMob nekar', 
     expect(keyMatches([bad], l, squads, after)).toMatchObject({ matches: {}, skipped: 1 });
   });
 });
+
+// Flashscore-delen är bara lokal (gitignorerad): testerna hoppas över där filerna saknas
+const HAS_FS = fs.existsSync(path.join(ROOT, 'scripts', 'lib', 'flashscore.mjs'));
+
+test('flashscore: celler tolkas, flikar slås ihop per spelare', async () => {
+  test.skip(!HAS_FS, 'Flashscore-delen finns bara lokalt');
+  const { cell, mergeTabs } = await import('../scripts/lib/flashscore.mjs');
+  expect(cell('37/40 (93%)')).toEqual({ ok: 37, n: 40 });
+  expect(cell('-0.54')).toBe(-0.54);
+  expect(cell('-')).toBe(0);
+  expect(cell('')).toBeNull();
+  const row = (cells: string[], id = 'x') => ({ id, name: 'Mbappe K.', pos: 'Striker', side: 'a', cells });
+  const out = mergeTabs([
+    { head: ['Total shots', 'Goals'], rows: [row(['5', '2'])] },
+    { head: ['Flashscore Rating', 'Minutes played'], rows: [row(['-', '4']), row(['7.1', '90'], 'y')] },
+  ]);
+  expect(out).toHaveLength(2);
+  // Utan betyg = null, inte 0
+  expect(out[0].s).toEqual({ 'Total shots': 5, Goals: 2, 'Flashscore Rating': null, 'Minutes played': 4 });
+});
+
+test('flashscore: spärr känns igen, match-id ur länken, datan är aldrig i git', async () => {
+  test.skip(!HAS_FS, 'Flashscore-delen finns bara lokalt');
+  const { isBlocked, matchId } = await import('../scripts/lib/flashscore.mjs');
+  expect(isBlocked(403)).toBe(true);
+  expect(isBlocked(429)).toBe(true);
+  expect(isBlocked(200, 'Please verify you are human')).toBe(true);
+  expect(isBlocked(200, 'Champions League results')).toBe(false);
+  expect(matchId('https://www.flashscore.com/match/football/a-1/b-2/?mid=2BEZlZ4D')).toBe('2BEZlZ4D');
+  const fs = await import('node:fs');
+  expect(fs.readFileSync('.gitignore', 'utf8')).toMatch(/^data\/flashscore\/$/m);
+});
+
+test('spelare365: värden tolkas, spelare och matchkoppling', async () => {
+  const { val365, players365, pick365 } = await import('../scripts/lib/spelare365.mjs');
+  expect(val365("90'")).toBe(90);
+  expect(val365('26/37 (70%)')).toEqual({ ok: 26, n: 37 });
+  expect(val365('0.45')).toBe(0.45);
+  expect(val365('')).toBeNull();
+  const game = { members: [{ id: 1, athleteId: 9, name: 'David Raya' }],
+    homeCompetitor: { lineups: { members: [{ id: 1, status: 1, ranking: 6.8, hasStats: true, position: { name: 'Goalkeeper' }, stats: [{ name: 'Minutes', value: "90'" }, { name: 'Expected Goals', value: '0.12' }] }] } },
+    awayCompetitor: { lineups: { members: [{ id: 2, status: 2, hasStats: false, stats: [] }] } } };
+  expect(players365(game)).toEqual([{ id: 1, athleteId: 9, name: 'David Raya', side: 'h', pos: 'Goalkeeper', start: true, rating: 6.8, s: { Minutes: 90, 'Expected Goals': 0.12 } }]);
+  const g = (id: number, h: string, a: string, t: string) => ({ id, home: { name: h }, away: { name: a }, status: { utcTime: t } });
+  const day = [g(1, 'Arsenal', 'Manchester United', '2026-12-12T15:00:00Z'), g(2, 'Sheffield Wednesday', 'Stockport County', '2026-12-12T15:00:00Z')];
+  expect(pick365({ k: '2026-12-12T15:00Z', h: 'Arsenal', a: 'Manchester United' }, day)?.id).toBe(1);
+  // Fel avspark eller okänt lag = ingen koppling
+  expect(pick365({ k: '2026-12-12T21:00Z', h: 'Arsenal', a: 'Manchester United' }, day)).toBeNull();
+  expect(pick365({ k: '2026-12-12T15:00Z', h: 'Sheffield United', a: 'Stockport County' }, day)).toBeNull();
+});
+
+test('spelare365: svagt namn godtas bara när resultatet stämmer', async () => {
+  const { pick365 } = await import('../scripts/lib/spelare365.mjs');
+  const day = [{ id: 3, home: { name: 'Sheffield Wed' }, away: { name: 'Stockport' }, status: { utcTime: '2026-12-12T15:00:00Z' }, score: [2, 1] }];
+  expect(pick365({ k: '2026-12-12T15:00Z', h: 'Sheffield Wednesday', a: 'Stockport County', hg: 2, ag: 1 }, day)?.id).toBe(3);
+  expect(pick365({ k: '2026-12-12T15:00Z', h: 'Sheffield United', a: 'Stockport County', hg: 0, ag: 0 }, day)).toBeNull();
+});
+
+test('spelare365: kända namnskillnader kopplas (Internazionale = Inter Milan)', async () => {
+  const { pick365 } = await import('../scripts/lib/spelare365.mjs');
+  const day = [{ id: 7, home: { name: 'Inter Milan' }, away: { name: 'Bologna' }, status: { utcTime: '2026-03-01T19:45:00Z' }, score: [3, 1] }];
+  expect(pick365({ k: '2026-03-01T19:45Z', h: 'Internazionale', a: 'Bologna', hg: 3, ag: 1 }, day)?.id).toBe(7);
+});
+
+test.describe('team-sources: samma lag i alla källor', () => {
+  const m = (src: string, h: string, a: string, hid: any, aid: any, hg = 3, ag = 1, k: string | null = '2026-03-01T19:45Z') => ({ src, h, a, hid, aid, d: '2026-03-01', k, hg, ag });
+
+  test('helt olika namn kopplas när avspark, resultat och motståndare stämmer', async () => {
+    const { TeamSources, learnMatch } = await lib('team-sources.mjs');
+    const t = new TeamSources();
+    expect(learnMatch(t, m('espn', 'Internazionale', 'Bologna', 110, 107), m('365', 'Inter Milan', 'Bologna', 227, 230))).toBe(true);
+    expect(t.idIn('espn', 110, '365')).toBe('227');
+    // Sparad och inläst ger samma koppling
+    const t2 = TeamSources.fromJSON(JSON.parse(JSON.stringify(t)));
+    expect(t2.idIn('365', 227, 'espn')).toBe('110');
+  });
+
+  test('inget lärs utan säker match', async () => {
+    const { TeamSources, learnMatch } = await lib('team-sources.mjs');
+    const t = new TeamSources();
+    // Annat resultat, annan avspark, eller utan tid och olika namn
+    expect(learnMatch(t, m('espn', 'Internazionale', 'Bologna', 110, 107), m('365', 'Inter Milan', 'Bologna', 227, 230, 2, 1))).toBe(false);
+    expect(learnMatch(t, m('espn', 'Internazionale', 'Bologna', 110, 107), m('365', 'Inter Milan', 'Bologna', 227, 230, 3, 1, '2026-03-01T12:00Z'))).toBe(false);
+    expect(learnMatch(t, m('espn', 'Red Star Belgrade', 'FCSB', 5, 6, 1, 0, null), m('365', 'FK Crvena zvezda', 'FCSB', 15, 16, 1, 0, null))).toBe(false);
+    expect(t.idIn('espn', 110, '365')).toBeNull();
+  });
+
+  test('lag som mött varandra eller har olika eget ID slås aldrig ihop', async () => {
+    const { TeamSources } = await lib('team-sources.mjs');
+    const t = new TeamSources();
+    t.played('espn', 1, 'Sheffield United', 2, 'Sheffield Wednesday');
+    expect(t.same('espn', 1, null, 'espn', 2, null)).toBe(false);
+    expect(t.isSame('espn', 1, 'espn', 2)).toBe(false);
+    t.different('lag', 9920, 'Santa Cruz', 'lag', 9881, 'Cruzeiro');
+    t.same('lag', 9881, 'Cruzeiro', 'espn', 2022, 'Cruzeiro');
+    expect(t.same('lag', 9920, 'Santa Cruz', 'espn', 2022, 'Cruzeiro')).toBe(false);
+    expect(t.conflicts.length).toBe(2);
+  });
+
+  test('Flashscores lag i adressen får rätt hemma/borta', async () => {
+    const { flashscoreSides } = await lib('team-sources.mjs');
+    const u = 'https://www.flashscore.com/match/football/fenerbahce-MsbmracL/lask-linz-MipWYeKQ/?mid=zkKTRiee';
+    expect(flashscoreSides(u, 'LASK', 'Fenerbahce')).toEqual({ h: 'MipWYeKQ', a: 'MsbmracL' });
+    expect(flashscoreSides(u, 'Fenerbahce', 'LASK')).toEqual({ h: 'MsbmracL', a: 'MipWYeKQ' });
+  });
+
+  test('registret: inga lag med två egna ID, inga motståndare ihopslagna', async () => {
+    test.skip(!fs.existsSync(path.join(ROOT, 'config', 'team-sources.json')), 'registret byggs lokalt (npm run lag:kallor)');
+    const doc = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'team-sources.json'), 'utf8'));
+    expect(doc.teams.filter((x: any) => x.ids.filter((i: string) => i.startsWith('lag:')).length > 1)).toEqual([]);
+    const grp = new Map<string, number>();
+    doc.teams.forEach((x: any, i: number) => x.ids.forEach((k: string) => grp.set(k, i)));
+    expect(doc.rivals.filter(([a, b]: string[]) => grp.get(a) === grp.get(b))).toEqual([]);
+  });
+});
+
+test.describe('spelare-reserv: 365scores avancerade värden', () => {
+  const rec = (players: any[], d = '2026-11-01') => ({ d, hid365: 1, aid365: 2, players });
+  const pl = (id: number, name: string, side: string, rating: number | null, s: any) => ({ id, name, side, rating, s });
+
+  test('summor, kvoter och snitt räknas rätt och kopplas till truppen', async () => {
+    const { as365Matches, linkTeams, sums365 } = await lib('spelare-reserv.mjs');
+    const names = ['Anders Ek', 'Bo Gran', 'Carl Lind', 'Dan Moe', 'Erik Nord', 'Filip Ost', 'Gustav Pil', 'Hans Rask'];
+    const squads = { Lag: { fotmobId: 9, players: names.map((n, i) => ({ id: 100 + i, name: n })) } };
+    const home = (r: number, xg: number, pass: any) => names.map((n, i) => pl(i + 1, n, 'h', i === 0 ? r : null, i === 0 ? { 'Expected Goals': xg, 'Passes Completed': pass, 'Aerial Duels Won': { ok: 2, n: 4 }, 'Ground Duels Won': { ok: 3, n: 6 } } : {}));
+    const pseudo = as365Matches([rec(home(7, 0.5, { ok: 8, n: 10 })), rec(home(8, 0.25, { ok: 2, n: 10 }), '2026-11-08')]);
+    const out = sums365(pseudo, linkTeams(pseudo, squads), '2026-07-01');
+    const a = out.get(100).stats;
+    expect(a.expected_goals).toBe(0.75);
+    expect(a.successful_passes).toBe(10);
+    expect(a.successful_passes_accuracy).toBe(50);
+    expect(a.rating).toBe(7.5);
+    expect(a.duel_won).toBe(10);
+    expect(a.duel_won_percent).toBe(50);
+    expect(out.get(100).ratings.get('2026-11-08')).toBe(8);
+    // Före säsongsstart räknas inte
+    expect(sums365(pseudo, linkTeams(pseudo, squads), '2026-11-05').get(100).stats.expected_goals).toBe(0.25);
+  });
+
+  test('betyg och procent skrivs som de är, oförändrad post lämnas orörd', async () => {
+    const { refreshRecord } = await lib('spelare-reserv.mjs');
+    const meta = { season: '2026/2027', tournament: 'Premier League', tournamentId: 47, at: 'x', src: 'ESPN+365scores' };
+    const base = { id: 1, season: { season: '2026/2027', tournamentId: 47, stats: { minutes_played: [180, 90, 50] } } };
+    const sums = { stats: { minutes_played: 180, matches_uppercase: 2, player_started_matches: 2, rating: 7.4, successful_passes_accuracy: 81.5, expected_goals: 0.9 }, rows: [], ratings: new Map() };
+    const r = refreshRecord(base, sums, meta);
+    expect(r.season.stats.rating).toEqual([7.4, 7.4, null]);
+    expect(r.season.stats.successful_passes_accuracy).toEqual([81.5, 81.5, null]);
+    expect(r.season.stats.expected_goals).toEqual([0.9, 0.45, null]);
+    expect(refreshRecord(r, sums, meta)).toBe(r);
+  });
+});

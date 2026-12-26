@@ -1,7 +1,8 @@
 // Reserv för spelardatan när FotMob nekar: spelarna per match ur data/matchstats (ESPN/365scores) kopplas till
 // FotMob-trupperna (data/trupper) och fyller på data/spelare och data/nyckelspelare. Ren logik utan nätverk/filer.
 // Finns i källorna: matcher, starter, minuter, mål, assist, skott, skott på mål, frisparkar, kort.
-// Saknas: betyg, xG, passningar, dueller. De behålls som FotMob senast gav dem, aldrig uppskattade.
+// Betyg, xG, passningar, dueller m.m. kommer från 365scores (sums365, data/spelare365) när den datan finns lokalt;
+// annars behålls de som FotMob senast gav dem, aldrig uppskattade.
 import { PLAYER_COLS } from './matchstats.mjs';
 import { loose, sameName } from './transfermarkt.mjs';
 
@@ -82,15 +83,19 @@ export function refreshRecord(rec, sums, meta) {
   const same = rec.season && rec.season.tournamentId === meta.tournamentId && rec.season.season === meta.season;
   const old = same ? rec.season.stats ?? {} : {};
   const oldMin = old.minutes_played?.[0] ?? (same && rec.league?.season === meta.season ? rec.league?.minutes_played : 0) ?? 0;
-  if (sums.stats.minutes_played <= oldMin) return rec;
+  // Samma minuter: posten skrivs bara om något värde faktiskt ändras (t.ex. 365scores betyg/xG som saknades)
+  if (sums.stats.minutes_played < oldMin) return rec;
   const min = sums.stats.minutes_played;
   const stats = { ...old };
   for (const [k, v] of Object.entries(sums.stats)) {
+    // Kvoter och snitt (procent, betyg) skrivs som de är; per 90 vore fel
+    if (S365_AVG.has(k) || k in S365_RATIO) { stats[k] = [v, v, old[k]?.[2] ?? null]; continue; }
     // Källan kan sakna enstaka händelser: en summa går aldrig bakåt
     const tot = Math.max(v, old[k]?.[0] ?? 0);
     const raw = k === 'matches_uppercase' || k === 'player_started_matches';
     stats[k] = [tot, raw ? tot : k === 'minutes_played' ? 90 : r3((tot / min) * 90), old[k]?.[2] ?? null];
   }
+  if (sums.stats.minutes_played === oldMin && same && Object.keys(stats).every((k) => old[k]?.[0] === stats[k][0])) return rec;
   const newest = rec.matches?.[0]?.[0] ?? '';
   return {
     ...rec,
@@ -99,7 +104,8 @@ export function refreshRecord(rec, sums, meta) {
     season: { ...(same ? rec.season : { shots: null }), season: meta.season, tournament: meta.tournament, tournamentId: meta.tournamentId, stats,
       reserv: { src: meta.src, at: meta.at, keys: Object.keys(sums.stats) } },
     ...(same || !rec.season ? {} : { prevSeason: rec.prevSeason ?? rec.season }),
-    matches: [...sums.rows.filter((m) => m[0] > newest), ...(rec.matches ?? [])].slice(0, 10),
+    // Matchbetyget (plats 5) från 365scores när det finns
+    matches: [...sums.rows.filter((m) => m[0] > newest).map((m) => (m[5] == null && sums.ratings?.has(m[0]) ? Object.assign([...m], { 5: sums.ratings.get(m[0]) }) : m)), ...(rec.matches ?? [])].slice(0, 10),
   };
 }
 
@@ -107,7 +113,8 @@ export function refreshRecord(rec, sums, meta) {
 export function percentiles(players) {
   const by = new Map();
   for (const p of players) if (p.season?.stats) (by.get(p.position?.group) ?? by.set(p.position?.group, []).get(p.position?.group)).push(p);
-  for (const list of by.values()) for (const k of Object.keys(SUMS)) {
+  const keys = [...Object.keys(SUMS), ...Object.values(S365_SUM), ...Object.keys(S365_RATIO), 'duel_won', ...S365_AVG];
+  for (const list of by.values()) for (const k of keys) {
     const vals = list.map((p) => p.season.stats[k]?.[1]).filter(Number.isFinite);
     if (vals.length < 5) continue;
     for (const p of list) {
@@ -116,7 +123,7 @@ export function percentiles(players) {
       const below = vals.filter((x) => x < v).length, eq = vals.filter((x) => x === v).length;
       // Kort och frisparkar: få är bra (FotMobs riktning)
       const pct = (below + eq / 2) / vals.length * 100;
-      p.season.stats[k][2] = Math.round((['fouls', 'yellow_cards', 'red_cards'].includes(k) ? 100 - pct : pct) * 10) / 10;
+      p.season.stats[k][2] = Math.round((LOW_GOOD.has(k) ? 100 - pct : pct) * 10) / 10;
       if (p.nyckeltal?.[k]) p.nyckeltal[k] = p.season.stats[k];
     }
   }
@@ -152,4 +159,71 @@ export function keyMatches(matches, links, squads, after) {
     out[`${m.src}-${m.id}`] = { d: m.d, h: squads[H.team].fotmobId, a: squads[A.team].fotmobId, xg: null, p };
   }
   return { matches: out, names, skipped };
+}
+
+// ---- 365scores avancerade värden (data/spelare365, npm run spelare365) ----
+// 365scores namn -> FotMobs nyckel. Summor (per 90 räknas), kvoter (procent) och snitt (betyg) hålls isär.
+const OK = (v) => (v && typeof v === 'object' ? v.ok : v);
+const N = (v) => (v && typeof v === 'object' ? v.n : null);
+export const S365_SUM = {
+  'Expected Goals': 'expected_goals', 'Expected Assists': 'expected_assists', 'Expected Goals On Target': 'expected_goals_on_target',
+  'Key Passes': 'chances_created', 'Big Chances Created': 'big_chance_created_team_title', 'Passes Completed': 'successful_passes',
+  'Long Passes Completed': 'long_balls_accurate', 'Crosses Completed': 'crosses_succeeeded', 'Successful Dribbles': 'dribbles_succeeded',
+  'Was Dribbled Past': 'dribbled_past', 'Tackles Won': 'matchstats.headers.tackles', 'Aerial Duels Won': 'aerials_won',
+  'Interceptions': 'interceptions', 'Clearances': 'clearances', 'Ball Recovery': 'recoveries', 'Touches': 'touches',
+  'Goalkeeper Saves': 'saves', 'Expected Goals Prevented': 'goals_prevented', 'High Claims': 'keeper_high_claim',
+  'Played Sweeper': 'keeper_sweeper', 'Error Led To Goal': 'error_led_to_goal',
+};
+// Kvot = summa lyckade / summa försök (alla matcher), i procent
+export const S365_RATIO = {
+  successful_passes_accuracy: ['Passes Completed'], long_ball_succeeeded_accuracy: ['Long Passes Completed'],
+  crosses_succeeeded_accuracy: ['Crosses Completed'], aerials_won_percent: ['Aerial Duels Won'],
+  duel_won_percent: ['Aerial Duels Won', 'Ground Duels Won'],
+};
+export const S365_AVG = new Set(['rating']);
+// Lägre är bättre (percentilen vänds)
+const LOW_GOOD = new Set(['fouls', 'yellow_cards', 'red_cards', 'dribbled_past', 'error_led_to_goal']);
+
+/** 365scores matchposter (data/spelare365/<liga>/<år>.json matches) -> pseudo-matcher i matchstats-form för linkTeams. */
+export function as365Matches(records) {
+  const out = [];
+  for (const r of records) {
+    if (!r.players?.length || !r.hid365) continue;
+    const p = r.players.map((x) => { const row = Array(Object.keys(C).length).fill(null); row[C.id] = x.id; row[C.name] = x.name; row[C.side] = x.side; return row; });
+    out.push({ d: r.d, hid: `365:${r.hid365}`, aid: `365:${r.aid365}`, p, raw: r });
+  }
+  return out;
+}
+
+/**
+ * Avancerade summor per truppspelare från 365scores: Map(FotMob-id -> { stats, ratings: Map(datum -> betyg) }).
+ * links = linkTeams(as365Matches(...), squads). Bara matcher från säsongsstart `from`.
+ */
+export function sums365(pseudo, links, from) {
+  const out = new Map();
+  for (const m of pseudo) {
+    if (!from || m.d < from) continue;
+    for (const x of m.raw.players) {
+      const link = links.get(x.side === 'h' ? m.hid : m.aid);
+      const sq = link?.players.get(String(x.id));
+      if (!sq) continue;
+      const o = out.get(sq.id) ?? out.set(sq.id, { sum: {}, ok: {}, n: {}, rating: [], ratings: new Map() }).get(sq.id);
+      for (const [name, key] of Object.entries(S365_SUM)) if (x.s[name] != null) o.sum[key] = (o.sum[key] ?? 0) + (OK(x.s[name]) ?? 0);
+      for (const [key, names] of Object.entries(S365_RATIO)) for (const name of names) {
+        const v = x.s[name];
+        if (v && typeof v === 'object' && v.n > 0) { o.ok[key] = (o.ok[key] ?? 0) + v.ok; o.n[key] = (o.n[key] ?? 0) + N(v); }
+      }
+      if (typeof x.rating === 'number') { o.rating.push(x.rating); o.ratings.set(m.d, x.rating); }
+    }
+  }
+  const res = new Map();
+  for (const [id, o] of out) {
+    const stats = { ...Object.fromEntries(Object.entries(o.sum).map(([k, v]) => [k, Math.round(v * 100) / 100])) };
+    // Duell totalt = luft + mark
+    if (o.ok.duel_won_percent != null) stats.duel_won = o.ok.duel_won_percent;
+    for (const k of Object.keys(o.n)) if (o.n[k] >= 5) stats[k] = Math.round((o.ok[k] / o.n[k]) * 1000) / 10;
+    if (o.rating.length) stats.rating = Math.round((o.rating.reduce((a, b) => a + b, 0) / o.rating.length) * 100) / 100;
+    res.set(id, { stats, ratings: o.ratings });
+  }
+  return res;
 }

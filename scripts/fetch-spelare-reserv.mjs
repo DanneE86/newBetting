@@ -1,5 +1,6 @@
 // Spelardata från andra källor när FotMob nekar: fyller på data/spelare och data/nyckelspelare ur data/matchstats
-// (ESPN/365scores per match, npm run matchstats). Logiken: scripts/lib/spelare-reserv.mjs. Inga egna nätanrop.
+// (ESPN/365scores per match, npm run matchstats) och, när den finns lokalt, betyg/xG/passningar/dueller ur data/spelare365
+// (npm run spelare365). Logiken: scripts/lib/spelare-reserv.mjs. Inga egna nätanrop.
 //   npm run spelare:reserv                 alla ligor (ej cuper) med trupp och matchstatistik
 //   npm run spelare:reserv -- L1 BR        bara dessa
 //   npm run spelare:reserv -- --kontroll   skriver inget: jämför med FotMobs egna siffror (ligor FotMob nyss uppdaterat)
@@ -9,7 +10,7 @@ import { root } from './lib/learnings-data.mjs';
 import { isCup } from './lib/cups.mjs';
 import { pruneStore } from './lib/key-absences.mjs';
 import { GROUPS, positionGroup } from './lib/player-positions.mjs';
-import { keyMatches, linkTeams, percentiles, refreshRecord, seasonStart, seasonSums } from './lib/spelare-reserv.mjs';
+import { as365Matches, keyMatches, linkTeams, percentiles, refreshRecord, seasonStart, seasonSums, sums365 } from './lib/spelare-reserv.mjs';
 
 const readJson = (p, d = null) => { try { return JSON.parse(fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, '')); } catch { return d; } };
 const D = (...x) => path.join(root, 'data', ...x);
@@ -44,6 +45,21 @@ for (const code of codes) {
       const from = seasonStart(season);
       const meta = { tournamentId: Number(tid), tournament, season, at, src: mode(recent.map((m) => m.src)) === '365' ? '365scores' : 'ESPN' };
       const sums = seasonSums(recent, links, from, tournament);
+      // 365scores avancerade värden (lokal data/spelare365): lagen kopplas på spelarnamnen, precis som ovan
+      const recs365 = [y - 1, y].flatMap((x) => Object.values(readJson(D('spelare365', code, `${x}.json`), { matches: {} }).matches));
+      const pseudo = as365Matches(recs365);
+      let adv = 0;
+      if (pseudo.length) {
+        for (const [id, a] of sums365(pseudo, linkTeams(pseudo, squads), from)) {
+          const x = sums.get(id);
+          if (!x) continue;
+          Object.assign(x.stats, a.stats);
+          x.ratings = a.ratings;
+          adv++;
+        }
+        meta.src += '+365scores';
+      }
+      info.push(`avancerat (365scores) för ${adv} spelare`);
       if (!CHECK && NO_SHOTS.has(code)) for (const x of sums.values()) { delete x.stats.shots; delete x.stats.ShotsOnTarget; }
       if (CHECK) {
         // Samma antal matcher i båda källorna = jämförbara spelare
